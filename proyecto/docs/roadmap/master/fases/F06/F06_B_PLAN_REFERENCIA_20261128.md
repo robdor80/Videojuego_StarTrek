@@ -31,6 +31,7 @@ Se añade una composición ejecutable de referencia, con módulos identificables
 4. Si el pin no admite las propiedades o la evolución transaccional sin comprometer invariantes, detener esa parte y elevar propuesta precisa de ampliación Core al propietario. No improvisar otro motor.
 5. Ejecutar pruebas Linux/Windows, guardado/carga, reproducción, aislamiento, regresiones históricas y medir recursos. Las pruebas de sensores y el proveedor galáctico completo pertenecen a C/D; no marcar B como producción por un test Python.
 6. Aplicar AGENTS.md: conservar evidencia ligera, eliminar solo laboratorios propios regenerables.
+7. Respetar la norma transversal de unidades de este documento: preservar la física interna y definir conversiones explícitas, sin romper compatibilidad; presentación métrica española y °C en D/E/F.
 
 ## B12
 
@@ -51,3 +52,27 @@ ChatGPT revisará diff, resultados sobre SHA exacto, procedencia, compatibilidad
 El encuentro privado tiene un origen local explícito en metros, a una UA más allá del mayor eje X absoluto de los cuerpos del sistema generado; los desplazamientos locales están acotados a ±10^9 m. Se publica internamente la conversión baricéntrica y la velocidad racional delta_m/interval_s; las posiciones planetarias son una fotografía de época, no órbitas evolucionadas. La patrulla gira por un waypoint de misión, independiente de Sensores. El eje local de geometría X proa no debe confundirse con +Y de los radares QA actuales. El futuro adaptador B11/C debe transformar, no reinterpretar unidades.
 
 La identidad incluye designación/registro temporal, transpondedor hardware persistente y estado explícito broadcasting/silent. Un transpondedor silencioso no divulga su registro; toda esta estructura sigue siendo verdad privada. La suma biológica se deriva de las personas, incluidos los cambios médicos, sin crear un censo paralelo ni equiparar verdad con observación.
+
+## Norma transversal de unidades — decisión del propietario, 28/11/2026
+
+Obligatoria para los datos que se publiquen al jugador, interfaces ASTER/LCARS, informes de oficiales, voz y exportaciones legibles de F06 y consolas futuras. Castellano de España, sistema métrico decimal y unidades SI o de uso admitido con el SI. No usar unidades imperiales, millas terrestres o náuticas, pies, pulgadas, nudos, libras, Fahrenheit ni temperaturas en kelvin en la presentación ordinaria.
+
+| Magnitud | Presentación preferente |
+|---|---|
+| Temperatura absoluta de una lectura | °C (T_C = T_K - 273,15) |
+| Dimensiones y distancia | mm, cm, m, km; para distancias enormes, millones de km o prefijos métricos apropiados |
+| Velocidad | m/s o km/s en el espacio; km/h cuando resulte intuitivo en superficie |
+| Masa y carga | g, kg, t |
+| Gravedad y aceleración | m/s²; equivalencia en g terrestre solo como ayuda complementaria |
+| Presión | Pa, kPa o hPa según escala |
+| Densidad | kg/m³ |
+| Energía y potencia | J, W y sus múltiplos SI, cuando exista calibración física real |
+| Tiempo | s, min, h, días |
+| Atmósfera y proporciones | % con base explícita (p. ej. fracción molar); presión parcial en Pa/kPa |
+| Ángulos | grados en detalle técnico cuando proceda; no sustituir interpretaciones útiles por radianes o nanorradianes |
+
+No se confunde un índice QA o una unidad energética ficticia con vatios/julios: no hay conversión sin calibración aprobada. Los factores warp son magnitudes ficticias, no velocidades SI; no inventar su equivalencia. La UA puede permanecer en el cálculo astronómico privado; la presentación ordinaria prioriza kilómetros. Los cálculos termodinámicos conservan kelvin internamente cuando lo requieran, puesto que es la unidad base SI de temperatura absoluta. No alterar fórmulas, nombres de campos históricos, guardados, pines ni oráculos por motivos de presentación; transformar de manera explícita y comprobable en el límite de publicación autorizado. Diferencias de temperatura en K y °C tienen la misma magnitud numérica, no restar 273,15 a incrementos. Mantener valores ausentes/no observables como tales, nunca convertirlos a cero.
+
+Formato es-ES: coma decimal, agrupación legible de cifras, espacio entre magnitud y símbolo (19,2 °C, 1 040 m), símbolos correctos y precisión adecuada a la incertidumbre. Guardados y JSON canónicos mantienen números y unidades explícitas, sin localización de números en almacenamiento. Los avisos de operación priorizan el significado sobre las cifras.
+
+**Puertas de aceptación B11/C/D/E/F/G:** inventariar unidades de entrada y salida, definir conversiones únicas y probar límites, redondeo, signos, cero, ausencias y no doble conversión; incluir 273,15 K → 0 °C, 292 K → 18,85 °C, 1 bar → 100 kPa, 1 UA → 149 597 870,7 km y 1 m/s → 3,6 km/h. Verificar que UI, guiones de voz e informes no muestran unidades imperiales ni kelvin en lecturas ordinarias. Mantener evidencia de valores originales y conversiones en diagnóstico técnico privado. Esta norma no certifica una conversión aún no implementada.
