@@ -37,22 +37,22 @@
       "Cues": [
         {
           "Text": "Queda abierta la sesión.",
-          "Start": 14.35,
-          "End": 16.15
+          "Start": 16.1,
+          "End": 17.9
         },
         {
           "Text": "Nos reúne una solicitud de ingreso en la Academia que desafía nuestros procedimientos habituales.",
-          "Start": 16.15,
-          "End": 21.3
+          "Start": 17.9,
+          "End": 22.56
         },
         {
           "Text": "El candidato posee una herencia genética extraordinaria: ascendencia humana y vulcana, y un vínculo directo con el linaje de Khan Noonien Singh.",
-          "Start": 21.3,
-          "End": 29.35
+          "Start": 22.56,
+          "End": 29.844
         },
         {
           "Text": "La cuestión que debemos resolver es si su pasado biológico debe determinar su futuro.",
-          "Start": 29.35,
+          "Start": 29.844,
           "End": 34.55
         }
       ],
@@ -60,7 +60,7 @@
       "Pauses": [
         {
           "Start": 14,
-          "End": 14.35
+          "End": 16.1
         },
         {
           "Start": 34.55,

@@ -53,7 +53,9 @@ bool FActOneTimelineTest::RunTest(const FString& Parameters)
     TestEqual(TEXT("V1 retains the full dialogue"), Words.Num(), 54);
     if (TestEqual(TEXT("V1 has four reading blocks"), First.Cues.Num(), 4))
     {
-        const double Boundaries[] = {14.35, 16.15, 21.3, 29.35, 34.55};
+        const double Boundaries[] = {16.1, 17.9, 22.56, 29.844, 34.55};
+        TestEqual(TEXT("Opening dialogue starts on the approved London pulse"),
+            IntroTimeline::End + First.Cues[0].Start, 72.1);
         for (int32 Index = 0; Index < First.Cues.Num(); ++Index)
         {
             TestEqual(TEXT("V1 block start"), First.Cues[Index].Start, Boundaries[Index]);

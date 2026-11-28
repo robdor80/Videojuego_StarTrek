@@ -67,7 +67,7 @@ El mismo actor, reloj monotónico y fondo negro de la introducción gobiernan la
 
 Los rótulos de la apertura se dibujan directamente sobre negro y sobre las maestras, con sus sombras tipográficas. La capa anterior de 28 bandas superpuestas oscurecía la foto a intervalos regulares y generaba líneas horizontales. El degradado de contraste de la panorámica final sigue reservado para los diálogos de V22.
 
-V1 presenta sus cuatro bloques a 0:14,35, 0:16,15, 0:21,30 y 0:29,35. El último termina a 0:34,55 y V2 comienza a 0:35 (1:31 global).
+V1 presenta sus cuatro bloques a 0:16,100, 0:17,900, 0:22,560 y 0:29,844. El primero empieza en el pulso musical aprobado de 1:12,100 global y conserva sus 1,800 s. Los otros tres duran 4,660 s, 7,284 s y 4,706 s. El último termina a 0:34,550 y V2 comienza a 0:35 (1:31 global).
 
 ## Encuadre de retratos verticales
 
@@ -114,6 +114,8 @@ Las clases `SC_MUSIC`, `SC_AMBIENCE`, `SC_VOICE` y `SC_SFX` son independientes. 
 `NextActPreroll` admite el futuro ambiente de la bahía antes de `OnActOneFinished`. El acto actual libera las pistas y conserva el overlay negro al concluir. Para un eventual empaquetado, incluye el mapa de la introducción y el directorio `/Game/Cinematics/Act_One` en el conjunto de cocción, dado que el actor resuelve el Data Asset por ruta.
 
 ## Verificación
+
+La revisión de V1 se verificó con captura audiovisual en D3D12 a pantalla completa. El fundido se programa en 1:12,100 global. El primer fotograma en que se distinguió el texto se registró a 1:12,182. Los cuatro bloques se pudieron leer en la grabación. El comienzo de V2 se comprobó mediante la prueba de cronología y la comparación del manifiesto.
 
 Las cuatro pruebas de Unreal pasaron. El muestreo D3D12 a pantalla completa del MSI, a 2560 × 1600 y con Windows al 150 %, verificó los 21 marcos 3:4 y los rótulos del exterior y del Consejo. La comparación con la referencia dio coincidencia píxel a píxel en V2, V4, V7.2 y V22. Los 62 paquetes audiovisuales, el manifiesto y el código de mezcla coincidieron con la referencia.
 
