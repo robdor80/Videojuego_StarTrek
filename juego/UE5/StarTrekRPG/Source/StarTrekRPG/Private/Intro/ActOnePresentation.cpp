@@ -111,12 +111,18 @@ FActOnePresentation::FActOnePresentation(const UActOneTimeline& InTimeline) : Ti
     const TSharedRef<SConstraintCanvas> Locations = SNew(SConstraintCanvas);
     UFont& TitleFont = *Timeline.TitleFont;
     UFont& DialogueFont = *Timeline.DialogueFont;
+    const auto MakeLocationText = [&TitleFont](int32 Size, FLinearColor Color, const TCHAR* Content)
+    {
+        const TSharedRef<STextBlock> Text = MakeText(TitleFont, Size, Color, Content);
+        Text->SetFont(FSlateFontInfo(&TitleFont, Size, NAME_None, FFontOutlineSettings(2, FLinearColor::Black)));
+        return Text;
+    };
     Put(*Locations, FVector2D(100, 85), FVector2D(1450, 65),
-        MakeText(TitleFont, 48, Pearl, TEXT("San Francisco, 2383")));
+        MakeLocationText(48, Pearl, TEXT("San Francisco, 2383")));
     Put(*Locations, FVector2D(100, 153), FVector2D(1820, 54),
-        MakeText(TitleFont, 34, Blue, TEXT("Cuartel General de la Flota Estelar")));
-    CouncilText = MakeText(TitleFont, 38, Pearl, TEXT("Alto Consejo de la Flota"));
-    Put(*Locations, FVector2D(100, 210), FVector2D(1450, 58), CouncilText.ToSharedRef());
+        MakeLocationText(34, Blue, TEXT("Sede de la Flota Estelar")));
+    CouncilText = MakeLocationText(38, Pearl, TEXT("Alto Consejo de la Flota Estelar"));
+    Put(*Locations, FVector2D(100, 210), FVector2D(1820, 58), CouncilText.ToSharedRef());
     OpeningText = Locations;
     Put(*Canvas, FVector2D::ZeroVector, Design, Locations);
 

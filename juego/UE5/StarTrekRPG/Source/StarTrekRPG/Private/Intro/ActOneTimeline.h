@@ -118,11 +118,11 @@ public:
     static constexpr double Fade = 0.35;
     static constexpr double LocationStart = 3.0;
     static constexpr double ExteriorStart = 6.0;
-    static constexpr double CouncilStart = 10.0;
+    static constexpr double CouncilStart = 14.0;
     static constexpr double LondonStart = 13.0;
     static constexpr double CouncilAmbienceStart = 13.0;
     static constexpr double CouncilAmbienceFade = 2.0;
-    static constexpr double FirstInterventionStart = 14.0;
+    static constexpr double FirstInterventionStart = 21.65;
     static constexpr double OdeStart = 128.0;
     static constexpr double LondonEnd = 143.0;
     static constexpr float OdePcmHeadroom = 0.8f;

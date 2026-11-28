@@ -33,17 +33,18 @@ bool FActOneTimelineTest::RunTest(const FString& Parameters)
     };
     TestEqual(TEXT("Location appears at 0:03"), T::LocationStart, 3.0);
     TestEqual(TEXT("Exterior starts at 0:06"), Timeline->Opening[0].Start, 6.0);
-    TestEqual(TEXT("Council starts at 0:10"), Timeline->Opening[1].Start, 10.0);
-    TestTrue(TEXT("Opening holds before V1"), Intervention(13.999).IsEmpty());
-    TestEqual(TEXT("V1 starts at 0:14"), Intervention(14), FString(TEXT("V1")));
-    TestEqual(TEXT("V2 starts at 0:35"), Intervention(35), FString(TEXT("V2")));
+    TestEqual(TEXT("Council starts at 0:14"), Timeline->Opening[1].Start, 14.0);
+    TestTrue(TEXT("Opening holds before V1"), Intervention(21.649).IsEmpty());
+    TestEqual(TEXT("V1 starts at 0:21.650"), Intervention(21.65), FString(TEXT("V1")));
+    TestEqual(TEXT("V2 starts at 0:40.500"), Intervention(40.5), FString(TEXT("V2")));
 
     TestEqual(TEXT("Location at 0:59 overall"), IntroTimeline::End + T::LocationStart, 59.0);
     TestEqual(TEXT("Exterior at 1:02 overall"), IntroTimeline::End + Timeline->Opening[0].Start, 62.0);
-    TestEqual(TEXT("Council at 1:06 overall"), IntroTimeline::End + Timeline->Opening[1].Start, 66.0);
+    TestEqual(TEXT("Council at 1:10 overall"), IntroTimeline::End + Timeline->Opening[1].Start, 70.0);
     TestEqual(TEXT("London at 1:09 overall"), IntroTimeline::End + T::LondonStart, 69.0);
-    TestEqual(TEXT("V1 at 1:10 overall"), IntroTimeline::End + Timeline->Interventions[0].Start, 70.0);
-    TestEqual(TEXT("V2 at 1:31 overall"), IntroTimeline::End + Timeline->Interventions[1].Start, 91.0);
+    TestEqual(TEXT("V1 at 1:17.650 overall"), IntroTimeline::End + Timeline->Interventions[0].Start, 77.65);
+    TestEqual(TEXT("V2 at 1:36.500 overall"), IntroTimeline::End + Timeline->Interventions[1].Start, 96.5);
+    TestEqual(TEXT("V7 keeps its 2:50 overall start"), IntroTimeline::End + Timeline->Interventions[6].Start, 170.0);
     TestEqual(TEXT("Ode at 3:04 overall"), IntroTimeline::End + T::OdeStart, 184.0);
     TestEqual(TEXT("Cinematic ends at 9:04 overall"), IntroTimeline::End + T::End, 544.0);
 
@@ -53,9 +54,9 @@ bool FActOneTimelineTest::RunTest(const FString& Parameters)
     TestEqual(TEXT("V1 retains the full dialogue"), Words.Num(), 54);
     if (TestEqual(TEXT("V1 has four reading blocks"), First.Cues.Num(), 4))
     {
-        const double Boundaries[] = {16.1, 17.9, 22.56, 29.844, 34.55};
-        TestEqual(TEXT("Opening dialogue starts on the approved London pulse"),
-            IntroTimeline::End + First.Cues[0].Start, 72.1);
+        const double Boundaries[] = {22.0, 23.8, 28.348, 35.457, 40.05};
+        TestEqual(TEXT("Opening dialogue starts on the approved piano entry"),
+            IntroTimeline::End + First.Cues[0].Start, 78.0);
         for (int32 Index = 0; Index < First.Cues.Num(); ++Index)
         {
             TestEqual(TEXT("V1 block start"), First.Cues[Index].Start, Boundaries[Index]);

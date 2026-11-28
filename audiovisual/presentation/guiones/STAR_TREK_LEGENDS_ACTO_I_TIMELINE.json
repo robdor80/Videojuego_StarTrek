@@ -6,15 +6,15 @@
       "Width": 1672,
       "Height": 941,
       "Start": 6,
-      "End": 10
+      "End": 14
     },
     {
       "Id": "Consejo",
       "File": "Acto 1/Maestras/Diálogo cordial en el Consejo de la Flota.png",
       "Width": 1672,
       "Height": 941,
-      "Start": 10,
-      "End": 14
+      "Start": 14,
+      "End": 21.65
     }
   ],
   "Interventions": [
@@ -22,49 +22,49 @@
       "Id": "V1",
       "Speaker": "PICARD",
       "Layout": "Right",
-      "Start": 14,
-      "End": 35,
+      "Start": 21.65,
+      "End": 40.5,
       "Shots": [
         {
           "Id": "V1",
           "File": "Acto 1/V1_Picard ante el Consejo Estelar.png",
           "Width": 1199,
           "Height": 1312,
-          "Start": 14,
-          "End": 35
+          "Start": 21.65,
+          "End": 40.5
         }
       ],
       "Cues": [
         {
           "Text": "Queda abierta la sesión.",
-          "Start": 16.1,
-          "End": 17.9
+          "Start": 22,
+          "End": 23.8
         },
         {
           "Text": "Nos reúne una solicitud de ingreso en la Academia que desafía nuestros procedimientos habituales.",
-          "Start": 17.9,
-          "End": 22.56
+          "Start": 23.8,
+          "End": 28.348
         },
         {
           "Text": "El candidato posee una herencia genética extraordinaria: ascendencia humana y vulcana, y un vínculo directo con el linaje de Khan Noonien Singh.",
-          "Start": 22.56,
-          "End": 29.844
+          "Start": 28.348,
+          "End": 35.457
         },
         {
           "Text": "La cuestión que debemos resolver es si su pasado biológico debe determinar su futuro.",
-          "Start": 29.844,
-          "End": 34.55
+          "Start": 35.457,
+          "End": 40.05
         }
       ],
       "Dialogue": "Queda abierta la sesión. Nos reúne una solicitud de ingreso en la Academia que desafía nuestros procedimientos habituales. El candidato posee una herencia genética extraordinaria: ascendencia humana y vulcana, y un vínculo directo con el linaje de Khan Noonien Singh. La cuestión que debemos resolver es si su pasado biológico debe determinar su futuro.",
       "Pauses": [
         {
-          "Start": 14,
-          "End": 16.1
+          "Start": 21.65,
+          "End": 22
         },
         {
-          "Start": 34.55,
-          "End": 35
+          "Start": 40.05,
+          "End": 40.5
         }
       ],
       "Markers": []
@@ -73,44 +73,44 @@
       "Id": "V2",
       "Speaker": "ROURKE",
       "Layout": "Left",
-      "Start": 35,
-      "End": 58,
+      "Start": 40.5,
+      "End": 61.5,
       "Shots": [
         {
           "Id": "V2",
           "File": "Acto 1/V2_Elias Rourke en pleno debate.png",
           "Width": 1302,
           "Height": 1208,
-          "Start": 35,
-          "End": 58
+          "Start": 40.5,
+          "End": 61.5
         }
       ],
       "Cues": [
         {
           "Text": "Con el debido respeto, almirante, las normas existen por una razón.",
-          "Start": 35.35,
-          "End": 40.334
+          "Start": 40.85,
+          "End": 45.385
         },
         {
           "Text": "La humanidad pagó un precio terrible por la ambición de quienes creyeron poder crear seres superiores.",
-          "Start": 40.334,
-          "End": 47.583
+          "Start": 45.385,
+          "End": 51.981
         },
         {
           "Text": "¿Vamos a ignorar siglos de historia y abrir las puertas de la Flota Estelar a alguien cuyo potencial ni siquiera comprendemos completamente?",
-          "Start": 47.583,
-          "End": 57.55
+          "Start": 51.981,
+          "End": 61.05
         }
       ],
       "Dialogue": "Con el debido respeto, almirante, las normas existen por una razón. La humanidad pagó un precio terrible por la ambición de quienes creyeron poder crear seres superiores. ¿Vamos a ignorar siglos de historia y abrir las puertas de la Flota Estelar a alguien cuyo potencial ni siquiera comprendemos completamente?",
       "Pauses": [
         {
-          "Start": 35,
-          "End": 35.35
+          "Start": 40.5,
+          "End": 40.85
         },
         {
-          "Start": 57.55,
-          "End": 58
+          "Start": 61.05,
+          "End": 61.5
         }
       ],
       "Markers": []
@@ -119,34 +119,34 @@
       "Id": "V3",
       "Speaker": "JANEWAY",
       "Layout": "Right",
-      "Start": 58,
-      "End": 63,
+      "Start": 61.5,
+      "End": 66.2,
       "Shots": [
         {
           "Id": "V3",
           "File": "Acto 1/V3_Janeway enérgica ante el consejo.png",
           "Width": 1189,
           "Height": 1323,
-          "Start": 58,
-          "End": 63
+          "Start": 61.5,
+          "End": 66.2
         }
       ],
       "Cues": [
         {
           "Text": "No estamos aquí para juzgar a Khan, almirante.",
-          "Start": 58.35,
-          "End": 62.55
+          "Start": 61.85,
+          "End": 65.75
         }
       ],
       "Dialogue": "No estamos aquí para juzgar a Khan, almirante.",
       "Pauses": [
         {
-          "Start": 58,
-          "End": 58.35
+          "Start": 61.5,
+          "End": 61.85
         },
         {
-          "Start": 62.55,
-          "End": 63
+          "Start": 65.75,
+          "End": 66.2
         }
       ],
       "Markers": []
@@ -155,34 +155,34 @@
       "Id": "V4",
       "Speaker": "ROURKE",
       "Layout": "Left",
-      "Start": 63,
-      "End": 67,
+      "Start": 66.2,
+      "End": 69.9,
       "Shots": [
         {
           "Id": "V4",
           "File": "Acto 1/V4_Debate en el consejo estelar.png",
           "Width": 1302,
           "Height": 1208,
-          "Start": 63,
-          "End": 67
+          "Start": 66.2,
+          "End": 69.9
         }
       ],
       "Cues": [
         {
           "Text": "Pero tampoco podemos ignorar su legado, Kathryn.",
-          "Start": 63.35,
-          "End": 66.55
+          "Start": 66.55,
+          "End": 69.45
         }
       ],
       "Dialogue": "Pero tampoco podemos ignorar su legado, Kathryn.",
       "Pauses": [
         {
-          "Start": 63,
-          "End": 63.35
+          "Start": 66.2,
+          "End": 66.55
         },
         {
-          "Start": 66.55,
-          "End": 67
+          "Start": 69.45,
+          "End": 69.9
         }
       ],
       "Markers": []
@@ -191,44 +191,44 @@
       "Id": "V5",
       "Speaker": "JANEWAY",
       "Layout": "Right",
-      "Start": 67,
-      "End": 91,
+      "Start": 69.9,
+      "End": 92.45,
       "Shots": [
         {
           "Id": "V5",
           "File": "Acto 1/V5_Almirante en la sala de mando.png",
           "Width": 1207,
           "Height": 1303,
-          "Start": 67,
-          "End": 91
+          "Start": 69.9,
+          "End": 92.45
         }
       ],
       "Cues": [
         {
           "Text": "Por supuesto que no. Pero estamos hablando de una persona que no ha elegido su ascendencia.",
-          "Start": 67.35,
-          "End": 75.42
+          "Start": 70.25,
+          "End": 77.816
         },
         {
           "Text": "Durante mis años en el Cuadrante Delta aprendí que lo desconocido no siempre representa una amenaza.",
-          "Start": 75.42,
-          "End": 83.489
+          "Start": 77.816,
+          "End": 85.38
         },
         {
           "Text": "Si posee las aptitudes necesarias, merece la oportunidad de demostrarlo. Como cualquier otro candidato.",
-          "Start": 83.489,
-          "End": 90.55
+          "Start": 85.38,
+          "End": 92
         }
       ],
       "Dialogue": "Por supuesto que no. Pero estamos hablando de una persona que no ha elegido su ascendencia. Durante mis años en el Cuadrante Delta aprendí que lo desconocido no siempre representa una amenaza. Si posee las aptitudes necesarias, merece la oportunidad de demostrarlo. Como cualquier otro candidato.",
       "Pauses": [
         {
-          "Start": 67,
-          "End": 67.35
+          "Start": 69.9,
+          "End": 70.25
         },
         {
-          "Start": 90.55,
-          "End": 91
+          "Start": 92,
+          "End": 92.45
         }
       ],
       "Markers": []
@@ -237,7 +237,7 @@
       "Id": "V6",
       "Speaker": "T’VAEN",
       "Layout": "Left",
-      "Start": 91,
+      "Start": 92.45,
       "End": 114,
       "Shots": [
         {
@@ -245,37 +245,37 @@
           "File": "Acto 1/V6_T’Vaen en consejo estelar.png",
           "Width": 1199,
           "Height": 1312,
-          "Start": 91,
+          "Start": 92.45,
           "End": 114
         }
       ],
       "Cues": [
         {
           "Text": "La posición de la almirante Janeway es comprensible, pero incompleta.",
-          "Start": 91.35,
-          "End": 96.283
+          "Start": 92.8,
+          "End": 97.411
         },
         {
           "Text": "La lógica exige considerar tanto las posibilidades como las consecuencias.",
-          "Start": 96.283,
-          "End": 101.217
+          "Start": 97.411,
+          "End": 102.023
         },
         {
           "Text": "La combinación de una herencia genética aumentada con características vulcanas introduce variables todavía insuficientemente estudiadas.",
-          "Start": 101.217,
-          "End": 108.617
+          "Start": 102.023,
+          "End": 108.939
         },
         {
           "Text": "Mi objeción no es moral. Es una evaluación del riesgo.",
-          "Start": 108.617,
+          "Start": 108.939,
           "End": 113.55
         }
       ],
       "Dialogue": "La posición de la almirante Janeway es comprensible, pero incompleta. La lógica exige considerar tanto las posibilidades como las consecuencias. La combinación de una herencia genética aumentada con características vulcanas introduce variables todavía insuficientemente estudiadas. Mi objeción no es moral. Es una evaluación del riesgo.",
       "Pauses": [
         {
-          "Start": 91,
-          "End": 91.35
+          "Start": 92.45,
+          "End": 92.8
         },
         {
           "Start": 113.55,

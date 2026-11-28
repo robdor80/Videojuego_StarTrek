@@ -49,7 +49,7 @@ bool UActOneTimeline::Validate(FString& Error, bool bRequireAssets) const
 
     double Start = Opening.Last().End;
     TSet<FString> Files = { Opening[0].File, Opening[1].File };
-    const double Starts[] = {FirstInterventionStart, 35, 58, 63, 67, 91, 114, 174, 180, 198, 224, 232,
+    const double Starts[] = {FirstInterventionStart, 40.5, 61.5, 66.2, 69.9, 92.45, 114, 174, 180, 198, 224, 232,
         237, 265, 288, 299, 326, 345, 364, 389, 427, 449};
     for (int32 Index = 0; Index < Interventions.Num(); ++Index)
     {

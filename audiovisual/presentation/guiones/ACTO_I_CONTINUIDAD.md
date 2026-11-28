@@ -48,12 +48,12 @@ El mismo actor, reloj monotónico y fondo negro de la introducción gobiernan la
 | Tiempo del acto | Reloj global | Reproducción |
 | --- | --- | --- |
 | 0:00–0:03 | 0:56–0:59 | Negro absoluto y silencio |
-| 0:03–0:06 | 0:59–1:02 | San Francisco y Cuartel General sobre negro |
-| 0:06–0:10 | 1:02–1:06 | Exterior de la sede con los dos rótulos |
-| 0:10–0:14 | 1:06–1:10 | Sala del Consejo con los dos rótulos y el del Alto Consejo |
+| 0:03–0:06 | 0:59–1:02 | San Francisco y Sede de la Flota Estelar sobre negro |
+| 0:06–0:14 | 1:02–1:10 | Exterior de la sede con los dos rótulos |
+| 0:14–0:21,650 | 1:10–1:17,650 | Sala del Consejo con los dos rótulos y el del Alto Consejo |
 | 0:13 | 1:09 | Entrada de London Calling |
-| 0:14–0:35 | 1:10–1:31 | V1. Picard abre la sesión |
-| 0:35–1:54 | 1:31–2:50 | V2–V6 |
+| 0:21,650–0:40,500 | 1:17,650–1:36,500 | V1. Picard abre la sesión |
+| 0:40,500–1:54 | 1:36,500–2:50 | V2–V6 |
 | 1:54–2:08 | 2:50–3:04 | V7, recuerdo de Picard y frase a 1:59,1 |
 | 2:08–2:16 | 3:04–3:12 | V7.1, Locutus, entrada de Ode y comienzo del fundido de London |
 | 2:16–2:25 | 3:12–3:21 | V7.2, Enterprise-D y cubo Borg. London alcanza el silencio a 2:23 |
@@ -65,9 +65,11 @@ El mismo actor, reloj monotónico y fondo negro de la introducción gobiernan la
 | 8:03–8:08 | 8:59–9:04 | Fundido de imagen y audio hacia negro |
 | 8:08 | 9:04 | Negro sostenido y evento `OnActOneFinished` |
 
-Los rótulos de la apertura se dibujan directamente sobre negro y sobre las maestras, con sus sombras tipográficas. La capa anterior de 28 bandas superpuestas oscurecía la foto a intervalos regulares y generaba líneas horizontales. El degradado de contraste de la panorámica final sigue reservado para los diálogos de V22.
+Los tres rótulos de la apertura usan un contorno tipográfico negro de 2 px lógicos de Slate, además de sus sombras. Se dibujan directamente sobre negro y sobre las maestras. La capa anterior de 28 bandas superpuestas oscurecía la foto a intervalos regulares y generaba líneas horizontales. El degradado de contraste de la panorámica final sigue reservado para los diálogos de V22.
 
-V1 presenta sus cuatro bloques a 0:16,100, 0:17,900, 0:22,560 y 0:29,844. El primero empieza en el pulso musical aprobado de 1:12,100 global y conserva sus 1,800 s. Los otros tres duran 4,660 s, 7,284 s y 4,706 s. El último termina a 0:34,550 y V2 comienza a 0:35 (1:31 global).
+V1 presenta sus cuatro bloques a 1:18,000, 1:19,800, 1:24,348 y 1:31,457 del reloj global. El primer bloque conserva 1,800 s y el retrato y el nombre entran 350 ms antes. La media manual aprobada para la primera nota clara de piano es 1:18,070. El fundido del texto empieza 70 ms antes de esa referencia.
+
+El retraso de entrada se reduce a 5,500 s al comenzar V2, 3,500 s en V3, 3,200 s en V4, 2,900 s en V5, 1,450 s en V6 y 0,000 s en V7. Los textos y el orden de lectura se conservan. V7 entra a 2:50,000, como en la versión anterior.
 
 ## Encuadre de retratos verticales
 
@@ -114,6 +116,8 @@ Las clases `SC_MUSIC`, `SC_AMBIENCE`, `SC_VOICE` y `SC_SFX` son independientes. 
 `NextActPreroll` admite el futuro ambiente de la bahía antes de `OnActOneFinished`. El acto actual libera las pistas y conserva el overlay negro al concluir. Para un eventual empaquetado, incluye el mapa de la introducción y el directorio `/Game/Cinematics/Act_One` en el conjunto de cocción, dado que el actor resuelve el Data Asset por ruta.
 
 ## Verificación
+
+En el reajuste de la apertura, la compilación, la reimportación y la prueba de cronología pasaron. La reproducción D3D12 a 2560 × 1600 y 150 % mostró el comienzo de V2 y permitió revisar los cuatro bloques de V1. El primer texto se distinguió a 1:18,091. Los tres rótulos se comprobaron en capturas nativas con el ancho completo del Alto Consejo. Los paquetes de audio conservaron sus hashes y el manifiesto coincidió desde V7 hasta V22.
 
 La revisión de V1 se verificó con captura audiovisual en D3D12 a pantalla completa. El fundido se programa en 1:12,100 global. El primer fotograma en que se distinguió el texto se registró a 1:12,182. Los cuatro bloques se pudieron leer en la grabación. El comienzo de V2 se comprobó mediante la prueba de cronología y la comparación del manifiesto.
 
