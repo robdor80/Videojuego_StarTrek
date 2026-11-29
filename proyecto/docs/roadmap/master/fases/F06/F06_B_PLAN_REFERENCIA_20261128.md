@@ -33,6 +33,8 @@ Se añade una composición ejecutable de referencia, con módulos identificables
 6. Aplicar AGENTS.md: conservar evidencia ligera, eliminar solo laboratorios propios regenerables.
 7. Respetar la norma transversal de unidades de este documento: preservar la física interna y definir conversiones explícitas, sin romper compatibilidad; presentación métrica española y °C en D/E/F.
 
+El [acta de integración nativa B11](F06_B11_INTEGRACION_NATIVA_20261129.md) recoge el corte QA en Core/HOST, la reproducción y las condiciones pendientes para producto.
+
 ## B12
 
 ChatGPT revisará diff, resultados sobre SHA exacto, procedencia, compatibilidad y bloqueos. B11 y B12 de producto no se certifican hasta ejecución nativa real. No fusionar automáticamente. No usar datos sintéticos como canon ni autorizar su filtración a observadores.
