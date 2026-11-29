@@ -1,0 +1,61 @@
+--- a/f04_b11_bridge.inc
++++ b/f04_b11_bridge.inc
+@@ -159,6 +159,7 @@
+ #ifdef F04_HOST_NAVIGATION
+ void nav_catalog(std::vector<ContentDefinitionInput>&);
+ #endif
++namespace f06 { void catalog(std::vector<ContentDefinitionInput>&); }
+ CatalogBuildResult catalog() {
+  const auto p=*PackId::parse("trek.f04"); const auto v=*SemanticVersion::parse("0.1.0");
+  std::vector<ContentDefinitionInput> defs;
+@@ -177,6 +178,7 @@
+ #endif
+ #ifdef F04_HOST_NAVIGATION
+  nav_catalog(defs);
++ f06::catalog(defs);
+ #endif
+  return ContentCatalog::create({ContentPackInput{ContentManifest{p,v,v,v},std::move(defs)}});
+ }
+@@ -339,6 +341,7 @@
+ #ifdef F04_HOST_NAVIGATION
+ #include "f04_navigation_state.inc"
+ #endif
++#include "world_state.inc"
+ #include "f04_valhalla_state.inc"
+ #include "f04_organization.inc"
+ bool roster_schema(const WorldState& w);
+@@ -369,6 +372,7 @@
+     val(w,1,PATTERN)<3 || val(w,1,PATTERN)>4 || val(w,1,ALERT)<1 || val(w,1,ALERT)>3 || c.time.now()>FOREVER || !c.time.records().empty()) return false;
+  bool cls=false;for(auto* s:class_ids) cls|=type(w,1,(std::string("class_")+s).c_str());if(!cls)return false;
+  for(auto entity:projected_ids(w)) {const U id=entity.value();
++  if(f06::is_private(w,entity)) continue;
+   std::set<U> fields,refs; std::set<U> allowed,required,ar,rr;
+   if(id==1) { allowed={SCHEMA,PATTERN,ALERT};if(general)allowed.insert({SHIP_ID,NOMINAL_CREW,NOMINAL_RESIDENTS,MAXIMUM,INITIAL});if(org)allowed.insert({TEMPLATE,EQUIPMENT,SEEDED,ALPHA_START,ALPHA_END});required=allowed; }
+   else if(type(w,id,"population")) { if(id!=2)return false; }
+@@ -459,7 +463,8 @@
+   if(type(w,id,"task") && val(w,id,OP)!=F04_SCAN && val(w,id,OP)!=F04_POLICY) return false;
+   if(type(w,id,"task") && val(w,id,STATE)==ACTIVE && val(w,id,START)<c.time.now())return false;
+  }
+- if(w.populations().size()!=1 || w.populations()[0]!=PopulationRecord{EntityId{2},initial,0} || w.population_memberships().size()!=initial || !w.knowledge_of(EntityId{1}).empty()) return false;
++ if(w.population_of(EntityId{2})!=PopulationRecord{EntityId{2},initial,0} ||
++    !w.knowledge_of(EntityId{1}).empty() || !f06::schema(c,initial)) return false;
+  for(U p=3;p<initial+3;++p) if(!type(w,p,"person") || w.population_origin(EntityId{p})!=EntityId{2}) return false;
+  if(general) {
+   U aboard=0;for(U p:all(w,"person"))aboard+=member(w,p)?1:0;
+@@ -827,7 +832,7 @@
+ }
+ uint32_t f04_stats(F04Session* s,F04Stats* out) {
+  if(!out)return F04_ARGUMENT;*out={};
+- return call(s,[&]() -> uint32_t {const auto& c=*s->c;out->entities=c.world.entity_count();out->revision=c.world.revision();out->now=c.time.now();
++ return call(s,[&]() -> uint32_t {const auto& c=*s->c;out->entities=c.world.entity_count()-(all(c.world,"b11_root").empty()?0:f06::record_count);out->revision=c.world.revision();out->now=c.time.now();
+   for(U p:all(c.world,"person")) if(member(c.world,p)) {const U k=val(c.world,p,CATEGORY);if(k==1)++out->crew;else if(k==2)++out->civilians;else ++out->passengers;}
+   for(U a:all(c.world,"slot")){++out->slots;if(!duty(c.world,ref(c.world,a,PERSON),a,c.time.now()))++out->vacancies;}
+   for(U a:all(c.world,"task"))if(val(c.world,a,STATE)==ACTIVE)++out->pending;
+@@ -894,6 +899,7 @@
+   }
+   const bool more=tasks.size()>done;
+   if(!more)clock_to(horizon);
++  f06::advance(*next,s->c->time.now());
+   need(schema(*next),F04_INTERNAL);s->c.swap(next);*processed=done;return more?F04_CAPACITY:F04_OK;
+  });
+ }

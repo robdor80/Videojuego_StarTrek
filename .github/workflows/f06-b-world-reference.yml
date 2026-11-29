@@ -1,0 +1,104 @@
+name: F06-B world generation reference
+on:
+  push:
+    paths:
+      - 'desarrollo/tools/generation/**'
+      - 'desarrollo/integration/host/src/f06/**'
+      - 'desarrollo/integration/host/tests/world_tests.inc'
+      - 'desarrollo/integration/host/CMakeLists.txt'
+      - 'desarrollo/integration/f04/src/f04_host_bridge.cpp'
+      - 'desarrollo/validation/fixtures/f06_b/**'
+      - 'sistemas/universe/generation/**'
+      - 'mundo/lore/starships/**'
+      - '.github/workflows/f06-b-world-reference.yml'
+  pull_request:
+    paths:
+      - 'desarrollo/tools/generation/**'
+      - 'desarrollo/integration/host/src/f06/**'
+      - 'desarrollo/integration/host/tests/world_tests.inc'
+      - 'desarrollo/integration/host/CMakeLists.txt'
+      - 'desarrollo/integration/f04/src/f04_host_bridge.cpp'
+      - 'desarrollo/validation/fixtures/f06_b/**'
+      - 'sistemas/universe/generation/**'
+      - 'mundo/lore/starships/**'
+      - '.github/workflows/f06-b-world-reference.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reference:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: F06-B candidate generation and adversarial tests
+        run: python desarrollo/tools/generation/test_f06_b_world_reference.py
+      - name: Military reference regression
+        run: python desarrollo/tools/generation/test_generate_starship_instance.py
+      - name: Civilian reference regression
+        run: python desarrollo/tools/generation/test_generate_civilian_starship.py
+      - name: Legacy sensor-system generation regression
+        run: python desarrollo/tools/generation/test_v0_0_1_generator.py
+
+  b11-native:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      CORE_SHA: 76a7b7b485616d8c4994f384a90f123bf333591d
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v4
+        with:
+          repository: robdor80/CoreRPG
+          ref: ${{ env.CORE_SHA }}
+          path: laboratorios/f06/b11/core
+          persist-credentials: false
+      - name: Linux HOST build dependencies
+        if: runner.os == 'Linux'
+        shell: bash
+        run: sudo apt-get update -qq && sudo apt-get install -y libcurl4-openssl-dev pkg-config
+      - name: Configure, compile and run the private Core and HOST trial
+        run: |
+          $lab = Join-Path $PWD 'laboratorios/f06/b11'
+          $core = Join-Path $lab 'core'
+          $env:TMPDIR = (New-Item -ItemType Directory -Path (Join-Path $lab 'tmp') -Force).FullName
+          $env:TEMP = $env:TMPDIR
+          $env:TMP = $env:TMPDIR
+          $common = @('-DCMAKE_BUILD_TYPE=Release')
+          if ($IsWindows) { $common += @('-A', 'x64') }
+          git rev-parse HEAD
+          git -C $core rev-parse HEAD
+          cmake -S desarrollo/integration/host -B "$lab/host" @common "-DCORERPG_SOURCE_DIR=$core" -DTREK_HOST_TESTS=ON -DTREK_HOST_F06_B11_TESTS=ON
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          cmake --build "$lab/host" --config Release --parallel 3 --target host_f06_b11_tests
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          ctest --test-dir "$lab/host" -C Release -L f06-b11 --no-tests=error -V
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          cmake -S $core -B "$lab/core-build" @common
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          cmake --build "$lab/core-build" --config Release --parallel 3
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          ctest --test-dir "$lab/core-build" -C Release --no-tests=error -j 3 --output-on-failure
+          exit $LASTEXITCODE
