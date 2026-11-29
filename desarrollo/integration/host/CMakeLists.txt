@@ -590,3 +590,62 @@ if(TREK_HOST_TESTS)
     set_tests_properties(host.navigation.CN2-${case} PROPERTIES TIMEOUT 60 LABELS "h09-p03-c02;native")
   endforeach()
 endif()
+
+# B11 uses the product composition in a private executable. The QA catalog and
+# test bootstrap never enter the shared bridge, HOST library or packaged build.
+option(TREK_HOST_F06_B11_TESTS "Build the private F06-B11 native trial" OFF)
+if(TREK_HOST_F06_B11_TESTS)
+  if(NOT TREK_HOST_TESTS)
+    message(FATAL_ERROR "The non-canonical B11 trial requires TREK_HOST_TESTS")
+  endif()
+  set(b11_dir "${CMAKE_CURRENT_BINARY_DIR}/generated/f06")
+  set(b11_sources "${CMAKE_CURRENT_SOURCE_DIR}/src/f06")
+  set(b11_generator "${star_trek_root}/desarrollo/tools/generation")
+  set(b11_inputs "${star_trek_root}/sistemas/universe/generation")
+  file(GLOB b11_ship_inputs CONFIGURE_DEPENDS
+    "${star_trek_root}/mundo/lore/starships/classes/*.json"
+    "${star_trek_root}/mundo/lore/starships/classes/shipboard_life/*.json")
+  add_custom_command(OUTPUT "${b11_dir}/f06_world_data.h"
+    COMMAND "${CMAKE_COMMAND}" -E env PYTHONDONTWRITEBYTECODE=1 "${Python3_EXECUTABLE}"
+      "${b11_sources}/embed_world.py" "${b11_dir}/f06_world_data.h"
+    DEPENDS "${b11_sources}/embed_world.py"
+      "${b11_generator}/f06_b_world_reference.py" "${b11_generator}/astro_physics_v1.py"
+      "${b11_generator}/generate_starship_instance.py" "${b11_generator}/generate_civilian_starship.py"
+      "${b11_inputs}/f06_b_reference_catalog_v1.json"
+      "${b11_inputs}/procedural_civilian_ship_design_profiles_v0.1.json"
+      "${b11_inputs}/ship_staffing_generation_guidance_v0.1.json"
+      "${star_trek_root}/desarrollo/validation/fixtures/f06_b/world_request_v1.json"
+      ${b11_ship_inputs}
+    VERBATIM)
+  add_custom_command(OUTPUT "${b11_dir}/f04_b11_bridge.inc"
+    COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/src/navigation/compose_f04_bridge.py"
+      "${GIT_EXECUTABLE}" "${nav_bridge_copy}"
+      "${b11_sources}/f04_host_world.patch" "${b11_dir}/f04_b11_bridge.inc"
+    DEPENDS "${nav_bridge_copy}" "${b11_sources}/f04_host_world.patch"
+      src/navigation/compose_f04_bridge.py
+    VERBATIM)
+  add_custom_target(host_f06_b11_data DEPENDS
+    "${b11_dir}/f06_world_data.h" "${b11_dir}/f04_b11_bridge.inc")
+  add_executable(host_f06_b11_tests "${f04_source_dir}/f04_host_bridge.cpp")
+  add_dependencies(host_f06_b11_data host_nav_bridge)
+  add_dependencies(host_f06_b11_tests host_f06_b11_data host_nav_chart)
+  target_compile_features(host_f06_b11_tests PRIVATE cxx_std_20)
+  target_compile_definitions(host_f06_b11_tests PRIVATE F04_HOST_B11_TESTING
+    $<TARGET_PROPERTY:TrekF04Bridge,COMPILE_DEFINITIONS>)
+  target_include_directories(host_f06_b11_tests PRIVATE "${b11_dir}" "${b11_sources}" tests
+    $<TARGET_PROPERTY:TrekF04Bridge,INCLUDE_DIRECTORIES>)
+  target_link_libraries(host_f06_b11_tests PRIVATE CoreRPG::CoreRPG TrekF05Language)
+  if(WIN32)
+    target_link_libraries(host_f06_b11_tests PRIVATE psapi)
+  endif()
+  if(MSVC)
+    target_compile_options(host_f06_b11_tests PRIVATE /permissive- /EHsc /utf-8)
+  endif()
+  foreach(case IN ITEMS materialization replay persistence history privacy units process_save process_load)
+    add_test(NAME host.f06_b11.${case} COMMAND host_f06_b11_tests ${case}
+      "${b11_dir}/${case}" "${f04_source_dir}/../tests/fixtures")
+    set_tests_properties(host.f06_b11.${case} PROPERTIES TIMEOUT 90 LABELS "f06-b11;native")
+  endforeach()
+  set_tests_properties(host.f06_b11.process_save PROPERTIES FIXTURES_SETUP f06_b11_archive)
+  set_tests_properties(host.f06_b11.process_load PROPERTIES FIXTURES_REQUIRED f06_b11_archive)
+endif()
