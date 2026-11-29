@@ -39,7 +39,7 @@
 
 ## Evidencia reproducible
 
-Entorno local Windows x64, MSVC 19.51.36256, CMake 4.4.3, Python 3.10.11, Git 2.52.0.windows.1. Usar rutas de salida y temporales de la tarea según `AGENTS.md`, y respetar el pin arriba indicado. En Linux puede omitirse `-A x64` y usarse `-DCMAKE_BUILD_TYPE=Release`.
+Entorno local Windows x64, MSVC 19.51.36256, CMake 4.4.3, Python 3.10.11, Git 2.52.0.windows.1. Usar rutas de salida y temporales de la tarea según `AGENTS.md`, y respetar el pin arriba indicado. En Linux puede omitirse `-A x64` y usarse `-DCMAKE_BUILD_TYPE=Release`. La configuración de HOST en Ubuntu requiere `libcurl4-openssl-dev` y `pkg-config`, añadidos a Actions tras detectar su ausencia en la primera ejecución Linux de B11.
 
 ```powershell
 cmake -S desarrollo/integration/host -B $hostBuild -A x64 "-DCORERPG_SOURCE_DIR=$core" -DTREK_HOST_TESTS=ON -DTREK_HOST_F06_B11_TESTS=ON
