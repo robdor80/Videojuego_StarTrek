@@ -22,5 +22,11 @@
 - Decisión de control: reservar para cuando haya cuota y autorización específica una auditoría local de Codex sobre los modelos existentes, inicialmente Siete y Picard, en NPC-00/NPC-01 según planificación. Auditar originales en solo lectura y usar copias aisladas para pruebas; inventariar islas y materiales, topología, UV, rig, pesos, acciones, shape keys, texturas, posibles piezas reutilizables, compatibilidad UE/MetaHuman y procedencia/licencia. Entregar informe con recomendaciones de reutilizar/adaptar/recrear. No lanzar Codex ahora. Conservar originales y registrar cualquier copia reparada si se guarda posteriormente.
 - Estado: inspección preliminar, sin fase certificada ni prueba de importación UE.
 
+## 2026-11-30 — Siete de Nueve V01 guardada y reabierta
+- Archivo local: `assets/personajes/descargados/seven_of_nine/siete_de_nueve/Seven_of_Nine_Picard_V01.blend`, según procedimiento acordado y confirmación del propietario.
+- Blender informó 14 archivos empaquetados. Permanecen sin localizar Mough_normal.png y Mough_roughness.jpg; no se declara recuperación íntegra de materiales.
+- Prueba manual de reapertura: PASS visual de conservación de apariencia y texturas principales, confirmado por el propietario. No se verificaron tamaño, SHA-256, respaldo externo, rig funcional ni compatibilidad UE5.
+- Conservar esta versión de trabajo y los originales; no subir binarios a GitHub. Auditoría futura con Codex pendiente de autorización y cuota. No se certifica ninguna fase NPC completa.
+
 ## Plantilla para una nueva entrada
 Fecha y fase; responsable; estado; cambios y decisiones; archivos/rutas; versión de herramientas y commit/PR; pruebas y evidencias; limitaciones; recursos locales y respaldo; siguiente paso. No registrar resultados no comprobados como PASS.
