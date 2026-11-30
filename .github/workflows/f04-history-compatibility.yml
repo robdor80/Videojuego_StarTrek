@@ -4,6 +4,7 @@ on:
     paths:
       - 'desarrollo/integration/f04/**'
       - 'proyecto/docs/architecture/host/evidence/UD-03.02-I2/**'
+      - 'proyecto/docs/architecture/host/evidence/UD-03.02-I3/**'
       - '.github/workflows/f04-history-compatibility.yml'
 
 permissions:
@@ -15,7 +16,7 @@ jobs:
     timeout-minutes: 110
     env:
       PYTHONDONTWRITEBYTECODE: '1'
-      F04_AUTHORIZATION: HOST-COMPAT-UD-03.02-I2-001
+      F04_AUTHORIZATION: HOST-COMPAT-UD-03.02-I3-001
     steps:
       - uses: actions/checkout@v4
         with:
@@ -61,12 +62,12 @@ jobs:
           $bin = Join-Path $run.FullName 'build/native/Release'
           python desarrollo/integration/f04/tests/history_reference_tests.py --bin $bin 2>&1 | Tee-Object "$env:F04_COMPAT_OUTPUT/reference-tests.log"
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          python desarrollo/integration/f04/tests/history_compatibility_tests.py --bin $bin --core-source laboratorios/ci-f04-candidate --scratch "$env:F04_COMPAT_OUTPUT/negative" 2>&1 | Tee-Object "$env:F04_COMPAT_OUTPUT/compatibility-tests.log"
+          python desarrollo/integration/f04/tests/history_compatibility_tests.py --compatibility-authorization $env:F04_AUTHORIZATION --bin $bin --core-source laboratorios/ci-f04-candidate --scratch "$env:F04_COMPAT_OUTPUT/negative" 2>&1 | Tee-Object "$env:F04_COMPAT_OUTPUT/compatibility-tests.log"
           exit $LASTEXITCODE
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: f04-authorized-compatibility
+          name: f04-authorized-compatibility-i3
           path: |
             ${{ env.F04_COMPAT_OUTPUT }}/compatibility-*/suite.json
             ${{ env.F04_COMPAT_OUTPUT }}/compatibility-*/source-sha256.json

@@ -13,8 +13,10 @@ import history_compatibility as compatibility
 import history_reference as reference
 import run_history_compatibility as runner
 
-AUTHORIZATION = 'HOST-COMPAT-UD-03.02-I2-001'
-CANDIDATE = '14dfb1855a55c74a7578124059a309ca96ae74fc'
+CROSS_AUTHORIZATIONS = (
+    'HOST-COMPAT-UD-03.02-I2-001',
+    'HOST-COMPAT-UD-03.02-I3-001',
+)
 ROOT = reference.REPO
 ARGS = None
 
@@ -30,16 +32,19 @@ class CompatibilityTests(unittest.TestCase):
         self.manifest = (ROOT / reference.MANIFEST).read_bytes()
         self.original = ROOT / json.loads(self.manifest)['campaigns']['5-730']['oracle']
 
-    def authorize(self, *, identifier=AUTHORIZATION, candidate=CANDIDATE, data=None, case='5-730'):
-        return compatibility.authorize(ROOT, identifier, candidate,
-                                       self.manifest if data is None else data, case)
+    def authorize(self, *, identifier=None, candidate=None, data=None, case='5-730'):
+        return compatibility.authorize(
+            ROOT, ARGS.compatibility_authorization if identifier is None else identifier,
+            ARGS.candidate if candidate is None else candidate,
+            self.manifest if data is None else data, case)
 
     def verify(self, path):
-        return reference.verify(path, 5, 730, CANDIDATE, authorization_id=AUTHORIZATION)
+        return reference.verify(path, 5, 730, ARGS.candidate, authorization_id=ARGS.compatibility_authorization)
 
     def authorize_with_record_change(self, reason, change):
         registry = json.loads(self.registry)
-        change(registry['authorizations'][0])
+        row = next(row for row in registry['authorizations'] if row['id'] == ARGS.compatibility_authorization)
+        change(row)
         changed = json.dumps(registry).encode()
         read_file = compatibility.read_file
         git = compatibility.git
@@ -59,18 +64,28 @@ class CompatibilityTests(unittest.TestCase):
 
     def test_positive_three_distinct_identities(self):
         metadata = self.verify(self.original)[1]
-        self.assertEqual(metadata['executed_core_revision'], CANDIDATE)
+        self.assertEqual(metadata['executed_core_revision'], ARGS.candidate)
         self.assertEqual(metadata['historically_authorized_core_revision'],
                          '89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98')
         self.assertEqual(metadata['reference_core_revision'], '63d2401edaf85960b4baaf6b537ae571ba52a439')
-        self.assertEqual(metadata['compatibility_authorization'], AUTHORIZATION)
+        self.assertEqual(metadata['compatibility_authorization'], ARGS.compatibility_authorization)
 
     def test_unknown_candidate(self):
         with self.assertRaisesRegex(reference.ReferenceError, 'candidate is not authorized'):
             self.authorize(candidate='a' * 40)
 
+    def test_cross_authorization_rejects_other_registered_candidate(self):
+        i2, i3 = CROSS_AUTHORIZATIONS
+        candidates = {identifier: compatibility.authorization_row(self.registry, identifier)['candidate_core_revision']
+                      for identifier in CROSS_AUTHORIZATIONS}
+        self.assertNotEqual(candidates[i2], candidates[i3])
+        for identifier, other in ((i2, i3), (i3, i2)):
+            with self.subTest(authorization=identifier, candidate=candidates[other]):
+                with self.assertRaisesRegex(reference.ReferenceError, 'candidate is not authorized'):
+                    self.authorize(identifier=identifier, candidate=candidates[other])
+
     def test_abbreviated_or_invalid_candidate(self):
-        for candidate in (CANDIDATE[:12], CANDIDATE.upper(), 'x' * 40):
+        for candidate in (ARGS.candidate[:12], ARGS.candidate.upper(), 'x' * 40):
             with self.subTest(candidate=candidate), self.assertRaisesRegex(reference.ReferenceError, 'full lowercase SHA'):
                 self.authorize(candidate=candidate)
 
@@ -91,7 +106,7 @@ class CompatibilityTests(unittest.TestCase):
                 (b'{"schema":1,"schema":2}', 'Duplicate field'),
                 (json.dumps({**base, 'authorizations': base['authorizations'] * 2}).encode(), 'Duplicate .* ID')):
             with self.subTest(reason=reason), self.assertRaisesRegex(reference.ReferenceError, reason):
-                compatibility.authorization_row(registry, AUTHORIZATION)
+                compatibility.authorization_row(registry, ARGS.compatibility_authorization)
 
     def test_out_of_scope(self):
         for update in ({'scope': 'production'}, {'production_integration_authorized': True}):
@@ -119,8 +134,8 @@ class CompatibilityTests(unittest.TestCase):
 
     def test_compatibility_rejects_v1(self):
         with self.assertRaisesRegex(reference.ReferenceError, 'requires historical manifest v2'):
-            reference.verify(self.original, 5, 730, CANDIDATE, manifest_name=reference.PREVIOUS_MANIFEST,
-                             authorization_id=AUTHORIZATION)
+            reference.verify(self.original, 5, 730, ARGS.candidate, manifest_name=reference.PREVIOUS_MANIFEST,
+                             authorization_id=ARGS.compatibility_authorization)
 
     def test_oracle_absent_truncated_or_altered(self):
         copy = self.directory / self.original.name
@@ -136,16 +151,16 @@ class CompatibilityTests(unittest.TestCase):
         core = self.directory / 'core'
         subprocess.run(['git', 'clone', '--quiet', '--shared', '--no-checkout', str(ARGS.core_source), str(core)],
                        check=True, env=compatibility.git_env())
-        subprocess.run(['git', '-C', str(core), 'checkout', '--quiet', '--detach', CANDIDATE],
+        subprocess.run(['git', '-C', str(core), 'checkout', '--quiet', '--detach', ARGS.candidate],
                        check=True, env=compatibility.git_env())
         subprocess.run(['git', '-C', str(core), 'remote', 'set-url', 'origin', compatibility.CORE_ORIGIN],
                        check=True, env=compatibility.git_env())
-        self.assertEqual(compatibility.core_checkout(core), CANDIDATE)
+        self.assertEqual(compatibility.core_checkout(core), ARGS.candidate)
         source = core / 'CMakeLists.txt'
         with source.open('ab') as stream:
             stream.write(b'\n# source mutation\n')
         with self.assertRaisesRegex(reference.ReferenceError, 'sources are dirty'):
-            compatibility.core_checkout(core, CANDIDATE)
+            compatibility.core_checkout(core, ARGS.candidate)
 
     def test_modified_host_source_and_production_pin(self):
         real = reference.read_file
@@ -157,15 +172,15 @@ class CompatibilityTests(unittest.TestCase):
 
         pin = ROOT / compatibility.F04 / 'core-history-revision.txt'
         with patch.object(compatibility, 'read_file', side_effect=lambda path:
-                          CANDIDATE.encode() if path == pin else real(path)):
+                          ARGS.candidate.encode() if path == pin else real(path)):
             with self.assertRaisesRegex(reference.ReferenceError, 'Production pin or guard changed'):
                 self.authorize()
 
     def test_native_identity_mismatch(self):
         with patch.object(runner.subprocess, 'check_output', return_value='a' * 40 + '\n'):
             with self.assertRaisesRegex(reference.ReferenceError, 'binary reports a different Core revision'):
-                runner.check_binary_identity(self.directory, CANDIDATE, os.environ)
-        self.assertEqual(runner.check_binary_identity(ARGS.bin, CANDIDATE, os.environ), CANDIDATE)
+                runner.check_binary_identity(self.directory, ARGS.candidate, os.environ)
+        self.assertEqual(runner.check_binary_identity(ARGS.bin, ARGS.candidate, os.environ), ARGS.candidate)
 
     def test_replaced_artifact_fails_post_check(self):
         for name in runner.ARTIFACT_NAMES:
@@ -208,7 +223,7 @@ class CompatibilityTests(unittest.TestCase):
         script = ROOT / compatibility.F04 / 'tests/run_history_campaign.py'
         for option in ('--bin', '--reference-fixtures', '--oracle-timeout'):
             with self.subTest(option=option):
-                run = subprocess.run([sys.executable, '-B', str(script), '--compatibility-authorization', AUTHORIZATION,
+                run = subprocess.run([sys.executable, '-B', str(script), '--compatibility-authorization', ARGS.compatibility_authorization,
                                       '--core-source', str(ARGS.core_source), '--root', str(self.directory), '--all',
                                       option, '1'], capture_output=True, text=True, timeout=30)
                 self.assertEqual(run.returncode, 2)
@@ -227,7 +242,7 @@ class CompatibilityTests(unittest.TestCase):
                 self.assertNotEqual(run.returncode, 0)
                 reason = 'H02 requires a clean Core checkout at' if phase == 'host' else 'Core revision mismatch'
                 self.assertIn(reason, run.stderr)
-                self.assertIn(CANDIDATE, run.stderr)
+                self.assertIn(ARGS.candidate, run.stderr)
 
     def test_unchanged_native_comparator_rejects_divergence(self):
         save = self.directory / 'divergence'
@@ -243,10 +258,17 @@ class CompatibilityTests(unittest.TestCase):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--compatibility-authorization', required=True)
     parser.add_argument('--bin', type=Path, required=True)
     parser.add_argument('--core-source', type=Path, required=True)
     parser.add_argument('--scratch', type=Path, required=True)
     ARGS, remaining = parser.parse_known_args()
     ARGS.bin = ARGS.bin.resolve()
     ARGS.core_source = ARGS.core_source.resolve()
+    try:
+        registry = compatibility.read_file(ROOT / compatibility.REGISTRY)
+        ARGS.candidate = compatibility.authorization_row(registry, ARGS.compatibility_authorization)[
+            'candidate_core_revision']
+    except reference.ReferenceError as exc:
+        parser.error(str(exc))
     unittest.main(argv=[__file__, *remaining], verbosity=2)
