@@ -28,5 +28,12 @@
 - Prueba manual de reapertura: PASS visual de conservación de apariencia y texturas principales, confirmado por el propietario. No se verificaron tamaño, SHA-256, respaldo externo, rig funcional ni compatibilidad UE5.
 - Conservar esta versión de trabajo y los originales; no subir binarios a GitHub. Auditoría futura con Codex pendiente de autorización y cuota. No se certifica ninguna fase NPC completa.
 
+## 2026-11-30 — Picard TNG V01 recuperado y reabierto
+- Segundo modelo de Picard, importado desde Descargas/captain-jean-luc-picard/source/model/model.dae; distinto del GLB previamente inventariado. Blender 5.2.2 LTS. Se encuadró la geometría y se recuperaron materiales Eyes, Skin y lambert1 mediante Python en Blender, con mapas albedo, normales, rugosidad y metalicidad disponibles. Ojos todavía blancos; transparencia y AO pendientes. Sin Codex.
+- Capturas: 14 objetos de malla meshId0 a meshId13. Identificación visual: meshId0 cabeza, meshId1 chaqueta TNG, meshId2 pantalones, meshId4 una bota, meshId11 cuatro galones. Prueba manual de ocultar meshId11: PASS confirmado por el propietario; los galones desaparecen sin afectar visualmente al uniforme. No se verificó el comunicador ni el resto de objetos. No se observa armadura en el árbol mostrado; no se certifica rig.
+- Archivo de trabajo según procedimiento acordado: `assets/personajes/descargados/picard/jean_luc_picard/Jean_Luc_Picard_TNG_V01.blend`. Empaquetado y reapertura con conservación visual de la apariencia principal confirmados por el propietario. Número de imágenes empaquetadas, tamaño, hash y respaldo externo no comprobados.
+- Candidato prioritario a donante de vestuario para NPC-06: chaqueta, pantalones, botas y galones independientes. Probar máscara departamental y ajuste/rig sobre MetaHuman antes de adoptar. Rostro no aprobado como Picard definitivo. Auditar junto con Siete de Nueve cuando haya autorización y cuota de Codex; comprobar procedencia y licencia del nuevo DAE. Preservar el paquete original y no subir binarios.
+- Estado: recuperación visual preliminar PASS; compatibilidad UE5, deformaciones, extracción definitiva y aceptación artística pendientes. No se cierra ninguna fase NPC.
+
 ## Plantilla para una nueva entrada
 Fecha y fase; responsable; estado; cambios y decisiones; archivos/rutas; versión de herramientas y commit/PR; pruebas y evidencias; limitaciones; recursos locales y respaldo; siguiente paso. No registrar resultados no comprobados como PASS.
