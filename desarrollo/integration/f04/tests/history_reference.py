@@ -36,19 +36,27 @@ def checked_input(repo, name, expected):
     return data
 
 
-def contract(profile, days, actual_core, repo=None, *, manifest_name=None):
-    repo = repo or REPO
-    selected = manifest_name or MANIFEST
+def _contract(profile, days, actual_core, repo, selected, authorization_id):
     require(selected in (PREVIOUS_MANIFEST, MANIFEST), 'Unsupported reference manifest')
-    manifest = json.loads(read_file(repo / selected))
+    key = f'{profile}-{days}'
+    data = read_file(repo / selected)
+    authorization = None
+    historical_core = actual_core
+    if authorization_id is None:
+        manifest = json.loads(data)
+    else:
+        from history_compatibility import authorize
+        require(selected == MANIFEST, 'Compatibility requires historical manifest v2')
+        authorization, manifest = authorize(repo, authorization_id, actual_core, data, key)
+        historical_core = authorization.historical_core
     require(manifest['schema'] == 1, 'Unsupported reference manifest schema')
-    require(actual_core in manifest['compatible_core_revisions'], 'Incompatible Core revision')
+    require(historical_core in manifest['compatible_core_revisions'], 'Incompatible Core revision')
     require((repo / 'desarrollo/integration/f04/core-history-revision.txt').read_text().strip()
-            == actual_core, 'Executed Core does not match proposed pin')
+            == historical_core, 'Historical Core does not match proposed pin'
+            if authorization else 'Executed Core does not match proposed pin')
     for name, expected in manifest['contract_files'].items():
         data = read_file(repo / name).replace(b'\r\n', b'\n')
         require(sha256(data) == expected, f'Incompatible source/contract: {name}; regenerate and audit reference')
-    key = f'{profile}-{days}'
     require(key in manifest['campaigns'], f'No audited reference for profile/duration {key}')
     entry = manifest['campaigns'][key]
     require(entry['profile'] == profile and entry['days'] == days, 'Reference profile/duration mismatch')
@@ -63,9 +71,15 @@ def contract(profile, days, actual_core, repo=None, *, manifest_name=None):
             and acceptance['completed'] == days, 'Reference acceptance profile/duration mismatch')
     require(acceptance['real_watches'] and acceptance['all_blocks_equal_complete_history'],
             'Reference lacks full-history acceptance')
-    require(acceptance['core_revision'] == actual_core
+    require(acceptance['core_revision'] == historical_core
             and acceptance['reference_core_revision'] == manifest['reference_core_revision']
             and acceptance['reference_fixture_sha256'] == entry['sha256'], 'Reference provenance mismatch')
+    return manifest, entry, authorization
+
+
+def contract(profile, days, actual_core, repo=None, *, manifest_name=None, authorization_id=None):
+    manifest, entry, _ = _contract(profile, days, actual_core, repo or REPO,
+                                   manifest_name or MANIFEST, authorization_id)
     return manifest, entry
 
 
@@ -88,28 +102,36 @@ def validate_rows(data, days):
         raise ReferenceError('Invalid oracle row schema') from error
 
 
-def verify(path, profile, days, actual_core, repo=None, *, manifest_name=None):
-    manifest, entry = contract(profile, days, actual_core, repo, manifest_name=manifest_name)
+def verify(path, profile, days, actual_core, repo=None, *, manifest_name=None, authorization_id=None):
+    repo = repo or REPO
+    selected = manifest_name or MANIFEST
+    manifest, entry, authorization = _contract(profile, days, actual_core, repo, selected, authorization_id)
     require(path.name == f'campaign-{profile}-{days}.oracle', 'Incorrect reference filename')
     data = read_file(path)
     require(sha256(data) == entry['sha256'], f'Oracle SHA-256 mismatch: {path}')
     validate_rows(data, days)
-    return data, {
+    metadata = {
         'reference_fixture_sha256': entry['sha256'],
         'reference_core_revision': manifest['reference_core_revision'],
         'reference_origin': manifest['origin'],
         'reference_evidence_commit': manifest['evidence_commit'],
         'reference_manifest_schema': manifest['schema'],
         'reference_manifest_version': manifest.get('manifest_version', 1),
-        'reference_manifest_sha256': sha256(read_file((repo or REPO) / (manifest_name or MANIFEST)).replace(b'\r\n', b'\n')),
+        'reference_manifest_sha256': (authorization.row['manifest_sha256'] if authorization else
+                                      sha256(read_file(repo / selected).replace(b'\r\n', b'\n'))),
         'reference_profile': profile,
         'reference_days': days,
         'reference_contract_verified': True,
     }
+    if authorization:
+        metadata.update(authorization.metadata())
+    return data, metadata
 
 
-def copy_verified(source, destination, profile, days, actual_core, repo=None, *, manifest_name=None):
-    data, metadata = verify(source, profile, days, actual_core, repo, manifest_name=manifest_name)
+def copy_verified(source, destination, profile, days, actual_core, repo=None, *, manifest_name=None,
+                  authorization_id=None):
+    data, metadata = verify(source, profile, days, actual_core, repo, manifest_name=manifest_name,
+                            authorization_id=authorization_id)
     require(source.resolve() != destination.resolve(), 'Cannot overwrite original reference')
     destination.parent.mkdir(parents=True, exist_ok=True)
     # Exclusive creation: existing originals, backups and laboratory files stay intact.
@@ -124,11 +146,24 @@ def main():
     parser.add_argument('--directory', type=Path, required=True)
     parser.add_argument('--profile', type=int, required=True)
     parser.add_argument('--days', type=int, required=True)
+    parser.add_argument('--compatibility-authorization')
+    parser.add_argument('--core-source', type=Path)
     args = parser.parse_args()
-    actual_core = (REPO / 'desarrollo/integration/f04/core-history-revision.txt').read_text().strip()
-    _, entry = contract(args.profile, args.days, actual_core)
+    if args.compatibility_authorization is not None:
+        from history_compatibility import core_checkout
+        require(args.core_source is not None, 'Compatibility requires a Core checkout')
+        actual_core = core_checkout(args.core_source)
+    else:
+        require(args.core_source is None, 'Core checkout requires explicit compatibility authorization')
+        actual_core = (REPO / 'desarrollo/integration/f04/core-history-revision.txt').read_text().strip()
+    compatibility = {'authorization_id': args.compatibility_authorization}
+    _, entry = contract(args.profile, args.days, actual_core, **compatibility)
     destination = args.directory / f'campaign-{args.profile}-{args.days}.oracle'
-    metadata = copy_verified(REPO / entry['oracle'], destination, args.profile, args.days, actual_core)
+    metadata = copy_verified(REPO / entry['oracle'], destination, args.profile, args.days, actual_core,
+                             **compatibility)
+    if args.core_source is not None:
+        core_checkout(args.core_source, actual_core)
+        verify(destination, args.profile, args.days, actual_core, **compatibility)
     print(json.dumps(metadata, indent=2))
 
 
