@@ -10,14 +10,32 @@ import uuid
 from history_reference import copy_verified, verify, require
 
 p = argparse.ArgumentParser()
-p.add_argument('--bin', required=True)
+p.add_argument('--bin')
 p.add_argument('--root', required=True)
-p.add_argument('--profile', type=int, required=True)
-p.add_argument('--days', type=int, required=True)
+p.add_argument('--profile', type=int)
+p.add_argument('--days', type=int)
 p.add_argument('--reference-fixtures', type=Path)
-p.add_argument('--oracle-timeout', type=int, default=3300,
+p.add_argument('--oracle-timeout', type=int,
                help='Deep-audit oracle generation limit; never changes productive phase limits')
+p.add_argument('--compatibility-authorization', help='Select an explicit HOST historical authorization')
+p.add_argument('--core-source', type=Path, help='Clean Core git checkout for an isolated compatibility build')
+p.add_argument('--all', action='store_true', help='Run every campaign in the selected authorization')
+p.add_argument('--jobs', type=int, help='Concurrent authorized campaigns (1 to 3)')
 args = p.parse_args()
+if args.compatibility_authorization is not None:
+    if args.core_source is None or any(option is not None for option in
+                                       (args.bin, args.reference_fixtures, args.oracle_timeout)):
+        p.error('Compatibility requires --core-source and an isolated build with the original historical oracles')
+    from run_history_compatibility import run_compatibility
+    args.jobs = 1 if args.jobs is None else args.jobs
+    run_compatibility(args)
+    raise SystemExit(0)
+if args.core_source is not None or args.all or args.jobs is not None:
+    p.error('Candidate options require explicit compatibility authorization')
+if args.bin is None or args.profile is None or args.days is None:
+    p.error('The following arguments are required: --bin, --profile, --days')
+if args.oracle_timeout is None:
+    args.oracle_timeout = 3300
 root = Path(args.root) / (datetime.datetime.now().strftime('%Y%m%d-%H%M%S') + '-' + uuid.uuid4().hex[:8])
 root.mkdir(parents=True)
 save = root / f'campaign-{args.profile}-{args.days}'

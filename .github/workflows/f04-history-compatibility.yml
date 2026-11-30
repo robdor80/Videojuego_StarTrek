@@ -1,0 +1,76 @@
+name: F04 authorized historical compatibility
+on:
+  pull_request:
+    paths:
+      - 'desarrollo/integration/f04/**'
+      - 'proyecto/docs/architecture/host/evidence/UD-03.02-I2/**'
+      - '.github/workflows/f04-history-compatibility.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  candidate:
+    runs-on: windows-latest
+    timeout-minutes: 110
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      F04_AUTHORIZATION: HOST-COMPAT-UD-03.02-I2-001
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read reviewed authorization and initialize runner storage
+        id: candidate
+        shell: pwsh
+        run: |
+          $registry = Get-Content desarrollo/integration/f04/tests/compatibility/authorizations.json -Raw | ConvertFrom-Json
+          $row = @($registry.authorizations | Where-Object id -eq $env:F04_AUTHORIZATION)
+          if ($row.Count -ne 1 -or $row[0].candidate_core_revision -cnotmatch '^[0-9a-f]{40}$') {
+            throw 'Expected one full SHA in the selected HOST authorization'
+          }
+          "sha=$($row[0].candidate_core_revision)" >> $env:GITHUB_OUTPUT
+          $root = Join-Path $env:RUNNER_TEMP 'f04-compatibility'
+          $tmp = Join-Path $root 'system-temp'
+          New-Item -ItemType Directory -Force -Path $tmp | Out-Null
+          "F04_COMPAT_OUTPUT=$root" >> $env:GITHUB_ENV
+          "F04_TEST_TEMP_ROOT=$root/reference-tests" >> $env:GITHUB_ENV
+          "TEMP=$tmp" >> $env:GITHUB_ENV
+          "TMP=$tmp" >> $env:GITHUB_ENV
+      - uses: actions/checkout@v4
+        with:
+          repository: robdor80/CoreRPG
+          ref: ${{ steps.candidate.outputs.sha }}
+          path: laboratorios/ci-f04-candidate
+          persist-credentials: false
+      - name: Six native candidate campaigns with frozen oracles, fresh process and independent audit
+        shell: pwsh
+        run: |
+          python desarrollo/integration/f04/tests/run_history_campaign.py --compatibility-authorization $env:F04_AUTHORIZATION --core-source laboratorios/ci-f04-candidate --root $env:F04_COMPAT_OUTPUT --all --jobs 2
+      - name: Authorization, provenance, native divergence and production-boundary regressions
+        if: success()
+        shell: pwsh
+        run: |
+          $run = Get-ChildItem $env:F04_COMPAT_OUTPUT -Directory -Filter 'compatibility-*'
+          if (@($run).Count -ne 1) { throw 'Expected exactly one candidate run' }
+          $bin = Join-Path $run.FullName 'build/native/Release'
+          python desarrollo/integration/f04/tests/history_reference_tests.py --bin $bin 2>&1 | Tee-Object "$env:F04_COMPAT_OUTPUT/reference-tests.log"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python desarrollo/integration/f04/tests/history_compatibility_tests.py --bin $bin --core-source laboratorios/ci-f04-candidate --scratch "$env:F04_COMPAT_OUTPUT/negative" 2>&1 | Tee-Object "$env:F04_COMPAT_OUTPUT/compatibility-tests.log"
+          exit $LASTEXITCODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: f04-authorized-compatibility
+          path: |
+            ${{ env.F04_COMPAT_OUTPUT }}/compatibility-*/suite.json
+            ${{ env.F04_COMPAT_OUTPUT }}/compatibility-*/source-sha256.json
+            ${{ env.F04_COMPAT_OUTPUT }}/compatibility-*/*.log
+            ${{ env.F04_COMPAT_OUTPUT }}/compatibility-*/*/result.json
+            ${{ env.F04_COMPAT_OUTPUT }}/compatibility-*/*/*.log
+            ${{ env.F04_COMPAT_OUTPUT }}/*-tests.log

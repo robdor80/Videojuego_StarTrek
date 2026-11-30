@@ -1,0 +1,824 @@
+{
+  "schema": 1,
+  "record": "HOST UD-03.02-I2 compatibility evidence",
+  "date_utc": "2026-11-30T10:33:25.284531+00:00",
+  "implementation": "IMPLEMENTADO",
+  "msi_native_validation": "PROBADO",
+  "overall_msi_status": "PASS",
+  "certification": "PENDIENTE DE CERTIFICACIÓN",
+  "merge": "NO FUSIONADO",
+  "pull_request": "https://github.com/robdor80/Videojuego_StarTrek/pull/238",
+  "branch": "feat/host-ud-03-02-i2-compatibility",
+  "host_executed_revision": "f0874a5849713ac11a1bf1e8aed2111510e8fd00",
+  "host_contract_baseline": "757f83c49018951a625502f2a60c9494a5385257",
+  "authorization": {
+    "id": "HOST-COMPAT-UD-03.02-I2-001",
+    "scope": "f04-historical-validation-only",
+    "production_integration_authorized": false,
+    "candidate_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+    "host_contract_baseline": "757f83c49018951a625502f2a60c9494a5385257",
+    "manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+    "historically_authorized_core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+    "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+    "campaigns": [
+      "1-365",
+      "2-365",
+      "3-365",
+      "4-365",
+      "5-365",
+      "5-730"
+    ],
+    "provenance": {
+      "host_technical_authorization": "HOST — UD-03.02-I2 — Autorización y aceptación oficial de compatibilidad (2026-11-30)",
+      "core_candidate_pull_request": "https://github.com/robdor80/CoreRPG/pull/20",
+      "oracle_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+      "historical_transition_sha256": "76aa460931fe96e207998948cd14a519df53373514ef1e0cffd877c8b80b8052"
+    }
+  },
+  "authorization_sha256": "8e6ad7f3addea2f0cdcc2cd4303a18dd8ac3ebb1d1f735606ea9a3f57a6a0ed4",
+  "manifests": {
+    "v1_sha256": "3a065ade86c2d2b6a97e9ec50eaa39387aaf6060b5126ee5f65768a87e022f85",
+    "v2_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7"
+  },
+  "source_inventory_sha256": "4bb42eaf2c4dea70755646005314a91fac6e73431576f4eb338aff586db6da00",
+  "environment": {
+    "hardware": "MSI Raider GE78 HX 14VGG",
+    "cpu": "Intel Core i9-14900HX (24 cores, 32 threads)",
+    "memory_bytes_reported": 34116366336,
+    "os": "Windows 11 Pro 10.0.26200 x64",
+    "configuration": "Release x64",
+    "cmake": "cmake version 4.4.3",
+    "python": "3.10.11",
+    "compiler": "MSVC",
+    "compiler_version": "19.51.36256.0",
+    "local_campaign_parallelism": 3
+  },
+  "build_steps": {
+    "configure": {
+      "exit": 0,
+      "seconds": 1.802568199999996,
+      "log_sha256": "d0f28fd8e7758532d6195e964a091b115774926d6f57d2376cad9b2e44fcf968"
+    },
+    "build": {
+      "exit": 0,
+      "seconds": 26.152943099999902,
+      "log_sha256": "481170d2d19113b349dfcb38ff9e2f398fb5536315845a20601f601dab26adeb"
+    }
+  },
+  "native_artifacts_sha256": {
+    "f04_history_campaign.exe": "cd161bdbc3c4056b4a9399c6f1cecc6ca6eb41d2a0aff53bfa07c216b0bb4be3",
+    "f04_history_audit.exe": "999c8ceacec462ffe122650fe4bb2aa0af2bf26058f14bbd0f8ad15d09d5ea02",
+    "TrekF04HistoricalCompatibility.dll": "c60acae8ea057210824ac359f337c0ef6290b6074894119637da92808dcb96c9",
+    "TrekF04HistoricalCompatibility.lib": "c739ec8cc09c04960e02a7fd9ec4f717a4664a994310eed27b298629a6d3d3ee",
+    "CoreRPG.lib": "453e870e3f7c1d64aaa502007b5724ddddea99e44d191212c692a84abdf2817c"
+  },
+  "native_imports": {
+    "f04_history_campaign.exe": [
+      "TrekF04HistoricalCompatibility.dll",
+      "KERNEL32.dll"
+    ],
+    "f04_history_audit.exe": [
+      "TrekF04HistoricalCompatibility.dll",
+      "KERNEL32.dll"
+    ],
+    "TrekF04HistoricalCompatibility.dll": [
+      "KERNEL32.dll"
+    ]
+  },
+  "system_import_inventory_after_run": {
+    "KERNEL32.dll": {
+      "version": "10.0.26100.9974",
+      "sha256": "970e5e15eed7d53c8b88e06ddc71884c31804f1cb5286abf01fbce39b7f0e29f"
+    }
+  },
+  "campaigns": {
+    "1-365": {
+      "status": "PASS",
+      "profile": 1,
+      "days": 365,
+      "blocks": 53,
+      "original_facts_verified": 41123,
+      "last_published_identity": 41438,
+      "maximum_resident": 1926,
+      "maximum_active_bytes": 551836,
+      "oracle_sha256_original_and_consumed": "34a44c16e952e2fae17ecee11a6306ec30c6d9ba47a3c691f580e215725a395c",
+      "future": {
+        "day": 372,
+        "last_identity": 42226,
+        "sha256": "188b86d57a278dc7804170d567dce40b71513146023ba51ca7f895e1bdbc8293",
+        "fresh_process_equal": true
+      },
+      "all_original_block_hashes_equal": true,
+      "all_blocks_equal_complete_history": true,
+      "real_watches": true,
+      "phases": {
+        "campaign": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 27856,
+          "exit": 0,
+          "seconds": 10.58055649999983,
+          "log_sha256": "0ba16fc5b5a56c4319f7fde6931fc9049481c678e3f5e59945e8e5eed35407e7"
+        },
+        "resume": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 23792,
+          "exit": 0,
+          "seconds": 0.17287919999989754,
+          "log_sha256": "3f341f626e638659c313a8ee68ba0dffd700503320a2973ee6b26670525fce7c"
+        },
+        "audit": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 25988,
+          "exit": 0,
+          "seconds": 0.9129867999999988,
+          "log_sha256": "b8311e9fd28b75d9286a369fc2269f728a28123596df32ad5c0babaa66d1de44"
+        }
+      },
+      "result_sha256": "4a9593cf4cb98e9c42a1eba7a7a7fbb47a51b80a7d7e673c02894e9c5babddf1"
+    },
+    "2-365": {
+      "status": "PASS",
+      "profile": 2,
+      "days": 365,
+      "blocks": 53,
+      "original_facts_verified": 47500,
+      "last_published_identity": 47877,
+      "maximum_resident": 2234,
+      "maximum_active_bytes": 646257,
+      "oracle_sha256_original_and_consumed": "8685f8d7d14720baab626f849c62b0bc14bf3b99412e9ec35222c4def319b66d",
+      "future": {
+        "day": 372,
+        "last_identity": 48787,
+        "sha256": "03b2633f3734bdd5487a28508872d359b28652cf4d946daa7c314a77c78294a0",
+        "fresh_process_equal": true
+      },
+      "all_original_block_hashes_equal": true,
+      "all_blocks_equal_complete_history": true,
+      "real_watches": true,
+      "phases": {
+        "campaign": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 20908,
+          "exit": 0,
+          "seconds": 13.015049299999873,
+          "log_sha256": "b6cb09d0eb91bee27c723e3dfd69b0dcc6e847e50f79be788aadac07f9bb4ec9"
+        },
+        "resume": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 24752,
+          "exit": 0,
+          "seconds": 0.2093257999999878,
+          "log_sha256": "b6d1176a674bfdbba6e6d3e2919f2b9527995d769dabb1b3d2cd7b7f3fafad9f"
+        },
+        "audit": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 27272,
+          "exit": 0,
+          "seconds": 0.9682825999998386,
+          "log_sha256": "cd60a0e4b76c5556204f44ec60f832724bf34894cbe24ac44662479a93f33c8e"
+        }
+      },
+      "result_sha256": "a68cdc09a5dc5d8d2e0761c2ad375d3cc3ebc380076d39422bd8c592dc18f1e0"
+    },
+    "3-365": {
+      "status": "PASS",
+      "profile": 3,
+      "days": 365,
+      "blocks": 53,
+      "original_facts_verified": 177697,
+      "last_published_identity": 179181,
+      "maximum_resident": 8492,
+      "maximum_active_bytes": 2587327,
+      "oracle_sha256_original_and_consumed": "9aa4997e13ff8150096f51ea6e7d89d21091c1705496241d68e93361a3e2e9c5",
+      "future": {
+        "day": 372,
+        "last_identity": 182591,
+        "sha256": "4cb39ada1e50852b924a8cef4fb3b3df368bf87df3a15edee6cc49dcc79a5dbf",
+        "fresh_process_equal": true
+      },
+      "all_original_block_hashes_equal": true,
+      "all_blocks_equal_complete_history": true,
+      "real_watches": true,
+      "phases": {
+        "campaign": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 22116,
+          "exit": 0,
+          "seconds": 45.19851080000012,
+          "log_sha256": "8166289671e41b33887bb777b192a8b6b1c84d376f5ff38b4deab39b09875b9e"
+        },
+        "resume": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 25480,
+          "exit": 0,
+          "seconds": 0.8361069000000043,
+          "log_sha256": "1b7eb3516a867aa0c88c758087f7486c8efe0e246b11d67477dc8f0674823aa5"
+        },
+        "audit": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 26136,
+          "exit": 0,
+          "seconds": 8.013554299999896,
+          "log_sha256": "d42870a251455e7ce72848aec653b6a18422df22129697122767722ee6c2d1d9"
+        }
+      },
+      "result_sha256": "11138da9a18054f70ad0318cc0aa96bdb0bbdebeb821a22132c945bdca03aa2c"
+    },
+    "4-365": {
+      "status": "PASS",
+      "profile": 4,
+      "days": 365,
+      "blocks": 53,
+      "original_facts_verified": 382087,
+      "last_published_identity": 385384,
+      "maximum_resident": 18348,
+      "maximum_active_bytes": 5649296,
+      "oracle_sha256_original_and_consumed": "d6eebd51656986858908dc08a5d55562b48989240223094e75ce88d12055487e",
+      "future": {
+        "day": 372,
+        "last_identity": 392717,
+        "sha256": "49a991ec1b7736e067376c882ccc595d9b3e930db591c9f86699bb77390f5a1c",
+        "fresh_process_equal": true
+      },
+      "all_original_block_hashes_equal": true,
+      "all_blocks_equal_complete_history": true,
+      "real_watches": true,
+      "phases": {
+        "campaign": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 27480,
+          "exit": 0,
+          "seconds": 102.61466989999985,
+          "log_sha256": "30919cff111fdbe0bd38146a0fc28330bf12e4b7f6129b1d17ed3abda8c1bccf"
+        },
+        "resume": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 732,
+          "exit": 0,
+          "seconds": 1.9636109999999007,
+          "log_sha256": "058b99748e9e6d3b7cf3922b5de5d93f2194159eb33ebce82271bceeb3fccd17"
+        },
+        "audit": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 24108,
+          "exit": 0,
+          "seconds": 31.57674410000004,
+          "log_sha256": "d321a94d7411882828d9f0b9677ba15f832e8945099e95637222648aec6f9e0b"
+        }
+      },
+      "result_sha256": "0b3764b99ac9fa26a410dd6c6ea0b346e67d0ed0e0f2c548781e8daec3ec7571"
+    },
+    "5-365": {
+      "status": "PASS",
+      "profile": 5,
+      "days": 365,
+      "blocks": 53,
+      "original_facts_verified": 433616,
+      "last_published_identity": 437731,
+      "maximum_resident": 21218,
+      "maximum_active_bytes": 6662421,
+      "oracle_sha256_original_and_consumed": "1bfa6650632c31f4e235fdad06a25402f5d698050cb1fc199b9cd9ff03480d65",
+      "future": {
+        "day": 372,
+        "last_identity": 446036,
+        "sha256": "5655e427c6ddeba849c50484a5f9e976e7e62db490454fa273837ce994829575",
+        "fresh_process_equal": true
+      },
+      "all_original_block_hashes_equal": true,
+      "all_blocks_equal_complete_history": true,
+      "real_watches": true,
+      "phases": {
+        "campaign": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 27656,
+          "exit": 0,
+          "seconds": 121.48704939999993,
+          "log_sha256": "bdbac00ca6eae0708f76da07e27ac1fb568b3201c96c0d6adc91b604e0fed582"
+        },
+        "resume": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 25120,
+          "exit": 0,
+          "seconds": 2.4117287999999917,
+          "log_sha256": "48b5e96383c972b10fbdafe53f88f2c87f1a796de3b52250634f5804e4bb11d2"
+        },
+        "audit": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 28352,
+          "exit": 0,
+          "seconds": 38.60108050000008,
+          "log_sha256": "455aad0a532017a51d23d4aa57dfc687dbeb3f79d572d927f4e2cdfcdf6dd26d"
+        }
+      },
+      "result_sha256": "c22bdb3108db51193235a2a9149f2a253890a7d07e4c9fda8dfff17553e52905"
+    },
+    "5-730": {
+      "status": "PASS",
+      "profile": 5,
+      "days": 730,
+      "blocks": 105,
+      "original_facts_verified": 866849,
+      "last_published_identity": 870964,
+      "maximum_resident": 21218,
+      "maximum_active_bytes": 6662421,
+      "oracle_sha256_original_and_consumed": "4f5b5b096e07e4e9fc2b504cb8b4e86d898655d60e99a678b567ded58140f204",
+      "future": {
+        "day": 737,
+        "last_identity": 879268,
+        "sha256": "59b49817075588d4d0ffe397eb5defafb143d9140f953623ff4e81d1e9e84227",
+        "fresh_process_equal": true
+      },
+      "all_original_block_hashes_equal": true,
+      "all_blocks_equal_complete_history": true,
+      "real_watches": true,
+      "phases": {
+        "campaign": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 26376,
+          "exit": 0,
+          "seconds": 338.2912338000001,
+          "log_sha256": "2617741f85047aeac9ab937fef7625a32017c1918695ecc200e1cdc8e25157d8"
+        },
+        "resume": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 712,
+          "exit": 0,
+          "seconds": 3.487222399999837,
+          "log_sha256": "d63674c7d4b0aa327ebb356f26f7e51a6b482f519feea0a6f9aad647c2b6fec4"
+        },
+        "audit": {
+          "executed_core_revision": "14dfb1855a55c74a7578124059a309ca96ae74fc",
+          "pid": 1192,
+          "exit": 0,
+          "seconds": 86.98822599999994,
+          "log_sha256": "d41dbf57d92f105076f56235e8432ef4779b58b581b92453eb069b397192b97d"
+        }
+      },
+      "result_sha256": "d6b77de262d80d65270fc090c40c142296c0007bba21ca65e409df5e3e44b206"
+    }
+  },
+  "total_blocks": 370,
+  "total_campaign_facts_verified": 1948872,
+  "regressions": {
+    "f04_stable": {
+      "status": "PASS",
+      "tests": 259,
+      "evidence_sha256": "a910ebd51fb7bce5ec5203b9fdba6dbfcae58d38a7cd0ede9739c690c97d5fa1"
+    },
+    "f04_historical_other_native_tests": {
+      "status": "PASS",
+      "tests": 271,
+      "evidence_sha256": "4fecc7e0eb4a09be922696502dfaafd58d88c91a025e23e4dd6306b9043da9f6"
+    },
+    "f04_historical_reference_contract": {
+      "status": "PASS",
+      "tests": 22,
+      "evidence_sha256": "106628db131652c35890dbae2fc35234070008ff8366a69fa574d794181ee189"
+    },
+    "f04_historical_pinned_campaigns": {
+      "status": "PASS",
+      "cases": [
+        "1-365",
+        "2-365",
+        "3-365",
+        "4-365",
+        "5-365",
+        "5-730"
+      ]
+    },
+    "f05": {
+      "status": "PASS",
+      "tests": 395,
+      "evidence_sha256": "716cb44d3c6c3580dcf1b3ff5cf2b08c653130935890a6ff7cbc670a3eec5a87"
+    },
+    "f05_only": {
+      "status": "PASS",
+      "tests": 134,
+      "evidence_sha256": "716cb44d3c6c3580dcf1b3ff5cf2b08c653130935890a6ff7cbc670a3eec5a87"
+    },
+    "f11": {
+      "status": "PASS",
+      "tests": 13,
+      "evidence_sha256": "1b7c865f95120872a2a52bc284b399f0f478ae9a9e03c8b961a5edb6a3bda7e6"
+    },
+    "f11_host_reader": {
+      "status": "PASS",
+      "tests": 17,
+      "evidence_sha256": "737725cfdae3dafa2400b5141fb80cd270537761542af2fc978142596983d63a"
+    },
+    "host": {
+      "status": "PASS",
+      "tests": 234,
+      "evidence_sha256": "13e101bbaaef206227b45c42b6942b2e532cf1b0e8fa3dc3eaa71e69e6af3b3f"
+    },
+    "host_product": {
+      "status": "PASS",
+      "tests_enabled": false,
+      "c_abi": 1,
+      "core_revision": "76a7b7b485616d8c4994f384a90f123bf333591d"
+    },
+    "unreal_sdk_native": {
+      "status": "PASS",
+      "tests": 5,
+      "evidence_sha256": "058d9ecee17496bdd6be2b8eccc7c12406cb0f16963b0997aadcb2769cb9b0e4"
+    },
+    "static": {
+      "f04_f05_f06_cross_phase": {
+        "status": "PASS",
+        "tests": 3,
+        "evidence_sha256": "50ad4261798358a8bdd24a9e5dec9b73d7809e3b2c7810884156b58aee6e9131"
+      },
+      "f04_miranda_example": {
+        "status": "PASS",
+        "tests": 4,
+        "evidence_sha256": "9ae7634bdcc75a088bc40fe26054cf13b0e339ac70a717e93d3d423c34c9d616"
+      },
+      "f04_reference": {
+        "status": "PASS",
+        "tests": 22,
+        "evidence_sha256": "5d59c1dd0879feaf0ca929a1eb0180228bbdc05d54914981e997e559000d7cf4"
+      },
+      "f05_reference": {
+        "status": "PASS",
+        "tests": 22,
+        "evidence_sha256": "a2da43d09d95d36fccaae329b6ba50d5ad0e821c1fee47db453a262c01d75c93"
+      },
+      "host_h01_contracts": {
+        "status": "PASS",
+        "tests": 11,
+        "evidence_sha256": "b803e57945c742557a5e9eb194f87248b2e67dde82ac3f45c70aeab9372a7b79"
+      },
+      "host_h07_boundary": {
+        "status": "PASS",
+        "tests": 8,
+        "evidence_sha256": "a931d78fec24555d9be205648d8cf189d700730e251753aa12efc0c0d067dee2"
+      }
+    }
+  },
+  "compatibility_tests": {
+    "status": "PASS",
+    "tests": 21,
+    "evidence_sha256": "bcd859c52ee3a08e37c6d39288831aa88eef5e7d0709a890e3a562ecae072071",
+    "cases": [
+      "test_abbreviated_or_invalid_candidate",
+      "test_candidate_cannot_configure_product_integrations",
+      "test_compatibility_rejects_v1",
+      "test_default_runner_rejects_candidate",
+      "test_invalid_registry_and_duplicate_authorization",
+      "test_manifest_modified_or_wrong_digest",
+      "test_modified_core_checkout",
+      "test_modified_host_source_and_production_pin",
+      "test_native_identity_mismatch",
+      "test_oracle_absent_truncated_or_altered",
+      "test_out_of_scope",
+      "test_outside_registered_profile_or_duration",
+      "test_positive_three_distinct_identities",
+      "test_replaced_artifact_fails_post_check",
+      "test_runner_rejects_injected_artifacts_or_fixtures",
+      "test_running_consumer_locks_authorization_manifest_oracle_and_binary",
+      "test_unchanged_native_comparator_rejects_divergence",
+      "test_uncommitted_registry_is_rejected",
+      "test_unknown_authorization",
+      "test_unknown_candidate",
+      "test_wrong_historical_and_producer_revisions"
+    ],
+    "positive_tests": 1,
+    "negative_tests": 20
+  },
+  "production_pins": {
+    "F03": "9c53a33787de13d91eb2abe4da07033ee0fa1dc1",
+    "F04_stable": "c147d81ed069da2e09149613ab02cbc3ebe95a4a",
+    "F04_history": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+    "F05_F11_HOST_Unreal_SDK": "76a7b7b485616d8c4994f384a90f123bf333591d"
+  },
+  "pins_and_protected_git_objects_unchanged": true,
+  "f06_untracked_sha256_before_and_after": "fbb77bece154f5065fb85b2a4d2e01f3b06d447b455aec632333eb6e08f65033",
+  "previous_diagnostic": {
+    "protocol": "UD-03.02-I2-F04-differential/v1",
+    "package_sha256": "d13cebc0a566138e7b7e4caf85f3221970bccbdd59c2d2b77bfc6aad9e685cf9",
+    "package_filename": "UD-03.02-I2-audit-evidence.zip",
+    "checked_file_count": 891,
+    "checksum_marker_still_in_core_pr": "$checksum",
+    "official_failures": {
+      "1-365": {
+        "diagnostic": "pass",
+        "official_exit": 1,
+        "reason": "proposed pin mismatch"
+      },
+      "2-365": {
+        "diagnostic": "pass",
+        "official_exit": 1,
+        "reason": "proposed pin mismatch"
+      },
+      "3-365": {
+        "diagnostic": "pass",
+        "official_exit": 1,
+        "reason": "proposed pin mismatch"
+      },
+      "4-365": {
+        "diagnostic": "pass",
+        "official_exit": 1,
+        "reason": "proposed pin mismatch"
+      },
+      "5-365": {
+        "diagnostic": "pass",
+        "official_exit": 1,
+        "reason": "proposed pin mismatch"
+      },
+      "5-730": {
+        "diagnostic": "pass",
+        "official_exit": 1,
+        "reason": "proposed pin mismatch"
+      }
+    }
+  },
+  "github_actions": {
+    "snapshot_utc": "2026-11-30T10:33:25.0869339Z",
+    "successful_checks": 25,
+    "head_sha": "46e7bf7f6556d8306ae7303ec7defdfd3885ef48",
+    "checks": [
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850731/job/141772938724",
+        "name": "native (windows-latest)",
+        "state": "SUCCESS",
+        "workflow": "F05 P05A integration audit"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850565/job/141772938154",
+        "name": "13 native F11 cases (windows-latest)",
+        "state": "SUCCESS",
+        "workflow": "F11 A02-01 native promotions"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850731/job/141772938344",
+        "name": "earlier-native (ubuntu-latest, f02)",
+        "state": "SUCCESS",
+        "workflow": "F05 P05A integration audit"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850647/job/141772938197",
+        "name": "product-linux",
+        "state": "SUCCESS",
+        "workflow": "HOST native H02-H06"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850731/job/141772938400",
+        "name": "earlier-native (ubuntu-latest, f03)",
+        "state": "SUCCESS",
+        "workflow": "F05 P05A integration audit"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850821/job/141772938120",
+        "name": "candidate",
+        "state": "SUCCESS",
+        "workflow": "F04 authorized historical compatibility"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850731/job/141772938113",
+        "name": "historical (windows-latest)",
+        "state": "SUCCESS",
+        "workflow": "F05 P05A integration audit"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850466/job/141772937860",
+        "name": "real-campaign (4, 365, 4_365)",
+        "state": "SUCCESS",
+        "workflow": "F04 proposed historical persistence"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850565/job/141772937619",
+        "name": "13 native F11 cases (ubuntu-latest)",
+        "state": "SUCCESS",
+        "workflow": "F11 A02-01 native promotions"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850647/job/141772937689",
+        "name": "native (windows-latest, native)",
+        "state": "SUCCESS",
+        "workflow": "HOST native H02-H06"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850466/job/141772937934",
+        "name": "real-campaign (3, 365, 3_365)",
+        "state": "SUCCESS",
+        "workflow": "F04 proposed historical persistence"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850647/job/141772938004",
+        "name": "native (ubuntu-latest, asan-ubsan)",
+        "state": "SUCCESS",
+        "workflow": "HOST native H02-H06"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850520/job/141772937486",
+        "name": "native",
+        "state": "SUCCESS",
+        "workflow": "F04 authoritative ship operations"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850466/job/141772937792",
+        "name": "real-campaign (5, 365, 5_365)",
+        "state": "SUCCESS",
+        "workflow": "F04 proposed historical persistence"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850466/job/141772937916",
+        "name": "real-campaign (5, 730, valhalla_730)",
+        "state": "SUCCESS",
+        "workflow": "F04 proposed historical persistence"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850647/job/141772938012",
+        "name": "native (ubuntu-latest, native)",
+        "state": "SUCCESS",
+        "workflow": "HOST native H02-H06"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850466/job/141772937313",
+        "name": "real-campaign (2, 365, 2_365)",
+        "state": "SUCCESS",
+        "workflow": "F04 proposed historical persistence"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850731/job/141772938191",
+        "name": "native (ubuntu-latest)",
+        "state": "SUCCESS",
+        "workflow": "F05 P05A integration audit"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850731/job/141772938108",
+        "name": "earlier-native (ubuntu-latest, f04)",
+        "state": "SUCCESS",
+        "workflow": "F05 P05A integration audit"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850731/job/141772937829",
+        "name": "earlier-native (windows-latest, f02)",
+        "state": "SUCCESS",
+        "workflow": "F05 P05A integration audit"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850731/job/141772938239",
+        "name": "earlier-native (windows-latest, f03)",
+        "state": "SUCCESS",
+        "workflow": "F05 P05A integration audit"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850731/job/141772938303",
+        "name": "earlier-native (windows-latest, f04)",
+        "state": "SUCCESS",
+        "workflow": "F05 P05A integration audit"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850731/job/141772938118",
+        "name": "historical (ubuntu-latest)",
+        "state": "SUCCESS",
+        "workflow": "F05 P05A integration audit"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850647/job/141772938188",
+        "name": "product-windows",
+        "state": "SUCCESS",
+        "workflow": "HOST native H02-H06"
+      },
+      {
+        "link": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850466/job/141772937871",
+        "name": "real-campaign (1, 365, 1_365)",
+        "state": "SUCCESS",
+        "workflow": "F04 proposed historical persistence"
+      }
+    ],
+    "runs": [
+      {
+        "conclusion": "success",
+        "createdAt": "2026-11-30T10:06:33Z",
+        "databaseId": 46396850565,
+        "headSha": "46e7bf7f6556d8306ae7303ec7defdfd3885ef48",
+        "status": "completed",
+        "updatedAt": "2026-11-30T10:10:06Z",
+        "url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850565",
+        "workflowName": "F11 A02-01 native promotions"
+      },
+      {
+        "conclusion": "success",
+        "createdAt": "2026-11-30T10:06:33Z",
+        "databaseId": 46396850520,
+        "headSha": "46e7bf7f6556d8306ae7303ec7defdfd3885ef48",
+        "status": "completed",
+        "updatedAt": "2026-11-30T10:16:14Z",
+        "url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850520",
+        "workflowName": "F04 authoritative ship operations"
+      },
+      {
+        "conclusion": "success",
+        "createdAt": "2026-11-30T10:06:33Z",
+        "databaseId": 46396850821,
+        "headSha": "46e7bf7f6556d8306ae7303ec7defdfd3885ef48",
+        "status": "completed",
+        "updatedAt": "2026-11-30T10:19:28Z",
+        "url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850821",
+        "workflowName": "F04 authorized historical compatibility"
+      },
+      {
+        "conclusion": "success",
+        "createdAt": "2026-11-30T10:06:33Z",
+        "databaseId": 46396850647,
+        "headSha": "46e7bf7f6556d8306ae7303ec7defdfd3885ef48",
+        "status": "completed",
+        "updatedAt": "2026-11-30T10:19:37Z",
+        "url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850647",
+        "workflowName": "HOST native H02-H06"
+      },
+      {
+        "conclusion": "success",
+        "createdAt": "2026-11-30T10:06:33Z",
+        "databaseId": 46396850466,
+        "headSha": "46e7bf7f6556d8306ae7303ec7defdfd3885ef48",
+        "status": "completed",
+        "updatedAt": "2026-11-30T10:25:08Z",
+        "url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850466",
+        "workflowName": "F04 proposed historical persistence"
+      },
+      {
+        "conclusion": "success",
+        "createdAt": "2026-11-30T10:06:33Z",
+        "databaseId": 46396850731,
+        "headSha": "46e7bf7f6556d8306ae7303ec7defdfd3885ef48",
+        "status": "completed",
+        "updatedAt": "2026-11-30T10:32:26Z",
+        "url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/46396850731",
+        "workflowName": "F05 P05A integration audit"
+      }
+    ],
+    "candidate_artifact_verified": {
+      "name": "f04-authorized-compatibility",
+      "run_id": 46396850821,
+      "suite_json_sha256": "6872a72411d46ce139be8570b7711ada71f82154c195406c40905d42b09f8c60",
+      "platform": "Windows-2025Server-10.0.26100-SP0",
+      "compiler": "19.52.37029.0",
+      "six_campaigns_match_msi": true,
+      "blocks": 370,
+      "facts": 1948872,
+      "native_artifact_sha256": {
+        "f04_history_campaign.exe": "fb55bf5c32e21946e7b1241b1903d37ffa2e21a6f3e284cf96473d09e6ca574f",
+        "f04_history_audit.exe": "bd2191117e39d6190bb5314f3f36383bb45ab7109e9e01c6d90ad27e72f477a2",
+        "TrekF04HistoricalCompatibility.dll": "64236bf1ba82f2068ce79a50c1a2e3779c07070e1566ecc3736e304d24b19341",
+        "TrekF04HistoricalCompatibility.lib": "54cc40a495651f20ec534fe9727cd8eae026d903ad87d24211d2be89064cf978",
+        "CoreRPG.lib": "12274cc02bcaab76250a504686d30e81cc0d503a5ae2fc16dbfc2e1fb04868bd"
+      }
+    }
+  },
+  "cleanup": {
+    "removed_bytes": 2695159238,
+    "retained_bytes": 721858660,
+    "removed_resources": 65,
+    "measurement": "Measured minimum. Eleven task build or scratch directories were removed before the long-path retry, without a retained byte count.",
+    "retained_resource_classes": [
+      "six campaign, resume and audit logs",
+      "campaign results and SHA-256 evidence",
+      "regression results",
+      "730-day persisted payload and independent readback proof",
+      "native audit and runtime DLL"
+    ],
+    "prior_laboratories_untouched": true
+  },
+  "reproduction": [
+    "git -c core.autocrlf=false -c core.longpaths=true worktree add --detach $hostAudit 46e7bf7f6556d8306ae7303ec7defdfd3885ef48",
+    "python -B desarrollo/integration/f04/tests/run_history_campaign.py --compatibility-authorization HOST-COMPAT-UD-03.02-I2-001 --core-source $coreCheckout --root $output --all --jobs 3",
+    "python -B desarrollo/integration/f04/tests/history_reference.py --compatibility-authorization HOST-COMPAT-UD-03.02-I2-001 --core-source $coreCheckout --profile 5 --days 730 --directory $verifiedReferences",
+    "python -B desarrollo/integration/f04/tests/history_compatibility_tests.py --bin $candidateBin --core-source $coreCheckout --scratch $testScratch"
+  ],
+  "regression_commands": {
+    "test_environment": "$env:PYTHONDONTWRITEBYTECODE = 1; $env:F04_TEST_TEMP_ROOT = $testScratch",
+    "stable_f04": "python -B desarrollo/integration/f05/run_integration_audit.py --suite f04 --core-source $stableCore --output $stableOutput --parallel 4",
+    "pinned_history_configure": "cmake -S desarrollo/integration/f04 -B $historyBuild -A x64 -DCORERPG_SOURCE_DIR=$historicalCore -DF04_ENABLE_HISTORY=ON",
+    "pinned_history_build": "cmake --build $historyBuild --config Release --parallel 5",
+    "pinned_history_regressions": "ctest --test-dir $historyBuild -C Release -E history_campaign_ --no-tests=error --output-on-failure -j 3",
+    "pinned_history_per_campaign": [
+      "python -B desarrollo/integration/f04/tests/history_reference.py --profile $profile --days $days --directory $strictFixtures",
+      "python -B desarrollo/integration/f04/tests/run_history_campaign.py --bin $strictBin --root $strictOutput --profile $profile --days $days --reference-fixtures $strictFixtures"
+    ],
+    "f05": "python -B desarrollo/integration/f05/run_integration_audit.py --suite f05 --core-source $productionCore --output $f05Output --parallel 4",
+    "f11": "python -B desarrollo/integration/f11/run_native.py --core-source $productionCore --output $f11Output --parallel 4",
+    "f11_host_reader": "python -B desarrollo/integration/f11_host/run_native.py --core-source $productionCore --output $f11ReaderOutput --parallel 4",
+    "host": [
+      "$env:TREK_HOST_H07_FIXTURE = Join-Path $f11ReaderOutput build/f11/process",
+      "cmake -S desarrollo/integration/host -B $hostBuild -A x64 -DCORERPG_SOURCE_DIR=$productionCore -DTREK_HOST_TESTS=ON -DTREK_HOST_H07_TEST_ROOT=$shortH07Path",
+      "cmake --build $hostBuild --config Release --parallel 5",
+      "ctest --test-dir $hostBuild -C Release -R '^host[.]' --no-tests=error --output-on-failure -j 4"
+    ],
+    "host_product": [
+      "cmake -S desarrollo/integration/host -B $releaseBuild -A x64 -DCORERPG_SOURCE_DIR=$productionCore -DTREK_HOST_TESTS=OFF",
+      "cmake --build $releaseBuild --config Release --parallel 5 --target TrekHost",
+      "python -B desarrollo/integration/host/tests/inspect_product.py $releaseBuild",
+      "python -B desarrollo/integration/host/tests/inspect_abi.py $releaseBuild"
+    ]
+  },
+  "limitations": [
+    "Historical validation only. Native Windows x64 MSVC path. The authorization is an opt-in record and grants no product or merge rights.",
+    "Provenance is rooted in the reviewed HOST and Core Git commits and the trusted local toolchain and OS.",
+    "Unreal SDK native staging was tested. Interactive Unreal was outside this workflow.",
+    "The primary HOST working copy already had a CRLF rendering of the LF v1 manifest. The clean isolated checkout reproduced the tracked bytes.",
+    "Local campaign evidence identifies the code commit. The report commit itself changes only documentation."
+  ]
+}
