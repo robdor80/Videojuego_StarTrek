@@ -1,0 +1,12 @@
+float3 N = normalize(Pws - Center);
+float3 V = normalize(-Pws);
+float3 L = normalize(SunDirection);
+float mu = dot(N, L);
+float daylight = smoothstep(-0.1, 0.85, mu);
+float cover = smoothstep(0.035, 0.92, Cloud);
+float slant = max(0.28, saturate(dot(N, V)));
+float alpha = 1.0 - exp(-cover * Density * 2.0 / sqrt(slant));
+float3 direct = float3(0.97, 0.99, 1.02) * daylight;
+float3 scatter = float3(0.22, 0.35, 0.50) * smoothstep(-0.13, 0.24, mu);
+float3 color = CloudGain * (0.008 + direct + 0.32 * scatter) * lerp(0.50, 1.0, cover);
+return float4(color, alpha);
