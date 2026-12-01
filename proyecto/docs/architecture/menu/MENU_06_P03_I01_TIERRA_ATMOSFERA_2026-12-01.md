@@ -102,4 +102,4 @@ Los paquetes locales son regenerables. En esta ejecución Windows solo expuso un
 
 ## Conservación local
 
-El laboratorio de esta tarea conserva solo las dos capturas y sus datos de verificación, 5 395 479 bytes. Se retiraron las compilaciones de shader aisladas, los paquetes de iteraciones, los scripts temporales y los registros brutos, aproximadamente 639 MiB. La carpeta `evidencia` puede retirarse tras la aceptación visual. La escena y el generador funcionan con independencia de esas evidencias.
+El laboratorio de esta tarea conserva solo las dos capturas y sus datos de verificación, 5 395 479 bytes. Se enviaron a la Papelera de Windows 670 035 333 bytes de salidas temporales propias. La Papelera quedó disponible para recuperación. La carpeta `evidencia` puede retirarse tras la aceptación visual. La escena y el generador funcionan con independencia de esas evidencias.
