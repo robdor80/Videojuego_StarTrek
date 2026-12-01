@@ -16,6 +16,7 @@ import run_history_compatibility as runner
 CROSS_AUTHORIZATIONS = (
     'HOST-COMPAT-UD-03.02-I2-001',
     'HOST-COMPAT-UD-03.02-I3-001',
+    'HOST-COMPAT-UD-03.02-I3-002',
 )
 ROOT = reference.REPO
 ARGS = None
@@ -75,14 +76,16 @@ class CompatibilityTests(unittest.TestCase):
             self.authorize(candidate='a' * 40)
 
     def test_cross_authorization_rejects_other_registered_candidate(self):
-        i2, i3 = CROSS_AUTHORIZATIONS
         candidates = {identifier: compatibility.authorization_row(self.registry, identifier)['candidate_core_revision']
                       for identifier in CROSS_AUTHORIZATIONS}
-        self.assertNotEqual(candidates[i2], candidates[i3])
-        for identifier, other in ((i2, i3), (i3, i2)):
-            with self.subTest(authorization=identifier, candidate=candidates[other]):
-                with self.assertRaisesRegex(reference.ReferenceError, 'candidate is not authorized'):
-                    self.authorize(identifier=identifier, candidate=candidates[other])
+        self.assertEqual(len(set(candidates.values())), len(CROSS_AUTHORIZATIONS))
+        for identifier in CROSS_AUTHORIZATIONS:
+            for other in CROSS_AUTHORIZATIONS:
+                if identifier == other:
+                    continue
+                with self.subTest(authorization=identifier, candidate=candidates[other]):
+                    with self.assertRaisesRegex(reference.ReferenceError, 'candidate is not authorized'):
+                        self.authorize(identifier=identifier, candidate=candidates[other])
 
     def test_abbreviated_or_invalid_candidate(self):
         for candidate in (ARGS.candidate[:12], ARGS.candidate.upper(), 'x' * 40):
