@@ -5,6 +5,7 @@ on:
       - 'desarrollo/integration/f04/**'
       - 'proyecto/docs/architecture/host/evidence/UD-03.02-I2/**'
       - 'proyecto/docs/architecture/host/evidence/UD-03.02-I3/**'
+      - 'proyecto/docs/architecture/host/evidence/UD-03.02-I3-002/**'
       - '.github/workflows/f04-history-compatibility.yml'
 
 permissions:
@@ -16,7 +17,7 @@ jobs:
     timeout-minutes: 110
     env:
       PYTHONDONTWRITEBYTECODE: '1'
-      F04_AUTHORIZATION: HOST-COMPAT-UD-03.02-I3-001
+      F04_AUTHORIZATION: HOST-COMPAT-UD-03.02-I3-002
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,6 +27,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check MSI driver syntax and CLI
+        shell: pwsh
+        run: python -B desarrollo/integration/f04/tests/compatibility/run_i3_002_msi.py --help
       - name: Read reviewed authorization and initialize runner storage
         id: candidate
         shell: pwsh
@@ -67,7 +71,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: f04-authorized-compatibility-i3
+          name: f04-authorized-compatibility-i3-002
           path: |
             ${{ env.F04_COMPAT_OUTPUT }}/compatibility-*/suite.json
             ${{ env.F04_COMPAT_OUTPUT }}/compatibility-*/source-sha256.json
