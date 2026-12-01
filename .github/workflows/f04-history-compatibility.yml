@@ -27,6 +27,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check MSI driver syntax and CLI
+        shell: pwsh
+        run: python -B desarrollo/integration/f04/tests/compatibility/run_i3_002_msi.py --help
       - name: Read reviewed authorization and initialize runner storage
         id: candidate
         shell: pwsh
