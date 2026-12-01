@@ -92,6 +92,7 @@ $env:TMP = $env:TEMP
 | Repetición, 600 fotogramas | 58,35 | 17,14 ms | 21,07 ms | 5,85 ms | 3493 MiB |
 
 El proceso del Editor alcanzó 2,75 GiB de RAM residente en la pasada de entrega. La VRAM mide el dispositivo completo. Las cifras incluyen el Editor y la captura por fotograma a 2560 × 1600. El objetivo orientativo de 60 FPS se alcanzó en la primera media y quedó ligeramente por encima de la segunda. El nivel empaquetado y los futuros elementos del menú quedan fuera de esta medición.
+
 La evidencia local está en `C:\Users\andro\Documents\GitHub\Videojuego_StarTrek\laboratorios\menu\MENU-06-P03-I01\evidencia\`:
 
 - `L_MenuEarth_Menu.png` y `L_MenuEarth_Diagnostic.png` contienen los encuadres solicitados. Los PNG se conservan hasta la aceptación presencial.
