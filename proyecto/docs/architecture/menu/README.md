@@ -14,7 +14,7 @@
 - [MENU-05 — Matriz de aceptación](MENU_05_ART_ACCEPTANCE.json): 30 casos NOT_RUN. Esquema en `audiovisual/ui/menus/MENU_05_COMPOSICION.svg`.
 - [MENU-06-P03-I01 — Tierra y atmósfera](MENU_06_P03_I01_TIERRA_ATMOSFERA_2026-12-01.md) documenta el mapa de presentación, su reconstrucción y la validación en el MSI.
 - [MENU-06-P03-I02 — Rotación planetaria y fondo espacial](MENU_06_P03_I02_ROTACION_ESPACIO_2026-12-01.md) incluye la prueba en modo juego, la comparativa de los tres cielos y las instrucciones de revisión presencial.
-- [MENU-06-P03-I03 — Enterprise-D en la escena orbital](MENU_06_P03_I03_ENTERPRISE_D_2026-12-02.md) documenta la integración estática, la reconstrucción y la validación en el MSI. La [política de presentación naval reutilizable](../../../../audiovisual/art_direction/visual_bibles/ships/STAR_TREK_SHIP_EXTERIOR_VISUAL_BIBLE_v0.1.md) queda registrada en la biblia visual de naves.
+- [MENU-06-P03-I03 — Enterprise-D en la escena orbital](MENU_06_P03_I03_ENTERPRISE_D_2026-12-02.md) documenta la integración estática, la reconstrucción, la validación en el MSI y la aprobación artística de la variante A. La [política de presentación naval reutilizable](../../../../audiovisual/art_direction/visual_bibles/ships/STAR_TREK_SHIP_EXTERIOR_VISUAL_BIBLE_v0.1.md) queda registrada en la biblia visual de naves.
 - Siguiente fase: MENU-06-P01, Codex local con MSI/UE; no iniciada. Mantener pendientes las políticas y capacidades no aprobadas de MENU-01–04, los medios MENU-07 y certificación MENU-08.
 
 Documentación contractual aquí; recursos UI en `audiovisual/ui/menus/`; implementación futura en el proyecto Unreal existente. No crear un proyecto UE paralelo. Aplican AGENTS.md y el gobierno HOST.

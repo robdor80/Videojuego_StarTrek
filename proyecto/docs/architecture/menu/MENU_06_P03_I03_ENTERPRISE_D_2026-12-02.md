@@ -1,6 +1,6 @@
 # MENU-06-P03-I03 — Enterprise-D en la escena orbital
 
-Fecha de validación 2 de diciembre de 2026. Base `db23cd089feddf88e4381d1e990882805f4c4064`, con I01 e I02 fusionados. Se consultaron las especificaciones MENU-00 a MENU-05 y los informes I01 e I02. El propietario rechazó la primera pose. Las tres propuestas posteriores se cotejaron con el PNG facilitado `MENU-05_referencia_maestra.png`, SHA-256 `434fcb73abc769b52fd4240e31d94b6048d1c9117a970f50585d2b534181fb96`. A queda cargada provisionalmente a la espera de la elección artística. [MENU-05](MENU_05_DIRECCION_ARTISTICA_2026-11-27.md) · [I01](MENU_06_P03_I01_TIERRA_ATMOSFERA_2026-12-01.md) · [I02](MENU_06_P03_I02_ROTACION_ESPACIO_2026-12-01.md) · [PR #242](https://github.com/robdor80/Videojuego_StarTrek/pull/242) · [PR #243](https://github.com/robdor80/Videojuego_StarTrek/pull/243).
+Fecha de validación 2 de diciembre de 2026. Base `db23cd089feddf88e4381d1e990882805f4c4064`, con I01 e I02 fusionados. Se consultaron las especificaciones MENU-00 a MENU-05 y los informes I01 e I02. El propietario rechazó la primera pose. Las tres propuestas posteriores se cotejaron con el PNG facilitado `MENU-05_referencia_maestra.png`, SHA-256 `434fcb73abc769b52fd4240e31d94b6048d1c9117a970f50585d2b534181fb96`. El propietario aprobó la variante A el 2 de diciembre de 2026. A es la composición activa. [MENU-05](MENU_05_DIRECCION_ARTISTICA_2026-11-27.md) · [I01](MENU_06_P03_I01_TIERRA_ATMOSFERA_2026-12-01.md) · [I02](MENU_06_P03_I02_ROTACION_ESPACIO_2026-12-01.md) · [PR #242](https://github.com/robdor80/Videojuego_StarTrek/pull/242) · [PR #243](https://github.com/robdor80/Videojuego_StarTrek/pull/243).
 
 ## Inventario y procedencia
 
@@ -56,13 +56,13 @@ $project = (Resolve-Path 'juego/UE5/StarTrekRPG/StarTrekRPG.uproject').Path
 
 Para capturar en Development, usar `-RenderOffscreen -Windowed -ForceRes -ResX=2560 -ResY=1600 -MenuEarthEvidence="<directorio de salida>"`. `-MenuEarthEvidenceView=Diagnostic`, `Nacelles` o `Ventral` elige su cámara. La vista principal admite `-MenuEarthSequence` para registrar el giro terrestre.
 
-## Tres variantes para aceptación
+## Comparativa de las tres variantes
 
 Las tres se capturaron en modo juego con la cámara principal y la misma pose inicial de la Tierra. La proa apunta a la derecha y el platillo se ve desde abajo como una elipse. Se ven ambos Bussard y el deflector. El modelo real y el ángulo frontal dejan parcialmente oculto el tramo largo de la barquilla lejana. La cámara de detalle muestra ambas barquillas completas. Las variantes mantienen libre el espacio de título y botonera y separan la nave del horizonte en la captura principal.
 
 | Variante | Diferencia visible |
 | --- | --- |
-| A | Equilibra la lectura del platillo y el cuerpo. Tiene la luz neutra más intensa de las tres y un rebote terrestre más suave. Instalada provisionalmente. |
+| A | Equilibra la lectura del platillo y el cuerpo. Tiene la luz neutra más intensa de las tres y un rebote terrestre más suave. Aprobada por el propietario. |
 | B | Coloca la nave más abajo y presenta un ángulo algo más lateral. La barquilla cercana se extiende más hacia la izquierda. |
 | C | Usa un ángulo más frontal y un rebote terrestre más intenso. El deflector gana presencia y el platillo se ve algo más inclinado. |
 
@@ -81,7 +81,7 @@ Unreal Engine 5.8.4 CL 58902052, Windows 11 25H2, Core i9-14900HX, 32 GB de RAM 
 | --- | --- |
 | Construcción y recuperación | **PASS.** Win64 Development compilado. Las tres variantes se reconstruyeron desde el mapa I02 con los mismos paquetes navales. Se verificaron los 29 paquetes de la recuperación I02, que suman 160 490 304 bytes. En la escena activa el único archivo de Tierra que cambia es `L_MenuEarth.umap`. |
 | Integridad naval | **PASS.** Los SHA-256 del GLB y del ZIP coinciden con M09. Los 36 paquetes fuente M11 cotejados y las 11 texturas copiadas coinciden con el perfil. En Unreal, el análisis de MeshDescription confirma que las 19 mallas conservan triángulos, posiciones, winding y UV0 de M11. Las seis piezas del platillo y las trece del cuerpo permanecen bajo sus respectivos pivotes y los docks coinciden. |
-| Materiales y composición | **PASS técnico.** El mapa reabre con 0 errores y 0 advertencias de Map Check. Las cuatro vistas de A y las tres comparativas se obtuvieron en Unreal a 2560 × 1600. Los materiales cargaron sin errores de compilación ni texturas perdidas. Se observan el inserto ámbar y aro azul del deflector, la matrícula, las ventanas y los dos Bussard. Aceptación artística pendiente. |
+| Materiales y composición | **PASS técnico.** El mapa reabre con 0 errores y 0 advertencias de Map Check. Las cuatro vistas de A y las tres comparativas se obtuvieron en Unreal a 2560 × 1600. Los materiales cargaron sin errores de compilación ni texturas perdidas. Se observan el inserto ámbar y aro azul del deflector, la matrícula, las ventanas y los dos Bussard. Variante A aprobada por el propietario. |
 | Tierra y cielo | **PASS.** El juego conserva la cámara principal de I02 y solo carga `T_MenuSky_MilkyWay` con 14 mips residentes. La superficie pasa de 0,400° a 9,295° y las nubes de 0,445° a 10,328° entre la primera y la última captura de la secuencia. `StarTrek.Menu.Earth.RotationMath` pasó en NullRHI. En las comparativas con movimiento reducido la pose inicial se conserva. |
 | Regresión de carga | **PASS.** El editor abre `/Game/Diagnostics/HostDiagnostic` en NullRHI y Map Check devuelve 0 errores y 0 advertencias. El arranque del editor emite trazas `Condition failed` antes de abrir el mapa. La comprobación se limita a la carga del mapa. |
 | Empaquetado Win64 | **SKIP.** La validación MSI se ejecutó con `UnrealEditor.exe -game`. |
@@ -100,7 +100,7 @@ Los 600 fotogramas de I03 A quedaron por debajo de 16,67 ms. El máximo fue 13,3
 
 ### Evidencias retenidas
 
-La entrega local contiene tres PNG de variantes, la composición A con rotación activa, tres imágenes de detalle y un fotograma inicial del giro. También conserva los hashes de esas capturas, los resultados estructurados y la recuperación verificada de I02. Las tomas de detalle se pueden reproducir con los parámetros Development de este informe. Las variantes y los detalles se conservan hasta la aceptación presencial. La recuperación de I02 se conserva mientras siga pendiente el respaldo físico.
+La entrega local contiene tres PNG de variantes, la composición A con rotación activa, tres imágenes de detalle y un fotograma inicial del giro. También conserva los hashes de esas capturas, los resultados estructurados y la recuperación verificada de I02. Las tomas de detalle se pueden reproducir con los parámetros Development de este informe. Las variantes y los detalles se conservan como evidencia de la revisión y para la comprobación presencial. La recuperación de I02 se conserva mientras siga pendiente el respaldo físico.
 
 ## Propuesta acotada para I04
 
