@@ -275,6 +275,17 @@ Formato para añadir una propuesta:
 - **Decisión del autor:** aprobada expresamente y aclarada («datos de mi videojuego, no datos del canon»).
 - **Ejecución:** documentación editorial y política registradas; NO es una enciclopedia jugable implementada. No cambia F05 ni el Plan Maestro.
 
+### IDEA-0022 — Armario inteligente y probador virtual en el camarote
+- **Fecha de aprobación expresa:** 2026-12-02.
+- **Estado:** APROBADA CONCEPTUALMENTE; implementación y pruebas pendientes.
+- **Experiencia:** armario físico futurista dentro del camarote del jugador. Al acercarse y pulsar una tecla/botón se abre un menú LCARS con miniaturas de prendas disponibles y un **probador 3D del MetaHuman del propio jugador**. Permite combinar vaqueros, jersey, cazadora, uniformes y accesorios; probar, cancelar o confirmar para vestirse realmente.
+- **Inmersión:** cambiarse de ropa es una acción contextual en el camarote o vestuario autorizado, **no** una transformación instantánea en pasillos. La vista previa nunca altera el atuendo ni el estado de campaña antes de confirmar.
+- **Implementación:** reusar modelos y materiales de Blender/Fab/UE5 adaptados a MetaHuman, con catálogo de capas, compatibilidad/rigging, miniaturas, uniformes autorizados y guardado persistente del atuendo. Distinguir assets descargados de ropa poseída por el personaje.
+- **Ficha detallada:** [IDEA-0022_armario_inteligente_probador_virtual_camarote.md](IDEA-0022_armario_inteligente_probador_virtual_camarote.md).
+- **Etapas candidatas:** WARD-01–WARD-08. Dependencias F07 (interiores), F11 (uniformes), F12 (vida a bordo), F14 (LCARS), F15 (QA), NPC/MetaHuman.
+- **Decisión del autor:** propuesta y solicitud expresa de incorporación al buzón.
+- **Ejecución:** NO INICIADA por registrar la idea; no modifica fases activas.
+
 ## Ideas planificadas
 
 *Todavía ninguna: pendiente de acordar el plan maestro.*
