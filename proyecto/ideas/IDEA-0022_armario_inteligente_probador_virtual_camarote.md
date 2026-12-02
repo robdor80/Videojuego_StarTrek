@@ -16,6 +16,20 @@
 
 **Ejemplo de uso:** desde el armario del camarote pruebas unos vaqueros, un jersey y una cazadora sobre tu MetaHuman; si te gusta el resultado, confirmas y sales a pasear por la nave vestido así. Si cancelas, sigues con el uniforme anterior.
 
+## 1A. Ampliación aprobada — conjuntos favoritos de vestimenta (02-12-2026)
+
+**Decisión expresa del autor:** aprobar la propuesta de **guardar conjuntos favoritos** dentro de este mismo armario. No constituye una idea independiente ni autoriza cambiarse fuera de un vestuario válido.
+
+- El jugador puede elegir las prendas del probador y pulsar **«Guardar conjunto»** sin tener que vestirlo inmediatamente.
+- Cada conjunto tendrá un **nombre personalizable** y una miniatura/previsualización con el MetaHuman: por ejemplo, «Uniforme de servicio», «Informal», «Deportivo» y «Gala».
+- Desde **«Mis conjuntos»**, puede **previsualizar, seleccionar, renombrar, sobrescribir y eliminar** conjuntos. Al elegir uno, todas sus prendas compatibles se cargan juntas **en la vista previa**.
+- **«Vestirse / Confirmar»** es la única acción que solicita equipar el conjunto realmente, con las mismas comprobaciones de ubicación, tiempo, permisos e inventario que el resto del armario. Abrir o seleccionar un favorito **no cambia por sí solo** la ropa que lleva el personaje.
+- Los favoritos se guardan y recuperan con la partida mediante **referencias estables a prendas/variantes**, no copias duplicadas de modelos 3D ni concesiones de inventario. Si una prenda desaparece, deja de pertenecer al jugador, ya no se adapta a su cuerpo o el uniforme deja de estar autorizado, mostrar la incidencia y pedir sustituirla; **no fabricar la prenda ni equipar un conjunto inválido**.
+- Los conjuntos favoritos serán **personales de ese personaje**, no idénticos para todos los NPC, y se conservarán al cerrar/cargar una partida. Podrá almacenarse su etiqueta visual/orden de preferencia sin crear nuevos objetos físicos.
+- En la futura app Android de consulta (IDEA-0019), los favoritos podrán figurar como información del último guardado **sin permitir equiparlos desde el teléfono**.
+
+**Pruebas específicas WARD-07:** guardar y recuperar tras save/load; vista previa sin mutación; renombrar/sobrescribir/borrar; cambiar de favorito; prenda retirada/no disponible; prohibición de uniforme; cambio de cuerpo; intento de vestirlo fuera de camarote o vestuario habilitado.
+
 ## 2. Integración con modelos MetaHuman, prendas y recursos existentes
 
 - La representación ha de usar el **mismo personaje visual** que está en la partida, evitando una segunda cara/cuerpo que no se corresponda con el jugador.
@@ -62,7 +76,7 @@ La implementación detallada se sitúa de forma transversal entre F07/F12/F14, *
 4. **WARD-04:** armario 3D de estética Galaxy Refit A2 con interacción de proximidad dentro del camarote real.
 5. **WARD-05:** interfaz LCARS, miniaturas, vista previa 3D, mezcla de prendas, cancelar y confirmar.
 6. **WARD-06:** ejecución autoritativa del cambio en tiempo/lugar habilitado y persistencia de atuendo/inventario.
-7. **WARD-07:** guardar conjuntos, filtros, disponibilidad por puesto/servicio y ampliación progresiva de catálogo.
+7. **WARD-07:** **conjuntos favoritos aprobados**: guardar/nombrar/renombrar/sobrescribir/eliminar, aplicar a vista previa, comprobar disponibilidad y permisos, persistencia save/load, filtros por puesto/servicio y ampliación progresiva del catálogo.
 8. **WARD-08:** certificación en UE5/MSI de guardado, restauración, animaciones, conflictos por capas, rendimiento y cambios de aspecto a lo largo de campaña.
 
 ## 6. Casos de prueba de aceptación
