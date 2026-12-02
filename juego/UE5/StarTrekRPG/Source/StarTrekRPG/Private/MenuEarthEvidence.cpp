@@ -3,18 +3,21 @@
 #if WITH_DEV_AUTOMATION_TESTS
 #include "MenuEarthPresentation.h"
 
+#include "Camera/CameraActor.h"
 #include "Components/StaticMeshComponent.h"
 #include "Containers/Ticker.h"
 #include "Engine/Engine.h"
 #include "Engine/GameViewportClient.h"
 #include "Engine/Texture2D.h"
 #include "Engine/World.h"
+#include "EngineUtils.h"
 #include "GameFramework/PlayerController.h"
 #include "HAL/FileManager.h"
 #include "Materials/MaterialInterface.h"
 #include "Misc/CommandLine.h"
 #include "Misc/Parse.h"
 #include "Misc/Paths.h"
+#include "RHIStats.h"
 #include "UnrealClient.h"
 #include "UObject/UObjectIterator.h"
 
@@ -26,9 +29,27 @@ struct FEvidenceRun
 {
     TWeakObjectPtr<UMenuEarthRotationComponent> Rotation;
     FString Output;
+    FName CameraTag;
     bool bSequence = false;
     int32 Shot = 0;
     double StartTime = 0;
+
+    bool SelectCamera(UWorld& World)
+    {
+        APlayerController* Controller = World.GetFirstPlayerController();
+        for (TActorIterator<ACameraActor> Camera(&World); Controller && Camera; ++Camera)
+        {
+            if (Camera->ActorHasTag(CameraTag))
+            {
+                Controller->SetViewTarget(*Camera);
+                CameraTag = NAME_None;
+                return true;
+            }
+        }
+        UE_LOG(LogMenuEarthEvidence, Error, TEXT("Missing evidence camera %s."), *CameraTag.ToString());
+        FPlatformMisc::RequestExitWithStatus(false, 1);
+        return false;
+    }
 
     FString ShotFile(int32 Index) const
     {
@@ -44,6 +65,10 @@ struct FEvidenceRun
         }
 
         const double Elapsed = FPlatformTime::Seconds() - StartTime;
+        if (!CameraTag.IsNone() && !SelectCamera(*Rotation->GetWorld()))
+        {
+            return false;
+        }
         if (Elapsed > 90.0)
         {
             UE_LOG(LogMenuEarthEvidence, Error, TEXT("Timed out waiting for the runtime capture."));
@@ -102,10 +127,11 @@ struct FEvidenceRun
                 Mesh->GetRelativeRotation().Pitch, *GetNameSafe(Mesh->GetMaterial(0)));
         }
         UE_LOG(LogMenuEarthEvidence, Display,
-            TEXT("Capture %d: wall=%.4f scene=%.4f view=%s pos=%s rot=%s layers:%s sky:%s"),
+            TEXT("Capture %d: wall=%.4f scene=%.4f view=%s pos=%s rot=%s draws=%d primitives=%d layers:%s sky:%s"),
             Shot, Elapsed, World->GetTimeSeconds(), *GetNameSafe(ViewTarget),
             ViewTarget ? *ViewTarget->GetActorLocation().ToString() : TEXT("-"),
-            ViewTarget ? *ViewTarget->GetActorRotation().ToString() : TEXT("-"), *Layers, *SkyTextures);
+            ViewTarget ? *ViewTarget->GetActorRotation().ToString() : TEXT("-"),
+            GNumDrawCallsRHI[0], GNumPrimitivesDrawnRHI[0], *Layers, *SkyTextures);
         FScreenshotRequest::RequestScreenshot(ShotFile(Shot), false, false);
         ++Shot;
         return true;
@@ -123,6 +149,11 @@ void StartMenuEarthEvidence(UMenuEarthRotationComponent& Rotation)
     const auto Run = MakeShared<FEvidenceRun>();
     Run->Rotation = &Rotation;
     Run->Output = FPaths::ConvertRelativePathToFull(Output);
+    FString View;
+    if (FParse::Value(FCommandLine::Get(), TEXT("MenuEarthEvidenceView="), View) && !View.IsEmpty())
+    {
+        Run->CameraTag = FName(*(FString(TEXT("MenuEarth.Evidence.")) + View));
+    }
     Run->bSequence = FParse::Param(FCommandLine::Get(), TEXT("MenuEarthSequence"));
     Run->StartTime = FPlatformTime::Seconds();
     IFileManager::Get().MakeDirectory(*Run->Output, true);
