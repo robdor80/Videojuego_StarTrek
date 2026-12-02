@@ -215,11 +215,12 @@ class MaterialGraph:
         return instance
 
 
-def build_materials(textures):
+def build_materials(textures, refined=False):
     blend = ue.BlendMode
     sample = ue.MaterialSamplerType
     output = ue.CustomMaterialOutputType
-    surface = MaterialGraph("Surface", blend.BLEND_OPAQUE)
+    suffix = "Refined" if refined else ""
+    surface = MaterialGraph(f"Surface{suffix}", blend.BLEND_OPAQUE)
     normal = surface.texture("Normal", textures["T_EarthNormal"], sample.SAMPLERTYPE_NORMAL)
     surface.custom("Surface.hlsl", output.CMOT_FLOAT3, surface.common() + [
         ("Day", surface.texture("Day", textures["T_EarthDay"], sample.SAMPLERTYPE_COLOR), "RGB"),
@@ -229,26 +230,27 @@ def build_materials(textures):
         ("NormalTS", normal, "RGB"),
         ("Relief", surface.scalar("Relief", 0.28, 0.0, 1.0)),
         ("DayGain", surface.scalar("Day Gain", 1.15, 0.0, 4.0)),
+        ("OceanGain", surface.scalar("Ocean Gain", 1.14 if refined else 1.0, 0.0, 2.0)),
         ("NightGain", surface.scalar("Night Lights", 0.13)),
         ("WaterGlint", surface.scalar("Water Glint", 0.18)),
     ])
 
-    clouds = MaterialGraph("Clouds", blend.BLEND_TRANSLUCENT)
+    clouds = MaterialGraph(f"Clouds{suffix}", blend.BLEND_TRANSLUCENT)
     clouds.custom("Clouds.hlsl", output.CMOT_FLOAT4, clouds.common() + [
         ("Cloud", clouds.texture("Cloud Density Map", textures["T_EarthClouds"],
                                  sample.SAMPLERTYPE_LINEAR_GRAYSCALE), "R"),
-        ("Density", clouds.scalar("Density", 0.91)),
+        ("Density", clouds.scalar("Density", 0.84 if refined else 0.91)),
         ("CloudGain", clouds.scalar("Cloud Brightness", 1.02, 0.0, 4.0)),
     ], opacity=True)
 
-    atmosphere = MaterialGraph("Atmosphere", blend.BLEND_ADDITIVE)
+    atmosphere = MaterialGraph(f"Atmosphere{suffix}", blend.BLEND_ADDITIVE)
     atmosphere.custom("Atmosphere.hlsl", output.CMOT_FLOAT3, atmosphere.common() + [
         ("GroundFraction", atmosphere.scalar("Ground Radius / Atmosphere Radius",
                                              1.0 / ATMOSPHERE_SCALE, 0.9, 0.999)),
-        ("ScaleHeight", atmosphere.scalar("Scale Height / Ground Radius", 0.007,
+        ("ScaleHeight", atmosphere.scalar("Scale Height / Ground Radius", 0.008 if refined else 0.007,
                                           0.001, 0.02)),
         ("Scattering", atmosphere.vector("Scattering Tint", (0.12, 0.54, 1.00, 1.0)), "RGB"),
-        ("Intensity", atmosphere.scalar("Intensity", 4.3, 0.0, 12.0)),
+        ("Intensity", atmosphere.scalar("Intensity", 4.0 if refined else 4.3, 0.0, 12.0)),
     ])
     return [graph.finish() for graph in (surface, clouds, atmosphere)]
 
