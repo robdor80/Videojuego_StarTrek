@@ -282,6 +282,7 @@ Formato para añadir una propuesta:
 - **Inmersión:** cambiarse de ropa es una acción contextual en el camarote o vestuario autorizado, **no** una transformación instantánea en pasillos. La vista previa nunca altera el atuendo ni el estado de campaña antes de confirmar.
 - **Implementación:** reusar modelos y materiales de Blender/Fab/UE5 adaptados a MetaHuman, con catálogo de capas, compatibilidad/rigging, miniaturas, uniformes autorizados y guardado persistente del atuendo. Distinguir assets descargados de ropa poseída por el personaje.
 - **Ficha detallada:** [IDEA-0022_armario_inteligente_probador_virtual_camarote.md](IDEA-0022_armario_inteligente_probador_virtual_camarote.md).
+- **Ampliación aprobada (02-12-2026):** **conjuntos favoritos** con nombre (servicio, informal, deportivo, gala), guardado y recuperación desde «Mis conjuntos», vista previa 3D, editar/eliminar y persistencia. Seleccionar un favorito no equipa nada hasta confirmar dentro de un vestuario autorizado.
 - **Etapas candidatas:** WARD-01–WARD-08. Dependencias F07 (interiores), F11 (uniformes), F12 (vida a bordo), F14 (LCARS), F15 (QA), NPC/MetaHuman.
 - **Decisión del autor:** propuesta y solicitud expresa de incorporación al buzón.
 - **Ejecución:** NO INICIADA por registrar la idea; no modifica fases activas.
