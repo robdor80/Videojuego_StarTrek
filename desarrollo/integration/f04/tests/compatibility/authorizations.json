@@ -89,6 +89,30 @@
         "oracle_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
         "historical_transition_sha256": "76aa460931fe96e207998948cd14a519df53373514ef1e0cffd877c8b80b8052"
       }
+    },
+    {
+      "id": "HOST-COMPAT-UD-03.03-I4-002",
+      "scope": "f04-historical-validation-only",
+      "production_integration_authorized": false,
+      "candidate_core_revision": "ecd1ca80f8ed75919b2a9f83b50dd8938170b243",
+      "host_contract_baseline": "d49024854eb0eda5cbbe9c96432e1f995d5bbcca",
+      "manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+      "historically_authorized_core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+      "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+      "campaigns": [
+        "1-365",
+        "2-365",
+        "3-365",
+        "4-365",
+        "5-365",
+        "5-730"
+      ],
+      "provenance": {
+        "host_technical_authorization": "https://github.com/robdor80/CoreRPG/pull/51#issuecomment-7382861498",
+        "core_candidate_pull_request": "https://github.com/robdor80/CoreRPG/pull/51",
+        "oracle_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+        "historical_transition_sha256": "76aa460931fe96e207998948cd14a519df53373514ef1e0cffd877c8b80b8052"
+      }
     }
   ]
 }

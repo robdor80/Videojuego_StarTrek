@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 110
     env:
       PYTHONDONTWRITEBYTECODE: '1'
-      F04_AUTHORIZATION: HOST-COMPAT-UD-03.03-I4-001
+      F04_AUTHORIZATION: HOST-COMPAT-UD-03.03-I4-002
     steps:
       - uses: actions/checkout@v4
         with:
@@ -72,7 +72,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: f04-authorized-compatibility-i4-001
+          name: f04-authorized-compatibility-i4-002
           path: |
             ${{ env.F04_COMPAT_OUTPUT }}/compatibility-*/suite.json
             ${{ env.F04_COMPAT_OUTPUT }}/compatibility-*/source-sha256.json
