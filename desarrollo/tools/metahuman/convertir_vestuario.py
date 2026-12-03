@@ -1,7 +1,7 @@
 """Build a native render-only Chaos Outfit from a fitted Unreal StaticMesh.
 
 Run inside NPC_MetaHuman_LAB with PythonScriptPlugin and DataflowAgent enabled.
-NPC02_JOB points to a JSON file with mesh, body and destination package paths.
+NPC02_JOB points to a JSON file with a destination and one or more fitted sizes.
 """
 import json
 import os
@@ -77,11 +77,23 @@ def build_cloth(tool, editor, mesh, body, destination, label):
     return cloth
 
 
-def build_outfit(tool, editor, cloth, body, destination, label):
-    outfit = create_from_template(tool, OUTFIT_CLASS, OUTFIT_TEMPLATE, destination, "OA_" + label)
+def configure_outfit(tool, outfit, sizes):
     graph = graph_for(outfit)
-    size = f'((SourceAsset={asset_reference(cloth)},SizeName="Base",SourceBodyParts=({asset_reference(body)})))'
-    require(tool.call_method("SetVariable", (graph, "SizedOutfitSource", size)), "asociación prenda y cuerpo")
+    lods = len(sizes[0][1].get_editor_property("lod_info"))
+    sources = []
+    for name, cloth, body in sizes:
+        if len(cloth.get_editor_property("lod_info")) != lods:
+            raise ValueError(f"{name}: todas las tallas deben usar el mismo número de LOD.")
+        sources.append(
+            f'(SourceAsset={asset_reference(cloth)},SizeName="{name}",SourceBodyParts=({asset_reference(body)}))'
+        )
+    require(tool.call_method("SetVariable", (graph, "SizedOutfitSource", "(" + ",".join(sources) + ")")),
+            "asociación de tallas y cuerpos")
+
+
+def build_outfit(tool, editor, sizes, destination, label):
+    outfit = create_from_template(tool, OUTFIT_CLASS, OUTFIT_TEMPLATE, destination, "OA_" + label)
+    configure_outfit(tool, outfit, sizes)
     evaluate_and_save(editor, outfit)
     return outfit
 
@@ -100,26 +112,110 @@ def build_wardrobe(editor, outfit, destination, label):
     return wardrobe
 
 
-def main():
+def import_fitted_mesh(fbx, material_template, destination, name, editor):
+    task = unreal.AssetImportTask()
+    task.filename = str(fbx)
+    task.destination_path = destination
+    task.destination_name = "SM_" + name
+    task.automated = True
+    task.save = False
+    options = unreal.FbxImportUI()
+    options.import_mesh = True
+    options.import_as_skeletal = False
+    options.import_materials = False
+    options.import_textures = False
+    options.automated_import_should_detect_type = False
+    options.mesh_type_to_import = unreal.FBXImportType.FBXIT_STATIC_MESH
+    options.static_mesh_import_data.set_editor_properties({
+        "combine_meshes": True,
+        "normal_import_method": unreal.FBXNormalImportMethod.FBXNIM_IMPORT_NORMALS,
+    })
+    task.options = options
+    unreal.AssetToolsHelpers.get_asset_tools().import_asset_tasks([task])
+    mesh, = [asset for asset in task.get_objects() if isinstance(asset, unreal.StaticMesh)]
+    materials = {str(slot.material_slot_name): slot.material_interface
+                 for slot in material_template.get_editor_property("static_materials")}
+    for index, slot in enumerate(mesh.get_editor_property("static_materials")):
+        slot_name = str(slot.material_slot_name)
+        mesh.set_material(index, require(materials.get(slot_name), f"material del slot {slot_name}"))
+    require(editor.save_loaded_asset(mesh, False), f"guardado de {mesh.get_name()}")
+    return mesh
+
+
+def resolve_sizes(config):
+    if "sizes" in config:
+        if {"mesh", "body"} & config.keys():
+            raise ValueError("Usa sizes o la configuración anterior mesh/body.")
+        entries = config["sizes"]
+    else:
+        entries = [{"name": "Base", "mesh": config["mesh"], "body": config["body"]}]
+    if not isinstance(entries, list) or not entries:
+        raise ValueError("sizes debe contener al menos una talla.")
+    sizes = []
+    names = set()
+    for entry in entries:
+        name = entry["name"]
+        if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,47}", name) or name.casefold() in names:
+            raise ValueError(f"Nombre de talla no válido o repetido: {name}")
+        names.add(name.casefold())
+        inputs = set(entry) & {"mesh", "cloth", "fbx"}
+        if len(inputs) != 1:
+            raise ValueError(f"{name}: configura una StaticMesh, un Cloth Asset o un FBX.")
+        kind, = inputs
+        body = unreal.load_asset(entry["body"])
+        if not isinstance(body, unreal.SkeletalMesh):
+            raise TypeError(f"{name}: se requiere una SkeletalMesh Full Body.")
+        template = None
+        if kind == "fbx":
+            garment = Path(entry["fbx"]).resolve()
+            if not garment.is_file() or garment.suffix.lower() != ".fbx":
+                raise ValueError(f"{name}: se requiere un FBX existente.")
+            template = unreal.load_asset(entry["material_template"])
+            if not isinstance(template, unreal.StaticMesh):
+                raise TypeError(f"{name}: material_template debe ser una StaticMesh.")
+        else:
+            garment = unreal.load_asset(entry[kind])
+            if not isinstance(garment, unreal.StaticMesh if kind == "mesh" else unreal.ChaosClothAsset):
+                raise TypeError(f"{name}: tipo de recurso de prenda incorrecto.")
+        if "fit_report" in entry:
+            report = json.loads(Path(entry["fit_report"]).read_text(encoding="utf-8-sig"))
+            if (report["intersections_after"] or report["nonmanifold_edges"] or report["degenerate_faces"]
+                    or report.get("self_contacts_after", 0) > report.get("self_contacts_before", 0)):
+                raise ValueError(f"{name}: el informe de ajuste tiene incidencias pendientes.")
+        sizes.append((name, garment, body, template))
+    return sizes
+
+
+def convert(config):
     if not (Path(unreal.Paths.project_dir()).resolve() / "NPC_MetaHuman_LAB.uproject").is_file():
         raise RuntimeError("Ejecutar exclusivamente en NPC_MetaHuman_LAB.")
-    config = json.loads(Path(os.environ["NPC02_JOB"]).read_text(encoding="utf-8-sig"))
     destination = config["destination"]
     label = destination.rsplit("/", 1)[-1]
     if not re.fullmatch(r"/Game/(?:[A-Za-z0-9_]+/)*NPC02_[A-Za-z0-9_]+", destination):
         raise ValueError("Usa una carpeta de salida nueva con nombre NPC02_* bajo /Game.")
     editor = unreal.get_editor_subsystem(unreal.EditorAssetSubsystem)
-    if editor.does_directory_exist(destination):
+    if editor.does_directory_exist(destination) and editor.list_assets(destination, False, False):
         raise FileExistsError(destination)
-    mesh = unreal.load_asset(config["mesh"])
-    body = unreal.load_asset(config["body"])
-    if not isinstance(mesh, unreal.StaticMesh) or not isinstance(body, unreal.SkeletalMesh):
-        raise TypeError("Se requiere una StaticMesh de la prenda y una SkeletalMesh Full Body.")
+    sizes = resolve_sizes(config)
     tool = unreal.get_default_object(unreal.DataflowAgentToolset)
-    cloth = build_cloth(tool, editor, mesh, body, destination, label)
-    outfit = build_outfit(tool, editor, cloth, body, destination, label)
+    sources = []
+    for name, garment, body, template in sizes:
+        if isinstance(garment, Path):
+            garment = import_fitted_mesh(garment, template, destination, label + '_' + name, editor)
+        cloth = garment
+        if isinstance(garment, unreal.StaticMesh):
+            cloth_label = label if len(sizes) == 1 else label + "_" + name
+            cloth = build_cloth(tool, editor, garment, body, destination, cloth_label)
+        sources.append((name, cloth, body))
+    outfit = build_outfit(tool, editor, sources, destination, label)
     wardrobe = build_wardrobe(editor, outfit, destination, label)
-    unreal.log(f"NPC02_CONVERSION_OK {wardrobe.get_path_name()}")
+    unreal.log(f"NPC02_CONVERSION_OK {wardrobe.get_path_name()} {[name for name, _, _ in sources]}")
+    return wardrobe
+
+
+def main():
+    config = json.loads(Path(os.environ["NPC02_JOB"]).read_text(encoding="utf-8-sig"))
+    convert(config)
 
 
 if __name__ == "__main__":

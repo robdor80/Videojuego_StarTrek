@@ -1,4 +1,4 @@
-"""Capture the same wardrobe item on five body configurations in Unreal Editor."""
+"""Capture one wardrobe item on configurable body profiles in Unreal Editor."""
 import json
 import os
 from pathlib import Path
@@ -17,6 +17,10 @@ PROFILES = [
     ('04_mas_pecho_cadera', {'Height': 175, 'Chest': 103, 'Waist': 69, 'Hip': 109, 'Bust Span': 19, 'Fat': -0.5}),
     ('05_robusto', {'Height': 177, 'Chest': 110, 'Waist': 93, 'Hip': 116, 'Fat': 1.5, 'High Hip': 98, 'Thigh': 65}),
 ]
+if "NPC02_CAPTURE_PROFILES" in os.environ:
+    PROFILES = list(json.loads(Path(os.environ["NPC02_CAPTURE_PROFILES"]).read_text(
+        encoding="utf-8-sig"
+    )).items())
 ANGLES = {'frente': u.Vector(0, 340, 119), 'tres_cuartos': u.Vector(-244, 244, 123)}
 REPORT = {'profiles': {}}
 
@@ -53,25 +57,70 @@ def render(name, position):
     capture.capture_scene()
     u.RenderingLibrary.export_render_target(world, target, str(WORK), name+'.png')
 
-def apply_profile(name, requested):
+def apply_profile(requested, reset=False):
     constraints = list(sub.get_body_constraints(mh))
     for c in constraints:
         label = str(c.name)
         value, active = baseline[label]
         c.target_measurement = requested.get(label,value)
         c.is_active = active or label in requested
-    if requested or name != PROFILES[0][0]:
-        sub.set_body_constraints(mh,constraints)
+    if requested or reset:
+        sub.set_body_constraints(mh, constraints)
         sub.commit_body_state(mh)
     sub.assemble_for_preview(character=mh)
     returned = sub.get_body_constraints(mh)
     return {'targets':{str(c.name):c.target_measurement for c in returned if c.is_active}}
 
+def dump_component_mesh(component, name):
+    mesh = u.new_object(u.DynamicMesh)
+    opts = u.GeometryScriptCopyMeshFromComponentOptions(want_normals=False, want_tangents=False)
+    _, _, outcome = u.GeometryScript_SceneUtils.copy_mesh_from_component(component, mesh, opts, True)
+    must(outcome == u.GeometryScriptOutcomePins.SUCCESS, component.get_name())
+    _, positions, gaps = u.GeometryScript_MeshQueries.get_all_vertex_positions(mesh, False)
+    _, triangles, _ = u.GeometryScript_MeshQueries.get_all_triangle_indices(mesh, True)
+    must(not gaps, "La malla de diagnóstico contiene índices de vértice vacíos")
+    verts = u.GeometryScript_List.convert_vector_list_to_array(positions)
+    faces = u.GeometryScript_List.convert_triangle_list_to_array(triangles)
+    path = WORK / f"{name}_{component.get_name()}.obj"
+    with path.open("w", encoding="utf-8") as file:
+        for point in verts:
+            file.write(f"v {point.x / 100} {-point.y / 100} {point.z / 100}\n")
+        for tri in faces:
+            file.write(f"f {tri.x + 1} {tri.z + 1} {tri.y + 1}\n")
+    return {"file": path.name, "vertices": len(verts), "triangles": len(faces)}
+
+
+def isolate_components(actor, name):
+    targets = list(actor.get_components_by_class(u.SkeletalMeshComponent))
+    targets.extend(actor.get_components_by_class(u.ChaosClothComponent))
+    result = []
+    geometry = {}
+    for component in targets:
+        label = component.get_name()
+        visible = component.is_visible()
+        if not visible:
+            continue
+        try:
+            geometry[label] = dump_component_mesh(component, name)
+        except Exception as exc:
+            geometry[label] = repr(exc)
+        component.set_visibility(False, False)
+        try:
+            yield .3
+            capture_name = f"diagnostico_{name}_sin_{label}"
+            render(capture_name, ANGLES['frente'])
+            yield .4
+            result.append(capture_name + ".png")
+        finally:
+            component.set_visibility(visible, False)
+    return {'captures': result, 'geometry': geometry}
+
+
 def run():
     actor = must(sub.spawn_meta_human_actor(mh,True),'Spawn MetaHuman preview')
     try:
         for index,(name, requested) in enumerate(PROFILES):
-            row=apply_profile(name,requested)
+            row=apply_profile(requested, reset=index > 0)
             REPORT['profiles'][name]=row
             flush()
             yield 6 if index == 0 else 3
@@ -97,9 +146,13 @@ def run():
                 render('final_'+name+'_'+angle, position)
                 yield 0.4
             row['captures']=['final_'+name+'_'+angle+'.png' for angle in ANGLES]
+            if name == os.environ.get('NPC02_CAPTURE_DIAGNOSTIC'):
+                row['diagnostic'] = yield from isolate_components(actor, name)
             flush()
+        if os.environ.get('NPC02_CAPTURE_MOTION') != '1':
+            return
         try:
-            apply_profile('01_repeticion_estandar',{})
+            apply_profile({}, reset=True)
             yield 3
             body_component = next(c for c in actor.get_components_by_class(u.SkeletalMeshComponent) if c.get_name() == 'Body')
             clip = must(u.load_asset('/MetaHumanCharacter/Optional/Animation/TemplateAnimations/Technical_Loops/BodyROM/mhc_body_rom_body'),'Load BodyROM')

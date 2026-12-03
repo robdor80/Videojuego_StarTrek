@@ -1,0 +1,63 @@
+{
+  "01_estandar": {},
+  "02_delgado": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2.0
+  },
+  "03_atletico": {
+    "Height": 180,
+    "Chest": 94,
+    "Waist": 67,
+    "Hip": 100,
+    "Muscularity": 1.65,
+    "Bicep": 29
+  },
+  "04_mas_pecho_cadera": {
+    "Height": 175,
+    "Chest": 103,
+    "Waist": 69,
+    "Hip": 109,
+    "Bust Span": 19,
+    "Fat": -0.5
+  },
+  "05_robusto": {
+    "Height": 177,
+    "Chest": 110,
+    "Waist": 93,
+    "Hip": 116,
+    "Fat": 1.5,
+    "High Hip": 98,
+    "Thigh": 65
+  },
+  "06_transicion_delgada": {
+    "Height": 171,
+    "Chest": 84,
+    "Waist": 58,
+    "Hip": 92,
+    "Fat": -1.86
+  },
+  "07_transicion_centro": {
+    "Height": 173,
+    "Chest": 87,
+    "Waist": 60,
+    "Hip": 96,
+    "Fat": -1.54
+  },
+  "08_transicion_robusta": {
+    "Height": 176,
+    "Chest": 102,
+    "Waist": 81,
+    "Hip": 109,
+    "Fat": 0.3
+  },
+  "09_transicion_punto_medio": {
+    "Height": 176,
+    "Chest": 105,
+    "Waist": 86,
+    "Hip": 112,
+    "Fat": 0.76
+  }
+}

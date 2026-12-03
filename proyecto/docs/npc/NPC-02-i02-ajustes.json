@@ -1,0 +1,165 @@
+{
+  "estandar_entallada": {
+    "clearance_mm": 2,
+    "max_local_mm": 18,
+    "correction_steps": 18,
+    "regions": [
+      {
+        "height_m": [
+          0.69,
+          1.04
+        ],
+        "blend_m": 0.1,
+        "scale_xy": [
+          0.945,
+          0.98
+        ]
+      },
+      {
+        "height_m": [
+          0.98,
+          1.26
+        ],
+        "blend_m": 0.06,
+        "scale_xy": [
+          0.945,
+          0.975
+        ],
+        "pivot_y_m": -0.018
+      },
+      {
+        "height_m": [
+          1.245,
+          1.415
+        ],
+        "blend_m": 0.035,
+        "min_abs_x_m": 0.18,
+        "scale_xy": [
+          0.956,
+          0.92
+        ],
+        "scale_z": 0.91,
+        "pivot_z_m": 1.325
+      }
+    ]
+  },
+  "delgada_y_robusta": {
+    "clearance_mm": 2,
+    "max_local_mm": 23,
+    "correction_steps": 18,
+    "regions": [
+      {
+        "height_m": [
+          0.69,
+          1.04
+        ],
+        "blend_m": 0.1,
+        "scale_xy": [
+          0.96,
+          0.985
+        ]
+      },
+      {
+        "height_m": [
+          1.25,
+          1.41
+        ],
+        "blend_m": 0.035,
+        "min_abs_x_m": 0.19,
+        "scale_xy": [
+          0.96,
+          0.98
+        ]
+      }
+    ]
+  },
+  "delgada_final": {
+    "max_local_mm": 23,
+    "regions": [
+      {
+        "scale_xy": [
+          0.96,
+          0.985
+        ],
+        "blend_m": 0.1,
+        "height_m": [
+          0.69,
+          1.04
+        ]
+      },
+      {
+        "scale_xy": [
+          0.96,
+          0.98
+        ],
+        "min_abs_x_m": 0.19,
+        "blend_m": 0.035,
+        "height_m": [
+          1.25,
+          1.41
+        ]
+      }
+    ],
+    "correction_steps": 18,
+    "clearance_mm": 2,
+    "target_regions": [
+      {
+        "max_abs_x_m": 0.162,
+        "blend_m": 0.024,
+        "front_below_y_m": 0.02,
+        "offset_m": [
+          0,
+          -0.024,
+          0.011
+        ],
+        "height_m": [
+          1.35,
+          1.467
+        ],
+        "min_abs_x_m": 0.047
+      }
+    ]
+  },
+  "robusta_final": {
+    "max_local_mm": 23,
+    "regions": [
+      {
+        "scale_xy": [
+          0.96,
+          0.985
+        ],
+        "blend_m": 0.1,
+        "height_m": [
+          0.69,
+          1.04
+        ]
+      },
+      {
+        "scale_xy": [
+          0.96,
+          0.98
+        ],
+        "min_abs_x_m": 0.19,
+        "blend_m": 0.035,
+        "height_m": [
+          1.25,
+          1.41
+        ]
+      }
+    ],
+    "correction_steps": 18,
+    "clearance_mm": 2,
+    "front_envelopes": [
+      {
+        "height_m": [
+          1.118,
+          1.235
+        ],
+        "max_abs_x_m": 0.132,
+        "max_mm": 29,
+        "blend_m": 0.052,
+        "front_below_y_m": -0.065
+      }
+    ]
+  }
+}
