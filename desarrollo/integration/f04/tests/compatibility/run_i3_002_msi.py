@@ -42,7 +42,7 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
-def main():
+def main(*, authorization=AUTH, candidate=CORE, candidate_ref="refs/pull/35/head"):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--host-sha", required=True, help="Reviewed exact HOST code commit")
     parser.add_argument("--jobs", type=int, choices=(1, 2, 3), default=3)
@@ -58,8 +58,8 @@ def main():
             and REPO != primary, "Use a dedicated worktree h inside laboratorios/host")
     registry_path = TESTS / "compatibility/authorizations.json"
     registry = read_json(registry_path)
-    rows = [r for r in registry["authorizations"] if r["id"] == AUTH]
-    require(len(rows) == 1 and rows[0]["candidate_core_revision"] == CORE
+    rows = [r for r in registry["authorizations"] if r["id"] == authorization]
+    require(len(rows) == 1 and rows[0]["candidate_core_revision"] == candidate
             and rows[0]["host_contract_baseline"] == BASE
             and rows[0]["scope"] == "f04-historical-validation-only"
             and rows[0]["production_integration_authorized"] is False
@@ -77,8 +77,8 @@ def main():
     env = os.environ.copy()
     env.update(TEMP=str(temp), TMP=str(temp), PYTHONDONTWRITEBYTECODE="1",
                F04_TEST_TEMP_ROOT=str(output / "ref-temp"))
-    report = {"record": AUTH, "status": "FAIL", "certification": "pending independent audit",
-              "host_revision": args.host_sha, "candidate": CORE, "baseline": BASE,
+    report = {"record": authorization, "status": "FAIL", "certification": "pending independent audit",
+              "host_revision": args.host_sha, "candidate": candidate, "baseline": BASE,
               "manifest_sha256": MANIFEST, "authorization": rows[0],
               "authorization_sha256": digest(registry_path),
               "utc": datetime.now(timezone.utc).isoformat(),
@@ -108,20 +108,20 @@ def main():
             "clone", "--no-checkout", "https://github.com/robdor80/CoreRPG", core)
         run("core-config-lf", "git", "-C", core, "config", "core.autocrlf", "false")
         run("core-config-longpaths", "git", "-C", core, "config", "core.longpaths", "true")
-        run("fetch-candidate", "git", "-C", core, "fetch", "origin", "refs/pull/35/head")
-        run("checkout-candidate", "git", "-C", core, "checkout", "--detach", CORE)
+        run("fetch-candidate", "git", "-C", core, "fetch", "origin", candidate_ref)
+        run("checkout-candidate", "git", "-C", core, "checkout", "--detach", candidate)
         py = [sys.executable, "-B"]
         official = output / "o"
-        run("official", *py, TESTS / "run_history_campaign.py", "--compatibility-authorization", AUTH,
+        run("official", *py, TESTS / "run_history_campaign.py", "--compatibility-authorization", authorization,
             "--core-source", core, "--root", official, "--all", "--jobs", args.jobs)
         runs = list(official.glob("compatibility-*"))
         require(len(runs) == 1, "Expected exactly one official run")
         native = runs[0] / "build/native/Release"
         suite_path = runs[0] / "suite.json"
         suite = read_json(suite_path)
-        require(suite["status"] == "PASS" and suite["executed_core_revision"] == CORE
+        require(suite["status"] == "PASS" and suite["executed_core_revision"] == candidate
                 and suite["host_revision"] == args.host_sha
-                and suite["compatibility_authorization"] == AUTH, "Official suite identity mismatch")
+                and suite["compatibility_authorization"] == authorization, "Official suite identity mismatch")
         require(set(suite["campaigns"]) == set(EXPECTED), "Campaign set mismatch")
         for key, (blocks, facts) in EXPECTED.items():
             case = suite["campaigns"][key]
@@ -137,9 +137,9 @@ def main():
                             "facts": sum(x[1] for x in EXPECTED.values()), "fresh_processes": 6}
         run("reference", *py, TESTS / "history_reference_tests.py", "--bin", native)
         run("compatibility", *py, TESTS / "history_compatibility_tests.py",
-            "--compatibility-authorization", AUTH, "--bin", native, "--core-source", core,
+            "--compatibility-authorization", authorization, "--bin", native, "--core-source", core,
             "--scratch", output / "neg")
-        run("reference-cli", *py, TESTS / "history_reference.py", "--compatibility-authorization", AUTH,
+        run("reference-cli", *py, TESTS / "history_reference.py", "--compatibility-authorization", authorization,
             "--core-source", core, "--profile", 5, "--days", 730, "--directory", output / "proof")
         run("reaudit-730", native / "f04_history_audit.exe", runs[0] / "5-730/campaign-5-730")
         # Repeat strict historical route with the original pin, never the candidate.
