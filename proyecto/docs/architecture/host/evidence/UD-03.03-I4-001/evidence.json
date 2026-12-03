@@ -1,0 +1,1643 @@
+{
+  "status": "PASS_LOCAL_HISTORICAL_ONLY",
+  "candidate": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+  "host_contract_baseline": "d49024854eb0eda5cbbe9c96432e1f995d5bbcca",
+  "host_revision": "dbc04b4b358a2413c5380b719cd9899275601d3a",
+  "source_report_sha256": "e9e1f876b312d9769053a3af880d367f58c63dec0574773978e4128df239ed3c",
+  "authorization": {
+    "id": "HOST-COMPAT-UD-03.03-I4-001",
+    "scope": "f04-historical-validation-only",
+    "production_integration_authorized": false,
+    "candidate_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+    "host_contract_baseline": "d49024854eb0eda5cbbe9c96432e1f995d5bbcca",
+    "manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+    "historically_authorized_core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+    "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+    "campaigns": [
+      "1-365",
+      "2-365",
+      "3-365",
+      "4-365",
+      "5-365",
+      "5-730"
+    ],
+    "provenance": {
+      "host_technical_authorization": "https://github.com/robdor80/CoreRPG/pull/51#issuecomment-7369499683",
+      "core_candidate_pull_request": "https://github.com/robdor80/CoreRPG/pull/51",
+      "oracle_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+      "historical_transition_sha256": "76aa460931fe96e207998948cd14a519df53373514ef1e0cffd877c8b80b8052"
+    }
+  },
+  "registry_sha256": "2a0fb79798b733bd30e22aedba2aaa1b54bb7e2bde3d5aee7f4211ef11f5721e",
+  "prior_authorizations_unchanged": true,
+  "production_files_unchanged": true,
+  "command_counts": {
+    "passed": 27,
+    "total": 27
+  },
+  "unit_test_counts": {
+    "reference": 22,
+    "compatibility": 22
+  },
+  "strict_native_ctest": {
+    "total": 272,
+    "final_passed": 272,
+    "first_run_failed": 1,
+    "recovered_case": "f04.valhalla_contracts"
+  },
+  "official_suite_totals": {
+    "campaigns": 6,
+    "blocks": 370,
+    "facts": 1948872,
+    "fresh_processes": 6
+  },
+  "comparison_with_i3_002": {
+    "5-730": {
+      "oracle_equal": true,
+      "future_equal": true,
+      "fact_count_equal": true,
+      "strict_resume_and_audit_log_hashes_equal": true
+    },
+    "5-365": {
+      "oracle_equal": true,
+      "future_equal": true,
+      "fact_count_equal": true,
+      "strict_resume_and_audit_log_hashes_equal": true
+    },
+    "4-365": {
+      "oracle_equal": true,
+      "future_equal": true,
+      "fact_count_equal": true,
+      "strict_resume_and_audit_log_hashes_equal": true
+    },
+    "3-365": {
+      "oracle_equal": true,
+      "future_equal": true,
+      "fact_count_equal": true,
+      "strict_resume_and_audit_log_hashes_equal": true
+    },
+    "2-365": {
+      "oracle_equal": true,
+      "future_equal": true,
+      "fact_count_equal": true,
+      "strict_resume_and_audit_log_hashes_equal": true
+    },
+    "1-365": {
+      "oracle_equal": true,
+      "future_equal": true,
+      "fact_count_equal": true,
+      "strict_resume_and_audit_log_hashes_equal": true
+    }
+  },
+  "checkpoint_inventory": {
+    "1-365": {
+      "candidate": {
+        "files": 161,
+        "bytes": 30208059,
+        "manifest_sha256": "3acc7eee4a1fc7d16dc3bc4ea412a4a09423ac3939d6640777ecefd7a7d56107",
+        "root_sha256": "e78ebf461a16e999f090b0f489fef094a2759b8405d3efb75e37ab645a5f5c9d"
+      },
+      "strict": {
+        "files": 161,
+        "bytes": 30208059,
+        "manifest_sha256": "3acc7eee4a1fc7d16dc3bc4ea412a4a09423ac3939d6640777ecefd7a7d56107",
+        "root_sha256": "e78ebf461a16e999f090b0f489fef094a2759b8405d3efb75e37ab645a5f5c9d"
+      },
+      "equal": true
+    },
+    "2-365": {
+      "candidate": {
+        "files": 161,
+        "bytes": 35381483,
+        "manifest_sha256": "ab498ca03948b6c5548353b5dcc3f02c31ba4d186da4497dadd1d45fddfbf941",
+        "root_sha256": "c8bb5d661765d2121eed6e64261889addf8b8203c1422f5c7c548cc064d80b56"
+      },
+      "strict": {
+        "files": 161,
+        "bytes": 35381483,
+        "manifest_sha256": "ab498ca03948b6c5548353b5dcc3f02c31ba4d186da4497dadd1d45fddfbf941",
+        "root_sha256": "c8bb5d661765d2121eed6e64261889addf8b8203c1422f5c7c548cc064d80b56"
+      },
+      "equal": true
+    },
+    "3-365": {
+      "candidate": {
+        "files": 161,
+        "bytes": 140155276,
+        "manifest_sha256": "0c2b654f127b2f27aa95ab44cb78ee10f532c8d1f27137544103b4bc5e9c06fc",
+        "root_sha256": "c453cbc89a08511e9be50b98248996e0b516452b7c99ffc427b8535519be52b0"
+      },
+      "strict": {
+        "files": 161,
+        "bytes": 140155276,
+        "manifest_sha256": "0c2b654f127b2f27aa95ab44cb78ee10f532c8d1f27137544103b4bc5e9c06fc",
+        "root_sha256": "c453cbc89a08511e9be50b98248996e0b516452b7c99ffc427b8535519be52b0"
+      },
+      "equal": true
+    },
+    "4-365": {
+      "candidate": {
+        "files": 161,
+        "bytes": 306161850,
+        "manifest_sha256": "9f7c28a898ae4f1076cf179ae34e21682c25bec0ddce8fea1365c96c605e3916",
+        "root_sha256": "87cf28df3baeb724429032eb45d3d2239a447ead7676673f0a8a066e1d527a9f"
+      },
+      "strict": {
+        "files": 161,
+        "bytes": 306161850,
+        "manifest_sha256": "9f7c28a898ae4f1076cf179ae34e21682c25bec0ddce8fea1365c96c605e3916",
+        "root_sha256": "87cf28df3baeb724429032eb45d3d2239a447ead7676673f0a8a066e1d527a9f"
+      },
+      "equal": true
+    },
+    "5-365": {
+      "candidate": {
+        "files": 161,
+        "bytes": 360642331,
+        "manifest_sha256": "5753ac78a607d324323ea8abb703c2f92e9936e30f3fd7c64fc54dda08c79152",
+        "root_sha256": "0f537b256fd2e55b1f90b5af8df0ae539fb4b74d8fd654017517f0639c78969b"
+      },
+      "strict": {
+        "files": 161,
+        "bytes": 360642331,
+        "manifest_sha256": "5753ac78a607d324323ea8abb703c2f92e9936e30f3fd7c64fc54dda08c79152",
+        "root_sha256": "0f537b256fd2e55b1f90b5af8df0ae539fb4b74d8fd654017517f0639c78969b"
+      },
+      "equal": true
+    },
+    "5-730": {
+      "candidate": {
+        "files": 317,
+        "bytes": 719423208,
+        "manifest_sha256": "fe59370200ddd846fbc8beb0728c693d3fd44f18b1efd734f00cf64af06b4b00",
+        "root_sha256": "4de2d78b15b145a853c9bcff27453337fa9ba82ec49f66e616f6f1338cea1ed1"
+      },
+      "strict": {
+        "files": 317,
+        "bytes": 719423208,
+        "manifest_sha256": "fe59370200ddd846fbc8beb0728c693d3fd44f18b1efd734f00cf64af06b4b00",
+        "root_sha256": "4de2d78b15b145a853c9bcff27453337fa9ba82ec49f66e616f6f1338cea1ed1"
+      },
+      "equal": true
+    }
+  },
+  "f11": {
+    "schema": 1,
+    "utc": "2026-12-03T08:45:06.512694+00:00",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "core_revision": "76a7b7b485616d8c4994f384a90f123bf333591d",
+    "commands": [
+      [
+        "cmake",
+        "-S",
+        "<LAB>\\h\\desarrollo\\integration\\f11",
+        "-B",
+        "<LAB>\\f11\\build",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCORERPG_SOURCE_DIR=<LAB>\\f11-pin"
+      ],
+      [
+        "cmake",
+        "--build",
+        "<LAB>\\f11\\build",
+        "--config",
+        "Release",
+        "--parallel",
+        "3",
+        "--target",
+        "f11_tests",
+        "f11_product_tests"
+      ],
+      [
+        "ctest",
+        "--test-dir",
+        "<LAB>\\f11\\build",
+        "-C",
+        "Release",
+        "-R",
+        "^f11[.]",
+        "--no-tests=error",
+        "--output-on-failure",
+        "--output-junit",
+        "<LAB>\\f11\\tests.xml"
+      ]
+    ],
+    "result": "PASS",
+    "compiler_id": "MSVC",
+    "compiler_version": "19.51.36256.0",
+    "tests": 13,
+    "cases": [
+      "f11.abi",
+      "f11.atomic",
+      "f11.authority",
+      "f11.corrupt",
+      "f11.history",
+      "f11.idempotency",
+      "f11.identity",
+      "f11.legacy",
+      "f11.negatives",
+      "f11.process_load",
+      "f11.process_save",
+      "f11.product_bridge",
+      "f11.promotion"
+    ]
+  },
+  "local_exit_codes": {
+    "host": 1,
+    "f11": 0,
+    "revision": "dbc04b4b358a2413c5380b719cd9899275601d3a"
+  },
+  "msi": {
+    "record": "HOST-COMPAT-UD-03.03-I4-001",
+    "status": "FAIL",
+    "certification": "pending independent audit",
+    "host_revision": "dbc04b4b358a2413c5380b719cd9899275601d3a",
+    "candidate": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+    "baseline": "d49024854eb0eda5cbbe9c96432e1f995d5bbcca",
+    "manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+    "authorization": {
+      "id": "HOST-COMPAT-UD-03.03-I4-001",
+      "scope": "f04-historical-validation-only",
+      "production_integration_authorized": false,
+      "candidate_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+      "host_contract_baseline": "d49024854eb0eda5cbbe9c96432e1f995d5bbcca",
+      "manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+      "historically_authorized_core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+      "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+      "campaigns": [
+        "1-365",
+        "2-365",
+        "3-365",
+        "4-365",
+        "5-365",
+        "5-730"
+      ],
+      "provenance": {
+        "host_technical_authorization": "https://github.com/robdor80/CoreRPG/pull/51#issuecomment-7369499683",
+        "core_candidate_pull_request": "https://github.com/robdor80/CoreRPG/pull/51",
+        "oracle_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+        "historical_transition_sha256": "76aa460931fe96e207998948cd14a519df53373514ef1e0cffd877c8b80b8052"
+      }
+    },
+    "authorization_sha256": "2a0fb79798b733bd30e22aedba2aaa1b54bb7e2bde3d5aee7f4211ef11f5721e",
+    "utc": "2026-12-03T08:33:23.928465+00:00",
+    "environment": {
+      "platform": "Windows-10-10.0.26200-SP0",
+      "machine": "AMD64",
+      "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]"
+    },
+    "commands": {
+      "clone": {
+        "command": [
+          "git",
+          "-c",
+          "core.longpaths=true",
+          "-c",
+          "core.autocrlf=false",
+          "clone",
+          "--no-checkout",
+          "https://github.com/robdor80/CoreRPG",
+          "<LAB>\\r\\c"
+        ],
+        "exit": 0,
+        "log_sha256": "ed63e5c5c5b70ff76d38921e163a639d77239ac579f8ebcd51cac36fd41e3601"
+      },
+      "core-config-lf": {
+        "command": [
+          "git",
+          "-C",
+          "<LAB>\\r\\c",
+          "config",
+          "core.autocrlf",
+          "false"
+        ],
+        "exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "core-config-longpaths": {
+        "command": [
+          "git",
+          "-C",
+          "<LAB>\\r\\c",
+          "config",
+          "core.longpaths",
+          "true"
+        ],
+        "exit": 0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fetch-candidate": {
+        "command": [
+          "git",
+          "-C",
+          "<LAB>\\r\\c",
+          "fetch",
+          "origin",
+          "refs/pull/51/head"
+        ],
+        "exit": 0,
+        "log_sha256": "8ee027afc94a557e5e5234845311699e650abbc832249dad5d977eb4540b2078"
+      },
+      "checkout-candidate": {
+        "command": [
+          "git",
+          "-C",
+          "<LAB>\\r\\c",
+          "checkout",
+          "--detach",
+          "3d5c676672f46906f547f454eb858a934f0dd7e3"
+        ],
+        "exit": 0,
+        "log_sha256": "c092b09b8032693c2d6663274fa532d73c9fb800e4ed31d4254194b2699dae44"
+      },
+      "official": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\run_history_campaign.py",
+          "--compatibility-authorization",
+          "HOST-COMPAT-UD-03.03-I4-001",
+          "--core-source",
+          "<LAB>\\r\\c",
+          "--root",
+          "<LAB>\\r\\o",
+          "--all",
+          "--jobs",
+          "3"
+        ],
+        "exit": 0,
+        "log_sha256": "af2f960c286b25ec3e3b9eff91979402679bc07e6b8d24a6f4ee0f33b7c0c00d"
+      },
+      "reference": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\history_reference_tests.py",
+          "--bin",
+          "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release"
+        ],
+        "exit": 0,
+        "log_sha256": "0f7cd3906ead747da50316b4943257cf7f09bc2cdc709b3d7d801b6c2f05df20"
+      },
+      "compatibility": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\history_compatibility_tests.py",
+          "--compatibility-authorization",
+          "HOST-COMPAT-UD-03.03-I4-001",
+          "--bin",
+          "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release",
+          "--core-source",
+          "<LAB>\\r\\c",
+          "--scratch",
+          "<LAB>\\r\\neg"
+        ],
+        "exit": 0,
+        "log_sha256": "623a17271eda7a999ea70b20b00301b43db131c95fc2d6a8ce981d9eee686d31"
+      },
+      "reference-cli": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\history_reference.py",
+          "--compatibility-authorization",
+          "HOST-COMPAT-UD-03.03-I4-001",
+          "--core-source",
+          "<LAB>\\r\\c",
+          "--profile",
+          "5",
+          "--days",
+          "730",
+          "--directory",
+          "<LAB>\\r\\proof"
+        ],
+        "exit": 0,
+        "log_sha256": "3685a511dd86118564a2fa7bb775829c78eb3c58431cf5e044aeba2c7e5a8b71"
+      },
+      "reaudit-730": {
+        "command": [
+          "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_audit.exe",
+          "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\5-730\\campaign-5-730"
+        ],
+        "exit": 0,
+        "log_sha256": "d41dbf57d92f105076f56235e8432ef4779b58b581b92453eb069b397192b97d"
+      },
+      "fetch-historical": {
+        "command": [
+          "git",
+          "-C",
+          "<LAB>\\r\\c",
+          "fetch",
+          "origin",
+          "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98"
+        ],
+        "exit": 0,
+        "log_sha256": "1ad97798e9612d4057df8aa769067c6ca1be78b05f580492ba0f490bc9d315aa"
+      },
+      "historical-worktree": {
+        "command": [
+          "git",
+          "-C",
+          "<LAB>\\r\\c",
+          "worktree",
+          "add",
+          "--detach",
+          "<LAB>\\r\\p",
+          "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98"
+        ],
+        "exit": 0,
+        "log_sha256": "bbed7a648cff24fcb73c89757e03e522949321a6ff0bc049006fea18f6f0afe7"
+      },
+      "strict-oracle-1-365": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\history_reference.py",
+          "--profile",
+          "1",
+          "--days",
+          "365",
+          "--directory",
+          "<LAB>\\r\\f"
+        ],
+        "exit": 0,
+        "log_sha256": "623d9451d8cb5797f59a2577e29c60e9b900b1e00714bcf1c3de82e2d965d4d1"
+      },
+      "strict-oracle-2-365": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\history_reference.py",
+          "--profile",
+          "2",
+          "--days",
+          "365",
+          "--directory",
+          "<LAB>\\r\\f"
+        ],
+        "exit": 0,
+        "log_sha256": "023abcf538a6d8804f0068b561dee3e26c426594e6b4366d2410cbb8441d9cea"
+      },
+      "strict-oracle-3-365": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\history_reference.py",
+          "--profile",
+          "3",
+          "--days",
+          "365",
+          "--directory",
+          "<LAB>\\r\\f"
+        ],
+        "exit": 0,
+        "log_sha256": "d1e972ab69c985bf6c5c095a3476b18a5d4fad5201f24a34ac8fc2993f853252"
+      },
+      "strict-oracle-4-365": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\history_reference.py",
+          "--profile",
+          "4",
+          "--days",
+          "365",
+          "--directory",
+          "<LAB>\\r\\f"
+        ],
+        "exit": 0,
+        "log_sha256": "ed3b4735c87fe8220c28a3e51bae8cdbe5c08a3b50f5dc17d2304803c0388724"
+      },
+      "strict-oracle-5-365": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\history_reference.py",
+          "--profile",
+          "5",
+          "--days",
+          "365",
+          "--directory",
+          "<LAB>\\r\\f"
+        ],
+        "exit": 0,
+        "log_sha256": "d16aa78cbef52afde795bdaa30fcfdedb5ab37889f6a5a3127ae88efdf586a31"
+      },
+      "strict-oracle-5-730": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\history_reference.py",
+          "--profile",
+          "5",
+          "--days",
+          "730",
+          "--directory",
+          "<LAB>\\r\\f"
+        ],
+        "exit": 0,
+        "log_sha256": "0b727962cfa8c214e90d44981a01d22509bb2e6acd571b928c9617b0bc409f4a"
+      },
+      "strict-config": {
+        "command": [
+          "cmake",
+          "-S",
+          "<LAB>\\h\\desarrollo\\integration\\f04",
+          "-B",
+          "<LAB>\\r\\b",
+          "-A",
+          "x64",
+          "-DCORERPG_SOURCE_DIR=<LAB>\\r\\p",
+          "-DF04_ENABLE_HISTORY=ON",
+          "-DF04_HISTORY_REFERENCE_FIXTURES=<LAB>\\r\\f"
+        ],
+        "exit": 0,
+        "log_sha256": "b6c8115d5d96894ce275f00502c983053bad28dfb9d449b974e8fce156214ad1"
+      },
+      "strict-build": {
+        "command": [
+          "cmake",
+          "--build",
+          "<LAB>\\r\\b",
+          "--config",
+          "Release",
+          "--parallel",
+          "5"
+        ],
+        "exit": 0,
+        "log_sha256": "650d233e9b59becaaea8cae8dedaf694de28436bb57bffb3a08366c023a8dae2"
+      },
+      "strict-native": {
+        "command": [
+          "ctest",
+          "--test-dir",
+          "<LAB>\\r\\b",
+          "-C",
+          "Release",
+          "-E",
+          "history_campaign_",
+          "--no-tests=error",
+          "--output-on-failure",
+          "-j",
+          "3"
+        ],
+        "exit": 8,
+        "log_sha256": "eb9f92af9d19fb7f18b26b713fac37f4dde5332b257f271509421ab28eb0b3f9"
+      }
+    },
+    "limitations": [
+      "Unreal interactive and Android/ARM64 not covered",
+      "Other unchanged production regressions verified separately in PR CI"
+    ],
+    "retention": "Keep task output for audit; no deletion by this script.",
+    "official_suite": {
+      "schema": 1,
+      "status": "PASS",
+      "compatibility_authorization": "HOST-COMPAT-UD-03.03-I4-001",
+      "compatibility_registry_sha256": "2a0fb79798b733bd30e22aedba2aaa1b54bb7e2bde3d5aee7f4211ef11f5721e",
+      "host_contract_baseline": "d49024854eb0eda5cbbe9c96432e1f995d5bbcca",
+      "host_revision": "dbc04b4b358a2413c5380b719cd9899275601d3a",
+      "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+      "historically_authorized_core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+      "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+      "authorization": {
+        "id": "HOST-COMPAT-UD-03.03-I4-001",
+        "scope": "f04-historical-validation-only",
+        "production_integration_authorized": false,
+        "candidate_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+        "host_contract_baseline": "d49024854eb0eda5cbbe9c96432e1f995d5bbcca",
+        "manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+        "historically_authorized_core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+        "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+        "campaigns": [
+          "1-365",
+          "2-365",
+          "3-365",
+          "4-365",
+          "5-365",
+          "5-730"
+        ],
+        "provenance": {
+          "host_technical_authorization": "https://github.com/robdor80/CoreRPG/pull/51#issuecomment-7369499683",
+          "core_candidate_pull_request": "https://github.com/robdor80/CoreRPG/pull/51",
+          "oracle_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "historical_transition_sha256": "76aa460931fe96e207998948cd14a519df53373514ef1e0cffd877c8b80b8052"
+        }
+      },
+      "platform": "Windows-10-10.0.26200-SP0",
+      "machine": "AMD64",
+      "python": "3.10.11",
+      "utc": "2026-12-03T08:33:28.004476+00:00",
+      "build": {
+        "configure": {
+          "command": [
+            "cmake",
+            "-S",
+            "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\host-source\\desarrollo\\integration\\f04\\tests\\compatibility",
+            "-B",
+            "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build",
+            "-A",
+            "x64",
+            "-DCANDIDATE_CORE_SOURCE=<LAB>\\r\\o\\compatibility-20261203-083327-960784\\core-source",
+            "-DHISTORICAL_F04_SOURCE=<LAB>\\r\\o\\compatibility-20261203-083327-960784\\host-source\\desarrollo\\integration\\f04",
+            "-DCANDIDATE_CORE_SHA=3d5c676672f46906f547f454eb858a934f0dd7e3"
+          ],
+          "pid": 25152,
+          "exit": 0,
+          "seconds": 1.855051999999887,
+          "log_sha256": "c8ea5117cd3f2ab054ecaf0ee02fe3d7a72db6a1702c2a0cc28bdc90048287da"
+        },
+        "build": {
+          "command": [
+            "cmake",
+            "--build",
+            "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build",
+            "--config",
+            "Release",
+            "--parallel",
+            "6",
+            "--target",
+            "f04_history_campaign",
+            "f04_history_audit"
+          ],
+          "pid": 26596,
+          "exit": 0,
+          "seconds": 35.192280600000004,
+          "log_sha256": "914b1d254fb808135a602f73f5d8ac51af5299c46579890c41f1526e76ce1cec"
+        }
+      },
+      "campaigns": {
+        "5-730": {
+          "status": "PASS",
+          "profile": 5,
+          "days": 730,
+          "phases": {
+            "campaign": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_campaign.exe",
+                "run",
+                "5",
+                "730",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\5-730\\campaign-5-730"
+              ],
+              "pid": 18624,
+              "exit": 0,
+              "seconds": 307.4233813000001,
+              "log_sha256": "b6533f47a07f1d2ae762253f2eadee47f9c0f130dff50191ff8e0cf378e99411"
+            },
+            "resume": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_campaign.exe",
+                "resume",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\5-730\\campaign-5-730"
+              ],
+              "pid": 5720,
+              "exit": 0,
+              "seconds": 3.5440616000000773,
+              "log_sha256": "d63674c7d4b0aa327ebb356f26f7e51a6b482f519feea0a6f9aad647c2b6fec4"
+            },
+            "audit": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_audit.exe",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\5-730\\campaign-5-730"
+              ],
+              "pid": 26792,
+              "exit": 0,
+              "seconds": 77.54458989999989,
+              "log_sha256": "d41dbf57d92f105076f56235e8432ef4779b58b581b92453eb069b397192b97d"
+            }
+          },
+          "compatibility_authorization": "HOST-COMPAT-UD-03.03-I4-001",
+          "compatibility_registry_sha256": "2a0fb79798b733bd30e22aedba2aaa1b54bb7e2bde3d5aee7f4211ef11f5721e",
+          "host_contract_baseline": "d49024854eb0eda5cbbe9c96432e1f995d5bbcca",
+          "host_revision": "dbc04b4b358a2413c5380b719cd9899275601d3a",
+          "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+          "historically_authorized_core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+          "reference_fixture_sha256": "4f5b5b096e07e4e9fc2b504cb8b4e86d898655d60e99a678b567ded58140f204",
+          "reference_origin": "Audited complete-original-world oracle, original per-block canonical CRPGTIME hashes and final 7-day future; MSI acceptance at 19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_manifest_schema": 1,
+          "reference_manifest_version": 2,
+          "reference_manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+          "reference_profile": 5,
+          "reference_days": 730,
+          "reference_contract_verified": true,
+          "campaign": {
+            "kind": "acceptance",
+            "profile": 5,
+            "days": 730,
+            "completed": 730,
+            "maximum_resident": 21218,
+            "maximum_active_bytes": 6662421,
+            "elapsed_ms": 307197,
+            "real_watches": true,
+            "all_blocks_equal_complete_history": true,
+            "working_set": 21667840,
+            "peak_working_set": 64405504
+          },
+          "resume": {
+            "kind": "fresh_process",
+            "profile": 5,
+            "completed": 730,
+            "future_equal": true
+          },
+          "audit": {
+            "kind": "persisted_payload_audit",
+            "profile": 5,
+            "days": 730,
+            "blocks": 105,
+            "original_facts_verified": 866849,
+            "archived": 858295,
+            "all_original_block_hashes_equal": true
+          },
+          "blocks": 105,
+          "last_published_identity": 870964,
+          "future_day": 737,
+          "future_last_identity": 879268,
+          "future_sha256": "59b49817075588d4d0ffe397eb5defafb143d9140f953623ff4e81d1e9e84227"
+        },
+        "5-365": {
+          "status": "PASS",
+          "profile": 5,
+          "days": 365,
+          "phases": {
+            "campaign": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_campaign.exe",
+                "run",
+                "5",
+                "365",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\5-365\\campaign-5-365"
+              ],
+              "pid": 6032,
+              "exit": 0,
+              "seconds": 115.22995560000004,
+              "log_sha256": "84dbd28663003dba5706a97e0b2f2ecc2b8aaa3c6920427456617534ff4da8a1"
+            },
+            "resume": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_campaign.exe",
+                "resume",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\5-365\\campaign-5-365"
+              ],
+              "pid": 27096,
+              "exit": 0,
+              "seconds": 2.3967318999998497,
+              "log_sha256": "48b5e96383c972b10fbdafe53f88f2c87f1a796de3b52250634f5804e4bb11d2"
+            },
+            "audit": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_audit.exe",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\5-365\\campaign-5-365"
+              ],
+              "pid": 14700,
+              "exit": 0,
+              "seconds": 37.34191890000011,
+              "log_sha256": "455aad0a532017a51d23d4aa57dfc687dbeb3f79d572d927f4e2cdfcdf6dd26d"
+            }
+          },
+          "compatibility_authorization": "HOST-COMPAT-UD-03.03-I4-001",
+          "compatibility_registry_sha256": "2a0fb79798b733bd30e22aedba2aaa1b54bb7e2bde3d5aee7f4211ef11f5721e",
+          "host_contract_baseline": "d49024854eb0eda5cbbe9c96432e1f995d5bbcca",
+          "host_revision": "dbc04b4b358a2413c5380b719cd9899275601d3a",
+          "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+          "historically_authorized_core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+          "reference_fixture_sha256": "1bfa6650632c31f4e235fdad06a25402f5d698050cb1fc199b9cd9ff03480d65",
+          "reference_origin": "Audited complete-original-world oracle, original per-block canonical CRPGTIME hashes and final 7-day future; MSI acceptance at 19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_manifest_schema": 1,
+          "reference_manifest_version": 2,
+          "reference_manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+          "reference_profile": 5,
+          "reference_days": 365,
+          "reference_contract_verified": true,
+          "campaign": {
+            "kind": "acceptance",
+            "profile": 5,
+            "days": 365,
+            "completed": 365,
+            "maximum_resident": 21218,
+            "maximum_active_bytes": 6662421,
+            "elapsed_ms": 115006,
+            "real_watches": true,
+            "all_blocks_equal_complete_history": true,
+            "working_set": 23724032,
+            "peak_working_set": 63926272
+          },
+          "resume": {
+            "kind": "fresh_process",
+            "profile": 5,
+            "completed": 365,
+            "future_equal": true
+          },
+          "audit": {
+            "kind": "persisted_payload_audit",
+            "profile": 5,
+            "days": 365,
+            "blocks": 53,
+            "original_facts_verified": 433616,
+            "archived": 424908,
+            "all_original_block_hashes_equal": true
+          },
+          "blocks": 53,
+          "last_published_identity": 437731,
+          "future_day": 372,
+          "future_last_identity": 446036,
+          "future_sha256": "5655e427c6ddeba849c50484a5f9e976e7e62db490454fa273837ce994829575"
+        },
+        "4-365": {
+          "status": "PASS",
+          "profile": 4,
+          "days": 365,
+          "phases": {
+            "campaign": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_campaign.exe",
+                "run",
+                "4",
+                "365",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\4-365\\campaign-4-365"
+              ],
+              "pid": 20376,
+              "exit": 0,
+              "seconds": 96.54785969999989,
+              "log_sha256": "0b341d2eb6b73728d6963cabaa4c8bc69b0de12616c60c2d00ea93e8cbac0e73"
+            },
+            "resume": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_campaign.exe",
+                "resume",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\4-365\\campaign-4-365"
+              ],
+              "pid": 8504,
+              "exit": 0,
+              "seconds": 1.937849599999936,
+              "log_sha256": "058b99748e9e6d3b7cf3922b5de5d93f2194159eb33ebce82271bceeb3fccd17"
+            },
+            "audit": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_audit.exe",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\4-365\\campaign-4-365"
+              ],
+              "pid": 27144,
+              "exit": 0,
+              "seconds": 30.262667899999997,
+              "log_sha256": "d321a94d7411882828d9f0b9677ba15f832e8945099e95637222648aec6f9e0b"
+            }
+          },
+          "compatibility_authorization": "HOST-COMPAT-UD-03.03-I4-001",
+          "compatibility_registry_sha256": "2a0fb79798b733bd30e22aedba2aaa1b54bb7e2bde3d5aee7f4211ef11f5721e",
+          "host_contract_baseline": "d49024854eb0eda5cbbe9c96432e1f995d5bbcca",
+          "host_revision": "dbc04b4b358a2413c5380b719cd9899275601d3a",
+          "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+          "historically_authorized_core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+          "reference_fixture_sha256": "d6eebd51656986858908dc08a5d55562b48989240223094e75ce88d12055487e",
+          "reference_origin": "Audited complete-original-world oracle, original per-block canonical CRPGTIME hashes and final 7-day future; MSI acceptance at 19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_manifest_schema": 1,
+          "reference_manifest_version": 2,
+          "reference_manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+          "reference_profile": 4,
+          "reference_days": 365,
+          "reference_contract_verified": true,
+          "campaign": {
+            "kind": "acceptance",
+            "profile": 4,
+            "days": 365,
+            "completed": 365,
+            "maximum_resident": 18348,
+            "maximum_active_bytes": 5649296,
+            "elapsed_ms": 96426.3,
+            "real_watches": true,
+            "all_blocks_equal_complete_history": true,
+            "working_set": 26333184,
+            "peak_working_set": 55799808
+          },
+          "resume": {
+            "kind": "fresh_process",
+            "profile": 4,
+            "completed": 365,
+            "future_equal": true
+          },
+          "audit": {
+            "kind": "persisted_payload_audit",
+            "profile": 4,
+            "days": 365,
+            "blocks": 53,
+            "original_facts_verified": 382087,
+            "archived": 374435,
+            "all_original_block_hashes_equal": true
+          },
+          "blocks": 53,
+          "last_published_identity": 385384,
+          "future_day": 372,
+          "future_last_identity": 392717,
+          "future_sha256": "49a991ec1b7736e067376c882ccc595d9b3e930db591c9f86699bb77390f5a1c"
+        },
+        "3-365": {
+          "status": "PASS",
+          "profile": 3,
+          "days": 365,
+          "phases": {
+            "campaign": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_campaign.exe",
+                "run",
+                "3",
+                "365",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\3-365\\campaign-3-365"
+              ],
+              "pid": 8000,
+              "exit": 0,
+              "seconds": 41.350721399999884,
+              "log_sha256": "927a5d6be0b57a888740532f951757753085852021a7e3587fd5fe0dfd00e65d"
+            },
+            "resume": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_campaign.exe",
+                "resume",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\3-365\\campaign-3-365"
+              ],
+              "pid": 23664,
+              "exit": 0,
+              "seconds": 0.8227011000001312,
+              "log_sha256": "1b7eb3516a867aa0c88c758087f7486c8efe0e246b11d67477dc8f0674823aa5"
+            },
+            "audit": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_audit.exe",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\3-365\\campaign-3-365"
+              ],
+              "pid": 27836,
+              "exit": 0,
+              "seconds": 8.141478300000017,
+              "log_sha256": "d42870a251455e7ce72848aec653b6a18422df22129697122767722ee6c2d1d9"
+            }
+          },
+          "compatibility_authorization": "HOST-COMPAT-UD-03.03-I4-001",
+          "compatibility_registry_sha256": "2a0fb79798b733bd30e22aedba2aaa1b54bb7e2bde3d5aee7f4211ef11f5721e",
+          "host_contract_baseline": "d49024854eb0eda5cbbe9c96432e1f995d5bbcca",
+          "host_revision": "dbc04b4b358a2413c5380b719cd9899275601d3a",
+          "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+          "historically_authorized_core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+          "reference_fixture_sha256": "9aa4997e13ff8150096f51ea6e7d89d21091c1705496241d68e93361a3e2e9c5",
+          "reference_origin": "Audited complete-original-world oracle, original per-block canonical CRPGTIME hashes and final 7-day future; MSI acceptance at 19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_manifest_schema": 1,
+          "reference_manifest_version": 2,
+          "reference_manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+          "reference_profile": 3,
+          "reference_days": 365,
+          "reference_contract_verified": true,
+          "campaign": {
+            "kind": "acceptance",
+            "profile": 3,
+            "days": 365,
+            "completed": 365,
+            "maximum_resident": 8492,
+            "maximum_active_bytes": 2587327,
+            "elapsed_ms": 41312.8,
+            "real_watches": true,
+            "all_blocks_equal_complete_history": true,
+            "working_set": 13201408,
+            "peak_working_set": 30699520
+          },
+          "resume": {
+            "kind": "fresh_process",
+            "profile": 3,
+            "completed": 365,
+            "future_equal": true
+          },
+          "audit": {
+            "kind": "persisted_payload_audit",
+            "profile": 3,
+            "days": 365,
+            "blocks": 53,
+            "original_facts_verified": 177697,
+            "archived": 174137,
+            "all_original_block_hashes_equal": true
+          },
+          "blocks": 53,
+          "last_published_identity": 179181,
+          "future_day": 372,
+          "future_last_identity": 182591,
+          "future_sha256": "4cb39ada1e50852b924a8cef4fb3b3df368bf87df3a15edee6cc49dcc79a5dbf"
+        },
+        "2-365": {
+          "status": "PASS",
+          "profile": 2,
+          "days": 365,
+          "phases": {
+            "campaign": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_campaign.exe",
+                "run",
+                "2",
+                "365",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\2-365\\campaign-2-365"
+              ],
+              "pid": 13500,
+              "exit": 0,
+              "seconds": 11.555805800000144,
+              "log_sha256": "e98d392ddd1514e211d307040917b097534a77e2c4400a63e12c61b6b196c490"
+            },
+            "resume": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_campaign.exe",
+                "resume",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\2-365\\campaign-2-365"
+              ],
+              "pid": 4112,
+              "exit": 0,
+              "seconds": 0.2025719000000663,
+              "log_sha256": "b6d1176a674bfdbba6e6d3e2919f2b9527995d769dabb1b3d2cd7b7f3fafad9f"
+            },
+            "audit": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_audit.exe",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\2-365\\campaign-2-365"
+              ],
+              "pid": 15720,
+              "exit": 0,
+              "seconds": 0.965881999999965,
+              "log_sha256": "cd60a0e4b76c5556204f44ec60f832724bf34894cbe24ac44662479a93f33c8e"
+            }
+          },
+          "compatibility_authorization": "HOST-COMPAT-UD-03.03-I4-001",
+          "compatibility_registry_sha256": "2a0fb79798b733bd30e22aedba2aaa1b54bb7e2bde3d5aee7f4211ef11f5721e",
+          "host_contract_baseline": "d49024854eb0eda5cbbe9c96432e1f995d5bbcca",
+          "host_revision": "dbc04b4b358a2413c5380b719cd9899275601d3a",
+          "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+          "historically_authorized_core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+          "reference_fixture_sha256": "8685f8d7d14720baab626f849c62b0bc14bf3b99412e9ec35222c4def319b66d",
+          "reference_origin": "Audited complete-original-world oracle, original per-block canonical CRPGTIME hashes and final 7-day future; MSI acceptance at 19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_manifest_schema": 1,
+          "reference_manifest_version": 2,
+          "reference_manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+          "reference_profile": 2,
+          "reference_days": 365,
+          "reference_contract_verified": true,
+          "campaign": {
+            "kind": "acceptance",
+            "profile": 2,
+            "days": 365,
+            "completed": 365,
+            "maximum_resident": 2234,
+            "maximum_active_bytes": 646257,
+            "elapsed_ms": 11542.8,
+            "real_watches": true,
+            "all_blocks_equal_complete_history": true,
+            "working_set": 7606272,
+            "peak_working_set": 13185024
+          },
+          "resume": {
+            "kind": "fresh_process",
+            "profile": 2,
+            "completed": 365,
+            "future_equal": true
+          },
+          "audit": {
+            "kind": "persisted_payload_audit",
+            "profile": 2,
+            "days": 365,
+            "blocks": 53,
+            "original_facts_verified": 47500,
+            "archived": 46556,
+            "all_original_block_hashes_equal": true
+          },
+          "blocks": 53,
+          "last_published_identity": 47877,
+          "future_day": 372,
+          "future_last_identity": 48787,
+          "future_sha256": "03b2633f3734bdd5487a28508872d359b28652cf4d946daa7c314a77c78294a0"
+        },
+        "1-365": {
+          "status": "PASS",
+          "profile": 1,
+          "days": 365,
+          "phases": {
+            "campaign": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_campaign.exe",
+                "run",
+                "1",
+                "365",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\1-365\\campaign-1-365"
+              ],
+              "pid": 24360,
+              "exit": 0,
+              "seconds": 11.104529100000036,
+              "log_sha256": "bd7a7fda8d336f0e4af6800f041906dceeeb614d709da64d0ee037fa1f067be0"
+            },
+            "resume": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_campaign.exe",
+                "resume",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\1-365\\campaign-1-365"
+              ],
+              "pid": 19540,
+              "exit": 0,
+              "seconds": 0.16760999999996784,
+              "log_sha256": "3f341f626e638659c313a8ee68ba0dffd700503320a2973ee6b26670525fce7c"
+            },
+            "audit": {
+              "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+              "command": [
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\build\\native\\Release\\f04_history_audit.exe",
+                "<LAB>\\r\\o\\compatibility-20261203-083327-960784\\1-365\\campaign-1-365"
+              ],
+              "pid": 25660,
+              "exit": 0,
+              "seconds": 0.8931316999999126,
+              "log_sha256": "b8311e9fd28b75d9286a369fc2269f728a28123596df32ad5c0babaa66d1de44"
+            }
+          },
+          "compatibility_authorization": "HOST-COMPAT-UD-03.03-I4-001",
+          "compatibility_registry_sha256": "2a0fb79798b733bd30e22aedba2aaa1b54bb7e2bde3d5aee7f4211ef11f5721e",
+          "host_contract_baseline": "d49024854eb0eda5cbbe9c96432e1f995d5bbcca",
+          "host_revision": "dbc04b4b358a2413c5380b719cd9899275601d3a",
+          "executed_core_revision": "3d5c676672f46906f547f454eb858a934f0dd7e3",
+          "historically_authorized_core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+          "reference_fixture_sha256": "34a44c16e952e2fae17ecee11a6306ec30c6d9ba47a3c691f580e215725a395c",
+          "reference_origin": "Audited complete-original-world oracle, original per-block canonical CRPGTIME hashes and final 7-day future; MSI acceptance at 19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_manifest_schema": 1,
+          "reference_manifest_version": 2,
+          "reference_manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+          "reference_profile": 1,
+          "reference_days": 365,
+          "reference_contract_verified": true,
+          "campaign": {
+            "kind": "acceptance",
+            "profile": 1,
+            "days": 365,
+            "completed": 365,
+            "maximum_resident": 1926,
+            "maximum_active_bytes": 551836,
+            "elapsed_ms": 11092.6,
+            "real_watches": true,
+            "all_blocks_equal_complete_history": true,
+            "working_set": 10096640,
+            "peak_working_set": 11825152
+          },
+          "resume": {
+            "kind": "fresh_process",
+            "profile": 1,
+            "completed": 365,
+            "future_equal": true
+          },
+          "audit": {
+            "kind": "persisted_payload_audit",
+            "profile": 1,
+            "days": 365,
+            "blocks": 53,
+            "original_facts_verified": 41123,
+            "archived": 40309,
+            "all_original_block_hashes_equal": true
+          },
+          "blocks": 53,
+          "last_published_identity": 41438,
+          "future_day": 372,
+          "future_last_identity": 42226,
+          "future_sha256": "188b86d57a278dc7804170d567dce40b71513146023ba51ca7f895e1bdbc8293"
+        }
+      },
+      "source_inventory_sha256": "99462ac57e562160f25960fda71703f1d1cecff9099cce7f9860bbafe7afa46a",
+      "cmake_version": "cmake version 4.4.3",
+      "compiler": {
+        "COMPILER": "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe",
+        "COMPILER_ID": "MSVC",
+        "COMPILER_VERSION": "19.51.36256.0"
+      },
+      "native_artifacts_sha256": {
+        "f04_history_campaign.exe": "9a66b665f988e923b21b9c2fb2a925717a54cff7ba31e8a1d1b97290a158fea3",
+        "f04_history_audit.exe": "0dc36aa1310c275e53e878de720923d159c1f3a80fd740b802ff7d4edcc8c0bf",
+        "TrekF04HistoricalCompatibility.dll": "5404e6b7965ce9bcb06457ba27870eec101bd5259e31282d67788efac6f2f57e",
+        "TrekF04HistoricalCompatibility.lib": "c739ec8cc09c04960e02a7fd9ec4f717a4664a994310eed27b298629a6d3d3ee",
+        "CoreRPG.lib": "23f821b16a77c6dd57abb11abe6ad0e83f4c28451499d8141a992d13b759c0dc"
+      }
+    },
+    "official_suite_sha256": "ede800d797495b89fad9c81c4f1d73e9121b30953b3e1b1871dced57832455f5",
+    "totals": {
+      "campaigns": 6,
+      "blocks": 370,
+      "facts": 1948872,
+      "fresh_processes": 6
+    },
+    "failure": "strict-native failed; inspect <LAB>\\r\\logs\\strict-native.log"
+  },
+  "recovery": {
+    "status": "PASS_LOCAL_HISTORICAL_ONLY",
+    "source": "proyecto/docs/roadmap/master/fases/F04/F04-VALHALLA-01_PLANTILLA_1800_Y_CIVILES_400.md",
+    "host_revision": "dbc04b4b358a2413c5380b719cd9899275601d3a",
+    "commands": {
+      "strict-native-valhalla-rerun": {
+        "command": [
+          "ctest",
+          "--test-dir",
+          "<LAB>\\r\\b",
+          "-C",
+          "Release",
+          "--rerun-failed",
+          "--no-tests=error",
+          "--output-on-failure"
+        ],
+        "exit": 0,
+        "log_sha256": "590abfd5a66bbe087e5639face19ff9ba55567e9d24aaa20bb1b38bdc30c9abb"
+      },
+      "strict-1-365": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\run_history_campaign.py",
+          "--bin",
+          "<LAB>\\r\\b\\Release",
+          "--root",
+          "<LAB>\\r\\s\\1-365",
+          "--profile",
+          "1",
+          "--days",
+          "365",
+          "--reference-fixtures",
+          "<LAB>\\r\\f"
+        ],
+        "exit": 0,
+        "log_sha256": "c30b05a6295004c8925d6e023d57cb4cdc88888cc9284f96af9b35b59844d7e9"
+      },
+      "strict-2-365": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\run_history_campaign.py",
+          "--bin",
+          "<LAB>\\r\\b\\Release",
+          "--root",
+          "<LAB>\\r\\s\\2-365",
+          "--profile",
+          "2",
+          "--days",
+          "365",
+          "--reference-fixtures",
+          "<LAB>\\r\\f"
+        ],
+        "exit": 0,
+        "log_sha256": "a39e14ba130b82b40eb917663fe669c74990bdb1f866f48c2a6f738c1afe5b1f"
+      },
+      "strict-3-365": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\run_history_campaign.py",
+          "--bin",
+          "<LAB>\\r\\b\\Release",
+          "--root",
+          "<LAB>\\r\\s\\3-365",
+          "--profile",
+          "3",
+          "--days",
+          "365",
+          "--reference-fixtures",
+          "<LAB>\\r\\f"
+        ],
+        "exit": 0,
+        "log_sha256": "31e5afc7e2101489e998fe6fbb30a1f2bde69c666e9bc1893eaeb0998c9e45f3"
+      },
+      "strict-4-365": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\run_history_campaign.py",
+          "--bin",
+          "<LAB>\\r\\b\\Release",
+          "--root",
+          "<LAB>\\r\\s\\4-365",
+          "--profile",
+          "4",
+          "--days",
+          "365",
+          "--reference-fixtures",
+          "<LAB>\\r\\f"
+        ],
+        "exit": 0,
+        "log_sha256": "3eea6abf09ba6c04994e24d85015750d315787237d48003a68571d06364794b5"
+      },
+      "strict-5-365": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\run_history_campaign.py",
+          "--bin",
+          "<LAB>\\r\\b\\Release",
+          "--root",
+          "<LAB>\\r\\s\\5-365",
+          "--profile",
+          "5",
+          "--days",
+          "365",
+          "--reference-fixtures",
+          "<LAB>\\r\\f"
+        ],
+        "exit": 0,
+        "log_sha256": "9bd14025d733d04d36f12699bd36be906d553093e6065e4bcf734de6fed0b52d"
+      },
+      "strict-5-730": {
+        "command": [
+          "<USER>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+          "-B",
+          "<LAB>\\h\\desarrollo\\integration\\f04\\tests\\run_history_campaign.py",
+          "--bin",
+          "<LAB>\\r\\b\\Release",
+          "--root",
+          "<LAB>\\r\\s\\5-730",
+          "--profile",
+          "5",
+          "--days",
+          "730",
+          "--reference-fixtures",
+          "<LAB>\\r\\f"
+        ],
+        "exit": 0,
+        "log_sha256": "c2459fa22197ca48f0f6cf9195b02f2d700aaf6d6bfc6dbd14f71d39ab3d3d0f"
+      }
+    },
+    "strict_campaigns": {
+      "1-365": {
+        "acceptance": {
+          "kind": "acceptance",
+          "profile": 1,
+          "days": 365,
+          "completed": 365,
+          "maximum_resident": 1926,
+          "maximum_active_bytes": 551836,
+          "elapsed_ms": 16769.7,
+          "real_watches": true,
+          "all_blocks_equal_complete_history": true,
+          "working_set": 9187328,
+          "peak_working_set": 12546048,
+          "storage_bytes_retaining_previous_generations": 30208059,
+          "phases_elapsed_seconds": 18.752652599999692,
+          "core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_fixture_sha256": "34a44c16e952e2fae17ecee11a6306ec30c6d9ba47a3c691f580e215725a395c",
+          "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+          "reference_origin": "Audited complete-original-world oracle, original per-block canonical CRPGTIME hashes and final 7-day future; MSI acceptance at 19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_manifest_schema": 1,
+          "reference_manifest_version": 2,
+          "reference_manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+          "reference_profile": 1,
+          "reference_days": 365,
+          "reference_contract_verified": true,
+          "reference_mode": "verified_fixture",
+          "phase_seconds": {
+            "campaign": 16.783942099999877,
+            "resume": 0.25632020000011835,
+            "audit": 1.6680387999999766
+          }
+        },
+        "proof_sha256": {
+          "acceptance.json": "b8a85755838936614945f6f338a43e143b2156e675ba195385748afbd72f7beb",
+          "campaign.log": "b87714f76087031cf397f35c9957adf89f546f3b8fb0a0a20ad4871164d9166a",
+          "resume.log": "3f341f626e638659c313a8ee68ba0dffd700503320a2973ee6b26670525fce7c",
+          "audit.log": "b8311e9fd28b75d9286a369fc2269f728a28123596df32ad5c0babaa66d1de44"
+        }
+      },
+      "2-365": {
+        "acceptance": {
+          "kind": "acceptance",
+          "profile": 2,
+          "days": 365,
+          "completed": 365,
+          "maximum_resident": 2234,
+          "maximum_active_bytes": 646257,
+          "elapsed_ms": 18417.8,
+          "real_watches": true,
+          "all_blocks_equal_complete_history": true,
+          "working_set": 9089024,
+          "peak_working_set": 13606912,
+          "storage_bytes_retaining_previous_generations": 35381483,
+          "phases_elapsed_seconds": 20.613314100000025,
+          "core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_fixture_sha256": "8685f8d7d14720baab626f849c62b0bc14bf3b99412e9ec35222c4def319b66d",
+          "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+          "reference_origin": "Audited complete-original-world oracle, original per-block canonical CRPGTIME hashes and final 7-day future; MSI acceptance at 19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_manifest_schema": 1,
+          "reference_manifest_version": 2,
+          "reference_manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+          "reference_profile": 2,
+          "reference_days": 365,
+          "reference_contract_verified": true,
+          "reference_mode": "verified_fixture",
+          "phase_seconds": {
+            "campaign": 18.43963870000016,
+            "resume": 0.30509570000003805,
+            "audit": 1.8112553999999363
+          }
+        },
+        "proof_sha256": {
+          "acceptance.json": "889bfabf12ae0d411c04d9b30c80355f1a2214a899c737970d7b73355e0f70e3",
+          "campaign.log": "8b58a0e1ae39a01dc89f18e68152a0eeb0d18f619b0c1bcddb2560c64612a467",
+          "resume.log": "b6d1176a674bfdbba6e6d3e2919f2b9527995d769dabb1b3d2cd7b7f3fafad9f",
+          "audit.log": "cd60a0e4b76c5556204f44ec60f832724bf34894cbe24ac44662479a93f33c8e"
+        }
+      },
+      "3-365": {
+        "acceptance": {
+          "kind": "acceptance",
+          "profile": 3,
+          "days": 365,
+          "completed": 365,
+          "maximum_resident": 8492,
+          "maximum_active_bytes": 2587327,
+          "elapsed_ms": 69648.8,
+          "real_watches": true,
+          "all_blocks_equal_complete_history": true,
+          "working_set": 13672448,
+          "peak_working_set": 30834688,
+          "storage_bytes_retaining_previous_generations": 140155276,
+          "phases_elapsed_seconds": 86.50563719999991,
+          "core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_fixture_sha256": "9aa4997e13ff8150096f51ea6e7d89d21091c1705496241d68e93361a3e2e9c5",
+          "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+          "reference_origin": "Audited complete-original-world oracle, original per-block canonical CRPGTIME hashes and final 7-day future; MSI acceptance at 19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_manifest_schema": 1,
+          "reference_manifest_version": 2,
+          "reference_manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+          "reference_profile": 3,
+          "reference_days": 365,
+          "reference_contract_verified": true,
+          "reference_mode": "verified_fixture",
+          "phase_seconds": {
+            "campaign": 69.69573850000006,
+            "resume": 1.1976055000000088,
+            "audit": 15.566070700000182
+          }
+        },
+        "proof_sha256": {
+          "acceptance.json": "29da55ce63a6f7daeb4087da9160fc1461f3b538d426431bf599d507c686209f",
+          "campaign.log": "797e92d532a168587409ee00a46f938fe23382e56d9b493101966e98267003ca",
+          "resume.log": "1b7eb3516a867aa0c88c758087f7486c8efe0e246b11d67477dc8f0674823aa5",
+          "audit.log": "d42870a251455e7ce72848aec653b6a18422df22129697122767722ee6c2d1d9"
+        }
+      },
+      "4-365": {
+        "acceptance": {
+          "kind": "acceptance",
+          "profile": 4,
+          "days": 365,
+          "completed": 365,
+          "maximum_resident": 18348,
+          "maximum_active_bytes": 5649296,
+          "elapsed_ms": 150904,
+          "real_watches": true,
+          "all_blocks_equal_complete_history": true,
+          "working_set": 21860352,
+          "peak_working_set": 55853056,
+          "storage_bytes_retaining_previous_generations": 306161850,
+          "phases_elapsed_seconds": 214.05351569999993,
+          "core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_fixture_sha256": "d6eebd51656986858908dc08a5d55562b48989240223094e75ce88d12055487e",
+          "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+          "reference_origin": "Audited complete-original-world oracle, original per-block canonical CRPGTIME hashes and final 7-day future; MSI acceptance at 19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_manifest_schema": 1,
+          "reference_manifest_version": 2,
+          "reference_manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+          "reference_profile": 4,
+          "reference_days": 365,
+          "reference_contract_verified": true,
+          "reference_mode": "verified_fixture",
+          "phase_seconds": {
+            "campaign": 151.0339325,
+            "resume": 2.630086599999686,
+            "audit": 60.33537810000007
+          }
+        },
+        "proof_sha256": {
+          "acceptance.json": "f5dc3829de777771034a34d24478d8ea2e9528382cd06cad2363bbd7bf10804d",
+          "campaign.log": "a080b8df3bd7360b717ff353f531ddff326767c9ce11c575c332070711c959c6",
+          "resume.log": "058b99748e9e6d3b7cf3922b5de5d93f2194159eb33ebce82271bceeb3fccd17",
+          "audit.log": "d321a94d7411882828d9f0b9677ba15f832e8945099e95637222648aec6f9e0b"
+        }
+      },
+      "5-365": {
+        "acceptance": {
+          "kind": "acceptance",
+          "profile": 5,
+          "days": 365,
+          "completed": 365,
+          "maximum_resident": 21218,
+          "maximum_active_bytes": 6662421,
+          "elapsed_ms": 182398,
+          "real_watches": true,
+          "all_blocks_equal_complete_history": true,
+          "working_set": 24547328,
+          "peak_working_set": 64471040,
+          "storage_bytes_retaining_previous_generations": 360642331,
+          "phases_elapsed_seconds": 261.3854746000002,
+          "core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_fixture_sha256": "1bfa6650632c31f4e235fdad06a25402f5d698050cb1fc199b9cd9ff03480d65",
+          "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+          "reference_origin": "Audited complete-original-world oracle, original per-block canonical CRPGTIME hashes and final 7-day future; MSI acceptance at 19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_manifest_schema": 1,
+          "reference_manifest_version": 2,
+          "reference_manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+          "reference_profile": 5,
+          "reference_days": 365,
+          "reference_contract_verified": true,
+          "reference_mode": "verified_fixture",
+          "phase_seconds": {
+            "campaign": 182.6315979000001,
+            "resume": 3.186651299999994,
+            "audit": 75.52311210000016
+          }
+        },
+        "proof_sha256": {
+          "acceptance.json": "d129723d7d180a7e9d5be2c0bb7d52729ebad651745f6333ee10ce4c0afe0fbe",
+          "campaign.log": "4dbdb702c0038c40a6167f66b69767d66cd470d53de7f9605932735ed93e1304",
+          "resume.log": "48b5e96383c972b10fbdafe53f88f2c87f1a796de3b52250634f5804e4bb11d2",
+          "audit.log": "455aad0a532017a51d23d4aa57dfc687dbeb3f79d572d927f4e2cdfcdf6dd26d"
+        }
+      },
+      "5-730": {
+        "acceptance": {
+          "kind": "acceptance",
+          "profile": 5,
+          "days": 730,
+          "completed": 730,
+          "maximum_resident": 21218,
+          "maximum_active_bytes": 6662421,
+          "elapsed_ms": 495169,
+          "real_watches": true,
+          "all_blocks_equal_complete_history": true,
+          "working_set": 24535040,
+          "peak_working_set": 65495040,
+          "storage_bytes_retaining_previous_generations": 719423208,
+          "phases_elapsed_seconds": 658.1076427000003,
+          "core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_fixture_sha256": "4f5b5b096e07e4e9fc2b504cb8b4e86d898655d60e99a678b567ded58140f204",
+          "reference_core_revision": "63d2401edaf85960b4baaf6b537ae571ba52a439",
+          "reference_origin": "Audited complete-original-world oracle, original per-block canonical CRPGTIME hashes and final 7-day future; MSI acceptance at 19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_evidence_commit": "19aaf9746927cac1e0596f7f828497a8b39eac3f",
+          "reference_manifest_schema": 1,
+          "reference_manifest_version": 2,
+          "reference_manifest_sha256": "1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7",
+          "reference_profile": 5,
+          "reference_days": 730,
+          "reference_contract_verified": true,
+          "reference_mode": "verified_fixture",
+          "phase_seconds": {
+            "campaign": 495.4080138999998,
+            "resume": 5.555172700000185,
+            "audit": 157.11036779999995
+          }
+        },
+        "proof_sha256": {
+          "acceptance.json": "a6b50841eae7e0e49357e14bb1cee6a50ba199b5bee82fa944a3efe039913c15",
+          "campaign.log": "6d2e15fdcd858cf4ea19c059165e8321ddcacdddb3483dc2be3d9949363f9ae3",
+          "resume.log": "d63674c7d4b0aa327ebb356f26f7e51a6b482f519feea0a6f9aad647c2b6fec4",
+          "audit.log": "d41dbf57d92f105076f56235e8432ef4779b58b581b92453eb069b397192b97d"
+        }
+      }
+    },
+    "strict_native_ctest": {
+      "first_pass": 271,
+      "total": 272,
+      "failed_case_passed_on_rerun": true,
+      "reason": "Valhalla tracked document omitted from sparse checkout"
+    }
+  },
+  "recovery_sha256": "4cc784783ab353b7bec08cbf631c6ccc0699e38d87ad9df636f4dbcc6580f7d9",
+  "scope_limitations": [
+    "Windows x64 headless",
+    "No producción, Unreal interactivo ni Android/ARM64 físico",
+    "CI y dictamen técnico independientes del resultado local"
+  ]
+}
