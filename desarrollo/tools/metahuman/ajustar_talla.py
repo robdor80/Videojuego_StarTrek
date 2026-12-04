@@ -15,15 +15,23 @@ from mathutils import Matrix, Vector
 from mathutils.bvhtree import BVHTree
 from mathutils.geometry import barycentric_transform
 
+sys.path.insert(0, str(Path(__file__).parent))
+from perfiles_anatomicos import resolve_fit
 
-def load_mesh(path):
+
+def load_mesh(path, anchors=None):
     existing = set(bpy.data.objects)
     bpy.ops.import_scene.fbx(filepath=str(path), use_anim=False)
     meshes = [obj for obj in bpy.data.objects if obj not in existing and obj.type == "MESH"]
     if len(meshes) != 1:
-        raise ValueError(f"{path}: se esperaba una única malla, se encontraron {len(meshes)}.")
+        raise ValueError(f"{path}: se esperaba una Ãºnica malla, se encontraron {len(meshes)}.")
     obj = meshes[0]
     bpy.context.view_layer.update()
+    if anchors is not None:
+        rig = obj.find_armature()
+        if rig is None:
+            raise ValueError(f'{path}: se necesita el esqueleto del FBX para las regiones normalizadas.')
+        anchors.update({bone.name: tuple(rig.matrix_world @ bone.head_local) for bone in rig.data.bones})
     world = obj.matrix_world.copy()
     obj.parent = None
     obj.matrix_world = Matrix.Identity(4)
@@ -39,7 +47,7 @@ def triangles(body):
 def uv_groups(body):
     mesh = body.data
     if not mesh.uv_layers:
-        raise ValueError(f"{body.name}: falta el UV corporal para identificar los vértices.")
+        raise ValueError(f"{body.name}: falta el UV corporal para identificar los vÃ©rtices.")
     uv_data = mesh.uv_layers[0].uv
     signatures = [set() for _ in mesh.vertices]
     for loop in mesh.loops:
@@ -52,7 +60,7 @@ def uv_groups(body):
 
 def vertex_map(source, target, source_tri, target_tri):
     if len(source.data.vertices) != len(target.data.vertices):
-        raise ValueError("Los Full Body tienen distinto número de vértices.")
+        raise ValueError("Los Full Body tienen distinto nÃºmero de vÃ©rtices.")
     a, b = uv_groups(source), uv_groups(target)
     if a.keys() != b.keys() or any(len(indices) != len(b[key]) for key, indices in a.items()):
         raise ValueError("Los Full Body difieren en su correspondencia UV.")
@@ -73,7 +81,7 @@ def vertex_map(source, target, source_tri, target_tri):
     remapped = {tuple(sorted(mapped[i] for i in triangle)) for triangle in source_tri}
     topology = {tuple(sorted(triangle)) for triangle in target_tri}
     if remapped != topology:
-        raise ValueError(f"Correspondencia incompleta: {len(remapped & topology)} de {len(topology)} triángulos.")
+        raise ValueError(f"Correspondencia incompleta: {len(remapped & topology)} de {len(topology)} triÃ¡ngulos.")
     return [mapped[i] for i in range(len(mapped))]
 
 
@@ -199,13 +207,16 @@ def check_settings(settings):
     clearance = settings.get("clearance_mm", 2)
     limit = settings.get("max_local_mm", 20)
     if not 0 <= clearance <= limit or not math.isfinite(limit):
-        raise ValueError("La holgura y el límite de corrección deben ser finitos y no negativos.")
+        raise ValueError("La holgura y el lÃ­mite de correcciÃ³n deben ser finitos y no negativos.")
+    if any(not (0 <= band.get("clearance_mm", clearance) <= limit)
+           for band in settings.get("clearance_bands", ())):
+        raise ValueError("La holgura regional debe estar dentro del límite de corrección.")
     if not 0 <= settings.get("smooth_weight", .30) <= 1:
-        raise ValueError("El peso de suavizado debe estar en el intervalo 0–1.")
+        raise ValueError("El peso de suavizado debe estar en el intervalo 0â€“1.")
     for region in [*settings.get("regions", []), *settings.get("target_regions", [])]:
         low, high = region["height_m"]
         if not low < high or not region["blend_m"] > 0:
-            raise ValueError("La región necesita un intervalo de altura y una transición positivos.")
+            raise ValueError("La regiÃ³n necesita un intervalo de altura y una transiciÃ³n positivos.")
         if any(not math.isfinite(scale) or scale <= 0
                for scale in [*region.get("scale_xy", [1, 1]), region.get("scale_z", 1)]):
             raise ValueError("Los factores de entalle deben ser finitos y positivos.")
@@ -213,11 +224,32 @@ def check_settings(settings):
         low, high = envelope["height_m"]
         if not low < high or any(not math.isfinite(envelope[key]) or envelope[key] <= 0
                                  for key in ("blend_m", "max_mm", "max_abs_x_m")):
-            raise ValueError("La envolvente frontal necesita una altura, anchura, transición y límite válidos.")
+            raise ValueError("La envolvente frontal necesita una altura, anchura, transiciÃ³n y lÃ­mite vÃ¡lidos.")
+
+
+def regional_clearance(point, bands, default):
+    result = default
+    influence_total = 0.0
+    delta = 0.0
+    for band in bands:
+        if "clearance_mm" not in band:
+            continue
+        low, high = band["height_m"]
+        ramp = band["blend_m"]
+        influence = smoothstep((point.z - low) / ramp) * smoothstep((high - point.z) / ramp)
+        if "min_abs_x_m" in band:
+            influence *= smoothstep((abs(point.x) - band["min_abs_x_m"]) / ramp)
+        if "max_abs_x_m" in band:
+            influence *= smoothstep((band["max_abs_x_m"] - abs(point.x)) / ramp)
+        delta += (band["clearance_mm"] / 1000 - default) * influence
+        influence_total += influence
+    result += delta / max(1.0, influence_total)
+    return result
 
 
 def correct_contacts(mesh, body, settings):
     clearance = settings.get("clearance_mm", 2) / 1000
+    bands = settings.get("clearance_bands", ())
     limit = settings.get("max_local_mm", 20) / 1000
     initial = {v: v.co.copy() for v in mesh.verts}
     metrics = []
@@ -233,7 +265,8 @@ def correct_contacts(mesh, body, settings):
             for point in contact_samples(face, dense):
                 loc, normal, _, _ = body.find_nearest(point)
                 signed = (point - loc).dot(normal)
-                delta = clearance - signed
+                regional = regional_clearance(point, bands, clearance)
+                delta = regional - signed
                 if delta <= 0:
                     continue
                 for vert in face.verts:
@@ -265,9 +298,12 @@ def main(config):
             raise FileExistsError(path)
     bpy.ops.wm.read_factory_settings(use_empty=True)
     garment = load_mesh(config["garment"])
-    source = load_mesh(config["source_body"])
-    target = load_mesh(config["target_body"])
     settings = config.get("fit", {})
+    normalized = settings.get("anatomical_profile") is not None
+    source_joints, target_joints = ({}, {}) if normalized else (None, None)
+    source = load_mesh(config["source_body"], source_joints)
+    target = load_mesh(config["target_body"], target_joints)
+    settings = resolve_fit(settings, source_joints, target_joints)
     check_settings(settings)
     source_tri, target_tri = triangles(source), triangles(target)
     source_pos = [v.co.copy() for v in source.data.vertices]
@@ -279,7 +315,7 @@ def main(config):
     mesh = bmesh.new()
     mesh.from_mesh(garment.data)
     if not mesh.verts or not mesh.faces:
-        raise ValueError("La prenda necesita vértices y caras.")
+        raise ValueError("La prenda necesita vÃ©rtices y caras.")
     target_bvh = BVHTree.FromPolygons(target_pos, target_tri, all_triangles=True)
     before = len(overlap(mesh, target_bvh))
     initial_self = self_contacts(mesh)
@@ -289,6 +325,7 @@ def main(config):
     report = correct_contacts(mesh, target_bvh, settings)
     final_self = self_contacts(mesh)
     report.update({"source_vertices": len(source_pos), "source_triangles": len(source_tri),
+                   "normalized_fit": normalized, "regional_clearance": settings.get("clearance_bands", []),
                    "vertices_remapped": sum(index != other for index, other in enumerate(mapping)),
                    "intersections_before": before, "intersections_after_transfer": initial,
                    "self_contacts_before": initial_self, "self_contacts_after": final_self,
@@ -300,7 +337,7 @@ def main(config):
     needs_review = (report["intersections_after"] or report["nonmanifold_edges"]
                     or report["degenerate_faces"] or final_self > initial_self)
     if needs_review and not config.get("diagnostic_export", False):
-        raise RuntimeError(f"Ajuste pendiente de revisión. Consulta {report_path}.")
+        raise RuntimeError(f"Ajuste pendiente de revisiÃ³n. Consulta {report_path}.")
     mesh.normal_update()
     mesh.to_mesh(garment.data)
     mesh.free()

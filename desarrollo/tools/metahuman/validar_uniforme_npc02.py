@@ -22,6 +22,14 @@ if "NPC02_CAPTURE_PROFILES" in os.environ:
         encoding="utf-8-sig"
     )).items())
 ANGLES = {'frente': u.Vector(0, 340, 119), 'tres_cuartos': u.Vector(-244, 244, 123)}
+extra_angles = {
+    'lateral': u.Vector(340, 0, 119),
+    'posterior': u.Vector(0, -340, 119),
+}
+if os.environ.get('NPC02_CAPTURE_ALL_ANGLES') == '1':
+    ANGLES.update(extra_angles)
+if os.environ.get('NPC02_CAPTURE_SWEEP') == '1':
+    ANGLES = {'frente': ANGLES['frente']}
 REPORT = {'profiles': {}}
 
 def flush():
@@ -78,7 +86,7 @@ def dump_component_mesh(component, name):
     must(outcome == u.GeometryScriptOutcomePins.SUCCESS, component.get_name())
     _, positions, gaps = u.GeometryScript_MeshQueries.get_all_vertex_positions(mesh, False)
     _, triangles, _ = u.GeometryScript_MeshQueries.get_all_triangle_indices(mesh, True)
-    must(not gaps, "La malla de diagnóstico contiene índices de vértice vacíos")
+    must(not gaps, "La malla de diagnÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â³stico contiene ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â­ndices de vÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©rtice vacÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â­os")
     verts = u.GeometryScript_List.convert_vector_list_to_array(positions)
     faces = u.GeometryScript_List.convert_triangle_list_to_array(triangles)
     path = WORK / f"{name}_{component.get_name()}.obj"
@@ -116,11 +124,65 @@ def isolate_components(actor, name):
     return {'captures': result, 'geometry': geometry}
 
 
+def sample_skinning(actor, name):
+    probe = u.NPC02MeshProbeLibrary
+    result = {}
+    for component in actor.get_components_by_class(u.SkinnedMeshComponent):
+        label = component.get_name()
+        if label not in ('Body', 'Face') and not isinstance(component, u.ChaosClothComponent):
+            continue
+        tag = f'{name}_{label}'
+        result[label] = {'cpu': probe.export_skinning(component, str(WORK), tag)}
+        output = WORK / (tag + '_gpu.obj')
+        result[label]['gpu_requested'] = probe.queue_gpu_capture(component, str(output))
+    return result
+
+
+def sample_depth(actor, name):
+    depth_target = must(u.RenderingLibrary.create_render_target2d(
+        world, 750, 850, u.TextureRenderTargetFormat.RTF_RGBA32F
+    ), "Create depth target")
+    options = ('texture_target', 'capture_source', 'primitive_render_mode')
+    original = {key: capture.get_editor_property(key) for key in options}
+    position = ANGLES['frente']
+    camera.set_actor_location(position, False, True)
+    camera.set_actor_rotation(u.MathLibrary.find_look_at_rotation(position, u.Vector(0, 0, 113)), True)
+    capture.set_editor_properties({
+        'texture_target': depth_target,
+        'capture_source': u.SceneCaptureSource.SCS_SCENE_DEPTH,
+        'primitive_render_mode': u.SceneCapturePrimitiveRenderMode.PRM_USE_SHOW_ONLY_LIST,
+    })
+    files = {}
+    try:
+        for component in actor.get_components_by_class(u.SkinnedMeshComponent):
+            label = component.get_name()
+            if label not in ('Body', 'Face') and not isinstance(component, u.ChaosClothComponent):
+                continue
+            capture.clear_show_only_components()
+            capture.show_only_component(component)
+            capture.capture_scene()
+            path = WORK / f"{name}_{label}_depth.f32"
+            must(u.NPC02MeshProbeLibrary.save_depth(depth_target, str(path)), f"depth of {label}")
+            files[label] = path.name
+    finally:
+        capture.clear_show_only_components()
+        capture.set_editor_properties(original)
+        u.RenderingLibrary.release_render_target2d(depth_target)
+    return files
+
+
 def run():
-    actor = must(sub.spawn_meta_human_actor(mh,True),'Spawn MetaHuman preview')
+    respawn = os.environ.get('NPC02_CAPTURE_RESPAWN', '1') == '1'
+    REPORT['actor_per_anatomy'] = respawn
+    actor = None if respawn else must(sub.spawn_meta_human_actor(mh, True), 'Spawn MetaHuman preview')
     try:
         for index,(name, requested) in enumerate(PROFILES):
+            if respawn and actor is not None:
+                actors.destroy_actor(actor)
+                actor = None
             row=apply_profile(requested, reset=index > 0)
+            if respawn:
+                actor = must(sub.spawn_meta_human_actor(mh, True), 'Spawn evaluated MetaHuman preview')
             REPORT['profiles'][name]=row
             flush()
             yield 6 if index == 0 else 3
@@ -142,10 +204,34 @@ def run():
             row['outfits']=outfitted
             row['components']=[c.get_class().get_name() for c in actor.get_components_by_class(u.MeshComponent)]
             flush()
-            for angle, position in ANGLES.items():
+            case_angles = {'frente': ANGLES['frente']} if name.startswith('barrido_') else ANGLES
+            for angle, position in case_angles.items():
                 render('final_'+name+'_'+angle, position)
                 yield 0.4
-            row['captures']=['final_'+name+'_'+angle+'.png' for angle in ANGLES]
+            row['captures']=['final_'+name+'_'+angle+'.png' for angle in case_angles]
+            if index > 0 and os.environ.get('NPC02_CAPTURE_REFRESH') in ('1', 'native'):
+                face = next(c for c in actor.get_components_by_class(u.SkeletalMeshComponent)
+                            if c.get_name() == 'Face')
+                if os.environ.get('NPC02_CAPTURE_REFRESH') == 'native':
+                    u.NPC02MeshProbeLibrary.reregister_preview_component(face)
+                else:
+                    face.set_visibility(False, False)
+                    yield 0.3
+                    face.set_visibility(True, False)
+                yield 0.5
+                filename = f'refresh_{name}_frente'
+                render(filename, ANGLES['frente'])
+                row['face_refresh_capture'] = filename + '.png'
+            if os.environ.get('NPC02_CAPTURE_DEPTH') == '1':
+                row['render_depth'] = sample_depth(actor, name)
+            if os.environ.get('NPC02_CAPTURE_SKINNING') == '1':
+                row['anatomical_joints_cm'] = {bone: vector(body_component.get_socket_location(bone))
+                                                for bone in ('pelvis', 'spine_05', 'neck_01')}
+                row['skinning'] = sample_skinning(actor, name)
+                flush()
+                yield 0.6
+                for label in row['skinning']:
+                    row['skinning'][label]['gpu_written'] = (WORK / f'{name}_{label}_gpu.obj').is_file()
             if name == os.environ.get('NPC02_CAPTURE_DIAGNOSTIC'):
                 row['diagnostic'] = yield from isolate_components(actor, name)
             flush()
@@ -172,7 +258,8 @@ def run():
             REPORT['animation']={'error':traceback.format_exc()}
         flush()
     finally:
-        actors.destroy_actor(actor)
+        if actor is not None:
+            actors.destroy_actor(actor)
 
 def finish():
     if sub.is_object_added_for_editing(mh):
@@ -218,7 +305,12 @@ try:
     flush()
     must(sub.try_add_object_to_edit(mh),'Open character state')
     baseline={str(c.name):(c.target_measurement,c.is_active) for c in sub.get_body_constraints(mh)}
-    for rotation,intensity in [(u.Rotator(pitch=-22,yaw=-97),6.0),(u.Rotator(pitch=-12,yaw=-44),3.0),(u.Rotator(pitch=-28,yaw=130),1.2)]:
+    lights = [(u.Rotator(pitch=-22, yaw=-97), 6.0), (u.Rotator(pitch=-12, yaw=-44), 3.0),
+              (u.Rotator(pitch=-28, yaw=130), 1.2)]
+    if os.environ.get('NPC02_CAPTURE_STUDIO') == '1':
+        lights.extend((u.Rotator(pitch=-18, yaw=yaw), intensity)
+                      for yaw, intensity in ((90, 5.0), (0, 2.3), (180, 2.3)))
+    for rotation, intensity in lights:
         light=place(u.DirectionalLight,u.Vector(0,0,250),rotation)
         light.get_component_by_class(u.DirectionalLightComponent).set_intensity(intensity)
     camera=place(u.SceneCapture2D,ANGLES['frente'])

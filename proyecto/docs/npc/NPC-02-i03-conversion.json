@@ -1,0 +1,22 @@
+{
+  "destination": "/Game/NPC02_I03/NPC02_PrecisionR02",
+  "sizes": [
+    {
+      "name": "Estandar",
+      "fbx": "Uniforme_I03_Estandar.fbx",
+      "material_template": "/Game/NPC02_I02/Mallas/SM_NPC02_Estandar",
+      "body": "/Game/MetaHumans/MH_Femenino_Pruebas_01_FullBody"
+    },
+    {
+      "name": "Delgada",
+      "cloth": "/Game/NPC02_I02/NPC02_Entallado/CA_Delgada_Local",
+      "body": "/Game/NPC02_I02/Referencias/Delgada/MH_NPC02_Referencia_FullBody"
+    },
+    {
+      "name": "Robusta",
+      "fbx": "Uniforme_I03_Robusta.fbx",
+      "material_template": "/Game/NPC02_I02/NPC02_Entallado/SM_Robusta_Drape",
+      "body": "/Game/NPC02_I02/Referencias/Robusta/MH_NPC02_Referencia_FullBody"
+    }
+  ]
+}

@@ -105,11 +105,32 @@ def bounds(points):
     return [[round(fn(p[i] for p in points), 6) for i in range(3)] for fn in (min, max)]
 
 
+def classify(report, category):
+    if category in {"calzado", "multicapa", "proteccion_rigida"}:
+        return "tratamiento_especializado"
+    failures = ("loose_vertices", "wire_edges", "edges_with_more_than_two_faces",
+                "inconsistent_winding_edges", "degenerate_faces")
+    if any(report.get(k, 0) for k in failures) or not report["uv_layers"]:
+        return "revision_manual"
+    if any(uv["nonfinite_corners"] for uv in report["uv_layers"].values()):
+        return "revision_manual"
+    if "intersection_faces_rest" not in report:
+        return "pendiente_de_alinear_cuerpo"
+    if report["intersection_faces_rest"] > 0:
+        return "candidata_a_correccion_local"
+    if report["near_duplicate_pairs_10um"] > 0:
+        return "revision_de_costuras"
+    return "convertible_en_pose_de_referencia"
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--object', required=True)
     parser.add_argument('--body')
-    parser.add_argument('--garment-blend', type=Path)
+    source_files = parser.add_mutually_exclusive_group()
+    source_files.add_argument('--garment-blend', type=Path)
+    source_files.add_argument('--garment-file', type=Path)
+    parser.add_argument('--category', default='textil')
     parser.add_argument('--offset-m', nargs=3, type=float, default=(0, 0, 0))
     parser.add_argument('--weld-m', type=float, default=0)
     parser.add_argument('--output', type=Path, required=True)
@@ -124,13 +145,32 @@ def main():
         obj = imported.objects[0]
         bpy.context.collection.objects.link(obj)
         bpy.context.view_layer.update()
+    elif args.garment_file:
+        path = args.garment_file
+        existing = set(bpy.data.objects)
+        if path.suffix.casefold() == '.fbx':
+            bpy.ops.import_scene.fbx(filepath=str(path), use_anim=False)
+        elif path.suffix.casefold() in {'.gltf', '.glb'}:
+            bpy.ops.import_scene.gltf(filepath=str(path))
+        else:
+            parser.error('La auditoría directa admite FBX, GLTF y GLB.')
+        imported = [o for o in bpy.data.objects if o not in existing and o.type == 'MESH']
+        matching = [o for o in imported if o.name == args.object]
+        if len(matching) == 1:
+            obj = matching[0]
+        elif args.object == '*' and len(imported) == 1:
+            obj = imported[0]
+        else:
+            parser.error('Selecciona una malla importada: ' + ', '.join(o.name for o in imported))
     else:
         obj = bpy.context.scene.objects.get(args.object)
     body = bpy.context.scene.objects.get(args.body) if args.body else None
     if not obj or obj.type != 'MESH' or (args.body and (not body or body.type != 'MESH')):
         parser.error('The requested garment and reference body must be mesh objects in the scene.')
     report = audit(obj, body, args.offset_m, args.weld_m)
-    report['source'] = (args.garment_blend or Path(bpy.data.filepath)).name
+    report['source'] = (args.garment_blend or args.garment_file or Path(bpy.data.filepath)).name
+    report['category'] = args.category
+    report['classification'] = classify(report, args.category)
     report['body_object'] = args.body
     report['offset_m'] = list(args.offset_m)
     report['weld_m'] = args.weld_m

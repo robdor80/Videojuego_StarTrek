@@ -1,0 +1,179 @@
+#include "NPC02MeshProbeLibrary.h"
+
+#include "Animation/MeshDeformerGeometryReadback.h"
+#include "Components/SkinnedMeshComponent.h"
+#include "Engine/TextureRenderTarget2D.h"
+#include "Misc/FileHelper.h"
+#include "TextureResource.h"
+#include "Misc/Paths.h"
+#include "Modules/ModuleManager.h"
+#include "Rendering/SkeletalMeshRenderData.h"
+#include "SkeletalRenderPublic.h"
+
+namespace
+{
+TArray<uint32> VisibleIndices(USkinnedMeshComponent& Component, int32 LODIndex, const FSkeletalMeshLODRenderData& LOD)
+{
+    TArray<uint32> Indices;
+    const FRawStaticIndexBuffer16or32Interface* Buffer = LOD.MultiSizeIndexContainer.GetIndexBuffer();
+    if (!Buffer)
+    {
+        return Indices;
+    }
+
+    for (const FSkelMeshRenderSection& Section : LOD.RenderSections)
+    {
+        if (Section.bDisabled || !Component.IsMaterialSectionShown(Section.MaterialIndex, LODIndex))
+        {
+            continue;
+        }
+        for (uint32 Index = Section.BaseIndex; Index < Section.BaseIndex + 3 * Section.NumTriangles; ++Index)
+        {
+            Indices.Add(Buffer->Get(Index));
+        }
+    }
+    return Indices;
+}
+
+bool WriteOBJ(const TArray<FVector3f>& Points, const TArray<uint32>& Indices, const FTransform& Transform, const FString& Path)
+{
+    if (Points.IsEmpty() || Indices.IsEmpty() || Indices.Num() % 3 != 0)
+    {
+        return false;
+    }
+
+    FString Text;
+    Text.Reserve(Points.Num() * 48 + Indices.Num() * 10);
+    for (const FVector3f& Point : Points)
+    {
+        const FVector World = Transform.TransformPosition(FVector(Point)) / 100.0;
+        Text.Appendf(TEXT("v %.8f %.8f %.8f\n"), World.X, -World.Y, World.Z);
+    }
+
+    for (int32 Index = 0; Index < Indices.Num(); Index += 3)
+    {
+        if (Indices[Index] >= uint32(Points.Num()) || Indices[Index + 1] >= uint32(Points.Num())
+            || Indices[Index + 2] >= uint32(Points.Num()))
+        {
+            return false;
+        }
+        Text.Appendf(TEXT("f %u %u %u\n"), Indices[Index] + 1, Indices[Index + 2] + 1, Indices[Index + 1] + 1);
+    }
+    return FFileHelper::SaveStringToFile(Text, *Path, FFileHelper::EEncodingOptions::ForceUTF8WithoutBOM);
+}
+}
+
+FString UNPC02MeshProbeLibrary::ExportSkinning(USkinnedMeshComponent* Component, const FString& Directory, const FString& Tag)
+{
+    if (!Component || !Component->IsRegistered() || !Component->GetMeshObject())
+    {
+        return TEXT("error: render object unavailable");
+    }
+    const FSkeletalMeshRenderData* RenderData = Component->GetSkeletalMeshRenderData();
+    const int32 LODIndex = Component->GetPredictedLODLevel();
+    if (!RenderData || !RenderData->LODRenderData.IsValidIndex(LODIndex))
+    {
+        return TEXT("error: LOD unavailable");
+    }
+    const FSkeletalMeshLODRenderData& LOD = RenderData->LODRenderData[LODIndex];
+    const TArray<uint32> Indices = VisibleIndices(*Component, LODIndex, LOD);
+    const FTransform Transform = Component->GetComponentTransform();
+    const auto& Buffer = LOD.StaticVertexBuffers.PositionVertexBuffer;
+    TArray<FVector3f> BindPoints;
+    BindPoints.Reserve(Buffer.GetNumVertices());
+    for (uint32 Index = 0; Index < Buffer.GetNumVertices(); ++Index)
+    {
+        BindPoints.Add(Buffer.VertexPosition(Index));
+    }
+
+    TArray<FFinalSkinVertex> SkinVertices;
+    Component->GetCPUSkinnedVertices(SkinVertices, LODIndex);
+    if (SkinVertices.Num() != BindPoints.Num())
+    {
+        return TEXT("error: CPU and render vertex counts differ");
+    }
+    TArray<FVector3f> PosedPoints;
+    PosedPoints.Reserve(SkinVertices.Num());
+    for (const FFinalSkinVertex& Vertex : SkinVertices)
+    {
+        PosedPoints.Add(Vertex.Position);
+    }
+
+    const FString Root = FPaths::Combine(Directory, Tag);
+    if (!WriteOBJ(BindPoints, Indices, Transform, Root + TEXT("_bind.obj"))
+        || !WriteOBJ(PosedPoints, Indices, Transform, Root + TEXT("_skin.obj")))
+    {
+        return TEXT("error: failed to write geometry");
+    }
+    return FString::Printf(TEXT("lod=%d vertices=%d triangles=%d bone_frame=%u deformer=%d transform=%s"),
+        LODIndex, PosedPoints.Num(), Indices.Num() / 3, Component->GetCurrentBoneTransformFrame(),
+        Component->GetMeshDeformerInstanceForLOD(LODIndex) != nullptr, *Transform.ToString());
+}
+
+bool UNPC02MeshProbeLibrary::QueueGPUCapture(USkinnedMeshComponent* Component, const FString& FilePath)
+{
+    if (!Component || !Component->GetMeshObject())
+    {
+        return false;
+    }
+    const FSkeletalMeshRenderData* RenderData = Component->GetSkeletalMeshRenderData();
+    const int32 LODIndex = Component->GetPredictedLODLevel();
+    if (!RenderData || !RenderData->LODRenderData.IsValidIndex(LODIndex)
+        || !Component->GetMeshDeformerInstanceForLOD(LODIndex))
+    {
+        return false;
+    }
+    TArray<uint32> Indices = VisibleIndices(*Component, LODIndex, RenderData->LODRenderData[LODIndex]);
+    const FTransform Transform = Component->GetComponentTransform();
+    auto Request = MakeUnique<FMeshDeformerGeometryReadbackRequest>();
+    Request->bMeshDescriptionHandled = true;
+    Request->VertexDataArraysCallback_AnyThread =
+        [Indices = MoveTemp(Indices), LODIndex, Transform, FilePath](const FMeshDeformerGeometryReadbackVertexDataArrays& Data)
+        {
+            if (Data.LODIndex == LODIndex)
+            {
+                WriteOBJ(Data.Positions, Indices, Transform, FilePath);
+            }
+        };
+    return Component->RequestReadbackRenderGeometry(MoveTemp(Request));
+}
+
+bool UNPC02MeshProbeLibrary::SaveDepth(UTextureRenderTarget2D* Target, const FString& FilePath)
+{
+    if (!Target)
+    {
+        return false;
+    }
+    FTextureRenderTargetResource* Resource = Target->GameThread_GetRenderTargetResource();
+    if (!Resource)
+    {
+        return false;
+    }
+    TArray<FLinearColor> Pixels;
+    FReadSurfaceDataFlags Flags(RCM_MinMax);
+    Flags.SetLinearToGamma(false);
+    if (!Resource->ReadLinearColorPixels(Pixels, Flags))
+    {
+        return false;
+    }
+
+    TArray<float> Depth;
+    Depth.Reserve(Pixels.Num());
+    for (const FLinearColor& Pixel : Pixels)
+    {
+        Depth.Add(Pixel.R);
+    }
+    return FFileHelper::SaveArrayToFile(
+        TArrayView<const uint8>(reinterpret_cast<const uint8*>(Depth.GetData()), Depth.Num() * sizeof(float)),
+        *FilePath);
+}
+
+void UNPC02MeshProbeLibrary::ReregisterPreviewComponent(USkinnedMeshComponent* Component)
+{
+    if (Component && Component->IsRegistered())
+    {
+        Component->ReregisterComponent();
+    }
+}
+
+IMPLEMENT_MODULE(FDefaultModuleImpl, NPC02MeshProbe)
