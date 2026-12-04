@@ -1,0 +1,2705 @@
+{
+  "date": "2026-12-04",
+  "base": "63fb058f2012dbb1ac9cdbd88b14fd3c1dcfecc5",
+  "environment": {
+    "Unreal": "5.8.4 CL 58902052",
+    "Blender": "5.2.2 LTS"
+  },
+  "audit": {
+    "Basic": {
+      "source": "FAB/masculina/T-Shirt basic/t_shirt_market.fbx",
+      "meshes": {
+        "TShirt": {
+          "vertices": 1462,
+          "faces": 1400,
+          "bounds_m": [
+            [
+              -0.30287,
+              -0.16325,
+              -0.001553
+            ],
+            [
+              0.308577,
+              0.105163,
+              0.608526
+            ]
+          ],
+          "near_duplicate_pairs_10um": 0,
+          "boundary_edges": 128,
+          "degenerate_faces": 0,
+          "edges_with_more_than_two_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "materials": {
+            "LowPolyTShirt": [
+              "TShirtAlt_Normal.png",
+              "TShirt_Diffuse",
+              "TShirt_Diffuse.001",
+              "TShirt_Rough"
+            ]
+          },
+          "weld_10um": {
+            "vertices": 1462,
+            "faces": 1400,
+            "bounds_m": [
+              [
+                -0.30287,
+                -0.16325,
+                -0.001553
+              ],
+              [
+                0.308577,
+                0.105163,
+                0.608526
+              ]
+            ],
+            "near_duplicate_pairs_10um": 0,
+            "boundary_edges": 128,
+            "degenerate_faces": 0,
+            "edges_with_more_than_two_faces": 0,
+            "inconsistent_winding_edges": 0
+          }
+        }
+      },
+      "seconds": 0.506
+    },
+    "Runner": {
+      "source": "FAB/masculina/Runner T-shirt/runner_tshirt.fbx",
+      "meshes": {
+        "Runner_Tshirt_MANW_LOD0": {
+          "vertices": 4971,
+          "faces": 4911,
+          "bounds_m": [
+            [
+              -0.311038,
+              -0.145677,
+              0.861685
+            ],
+            [
+              0.310555,
+              0.128586,
+              1.476457
+            ]
+          ],
+          "near_duplicate_pairs_10um": 0,
+          "boundary_edges": 208,
+          "degenerate_faces": 0,
+          "edges_with_more_than_two_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "materials": {
+            "standardSurface2": []
+          },
+          "weld_10um": {
+            "vertices": 4971,
+            "faces": 4911,
+            "bounds_m": [
+              [
+                -0.311038,
+                -0.145677,
+                0.861685
+              ],
+              [
+                0.310555,
+                0.128586,
+                1.476457
+              ]
+            ],
+            "near_duplicate_pairs_10um": 0,
+            "boundary_edges": 208,
+            "degenerate_faces": 0,
+            "edges_with_more_than_two_faces": 0,
+            "inconsistent_winding_edges": 0
+          }
+        }
+      },
+      "seconds": 0.137
+    },
+    "Polo": {
+      "source": "FAB/masculina/Polo shirt/fbx.zip#FBX/Soccer_Tshirt.fbx",
+      "meshes": {
+        "Soccer_Tshirt": {
+          "vertices": 860956,
+          "faces": 860944,
+          "bounds_m": [
+            [
+              -0.266168,
+              -0.133233,
+              4e-05
+            ],
+            [
+              0.26599,
+              0.133172,
+              0.627384
+            ]
+          ],
+          "near_duplicate_pairs_10um": 3,
+          "boundary_edges": 0,
+          "degenerate_faces": 0,
+          "edges_with_more_than_two_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "materials": {
+            "m_soccer_tshirt": []
+          },
+          "weld_10um": {
+            "vertices": 860953,
+            "faces": 860944,
+            "bounds_m": [
+              [
+                -0.266168,
+                -0.133233,
+                4e-05
+              ],
+              [
+                0.26599,
+                0.133172,
+                0.627384
+              ]
+            ],
+            "near_duplicate_pairs_10um": 0,
+            "boundary_edges": 0,
+            "degenerate_faces": 0,
+            "edges_with_more_than_two_faces": 0,
+            "inconsistent_winding_edges": 0
+          }
+        }
+      },
+      "seconds": 20.524
+    },
+    "Top": {
+      "source": "originales/femenina/tops/top_for_a_female_1.glb",
+      "meshes": {
+        "Object_2": {
+          "vertices": 15555,
+          "faces": 25100,
+          "bounds_m": [
+            [
+              -0.546094,
+              -0.55217,
+              -0.642784
+            ],
+            [
+              0.544531,
+              0.485312,
+              0.890419
+            ]
+          ],
+          "near_duplicate_pairs_10um": 4484,
+          "boundary_edges": 5508,
+          "degenerate_faces": 0,
+          "edges_with_more_than_two_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "materials": {
+            "material_0": [
+              "Image_0",
+              "Image_1"
+            ]
+          },
+          "weld_10um": {
+            "vertices": 12547,
+            "faces": 25095,
+            "bounds_m": [
+              [
+                -0.546094,
+                -0.55217,
+                -0.642784
+              ],
+              [
+                0.544531,
+                0.485312,
+                0.890419
+              ]
+            ],
+            "near_duplicate_pairs_10um": 0,
+            "boundary_edges": 33,
+            "degenerate_faces": 0,
+            "edges_with_more_than_two_faces": 7,
+            "inconsistent_winding_edges": 1
+          }
+        }
+      },
+      "seconds": 0.751
+    },
+    "Leggings": {
+      "source": "originales/femenina/leggins latex/latex_leggings.glb",
+      "meshes": {
+        "Object_2": {
+          "vertices": 3585,
+          "faces": 6576,
+          "bounds_m": [
+            [
+              -0.7393,
+              -0.5405,
+              -1.9221
+            ],
+            [
+              0.73775,
+              0.4054,
+              1.82565
+            ]
+          ],
+          "near_duplicate_pairs_10um": 306,
+          "boundary_edges": 580,
+          "degenerate_faces": 0,
+          "edges_with_more_than_two_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "materials": {
+            "material_0": [
+              "Image_0"
+            ]
+          },
+          "weld_10um": {
+            "vertices": 3290,
+            "faces": 6576,
+            "bounds_m": [
+              [
+                -0.7393,
+                -0.5405,
+                -1.9221
+              ],
+              [
+                0.73775,
+                0.4054,
+                1.82565
+              ]
+            ],
+            "near_duplicate_pairs_10um": 0,
+            "boundary_edges": 0,
+            "degenerate_faces": 0,
+            "edges_with_more_than_two_faces": 0,
+            "inconsistent_winding_edges": 0
+          }
+        }
+      },
+      "seconds": 0.183
+    }
+  },
+  "classification": {
+    "Basic": "B · candidato de armario; validación dinámica pendiente",
+    "Runner": "C · corrección ensayada empeora el autocruce; sin mapas enlazados en Blender",
+    "Top": "C · autocruces de origen y costuras con defectos tras soldar",
+    "Leggings": "C · descartado de este lote; requiere alinear la pose de piernas",
+    "Polo": "C · descartado de este lote; exige retopología y revisar enlaces PBR"
+  },
+  "basic": {
+    "initial": {
+      "input": "t_shirt_market.fbx",
+      "body": "Masculina.fbx",
+      "config": {
+        "category": "camiseta",
+        "offset_m": [
+          0,
+          0.037,
+          0.865
+        ],
+        "max_mm": 65,
+        "weld_m": 1e-05,
+        "clearance_mm": 6,
+        "preserve": 0.92,
+        "diagnostic": true
+      },
+      "vertices": 1462,
+      "triangles": 2800,
+      "start_intersections": 544,
+      "initial_fit_intersections": 98,
+      "intersections_after": 93,
+      "self_contacts_before": 0,
+      "self_contacts_after": 0,
+      "correction_history": [
+        98,
+        94,
+        94,
+        92,
+        92,
+        92,
+        92,
+        92,
+        92,
+        93,
+        93,
+        93
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "boundary_edges": 128,
+      "displacement": {
+        "count": 1462,
+        "min_mm": 0.059,
+        "p10_mm": 0.784,
+        "median_mm": 11.366,
+        "p90_mm": 50.473,
+        "max_mm": 65.0
+      },
+      "gap_before": {
+        "count": 1462,
+        "min_mm": 0.005,
+        "p10_mm": 2.144,
+        "median_mm": 12.648,
+        "p90_mm": 35.818,
+        "max_mm": 58.236
+      },
+      "gap_after": {
+        "count": 1462,
+        "min_mm": 0.015,
+        "p10_mm": 5.918,
+        "median_mm": 8.176,
+        "p90_mm": 25.347,
+        "max_mm": 58.45
+      },
+      "width_before_cm": 61.145,
+      "width_after_cm": 61.407,
+      "residual_centers_cm": [
+        [
+          -20.02,
+          -2.47,
+          142.73
+        ],
+        [
+          -19.23,
+          -4.07,
+          142.11
+        ],
+        [
+          -20.53,
+          -0.75,
+          143.2
+        ],
+        [
+          -13.05,
+          -7.48,
+          140.5
+        ],
+        [
+          -11.35,
+          10.04,
+          146.38
+        ],
+        [
+          -12.56,
+          8.78,
+          146.36
+        ],
+        [
+          -13.76,
+          9.69,
+          145.29
+        ],
+        [
+          -14.87,
+          8.12,
+          145.2
+        ],
+        [
+          -10.71,
+          -6.63,
+          143.01
+        ],
+        [
+          -12.41,
+          -6.64,
+          141.72
+        ],
+        [
+          -17.63,
+          6.93,
+          144.18
+        ],
+        [
+          -16.48,
+          8.95,
+          144.2
+        ],
+        [
+          -21.24,
+          2.91,
+          143.37
+        ],
+        [
+          -20.58,
+          5.01,
+          143.3
+        ],
+        [
+          -19.55,
+          7.31,
+          143.19
+        ],
+        [
+          -21.51,
+          0.95,
+          143.32
+        ],
+        [
+          -26.13,
+          6.8,
+          119.54
+        ],
+        [
+          -26.32,
+          4.24,
+          119.09
+        ],
+        [
+          -28.43,
+          6.39,
+          120.0
+        ],
+        [
+          -27.54,
+          -1.22,
+          119.87
+        ],
+        [
+          -19.32,
+          -5.41,
+          141.35
+        ],
+        [
+          -15.88,
+          -5.66,
+          141.37
+        ],
+        [
+          -18.12,
+          -6.58,
+          140.44
+        ],
+        [
+          21.22,
+          -2.28,
+          142.61
+        ],
+        [
+          20.28,
+          -4.13,
+          141.55
+        ]
+      ],
+      "largest_moves_cm": [
+        [
+          -23.76,
+          1.68,
+          117.05
+        ],
+        [
+          -23.23,
+          5.51,
+          117.84
+        ],
+        [
+          -22.59,
+          7.82,
+          118.89
+        ],
+        [
+          -29.49,
+          6.6,
+          120.27
+        ],
+        [
+          17.87,
+          -4.48,
+          141.97
+        ],
+        [
+          -21.45,
+          -3.71,
+          142.19
+        ],
+        [
+          -27.47,
+          -4.03,
+          119.07
+        ],
+        [
+          -19.8,
+          2.29,
+          143.76
+        ]
+      ],
+      "materials": [
+        "LowPolyTShirt"
+      ],
+      "seconds": 1.02
+    },
+    "corrected": {
+      "iterations": [
+        93,
+        79,
+        70,
+        51,
+        45,
+        35,
+        26,
+        18,
+        13,
+        9,
+        3,
+        0
+      ],
+      "intersections_after": 0,
+      "vertices_corrected": 142,
+      "max_displacement_mm": 70.0001,
+      "source_vertices": 51619,
+      "source_triangles": 95330,
+      "normalized_fit": false,
+      "regional_clearance": [],
+      "vertices_remapped": 0,
+      "intersections_before": 93,
+      "intersections_after_transfer": 93,
+      "self_contacts_before": 0,
+      "self_contacts_after": 2,
+      "boundary_edges": 128,
+      "garment_bounds_m": [
+        [
+          -0.3037436306476593,
+          -0.1547057032585144,
+          0.8634471893310547
+        ],
+        [
+          0.3103237748146057,
+          0.14252111315727234,
+          1.526084065437317
+        ]
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0
+    },
+    "repair": {
+      "intersections_after": 0,
+      "self_contacts_before": 2,
+      "self_contacts_after": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "max_delta_mm": 2.0
+    },
+    "female": {
+      "iterations": [
+        13,
+        0
+      ],
+      "intersections_after": 0,
+      "vertices_corrected": 23,
+      "max_displacement_mm": 3.5107,
+      "source_vertices": 51619,
+      "source_triangles": 95330,
+      "normalized_fit": false,
+      "regional_clearance": [],
+      "vertices_remapped": 701,
+      "intersections_before": 186,
+      "intersections_after_transfer": 13,
+      "self_contacts_before": 0,
+      "self_contacts_after": 0,
+      "boundary_edges": 128,
+      "garment_bounds_m": [
+        [
+          -0.3001047372817993,
+          -0.18462243676185608,
+          0.8258122801780701
+        ],
+        [
+          0.3061135411262512,
+          0.14034029841423035,
+          1.4850531816482544
+        ]
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0
+    },
+    "reproduced_timings_seconds": {
+      "ajuste_inicial": 1.064,
+      "correccion_masculina": 4.369,
+      "reparacion_masculina": 0.809,
+      "talla_femenina": 4.475
+    },
+    "integrity": {
+      "source": {
+        "vertices": 1462,
+        "triangles": 2800,
+        "boundary_edges": 128,
+        "loose_vertices": 0
+      },
+      "BasicMasculina": {
+        "vertices": 1462,
+        "triangles": 2800,
+        "boundary_edges": 128,
+        "loose_vertices": 0,
+        "same_uv_triangles_and_material_slots": true,
+        "uv_triangle_matches": 2800
+      },
+      "BasicFemeninaBase": {
+        "vertices": 1462,
+        "triangles": 2800,
+        "boundary_edges": 128,
+        "loose_vertices": 0,
+        "same_uv_triangles_and_material_slots": true,
+        "uv_triangle_matches": 2800
+      }
+    },
+    "previous_native_conversion": {
+      "/Game/NPC02_I05_Civil/NPC02_CamisetaBasic": {
+        "conversion_seconds": 67.361,
+        "wardrobe": "/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/WI_OA_NPC02_CamisetaBasic.WI_OA_NPC02_CamisetaBasic",
+        "character": "/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/MH_NPC02_Validacion.MH_NPC02_Validacion",
+        "status": "PASS",
+        "total_seconds": 67.933
+      }
+    },
+    "previous_material_import": {
+      "seconds": 1.0147697999999536,
+      "assets": [
+        "/Game/NPC02_I05_Civil/MaterialFuente/TShirt_Diffuse.TShirt_Diffuse",
+        "/Game/NPC02_I05_Civil/MaterialFuente/TShirtAlt_Normal.TShirtAlt_Normal",
+        "/Game/NPC02_I05_Civil/MaterialFuente/TShirt_Rough.TShirt_Rough",
+        "/Game/NPC02_I05_Civil/MaterialFuente/LowPolyTShirt.LowPolyTShirt",
+        "/Game/NPC02_I05_Civil/MaterialFuente/t_shirt_market.t_shirt_market"
+      ],
+      "slots": [
+        [
+          "LowPolyTShirt",
+          "/Game/NPC02_I05_Civil/MaterialFuente/LowPolyTShirt.LowPolyTShirt"
+        ]
+      ]
+    },
+    "three_static_profiles": {
+      "01_estandar": {
+        "profile_overrides": {},
+        "body_contacts": {},
+        "self_contacts": 0,
+        "materials": [
+          "LowPolyTShirt"
+        ]
+      },
+      "06_masculino": {
+        "profile_overrides": {
+          "Masculine/Feminine": -2,
+          "Height": 180,
+          "Chest": 98,
+          "Waist": 81,
+          "Hip": 99,
+          "Fat": -0.8
+        },
+        "body_contacts": {},
+        "self_contacts": 0,
+        "materials": [
+          "LowPolyTShirt"
+        ]
+      },
+      "07_masculino_atletico": {
+        "profile_overrides": {
+          "Masculine/Feminine": -1.6,
+          "Height": 178,
+          "Chest": 101,
+          "Waist": 78,
+          "Hip": 101,
+          "Fat": -1.15,
+          "Muscularity": 1.2
+        },
+        "body_contacts": {},
+        "self_contacts": 1,
+        "materials": [
+          "LowPolyTShirt"
+        ]
+      }
+    },
+    "previous_five_fit_experiments": {
+      "muy_cenido": {
+        "fit": {
+          "clearance_mm": 2.0,
+          "max_local_mm": 30,
+          "correction_steps": 24,
+          "target_regions": [
+            {
+              "height_m": [
+                0.955,
+                1.26
+              ],
+              "blend_m": 0.075,
+              "scale_xy": [
+                0.96,
+                0.975
+              ],
+              "pivot_y_m": -0.025
+            }
+          ]
+        },
+        "waist_width_cm": 26.521,
+        "waist_depth_cm": 20.093,
+        "crossings": 0,
+        "self": 0
+      },
+      "entallado": {
+        "fit": {
+          "clearance_mm": 3.0,
+          "max_local_mm": 30,
+          "correction_steps": 24,
+          "target_regions": [
+            {
+              "height_m": [
+                0.955,
+                1.26
+              ],
+              "blend_m": 0.075,
+              "scale_xy": [
+                0.984,
+                0.991
+              ],
+              "pivot_y_m": -0.025
+            }
+          ]
+        },
+        "waist_width_cm": 26.739,
+        "waist_depth_cm": 20.353,
+        "crossings": 0,
+        "self": 0
+      },
+      "normal": {
+        "fit": {
+          "clearance_mm": 6.0,
+          "max_local_mm": 30,
+          "correction_steps": 24,
+          "target_regions": [
+            {
+              "height_m": [
+                0.955,
+                1.26
+              ],
+              "blend_m": 0.075,
+              "scale_xy": [
+                1,
+                1
+              ],
+              "pivot_y_m": -0.025
+            }
+          ]
+        },
+        "waist_width_cm": 27.173,
+        "waist_depth_cm": 20.537,
+        "crossings": 0,
+        "self": 0
+      },
+      "holgado": {
+        "fit": {
+          "clearance_mm": 12.0,
+          "max_local_mm": 30,
+          "correction_steps": 24,
+          "target_regions": [
+            {
+              "height_m": [
+                0.955,
+                1.26
+              ],
+              "blend_m": 0.075,
+              "scale_xy": [
+                1.05,
+                1.037
+              ],
+              "pivot_y_m": -0.025
+            }
+          ]
+        },
+        "waist_width_cm": 28.532,
+        "waist_depth_cm": 21.297,
+        "crossings": 0,
+        "self": 0
+      },
+      "amplio": {
+        "fit": {
+          "clearance_mm": 20.0,
+          "max_local_mm": 30,
+          "correction_steps": 24,
+          "target_regions": [
+            {
+              "height_m": [
+                0.955,
+                1.26
+              ],
+              "blend_m": 0.075,
+              "scale_xy": [
+                1.105,
+                1.078
+              ],
+              "pivot_y_m": -0.025
+            }
+          ]
+        },
+        "waist_width_cm": 30.027,
+        "waist_depth_cm": 22.139,
+        "crossings": 0,
+        "self": 0
+      }
+    }
+  },
+  "runner_previous_trial": {
+    "input": "runner_tshirt.fbx",
+    "body": "Masculina.fbx",
+    "config": {
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "max_mm": 80,
+      "weld_m": 1e-05,
+      "clearance_mm": 5,
+      "diagnostic": true,
+      "preserve": 0.82,
+      "category": "camiseta"
+    },
+    "vertices": 4971,
+    "triangles": 9742,
+    "start_intersections": 757,
+    "initial_fit_intersections": 187,
+    "intersections_after": 205,
+    "self_contacts_before": 0,
+    "self_contacts_after": 1093,
+    "correction_history": [
+      187,
+      192,
+      193,
+      179,
+      182,
+      190,
+      192,
+      195,
+      200,
+      199,
+      205,
+      205
+    ],
+    "nonmanifold_edges": 0,
+    "degenerate_faces": 0,
+    "boundary_edges": 208,
+    "displacement": {
+      "count": 4971,
+      "min_mm": 0.019,
+      "p10_mm": 0.517,
+      "median_mm": 3.648,
+      "p90_mm": 46.354,
+      "max_mm": 80.0
+    },
+    "gap_before": {
+      "count": 4971,
+      "min_mm": 0.005,
+      "p10_mm": 2.733,
+      "median_mm": 12.72,
+      "p90_mm": 33.944,
+      "max_mm": 65.758
+    },
+    "gap_after": {
+      "count": 4971,
+      "min_mm": 0.024,
+      "p10_mm": 4.967,
+      "median_mm": 7.4,
+      "p90_mm": 24.871,
+      "max_mm": 64.898
+    },
+    "width_before_cm": 62.159,
+    "width_after_cm": 61.831,
+    "materials": [
+      "standardSurface2"
+    ],
+    "seconds": 1.048
+  },
+  "top_trials": {
+    "proporcional": {
+      "input": "top_for_a_female_1.glb",
+      "body": "Estandar.fbx",
+      "config": {
+        "category": "camiseta",
+        "offset_m": [
+          0,
+          0,
+          1.28
+        ],
+        "scale_xyz": [
+          0.355,
+          0.355,
+          0.355
+        ],
+        "diagnostic": true,
+        "preserve": 0.92,
+        "max_mm": 55,
+        "clearance_mm": 4,
+        "weld_m": 1e-05
+      },
+      "vertices": 12543,
+      "triangles": 25088,
+      "start_intersections": 1157,
+      "initial_fit_intersections": 355,
+      "intersections_after": 149,
+      "self_contacts_before": 56,
+      "self_contacts_after": 3697,
+      "correction_history": [
+        355,
+        201,
+        166,
+        148,
+        147,
+        149,
+        147,
+        147,
+        147,
+        146,
+        146,
+        147
+      ],
+      "nonmanifold_edges": 7,
+      "degenerate_faces": 1,
+      "boundary_edges": 30,
+      "displacement": {
+        "count": 12543,
+        "min_mm": 0.0,
+        "p10_mm": 0.0,
+        "median_mm": 0.43,
+        "p90_mm": 3.398,
+        "max_mm": 55.0
+      },
+      "gap_before": {
+        "count": 12543,
+        "min_mm": 0.001,
+        "p10_mm": 4.938,
+        "median_mm": 28.96,
+        "p90_mm": 86.228,
+        "max_mm": 143.944
+      },
+      "gap_after": {
+        "count": 12543,
+        "min_mm": 0.035,
+        "p10_mm": 5.088,
+        "median_mm": 27.588,
+        "p90_mm": 86.228,
+        "max_mm": 143.944
+      },
+      "width_before_cm": 38.717,
+      "width_after_cm": 48.157,
+      "residual_centers_cm": [
+        [
+          -18.12,
+          3.23,
+          128.29
+        ],
+        [
+          -18.93,
+          1.03,
+          130.86
+        ],
+        [
+          -20.69,
+          7.06,
+          128.51
+        ],
+        [
+          -20.94,
+          7.02,
+          129.89
+        ],
+        [
+          -23.07,
+          -0.78,
+          133.23
+        ],
+        [
+          -23.08,
+          4.06,
+          134.8
+        ],
+        [
+          -20.39,
+          4.93,
+          128.36
+        ],
+        [
+          -18.05,
+          0.8,
+          130.73
+        ],
+        [
+          -22.5,
+          2.9,
+          132.02
+        ],
+        [
+          -21.22,
+          -0.47,
+          130.53
+        ],
+        [
+          -22.77,
+          -0.27,
+          130.84
+        ],
+        [
+          -22.58,
+          -1.24,
+          131.26
+        ],
+        [
+          -17.52,
+          1.56,
+          129.84
+        ],
+        [
+          -22.37,
+          3.88,
+          131.48
+        ],
+        [
+          -17.56,
+          1.0,
+          130.6
+        ],
+        [
+          -22.96,
+          -0.5,
+          132.11
+        ],
+        [
+          -22.81,
+          3.49,
+          133.21
+        ],
+        [
+          -20.99,
+          6.55,
+          129.24
+        ],
+        [
+          -23.62,
+          0.67,
+          134.75
+        ],
+        [
+          -22.69,
+          -1.38,
+          132.19
+        ],
+        [
+          -18.49,
+          1.25,
+          130.63
+        ],
+        [
+          -22.53,
+          -1.13,
+          130.74
+        ],
+        [
+          -16.78,
+          0.87,
+          129.92
+        ],
+        [
+          -17.53,
+          1.65,
+          129.43
+        ],
+        [
+          -18.86,
+          3.76,
+          128.59
+        ]
+      ],
+      "largest_moves_cm": [
+        [
+          21.21,
+          -0.3,
+          127.56
+        ],
+        [
+          -21.05,
+          4.64,
+          127.89
+        ],
+        [
+          18.18,
+          5.41,
+          128.15
+        ],
+        [
+          -22.78,
+          3.27,
+          130.21
+        ],
+        [
+          23.16,
+          2.87,
+          130.72
+        ],
+        [
+          -21.75,
+          5.0,
+          128.5
+        ],
+        [
+          22.51,
+          3.58,
+          129.67
+        ],
+        [
+          19.04,
+          9.06,
+          128.6
+        ]
+      ],
+      "materials": [
+        "material_0"
+      ],
+      "seconds": 1.577
+    },
+    "controlado": {
+      "input": "top_for_a_female_1.glb",
+      "body": "Estandar.fbx",
+      "config": {
+        "category": "camiseta",
+        "offset_m": [
+          0,
+          0,
+          1.26
+        ],
+        "scale_xyz": [
+          0.37,
+          0.33,
+          0.29
+        ],
+        "diagnostic": true,
+        "preserve": 0.92,
+        "max_mm": 55,
+        "clearance_mm": 4,
+        "weld_m": 1e-05
+      },
+      "vertices": 12544,
+      "triangles": 25090,
+      "start_intersections": 1363,
+      "initial_fit_intersections": 159,
+      "intersections_after": 74,
+      "self_contacts_before": 55,
+      "self_contacts_after": 5586,
+      "correction_history": [
+        159,
+        110,
+        85,
+        78,
+        74,
+        73,
+        71,
+        71,
+        71,
+        71,
+        71,
+        72
+      ],
+      "nonmanifold_edges": 7,
+      "degenerate_faces": 2,
+      "boundary_edges": 30,
+      "displacement": {
+        "count": 12544,
+        "min_mm": 0.0,
+        "p10_mm": 0.0,
+        "median_mm": 0.297,
+        "p90_mm": 6.237,
+        "max_mm": 55.0
+      },
+      "gap_before": {
+        "count": 12544,
+        "min_mm": 0.002,
+        "p10_mm": 5.092,
+        "median_mm": 35.039,
+        "p90_mm": 80.896,
+        "max_mm": 130.635
+      },
+      "gap_after": {
+        "count": 12544,
+        "min_mm": 2.643,
+        "p10_mm": 4.456,
+        "median_mm": 34.02,
+        "p90_mm": 80.896,
+        "max_mm": 130.635
+      },
+      "width_before_cm": 40.353,
+      "width_after_cm": 45.09,
+      "residual_centers_cm": [
+        [
+          20.16,
+          -0.11,
+          133.57
+        ],
+        [
+          19.95,
+          -0.54,
+          133.96
+        ],
+        [
+          20.95,
+          -2.61,
+          134.36
+        ],
+        [
+          21.15,
+          -3.08,
+          134.0
+        ],
+        [
+          -19.85,
+          -1.03,
+          133.24
+        ],
+        [
+          19.23,
+          -1.8,
+          131.06
+        ],
+        [
+          20.46,
+          -1.69,
+          133.22
+        ],
+        [
+          20.37,
+          -1.7,
+          133.12
+        ],
+        [
+          20.41,
+          -1.69,
+          133.17
+        ],
+        [
+          21.21,
+          -3.06,
+          133.99
+        ],
+        [
+          21.24,
+          -3.04,
+          133.98
+        ],
+        [
+          21.25,
+          -3.02,
+          133.92
+        ],
+        [
+          18.92,
+          -1.75,
+          131.14
+        ],
+        [
+          18.36,
+          -1.87,
+          130.95
+        ],
+        [
+          -20.25,
+          4.24,
+          133.28
+        ],
+        [
+          21.14,
+          4.63,
+          134.38
+        ],
+        [
+          19.91,
+          -0.73,
+          133.16
+        ],
+        [
+          -19.69,
+          -0.95,
+          133.13
+        ],
+        [
+          20.46,
+          4.48,
+          134.41
+        ],
+        [
+          17.58,
+          -0.6,
+          130.64
+        ],
+        [
+          -19.36,
+          4.42,
+          132.66
+        ],
+        [
+          20.77,
+          3.22,
+          133.99
+        ],
+        [
+          -18.62,
+          0.72,
+          131.95
+        ],
+        [
+          19.06,
+          -0.48,
+          132.48
+        ],
+        [
+          18.16,
+          4.61,
+          131.65
+        ]
+      ],
+      "largest_moves_cm": [
+        [
+          -15.45,
+          0.24,
+          128.92
+        ],
+        [
+          -15.39,
+          0.53,
+          129.23
+        ],
+        [
+          15.35,
+          2.65,
+          129.99
+        ],
+        [
+          -17.93,
+          8.37,
+          130.95
+        ],
+        [
+          16.73,
+          -2.83,
+          130.72
+        ],
+        [
+          -16.17,
+          -1.88,
+          129.83
+        ],
+        [
+          16.07,
+          4.91,
+          129.02
+        ],
+        [
+          -18.7,
+          8.74,
+          131.31
+        ]
+      ],
+      "materials": [
+        "material_0"
+      ],
+      "seconds": 1.869
+    }
+  },
+  "leggings_trials": {
+    "uniforme": {
+      "scale": [
+        0.245,
+        0.245,
+        0.245
+      ],
+      "offset_m": [
+        0,
+        0,
+        0.56
+      ],
+      "crossings": 707,
+      "self_contacts": 0,
+      "seconds": 0.035
+    },
+    "proporciones": {
+      "scale": [
+        0.265,
+        0.28,
+        0.245
+      ],
+      "offset_m": [
+        0,
+        -0.005,
+        0.56
+      ],
+      "crossings": 660,
+      "self_contacts": 0,
+      "seconds": 0.018
+    }
+  },
+  "motion": {
+    "preview_skin_only": {
+      "depth_threshold_cm": 0.1,
+      "control": {
+        "components": {
+          "Body": {
+            "parent": "Root",
+            "bone_count": 342,
+            "pelvis_index": 1,
+            "thigh_index": 309,
+            "leader": null
+          },
+          "Face": {
+            "parent": "Body",
+            "bone_count": 875,
+            "pelvis_index": 1,
+            "thigh_index": -1,
+            "leader": null
+          },
+          "ChaosClothComponent_0": {
+            "parent": "Body",
+            "bone_count": 342,
+            "pelvis_index": 1,
+            "thigh_index": 309,
+            "leader": "Body"
+          }
+        },
+        "persisted_items": [
+          "<Struct 'MetaHumanPaletteItemKey' (0x0000028F46B720D0) {references_external_wardrobe_item: True}>"
+        ],
+        "selections": [
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Hair\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Updo.WI_Hair_S_Updo\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Updo.WI_Hair_S_Updo\"),bReferencesExternalWardrobeItem=True)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Eyelashes\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_L_ThickCurl.WI_Eyelashes_L_ThickCurl\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_L_ThickCurl.WI_Eyelashes_L_ThickCurl\"),bReferencesExternalWardrobeItem=True)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Eyebrows\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Natural.WI_Eyebrows_M_Natural\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Natural.WI_Eyebrows_M_Natural\"),bReferencesExternalWardrobeItem=True)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Character\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/MH_NPC02_Validacion.MH_NPC02_Validacion\",AssetIdentifier=\"/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/MH_NPC02_Validacion.MH_NPC02_Validacion\"),bReferencesExternalWardrobeItem=False)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Outfits\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Clothing/WI_DefaultGarment.WI_DefaultGarment\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Clothing/WI_DefaultGarment.WI_DefaultGarment\"),bReferencesExternalWardrobeItem=True)))"
+        ],
+        "clips": {
+          "marcha": {
+            "asset": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Walk_Loop_F.AS_MH_Neutral_Walk_Loop_F",
+            "frame_times_seconds": [
+              0.2,
+              1.0,
+              1.8,
+              2.6,
+              3.4
+            ],
+            "joint_displacement_cm": 68.5703,
+            "body_changed_pixels": 50754,
+            "cloth_changed_pixels": 0
+          },
+          "carrera": {
+            "asset": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Run_Loop_F.AS_MH_Neutral_Run_Loop_F",
+            "frame_times_seconds": [
+              0.125,
+              0.625,
+              1.125,
+              1.625,
+              2.125
+            ],
+            "joint_displacement_cm": 59.8238,
+            "body_changed_pixels": 42577,
+            "cloth_changed_pixels": 0
+          },
+          "rom": {
+            "asset": "/MetaHumanCharacter/Optional/Animation/TemplateAnimations/Technical_Loops/BodyROM/mhc_body_rom_body.mhc_body_rom_body",
+            "frame_times_seconds": [
+              1.4116666793823243,
+              7.058333396911621,
+              12.705000114440919,
+              18.351666831970217,
+              23.99833354949951
+            ],
+            "joint_displacement_cm": 103.2086,
+            "body_changed_pixels": 53741,
+            "cloth_changed_pixels": 0
+          }
+        }
+      },
+      "candidate": {
+        "components": {
+          "Body": {
+            "parent": "Root",
+            "bone_count": 342,
+            "pelvis_index": 1,
+            "thigh_index": 309,
+            "leader": null
+          },
+          "Face": {
+            "parent": "Body",
+            "bone_count": 875,
+            "pelvis_index": 1,
+            "thigh_index": -1,
+            "leader": null
+          },
+          "ChaosClothComponent_0": {
+            "parent": "Body",
+            "bone_count": 342,
+            "pelvis_index": 1,
+            "thigh_index": 309,
+            "leader": "Body"
+          }
+        },
+        "persisted_items": [
+          "<Struct 'MetaHumanPaletteItemKey' (0x00000290127B1880) {references_external_wardrobe_item: True}>"
+        ],
+        "selections": [
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Hair\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Updo.WI_Hair_S_Updo\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Updo.WI_Hair_S_Updo\"),bReferencesExternalWardrobeItem=True)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Eyelashes\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_L_ThickCurl.WI_Eyelashes_L_ThickCurl\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_L_ThickCurl.WI_Eyelashes_L_ThickCurl\"),bReferencesExternalWardrobeItem=True)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Eyebrows\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Natural.WI_Eyebrows_M_Natural\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Natural.WI_Eyebrows_M_Natural\"),bReferencesExternalWardrobeItem=True)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Character\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/MH_NPC02_Validacion.MH_NPC02_Validacion\",AssetIdentifier=\"/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/MH_NPC02_Validacion.MH_NPC02_Validacion\"),bReferencesExternalWardrobeItem=False)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Outfits\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/WI_OA_NPC02_CamisetaBasic.WI_OA_NPC02_CamisetaBasic\",AssetIdentifier=\"/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/WI_OA_NPC02_CamisetaBasic.WI_OA_NPC02_CamisetaBasic\"),bReferencesExternalWardrobeItem=True)))"
+        ],
+        "clips": {
+          "marcha": {
+            "asset": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Walk_Loop_F.AS_MH_Neutral_Walk_Loop_F",
+            "frame_times_seconds": [
+              0.2,
+              1.0,
+              1.8,
+              2.6,
+              3.4
+            ],
+            "joint_displacement_cm": 68.5925,
+            "body_changed_pixels": 88905,
+            "cloth_changed_pixels": 0
+          },
+          "carrera": {
+            "asset": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Run_Loop_F.AS_MH_Neutral_Run_Loop_F",
+            "frame_times_seconds": [
+              0.125,
+              0.625,
+              1.125,
+              1.625,
+              2.125
+            ],
+            "joint_displacement_cm": 59.8419,
+            "body_changed_pixels": 71625,
+            "cloth_changed_pixels": 0
+          },
+          "rom": {
+            "asset": "/MetaHumanCharacter/Optional/Animation/TemplateAnimations/Technical_Loops/BodyROM/mhc_body_rom_body.mhc_body_rom_body",
+            "frame_times_seconds": [
+              1.4116666793823243,
+              7.058333396911621,
+              12.705000114440919,
+              18.351666831970217,
+              23.99833354949951
+            ],
+            "joint_displacement_cm": 103.1393,
+            "body_changed_pixels": 93614,
+            "cloth_changed_pixels": 0
+          }
+        }
+      },
+      "verdicts": {
+        "marcha": "invalid_control",
+        "carrera": "invalid_control",
+        "rom": "invalid_control"
+      }
+    },
+    "preview_default": {
+      "depth_threshold_cm": 0.1,
+      "control": {
+        "components": {
+          "Body": {
+            "parent": "Root",
+            "bone_count": 342,
+            "pelvis_index": 1,
+            "thigh_index": 309,
+            "leader": null
+          },
+          "Face": {
+            "parent": "Body",
+            "bone_count": 875,
+            "pelvis_index": 1,
+            "thigh_index": -1,
+            "leader": null
+          },
+          "ChaosClothComponent_0": {
+            "parent": "Body",
+            "bone_count": 342,
+            "pelvis_index": 1,
+            "thigh_index": 309,
+            "leader": "Body"
+          }
+        },
+        "persisted_items": [
+          "<Struct 'MetaHumanPaletteItemKey' (0x0000022941363790) {references_external_wardrobe_item: True}>"
+        ],
+        "selections": [
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Hair\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Updo.WI_Hair_S_Updo\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Updo.WI_Hair_S_Updo\"),bReferencesExternalWardrobeItem=True)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Eyelashes\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_L_ThickCurl.WI_Eyelashes_L_ThickCurl\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_L_ThickCurl.WI_Eyelashes_L_ThickCurl\"),bReferencesExternalWardrobeItem=True)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Eyebrows\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Natural.WI_Eyebrows_M_Natural\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Natural.WI_Eyebrows_M_Natural\"),bReferencesExternalWardrobeItem=True)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Character\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/MH_NPC02_Validacion.MH_NPC02_Validacion\",AssetIdentifier=\"/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/MH_NPC02_Validacion.MH_NPC02_Validacion\"),bReferencesExternalWardrobeItem=False)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Outfits\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Clothing/WI_DefaultGarment.WI_DefaultGarment\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Clothing/WI_DefaultGarment.WI_DefaultGarment\"),bReferencesExternalWardrobeItem=True)))"
+        ],
+        "clips": {
+          "marcha": {
+            "asset": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Walk_Loop_F.AS_MH_Neutral_Walk_Loop_F",
+            "frame_times_seconds": [
+              0.2,
+              1.0,
+              1.8,
+              2.6,
+              3.4
+            ],
+            "joint_displacement_cm": 68.5703,
+            "body_changed_pixels": 50754,
+            "cloth_changed_pixels": 0
+          },
+          "carrera": {
+            "asset": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Run_Loop_F.AS_MH_Neutral_Run_Loop_F",
+            "frame_times_seconds": [
+              0.125,
+              0.625,
+              1.125,
+              1.625,
+              2.125
+            ],
+            "joint_displacement_cm": 59.8238,
+            "body_changed_pixels": 42577,
+            "cloth_changed_pixels": 0
+          },
+          "rom": {
+            "asset": "/MetaHumanCharacter/Optional/Animation/TemplateAnimations/Technical_Loops/BodyROM/mhc_body_rom_body.mhc_body_rom_body",
+            "frame_times_seconds": [
+              1.4116666793823243,
+              7.058333396911621,
+              12.705000114440919,
+              18.351666831970217,
+              23.99833354949951
+            ],
+            "joint_displacement_cm": 103.2086,
+            "body_changed_pixels": 53741,
+            "cloth_changed_pixels": 0
+          }
+        }
+      },
+      "candidate": {
+        "components": {
+          "Body": {
+            "parent": "Root",
+            "bone_count": 342,
+            "pelvis_index": 1,
+            "thigh_index": 309,
+            "leader": null
+          },
+          "Face": {
+            "parent": "Body",
+            "bone_count": 875,
+            "pelvis_index": 1,
+            "thigh_index": -1,
+            "leader": null
+          },
+          "ChaosClothComponent_0": {
+            "parent": "Body",
+            "bone_count": 342,
+            "pelvis_index": 1,
+            "thigh_index": 309,
+            "leader": "Body"
+          }
+        },
+        "persisted_items": [
+          "<Struct 'MetaHumanPaletteItemKey' (0x00000229E74AFA40) {references_external_wardrobe_item: True}>"
+        ],
+        "selections": [
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Hair\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Updo.WI_Hair_S_Updo\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Updo.WI_Hair_S_Updo\"),bReferencesExternalWardrobeItem=True)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Eyelashes\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_L_ThickCurl.WI_Eyelashes_L_ThickCurl\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_L_ThickCurl.WI_Eyelashes_L_ThickCurl\"),bReferencesExternalWardrobeItem=True)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Eyebrows\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Natural.WI_Eyebrows_M_Natural\",AssetIdentifier=\"/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Natural.WI_Eyebrows_M_Natural\"),bReferencesExternalWardrobeItem=True)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Character\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/MH_NPC02_Validacion.MH_NPC02_Validacion\",AssetIdentifier=\"/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/MH_NPC02_Validacion.MH_NPC02_Validacion\"),bReferencesExternalWardrobeItem=False)))",
+          "(Selection=(ParentItemPath=(ParentItems=,Item=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=None,AssetIdentifier=None),bReferencesExternalWardrobeItem=False)),SlotName=\"Outfits\",SelectedItem=(Variation=\"\",PrincipalAssetOrExternalWardrobeItem=(Asset=\"/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/WI_OA_NPC02_CamisetaBasic.WI_OA_NPC02_CamisetaBasic\",AssetIdentifier=\"/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/WI_OA_NPC02_CamisetaBasic.WI_OA_NPC02_CamisetaBasic\"),bReferencesExternalWardrobeItem=True)))"
+        ],
+        "clips": {
+          "marcha": {
+            "asset": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Walk_Loop_F.AS_MH_Neutral_Walk_Loop_F",
+            "frame_times_seconds": [
+              0.2,
+              1.0,
+              1.8,
+              2.6,
+              3.4
+            ],
+            "joint_displacement_cm": 68.5925,
+            "body_changed_pixels": 88905,
+            "cloth_changed_pixels": 0
+          },
+          "carrera": {
+            "asset": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Run_Loop_F.AS_MH_Neutral_Run_Loop_F",
+            "frame_times_seconds": [
+              0.125,
+              0.625,
+              1.125,
+              1.625,
+              2.125
+            ],
+            "joint_displacement_cm": 59.8419,
+            "body_changed_pixels": 71625,
+            "cloth_changed_pixels": 0
+          },
+          "rom": {
+            "asset": "/MetaHumanCharacter/Optional/Animation/TemplateAnimations/Technical_Loops/BodyROM/mhc_body_rom_body.mhc_body_rom_body",
+            "frame_times_seconds": [
+              1.4116666793823243,
+              7.058333396911621,
+              12.705000114440919,
+              18.351666831970217,
+              23.99833354949951
+            ],
+            "joint_displacement_cm": 103.1393,
+            "body_changed_pixels": 93614,
+            "cloth_changed_pixels": 0
+          }
+        }
+      },
+      "verdicts": {
+        "marcha": "invalid_control",
+        "carrera": "invalid_control",
+        "rom": "invalid_control"
+      }
+    },
+    "first_assembly": {
+      "rig_seconds": 60.683,
+      "can_build": false,
+      "seconds": 60.729
+    },
+    "assembly_with_existing_rig": {
+      "can_build_with_existing_rig": true,
+      "can_build": true,
+      "error": "Cannot break links when duplicating CR_MetaHuman_HeadMovement_IK_Proc and Face_ControlBoard_CtrlRig.",
+      "seconds": 120.929
+    },
+    "native_creator": {
+      "setup": "Rig de solo articulaciones, actor MetaHumanInvisibleDrivingActor, LOD 0.",
+      "results": {
+        "Basic": {
+          "marcha": [
+            {
+              "time_seconds": 0.6179960370063782,
+              "cloth_motion_cm": 0.0,
+              "body_motion_cm": 0.0,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1,
+                "Body/torso_superior": 20
+              },
+              "cloth_self_contacts": 38,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 33.34,
+              "knee_flexion_degrees": 46.24,
+              "shoulder_heading_deg": -177.0
+            },
+            {
+              "time_seconds": 0.9100019931793213,
+              "cloth_motion_cm": 17.602,
+              "body_motion_cm": 114.08,
+              "crossings_by_region": {
+                "Body/torso_superior": 5
+              },
+              "cloth_self_contacts": 22,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 44.46,
+              "knee_flexion_degrees": 8.38,
+              "shoulder_heading_deg": 175.59
+            },
+            {
+              "time_seconds": 1.291797161102295,
+              "cloth_motion_cm": 10.924,
+              "body_motion_cm": 62.097,
+              "crossings_by_region": {
+                "Body/torso_superior": 15
+              },
+              "cloth_self_contacts": 26,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 34.6,
+              "knee_flexion_degrees": 6.82,
+              "shoulder_heading_deg": -171.42
+            },
+            {
+              "time_seconds": 1.7068573236465454,
+              "cloth_motion_cm": 10.152,
+              "body_motion_cm": 37.878,
+              "crossings_by_region": {
+                "Body/torso_superior": 23
+              },
+              "cloth_self_contacts": 40,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 32.69,
+              "knee_flexion_degrees": 65.93,
+              "shoulder_heading_deg": 178.62
+            },
+            {
+              "time_seconds": 2.2365047931671143,
+              "cloth_motion_cm": 10.844,
+              "body_motion_cm": 70.935,
+              "crossings_by_region": {
+                "Body/torso_superior": 15
+              },
+              "cloth_self_contacts": 26,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 35.66,
+              "knee_flexion_degrees": 11.17,
+              "shoulder_heading_deg": -173.69
+            },
+            {
+              "time_seconds": 2.6879055500030518,
+              "cloth_motion_cm": 9.213,
+              "body_motion_cm": 33.287,
+              "crossings_by_region": {
+                "Body/torso_superior": 20
+              },
+              "cloth_self_contacts": 47,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 34.15,
+              "knee_flexion_degrees": 70.89,
+              "shoulder_heading_deg": -179.36
+            }
+          ],
+          "carrera": [
+            {
+              "time_seconds": 0.30000096559524536,
+              "cloth_motion_cm": 0.0,
+              "body_motion_cm": 0.0,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 12,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 83.7,
+              "knee_flexion_degrees": 89.72,
+              "shoulder_heading_deg": -161.76
+            },
+            {
+              "time_seconds": 0.5798523426055908,
+              "cloth_motion_cm": 36.09,
+              "body_motion_cm": 134.0,
+              "crossings_by_region": {},
+              "cloth_self_contacts": 2,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 104.4,
+              "knee_flexion_degrees": 26.43,
+              "shoulder_heading_deg": 161.69
+            },
+            {
+              "time_seconds": 0.9436981678009033,
+              "cloth_motion_cm": 12.451,
+              "body_motion_cm": 18.086,
+              "crossings_by_region": {
+                "Body/falda_bajo": 11
+              },
+              "cloth_self_contacts": 12,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 92.32,
+              "knee_flexion_degrees": 109.73,
+              "shoulder_heading_deg": -165.21
+            },
+            {
+              "time_seconds": 1.3746284246444702,
+              "cloth_motion_cm": 7.056,
+              "body_motion_cm": 71.837,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 12,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 67.5,
+              "knee_flexion_degrees": 34.75,
+              "shoulder_heading_deg": -168.21
+            },
+            {
+              "time_seconds": 1.9046353101730347,
+              "cloth_motion_cm": 22.501,
+              "body_motion_cm": 107.897,
+              "crossings_by_region": {},
+              "cloth_self_contacts": 3,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 70.72,
+              "knee_flexion_degrees": 47.69,
+              "shoulder_heading_deg": 172.17
+            },
+            {
+              "time_seconds": 2.3513054847717285,
+              "cloth_motion_cm": 38.654,
+              "body_motion_cm": 98.76,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 5,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 114.8,
+              "knee_flexion_degrees": 77.8,
+              "shoulder_heading_deg": 164.56
+            }
+          ],
+          "rom": [
+            {
+              "time_seconds": 0.4812423288822174,
+              "cloth_motion_cm": 0.0,
+              "body_motion_cm": 0.0,
+              "crossings_by_region": {
+                "Body/torso_superior": 49
+              },
+              "cloth_self_contacts": 68,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 21.72,
+              "knee_flexion_degrees": 19.04,
+              "shoulder_heading_deg": -172.23
+            },
+            {
+              "time_seconds": 2.478023052215576,
+              "cloth_motion_cm": 15.194,
+              "body_motion_cm": 49.007,
+              "crossings_by_region": {
+                "Body/torso_inferior_cadera": 23,
+                "Body/torso_superior": 88
+              },
+              "cloth_self_contacts": 133,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 71.33,
+              "knee_flexion_degrees": 18.17,
+              "shoulder_heading_deg": 150.53
+            },
+            {
+              "time_seconds": 5.474416732788086,
+              "cloth_motion_cm": 13.679,
+              "body_motion_cm": 69.593,
+              "crossings_by_region": {
+                "Body/torso_inferior_cadera": 23,
+                "Body/torso_superior": 134
+              },
+              "cloth_self_contacts": 190,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 62.87,
+              "knee_flexion_degrees": 20.29,
+              "shoulder_heading_deg": -159.48
+            },
+            {
+              "time_seconds": 9.488245010375977,
+              "cloth_motion_cm": 5.468,
+              "body_motion_cm": 8.853,
+              "crossings_by_region": {
+                "Body/torso_inferior_cadera": 9,
+                "Body/torso_superior": 85
+              },
+              "cloth_self_contacts": 131,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 21.61,
+              "knee_flexion_degrees": 17.2,
+              "shoulder_heading_deg": -179.97
+            },
+            {
+              "time_seconds": 14.485479354858398,
+              "cloth_motion_cm": 63.58,
+              "body_motion_cm": 92.888,
+              "crossings_by_region": {
+                "Body/falda_bajo": 15
+              },
+              "cloth_self_contacts": 26,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 20.55,
+              "knee_flexion_degrees": 31.66,
+              "shoulder_heading_deg": -178.56
+            },
+            {
+              "time_seconds": 20.484466552734375,
+              "cloth_motion_cm": 38.191,
+              "body_motion_cm": 100.171,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 4,
+              "cloth_triangles": 2800,
+              "elbow_flexion_degrees": 19.16,
+              "knee_flexion_degrees": 110.74,
+              "shoulder_heading_deg": -176.68
+            }
+          ]
+        },
+        "Epic": {
+          "marcha": [
+            {
+              "time_seconds": 0.301669716835022,
+              "cloth_motion_cm": 0.0,
+              "body_motion_cm": 0.0,
+              "crossings_by_region": {
+                "Body/falda_bajo": 184,
+                "Body/torso_inferior_cadera": 84,
+                "Body/torso_superior": 225
+              },
+              "cloth_self_contacts": 168,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 36.21,
+              "knee_flexion_degrees": 7.11,
+              "shoulder_heading_deg": -172.68
+            },
+            {
+              "time_seconds": 0.5781522393226624,
+              "cloth_motion_cm": 12.636,
+              "body_motion_cm": 57.427,
+              "crossings_by_region": {
+                "Body/falda_bajo": 187,
+                "Body/torso_inferior_cadera": 84,
+                "Body/torso_superior": 225
+              },
+              "cloth_self_contacts": 173,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 33.08,
+              "knee_flexion_degrees": 32.28,
+              "shoulder_heading_deg": -175.49
+            },
+            {
+              "time_seconds": 0.9563292264938354,
+              "cloth_motion_cm": 25.649,
+              "body_motion_cm": 64.64,
+              "crossings_by_region": {
+                "Body/falda_bajo": 187,
+                "Body/torso_inferior_cadera": 84,
+                "Body/torso_superior": 255
+              },
+              "cloth_self_contacts": 73,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 46.47,
+              "knee_flexion_degrees": 3.81,
+              "shoulder_heading_deg": 176.82
+            },
+            {
+              "time_seconds": 1.3836332559585571,
+              "cloth_motion_cm": 6.447,
+              "body_motion_cm": 32.993,
+              "crossings_by_region": {
+                "Body/falda_bajo": 184,
+                "Body/torso_inferior_cadera": 84,
+                "Body/torso_superior": 218
+              },
+              "cloth_self_contacts": 233,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 35.29,
+              "knee_flexion_degrees": 15.92,
+              "shoulder_heading_deg": -170.31
+            },
+            {
+              "time_seconds": 1.913452386856079,
+              "cloth_motion_cm": 20.56,
+              "body_motion_cm": 65.984,
+              "crossings_by_region": {
+                "Body/falda_bajo": 186,
+                "Body/torso_inferior_cadera": 84,
+                "Body/torso_superior": 283
+              },
+              "cloth_self_contacts": 81,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 43.88,
+              "knee_flexion_degrees": 5.99,
+              "shoulder_heading_deg": 172.55
+            },
+            {
+              "time_seconds": 2.3561320304870605,
+              "cloth_motion_cm": 5.445,
+              "body_motion_cm": 32.392,
+              "crossings_by_region": {
+                "Body/falda_bajo": 184,
+                "Body/torso_inferior_cadera": 84,
+                "Body/torso_superior": 218
+              },
+              "cloth_self_contacts": 244,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 35.29,
+              "knee_flexion_degrees": 19.31,
+              "shoulder_heading_deg": -170.4
+            }
+          ],
+          "carrera": [
+            {
+              "time_seconds": 0.30000054836273193,
+              "cloth_motion_cm": 0.0,
+              "body_motion_cm": 0.0,
+              "crossings_by_region": {
+                "Body/cuello_hombros": 51,
+                "Body/falda_bajo": 198,
+                "Body/torso_inferior_cadera": 84,
+                "Body/torso_superior": 175
+              },
+              "cloth_self_contacts": 227,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 83.7,
+              "knee_flexion_degrees": 89.72,
+              "shoulder_heading_deg": -161.76
+            },
+            {
+              "time_seconds": 0.577809751033783,
+              "cloth_motion_cm": 27.518,
+              "body_motion_cm": 134.125,
+              "crossings_by_region": {
+                "Body/cuello_hombros": 52,
+                "Body/falda_bajo": 184,
+                "Body/torso_inferior_cadera": 84,
+                "Body/torso_superior": 164
+              },
+              "cloth_self_contacts": 125,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 104.85,
+              "knee_flexion_degrees": 26.51,
+              "shoulder_heading_deg": 161.66
+            },
+            {
+              "time_seconds": 0.9412763714790344,
+              "cloth_motion_cm": 8.644,
+              "body_motion_cm": 17.254,
+              "crossings_by_region": {
+                "Body/falda_bajo": 221,
+                "Body/torso_inferior_cadera": 84,
+                "Body/torso_superior": 216
+              },
+              "cloth_self_contacts": 241,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 92.18,
+              "knee_flexion_degrees": 108.17,
+              "shoulder_heading_deg": -164.99
+            },
+            {
+              "time_seconds": 1.3701362609863281,
+              "cloth_motion_cm": 6.315,
+              "body_motion_cm": 73.682,
+              "crossings_by_region": {
+                "Body/cuello_hombros": 42,
+                "Body/falda_bajo": 188,
+                "Body/torso_inferior_cadera": 84,
+                "Body/torso_superior": 181
+              },
+              "cloth_self_contacts": 113,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 67.1,
+              "knee_flexion_degrees": 35.87,
+              "shoulder_heading_deg": -169.39
+            },
+            {
+              "time_seconds": 1.8988010883331299,
+              "cloth_motion_cm": 21.278,
+              "body_motion_cm": 110.567,
+              "crossings_by_region": {
+                "Body/falda_bajo": 251,
+                "Body/torso_inferior_cadera": 99,
+                "Body/torso_superior": 216
+              },
+              "cloth_self_contacts": 239,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 73.56,
+              "knee_flexion_degrees": 46.79,
+              "shoulder_heading_deg": 171.32
+            },
+            {
+              "time_seconds": 2.343766450881958,
+              "cloth_motion_cm": 28.915,
+              "body_motion_cm": 93.715,
+              "crossings_by_region": {
+                "Body/cuello_hombros": 94,
+                "Body/falda_bajo": 186,
+                "Body/torso_inferior_cadera": 84,
+                "Body/torso_superior": 123
+              },
+              "cloth_self_contacts": 133,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 113.37,
+              "knee_flexion_degrees": 82.73,
+              "shoulder_heading_deg": 166.11
+            }
+          ],
+          "rom": [
+            {
+              "time_seconds": 0.4723523259162903,
+              "cloth_motion_cm": 0.0,
+              "body_motion_cm": 0.0,
+              "crossings_by_region": {
+                "Body/falda_bajo": 184,
+                "Body/torso_inferior_cadera": 84,
+                "Body/torso_superior": 326
+              },
+              "cloth_self_contacts": 227,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 21.73,
+              "knee_flexion_degrees": 19.06,
+              "shoulder_heading_deg": -172.42
+            },
+            {
+              "time_seconds": 2.4667680263519287,
+              "cloth_motion_cm": 15.138,
+              "body_motion_cm": 48.47,
+              "crossings_by_region": {
+                "Body/falda_bajo": 184,
+                "Body/torso_inferior_cadera": 163,
+                "Body/torso_superior": 480
+              },
+              "cloth_self_contacts": 330,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 70.21,
+              "knee_flexion_degrees": 18.17,
+              "shoulder_heading_deg": 149.51
+            },
+            {
+              "time_seconds": 5.48133659362793,
+              "cloth_motion_cm": 10.901,
+              "body_motion_cm": 69.664,
+              "crossings_by_region": {
+                "Body/falda_bajo": 184,
+                "Body/torso_inferior_cadera": 165,
+                "Body/torso_superior": 580
+              },
+              "cloth_self_contacts": 355,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 62.85,
+              "knee_flexion_degrees": 20.28,
+              "shoulder_heading_deg": -159.49
+            },
+            {
+              "time_seconds": 9.477078437805176,
+              "cloth_motion_cm": 5.338,
+              "body_motion_cm": 8.97,
+              "crossings_by_region": {
+                "Body/falda_bajo": 185,
+                "Body/torso_inferior_cadera": 85,
+                "Body/torso_superior": 498
+              },
+              "cloth_self_contacts": 336,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 21.61,
+              "knee_flexion_degrees": 17.2,
+              "shoulder_heading_deg": -179.96
+            },
+            {
+              "time_seconds": 14.471811294555664,
+              "cloth_motion_cm": 53.786,
+              "body_motion_cm": 92.749,
+              "crossings_by_region": {
+                "Body/cuello_hombros": 95,
+                "Body/falda_bajo": 235,
+                "Body/torso_inferior_cadera": 103,
+                "Body/torso_superior": 207
+              },
+              "cloth_self_contacts": 572,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 20.54,
+              "knee_flexion_degrees": 31.79,
+              "shoulder_heading_deg": -178.44
+            },
+            {
+              "time_seconds": 20.46812629699707,
+              "cloth_motion_cm": 38.109,
+              "body_motion_cm": 100.28,
+              "crossings_by_region": {
+                "Body/cuello_hombros": 318,
+                "Body/falda_bajo": 189,
+                "Body/torso_inferior_cadera": 84,
+                "Body/torso_superior": 23
+              },
+              "cloth_self_contacts": 131,
+              "cloth_triangles": 24989,
+              "elbow_flexion_degrees": 19.17,
+              "knee_flexion_degrees": 110.54,
+              "shoulder_heading_deg": -176.68
+            }
+          ]
+        }
+      },
+      "coverage": {
+        "marcha": "ejecutada",
+        "carrera": "ejecutada",
+        "flexiones_y_torsion": "Body ROM",
+        "asiento": "SKIP"
+      },
+      "runtime": "SKIP"
+    },
+    "weight_transfer_comparison": {
+      "methods": {
+        "Basic": "InpaintWeights",
+        "Nearest": "ClosestPointOnSurface"
+      },
+      "identical_obj_files": 36,
+      "compared_obj_files": 36,
+      "record": {
+        "wardrobe": "/Game/NPC02_Civil_Weights/NPC02_BasicNearest/WI_OA_NPC02_BasicNearest.WI_OA_NPC02_BasicNearest",
+        "used_textures": [
+          "TShirtAlt_Normal",
+          "DefaultTexture",
+          "TShirt_Diffuse",
+          "TShirt_Rough",
+          "BaseFlattenLinearColor"
+        ],
+        "texture_parameters": {
+          "DiffuseColorMap": "TShirt_Diffuse",
+          "AmbientColorMap": "DefaultTexture",
+          "SpecularColorMap": "DefaultTexture",
+          "ShininessMap": "TShirt_Rough",
+          "EmissiveColorMap": "DefaultTexture",
+          "NormalMap": "TShirtAlt_Normal",
+          "AmbientOcclusionMap": "BaseFlattenLinearColor",
+          "OpacityMaskMap": "BaseFlattenLinearColor",
+          "OpacityMap": "BaseFlattenLinearColor"
+        },
+        "seconds": 73.279
+      },
+      "results": {
+        "Basic": {
+          "marcha": [
+            {
+              "time_seconds": 0.47999998927116394,
+              "requested_seconds": 0.48,
+              "body_motion_cm": 0.0,
+              "cloth_motion_cm": 0.0,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 29
+            },
+            {
+              "time_seconds": 1.0,
+              "requested_seconds": 1.0,
+              "body_motion_cm": 102.492,
+              "cloth_motion_cm": 21.586,
+              "crossings_by_region": {
+                "Body/torso_superior": 7
+              },
+              "cloth_self_contacts": 25
+            },
+            {
+              "time_seconds": 1.600000023841858,
+              "requested_seconds": 1.6,
+              "body_motion_cm": 23.048,
+              "cloth_motion_cm": 8.102,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1,
+                "Body/torso_superior": 20
+              },
+              "cloth_self_contacts": 29
+            },
+            {
+              "time_seconds": 2.200000047683716,
+              "requested_seconds": 2.2,
+              "body_motion_cm": 86.051,
+              "cloth_motion_cm": 16.108,
+              "crossings_by_region": {
+                "Body/torso_superior": 10
+              },
+              "cloth_self_contacts": 18
+            },
+            {
+              "time_seconds": 2.880000114440918,
+              "requested_seconds": 2.88,
+              "body_motion_cm": 84.474,
+              "cloth_motion_cm": 22.476,
+              "crossings_by_region": {
+                "Body/torso_superior": 15
+              },
+              "cloth_self_contacts": 23
+            },
+            {
+              "time_seconds": 3.4000000953674316,
+              "requested_seconds": 3.4,
+              "body_motion_cm": 15.126,
+              "cloth_motion_cm": 4.758,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 18
+            }
+          ],
+          "carrera": [
+            {
+              "time_seconds": 0.30000001192092896,
+              "requested_seconds": 0.3,
+              "body_motion_cm": 0.0,
+              "cloth_motion_cm": 0.0,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 13
+            },
+            {
+              "time_seconds": 0.625,
+              "requested_seconds": 0.625,
+              "body_motion_cm": 130.524,
+              "cloth_motion_cm": 33.793,
+              "crossings_by_region": {
+                "Body/falda_bajo": 6,
+                "Body/torso_inferior_cadera": 6
+              },
+              "cloth_self_contacts": 1
+            },
+            {
+              "time_seconds": 1.0,
+              "requested_seconds": 1.0,
+              "body_motion_cm": 40.715,
+              "cloth_motion_cm": 27.427,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 6
+            },
+            {
+              "time_seconds": 1.375,
+              "requested_seconds": 1.375,
+              "body_motion_cm": 79.58,
+              "cloth_motion_cm": 12.006,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 15
+            },
+            {
+              "time_seconds": 1.7999999523162842,
+              "requested_seconds": 1.7999999999999998,
+              "body_motion_cm": 138.203,
+              "cloth_motion_cm": 41.726,
+              "crossings_by_region": {},
+              "cloth_self_contacts": 2
+            },
+            {
+              "time_seconds": 2.125,
+              "requested_seconds": 2.125,
+              "body_motion_cm": 27.422,
+              "cloth_motion_cm": 4.839,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 9
+            }
+          ],
+          "rom": [
+            {
+              "time_seconds": 3.388000011444092,
+              "requested_seconds": 3.388000030517578,
+              "body_motion_cm": 0.0,
+              "cloth_motion_cm": 0.0,
+              "crossings_by_region": {
+                "Body/torso_inferior_cadera": 6,
+                "Body/torso_superior": 72
+              },
+              "cloth_self_contacts": 111
+            },
+            {
+              "time_seconds": 7.058333396911621,
+              "requested_seconds": 7.058333396911621,
+              "body_motion_cm": 14.524,
+              "cloth_motion_cm": 5.6,
+              "crossings_by_region": {
+                "Body/torso_inferior_cadera": 1,
+                "Body/torso_superior": 58
+              },
+              "cloth_self_contacts": 137
+            },
+            {
+              "time_seconds": 11.293333053588867,
+              "requested_seconds": 11.293333435058594,
+              "body_motion_cm": 53.094,
+              "cloth_motion_cm": 12.174,
+              "crossings_by_region": {
+                "Body/torso_superior": 44
+              },
+              "cloth_self_contacts": 50
+            },
+            {
+              "time_seconds": 15.52833366394043,
+              "requested_seconds": 15.528333473205567,
+              "body_motion_cm": 66.109,
+              "cloth_motion_cm": 63.41,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 12
+            },
+            {
+              "time_seconds": 20.328001022338867,
+              "requested_seconds": 20.32800018310547,
+              "body_motion_cm": 59.529,
+              "cloth_motion_cm": 39.383,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 4
+            },
+            {
+              "time_seconds": 23.998332977294922,
+              "requested_seconds": 23.99833354949951,
+              "body_motion_cm": 119.419,
+              "cloth_motion_cm": 65.768,
+              "crossings_by_region": {},
+              "cloth_self_contacts": 2
+            }
+          ]
+        },
+        "Nearest": {
+          "marcha": [
+            {
+              "time_seconds": 0.47999998927116394,
+              "requested_seconds": 0.48,
+              "body_motion_cm": 0.0,
+              "cloth_motion_cm": 0.0,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 29
+            },
+            {
+              "time_seconds": 1.0,
+              "requested_seconds": 1.0,
+              "body_motion_cm": 102.492,
+              "cloth_motion_cm": 21.586,
+              "crossings_by_region": {
+                "Body/torso_superior": 7
+              },
+              "cloth_self_contacts": 25
+            },
+            {
+              "time_seconds": 1.600000023841858,
+              "requested_seconds": 1.6,
+              "body_motion_cm": 23.048,
+              "cloth_motion_cm": 8.102,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1,
+                "Body/torso_superior": 20
+              },
+              "cloth_self_contacts": 29
+            },
+            {
+              "time_seconds": 2.200000047683716,
+              "requested_seconds": 2.2,
+              "body_motion_cm": 86.051,
+              "cloth_motion_cm": 16.108,
+              "crossings_by_region": {
+                "Body/torso_superior": 10
+              },
+              "cloth_self_contacts": 18
+            },
+            {
+              "time_seconds": 2.880000114440918,
+              "requested_seconds": 2.88,
+              "body_motion_cm": 84.474,
+              "cloth_motion_cm": 22.476,
+              "crossings_by_region": {
+                "Body/torso_superior": 15
+              },
+              "cloth_self_contacts": 23
+            },
+            {
+              "time_seconds": 3.4000000953674316,
+              "requested_seconds": 3.4,
+              "body_motion_cm": 15.126,
+              "cloth_motion_cm": 4.758,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 18
+            }
+          ],
+          "carrera": [
+            {
+              "time_seconds": 0.30000001192092896,
+              "requested_seconds": 0.3,
+              "body_motion_cm": 0.0,
+              "cloth_motion_cm": 0.0,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 13
+            },
+            {
+              "time_seconds": 0.625,
+              "requested_seconds": 0.625,
+              "body_motion_cm": 130.524,
+              "cloth_motion_cm": 33.793,
+              "crossings_by_region": {
+                "Body/falda_bajo": 6,
+                "Body/torso_inferior_cadera": 6
+              },
+              "cloth_self_contacts": 1
+            },
+            {
+              "time_seconds": 1.0,
+              "requested_seconds": 1.0,
+              "body_motion_cm": 40.715,
+              "cloth_motion_cm": 27.427,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 6
+            },
+            {
+              "time_seconds": 1.375,
+              "requested_seconds": 1.375,
+              "body_motion_cm": 79.58,
+              "cloth_motion_cm": 12.006,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 15
+            },
+            {
+              "time_seconds": 1.7999999523162842,
+              "requested_seconds": 1.7999999999999998,
+              "body_motion_cm": 138.203,
+              "cloth_motion_cm": 41.726,
+              "crossings_by_region": {},
+              "cloth_self_contacts": 2
+            },
+            {
+              "time_seconds": 2.125,
+              "requested_seconds": 2.125,
+              "body_motion_cm": 27.422,
+              "cloth_motion_cm": 4.839,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 9
+            }
+          ],
+          "rom": [
+            {
+              "time_seconds": 3.388000011444092,
+              "requested_seconds": 3.388000030517578,
+              "body_motion_cm": 0.0,
+              "cloth_motion_cm": 0.0,
+              "crossings_by_region": {
+                "Body/torso_inferior_cadera": 6,
+                "Body/torso_superior": 72
+              },
+              "cloth_self_contacts": 111
+            },
+            {
+              "time_seconds": 7.058333396911621,
+              "requested_seconds": 7.058333396911621,
+              "body_motion_cm": 14.524,
+              "cloth_motion_cm": 5.6,
+              "crossings_by_region": {
+                "Body/torso_inferior_cadera": 1,
+                "Body/torso_superior": 58
+              },
+              "cloth_self_contacts": 137
+            },
+            {
+              "time_seconds": 11.293333053588867,
+              "requested_seconds": 11.293333435058594,
+              "body_motion_cm": 53.094,
+              "cloth_motion_cm": 12.174,
+              "crossings_by_region": {
+                "Body/torso_superior": 44
+              },
+              "cloth_self_contacts": 50
+            },
+            {
+              "time_seconds": 15.52833366394043,
+              "requested_seconds": 15.528333473205567,
+              "body_motion_cm": 66.109,
+              "cloth_motion_cm": 63.41,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 12
+            },
+            {
+              "time_seconds": 20.328001022338867,
+              "requested_seconds": 20.32800018310547,
+              "body_motion_cm": 59.529,
+              "cloth_motion_cm": 39.383,
+              "crossings_by_region": {
+                "Body/falda_bajo": 1
+              },
+              "cloth_self_contacts": 4
+            },
+            {
+              "time_seconds": 23.998332977294922,
+              "requested_seconds": 23.99833354949951,
+              "body_motion_cm": 119.419,
+              "cloth_motion_cm": 65.768,
+              "crossings_by_region": {},
+              "cloth_self_contacts": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

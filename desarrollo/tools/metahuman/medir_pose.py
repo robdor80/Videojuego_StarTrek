@@ -141,13 +141,50 @@ def measure_transitions(folder, pose, sequences):
     return report
 
 
+
+def measure_creator(folder, output):
+    capture = json.loads((folder / "creator.json").read_text(encoding="utf-8"))
+    if not capture.get("complete") or capture.get("error"):
+        raise ValueError("La captura de Creator está incompleta.")
+    results = {}
+    for garment, item in capture["items"].items():
+        clips = results[garment] = {}
+        for clip, frames in item["clips"].items():
+            baseline = {}
+            rows = []
+            for index, frame in enumerate(frames):
+                samples = {}
+                metrics = {"time_seconds": frame["seconds"], "requested_seconds": frame["requested_seconds"]}
+                for part in ("body", "cloth"):
+                    samples[part] = mesh(folder / garment / f"{clip}_{index}_{part}_matrix.obj")
+                    points, faces = samples[part]
+                    first_points, first_faces = baseline.setdefault(part, (points, faces))
+                    if len(points) != len(first_points) or faces != first_faces:
+                        raise ValueError(f"{garment}/{clip}/{part}: topología variable entre muestras.")
+                    displacement = max((a - b).length for a, b in zip(points, first_points, strict=True))
+                    metrics[f"{part}_motion_cm"] = round(displacement * 100, 3)
+                contacts = compare(samples["cloth"], {"Body": samples["body"]}, frame["joints_cm"])
+                metrics["crossings_by_region"] = contacts["triangle_contacts"]
+                metrics["cloth_self_contacts"] = contacts["self_contacts"]
+                rows.append(metrics)
+            clips[clip] = rows
+    output.write_text(json.dumps(results, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return results
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--creator", action="store_true", help="Medir mallas evaluadas en Creator")
     parser.add_argument("--transitions", type=Path, help="Informe de distancias entre anatomías consecutivas")
     parser.add_argument("--sequence", action="append", default=[], help="Nombres de perfiles separados por coma")
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
+    if args.creator:
+        if args.transitions or args.sequence:
+            parser.error("--creator no admite el análisis de transiciones de talla.")
+        measure_creator(args.folder, args.output)
+        sys.exit()
     pose = main(args.folder, args.output)
     if args.transitions:
         if not args.sequence:

@@ -2,7 +2,9 @@
 
 #include "Animation/MeshDeformerGeometryReadback.h"
 #include "Components/SkinnedMeshComponent.h"
+#include "Components/SkeletalMeshComponent.h"
 #include "Engine/TextureRenderTarget2D.h"
+#include "Engine/World.h"
 #include "Misc/FileHelper.h"
 #include "TextureResource.h"
 #include "Misc/Paths.h"
@@ -108,6 +110,70 @@ FString UNPC02MeshProbeLibrary::ExportSkinning(USkinnedMeshComponent* Component,
     return FString::Printf(TEXT("lod=%d vertices=%d triangles=%d bone_frame=%u deformer=%d transform=%s"),
         LODIndex, PosedPoints.Num(), Indices.Num() / 3, Component->GetCurrentBoneTransformFrame(),
         Component->GetMeshDeformerInstanceForLOD(LODIndex) != nullptr, *Transform.ToString());
+}
+
+bool UNPC02MeshProbeLibrary::EvaluatePreviewAnimation(USkeletalMeshComponent* Body, float TimeSeconds)
+{
+    if (!Body || !Body->IsRegistered() || !Body->GetSingleNodeInstance())
+    {
+        return false;
+    }
+    Body->SetPosition(TimeSeconds, false);
+    Body->TickAnimation(0.0f, false);
+    Body->RefreshBoneTransforms();
+    Body->RefreshFollowerComponents();
+    Body->MarkRenderDynamicDataDirty();
+    for (const TWeakObjectPtr<USkinnedMeshComponent>& Entry : Body->GetFollowerPoseComponents())
+    {
+        if (USkinnedMeshComponent* Follower = Entry.Get(); Follower && Follower->IsRegistered())
+        {
+            Follower->RefreshBoneTransforms();
+            Follower->MarkRenderDynamicDataDirty();
+        }
+    }
+    Body->GetWorld()->SendAllEndOfFrameUpdates();
+    return true;
+}
+
+FString UNPC02MeshProbeLibrary::ExportMatrixSkinning(USkinnedMeshComponent* Component, const FString& Directory, const FString& Tag)
+{
+    if (!Component || !Component->IsRegistered() || !Component->GetMeshObject())
+    {
+        return TEXT("error: render object unavailable");
+    }
+    const FSkeletalMeshRenderData* RenderData = Component->GetSkeletalMeshRenderData();
+    const int32 LODIndex = Component->GetPredictedLODLevel();
+    if (!RenderData || !RenderData->LODRenderData.IsValidIndex(LODIndex))
+    {
+        return TEXT("error: LOD unavailable");
+    }
+    const FSkinWeightVertexBuffer* Weights = Component->GetSkinWeightBuffer(LODIndex);
+    if (!Weights)
+    {
+        return TEXT("error: skin weights unavailable");
+    }
+    const FSkeletalMeshLODRenderData& LOD = RenderData->LODRenderData[LODIndex];
+    TArray<FMatrix44f> RefToLocal;
+    Component->CacheRefToLocalMatrices(RefToLocal);
+    if (RefToLocal.IsEmpty())
+    {
+        return TEXT("error: skinning matrices unavailable");
+    }
+    TArray<FVector3f> Points;
+    USkinnedMeshComponent::ComputeSkinnedPositions(Component, Points, RefToLocal, LOD, *Weights);
+    const TArray<uint32> Indices = VisibleIndices(*Component, LODIndex, LOD);
+    if (!WriteOBJ(Points, Indices, Component->GetComponentTransform(), FPaths::Combine(Directory, Tag + TEXT("_matrix.obj"))))
+    {
+        return TEXT("error: failed to write matrix skinning");
+    }
+    float MaxDisplacementCm = 0.0f;
+    const auto& Buffer = LOD.StaticVertexBuffers.PositionVertexBuffer;
+    for (int32 Index = 0; Index < Points.Num(); ++Index)
+    {
+        MaxDisplacementCm = FMath::Max(MaxDisplacementCm, FVector3f::Distance(Points[Index], Buffer.VertexPosition(Index)));
+    }
+    return FString::Printf(TEXT("lod=%d vertices=%d bones=%d leader_map=%d max_bind_delta_cm=%.6f"),
+        LODIndex, Points.Num(), RefToLocal.Num(), Component->GetLeaderBoneMap().Num(), MaxDisplacementCm);
 }
 
 bool UNPC02MeshProbeLibrary::QueueGPUCapture(USkinnedMeshComponent* Component, const FString& FilePath)

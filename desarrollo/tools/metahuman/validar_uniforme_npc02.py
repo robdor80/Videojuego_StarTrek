@@ -132,6 +132,9 @@ def sample_skinning(actor, name):
         if label not in ('Body', 'Face') and not isinstance(component, u.ChaosClothComponent):
             continue
         tag = f'{name}_{label}'
+        if os.environ.get('NPC02_CAPTURE_MATRIX') == '1':
+            result[label] = {'matrix': probe.export_matrix_skinning(component, str(WORK), tag)}
+            continue
         result[label] = {'cpu': probe.export_skinning(component, str(WORK), tag)}
         output = WORK / (tag + '_gpu.obj')
         result[label]['gpu_requested'] = probe.queue_gpu_capture(component, str(output))
@@ -250,11 +253,31 @@ def run():
                       if c.get_name() in ('Body', 'Face') or isinstance(c, u.ChaosClothComponent)]
         bind_leader = os.environ.get('NPC02_CAPTURE_MOTION_BIND_LEADER') == '1'
         REPORT['motion_cloth_leader_override'] = bind_leader
+        skin_only = os.environ.get('NPC02_CAPTURE_MOTION_SKIN_ONLY') == '1'
+        REPORT['motion_cloth_skin_only'] = skin_only
+        if skin_only:
+            for component in components:
+                if isinstance(component, u.ChaosClothComponent):
+                    component.set_enable_simulation(False)
         if bind_leader:
             for component in components:
                 if isinstance(component, u.ChaosClothComponent):
                     component.set_leader_pose_component(body_component, True, False)
         bones = ('hand_r', 'foot_l', 'foot_r', 'calf_l', 'spine_05', 'pelvis')
+        REPORT['motion_components'] = {}
+        for component in components:
+            data = REPORT['motion_components'][component.get_name()] = {}
+            methods = {'parent':('get_attach_parent',()),'bone_count':('get_num_bones',()),
+                       'pelvis_index':('get_bone_index',('pelvis',)), 'thigh_index':('get_bone_index',('thigh_l',))}
+            for key, (method, args) in methods.items():
+                if hasattr(component, method):
+                    value = getattr(component, method)(*args)
+                    data[key] = value.get_name() if isinstance(value, u.Object) else value
+            try:
+                leader = component.get_editor_property('leader_pose_component')
+                data['leader'] = leader.get_name() if leader else None
+            except Exception:
+                pass
         clips = {
             'marcha': 'UEFNAnimPreset/Locomotion/AS_MH_Neutral_Walk_Loop_F',
             'carrera': 'UEFNAnimPreset/Locomotion/AS_MH_Neutral_Run_Loop_F',
@@ -271,15 +294,30 @@ def run():
                 body_component.set_play_rate(0.0)
                 yield .6
                 for frame, fraction in enumerate((.05, .25, .45, .65, .85)):
-                    body_component.set_position(fraction * clip.get_play_length(), False)
+                    seconds = fraction * clip.get_play_length()
+                    if os.environ.get('NPC02_CAPTURE_EVALUATE_ANIMATION') == '1':
+                        must(u.NPC02MeshProbeLibrary.evaluate_preview_animation(body_component, seconds),
+                             'Evaluate preview animation')
+                    else:
+                        body_component.set_position(seconds, False)
                     yield .55
                     tag = f'anim_{label}_{frame}'
+                    render(tag, ANGLES['tres_cuartos'])
+                    if os.environ.get('NPC02_CAPTURE_MOTION_DEPTH') == '1':
+                        depth = sample_depth(actor, tag)
+                    else:
+                        depth = {}
                     entry['frames'][tag] = {
                         'time_seconds': fraction * clip.get_play_length(),
+                        'render_depth': depth,
                         'joints_cm': {bone: vector(body_component.get_socket_location(bone)) for bone in bones},
                         'skinning': sample_skinning(actor, tag),
+                        'component_sockets_cm': {
+                            comp.get_name(): {bone: vector(comp.get_socket_location(bone))
+                                              for bone in ('pelvis','thigh_l','calf_l','hand_r')}
+                            for comp in components
+                        },
                     }
-                    render(tag, ANGLES['tres_cuartos'])
                     yield .3
                 poses = [row['joints_cm'] for row in entry['frames'].values()]
                 entry['max_joint_change_cm'] = round(max(
@@ -346,8 +384,11 @@ try:
     sub=u.get_editor_subsystem(u.MetaHumanCharacterEditorSubsystem)
     world=must(u.EditorLoadingAndSavingUtils.new_blank_map(False),'Create unsaved capture map')
     mh=must(u.load_asset(BASE+'/MH_NPC02_Validacion'),'Load saved MetaHuman')
-    wi=must(u.load_asset(BASE+'/WI_OA_'+LABEL),'Load saved wardrobe item')
+    custom_wardrobe = os.environ.get('NPC02_CAPTURE_WARDROBE')
+    wi=must(u.load_asset(custom_wardrobe or BASE+'/WI_OA_'+LABEL),'Load saved wardrobe item')
     collection=mh.internal_collection
+    if custom_wardrobe and not collection.get_item_keys_for_wardrobe_item(wi):
+        collection.try_add_item_from_wardrobe_item('Outfits', wi)
     REPORT['persisted_items']=[str(k) for k in collection.get_item_keys_for_wardrobe_item(wi)]
     REPORT['instance_api']=[k for k in dir(collection.default_instance) if any(s in k for s in ('slot','assembl','item'))]
     key=must(list(collection.get_item_keys_for_wardrobe_item(wi)), 'Persisted wardrobe registration')[0]

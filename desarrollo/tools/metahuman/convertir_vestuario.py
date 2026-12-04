@@ -48,7 +48,7 @@ def evaluate_and_save(editor, asset):
     require(editor.save_loaded_asset(asset, False), f"guardado de {name}")
 
 
-def build_cloth(tool, editor, mesh, body, destination, label):
+def build_cloth(tool, editor, mesh, body, destination, label, transfer_method):
     cloth = create_from_template(tool, CLOTH_CLASS, CLOTH_TEMPLATE, destination, "CA_" + label)
     graph = graph_for(cloth)
     nodes = unreal.DataflowEditorBlueprintLibrary
@@ -65,7 +65,7 @@ def build_cloth(tool, editor, mesh, body, destination, label):
         ("DressWeights", "SkeletalMesh", asset_reference(body)),
         ("DressWeights", "TargetMeshType", "Render"),
         ("DressWeights", "RenderMeshSourceType", "SkeletalMesh"),
-        ("DressWeights", "TransferMethod", "InpaintWeights"),
+        ("DressWeights", "TransferMethod", transfer_method),
     )
     for node, prop, value in settings:
         require(nodes.set_dataflow_node_property(graph, node, prop, value), f"{node}.{prop}")
@@ -189,6 +189,9 @@ def resolve_sizes(config):
 def convert(config):
     if not (Path(unreal.Paths.project_dir()).resolve() / "NPC_MetaHuman_LAB.uproject").is_file():
         raise RuntimeError("Ejecutar exclusivamente en NPC_MetaHuman_LAB.")
+    transfer_method = config.get("transfer_method", "InpaintWeights")
+    if transfer_method not in ("InpaintWeights", "ClosestPointOnSurface"):
+        raise ValueError(f"Método de transferencia de pesos desconocido: {transfer_method}")
     destination = config["destination"]
     label = destination.rsplit("/", 1)[-1]
     if not re.fullmatch(r"/Game/(?:[A-Za-z0-9_]+/)*NPC02_[A-Za-z0-9_]+", destination):
@@ -205,7 +208,7 @@ def convert(config):
         cloth = garment
         if isinstance(garment, unreal.StaticMesh):
             cloth_label = label if len(sizes) == 1 else label + "_" + name
-            cloth = build_cloth(tool, editor, garment, body, destination, cloth_label)
+            cloth = build_cloth(tool, editor, garment, body, destination, cloth_label, transfer_method)
         sources.append((name, cloth, body))
     outfit = build_outfit(tool, editor, sources, destination, label)
     wardrobe = build_wardrobe(editor, outfit, destination, label)
