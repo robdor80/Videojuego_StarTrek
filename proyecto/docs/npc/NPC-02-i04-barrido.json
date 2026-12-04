@@ -1,0 +1,170 @@
+{
+  "barrido_height_0": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_height_1": {
+    "Height": 170.25,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_height_2": {
+    "Height": 170.5,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_height_3": {
+    "Height": 170.75,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_chest_0": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_chest_1": {
+    "Height": 170,
+    "Chest": 82.5,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_chest_2": {
+    "Height": 170,
+    "Chest": 83,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_chest_3": {
+    "Height": 170,
+    "Chest": 83.5,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_waist_0": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_waist_1": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57.25,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_waist_2": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57.5,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_waist_3": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57.75,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_hip_0": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_hip_1": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90.5,
+    "Fat": -2
+  },
+  "barrido_hip_2": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 91,
+    "Fat": -2
+  },
+  "barrido_hip_3": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 91.5,
+    "Fat": -2
+  },
+  "barrido_fat_0": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "barrido_fat_1": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -1.965
+  },
+  "barrido_fat_2": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -1.93
+  },
+  "barrido_fat_3": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -1.895
+  },
+  "barrido_comb_3": {
+    "Height": 170.75,
+    "Chest": 83.5,
+    "Waist": 57.75,
+    "Hip": 91.5,
+    "Fat": -1.895
+  },
+  "barrido_comb_2": {
+    "Height": 170.5,
+    "Chest": 83,
+    "Waist": 57.5,
+    "Hip": 91,
+    "Fat": -1.93
+  },
+  "barrido_comb_1": {
+    "Height": 170.25,
+    "Chest": 82.5,
+    "Waist": 57.25,
+    "Hip": 90.5,
+    "Fat": -1.965
+  },
+  "barrido_comb_0": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2
+  }
+}

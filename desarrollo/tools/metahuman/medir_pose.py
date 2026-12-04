@@ -79,7 +79,16 @@ def compare(garment, parts, anchors):
 def main(folder, output):
     capture = json.loads((folder / "visual_final.json").read_text(encoding="utf-8"))
     report = {}
-    for name, row in capture["profiles"].items():
+    rows = dict(capture["profiles"])
+    base = next((row for row in rows.values() if "anatomical_joints_cm" in row), None)
+    if base:
+        for clip in capture.get("animation", {}).values():
+            for name, frame in clip.get("frames", {}).items():
+                rows[name] = {**base, "skinning": frame["skinning"]}
+        for name, skinning in capture.get("lod", {}).items():
+            if "Body" in skinning and "Face" in skinning:
+                rows[name] = {**base, "skinning": skinning}
+    for name, row in rows.items():
         if "skinning" not in row:
             continue
         modes = {}

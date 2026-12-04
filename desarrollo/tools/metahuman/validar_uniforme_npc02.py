@@ -237,25 +237,76 @@ def run():
             flush()
         if os.environ.get('NPC02_CAPTURE_MOTION') != '1':
             return
-        try:
-            apply_profile({}, reset=True)
-            yield 3
-            body_component = next(c for c in actor.get_components_by_class(u.SkeletalMeshComponent) if c.get_name() == 'Body')
-            clip = must(u.load_asset('/MetaHumanCharacter/Optional/Animation/TemplateAnimations/Technical_Loops/BodyROM/mhc_body_rom_body'),'Load BodyROM')
-            body_component.set_update_animation_in_editor(True)
-            body_component.play_animation(clip,False)
-            body_component.set_play_rate(0.0)
-            changes=[]
-            for frame, offset in enumerate((0.2,0.35,0.5)):
-                body_component.set_position(offset * clip.get_play_length(),False)
-                yield 0.6
-                hand=vector(body_component.get_socket_location('hand_r'))
-                changes.append(hand)
-                render(f'anim_rom_{frame}',ANGLES['tres_cuartos'])
-                yield 0.4
-            REPORT['animation']={'clip':clip.get_path_name(),'right_hand_cm':changes,'motion_observed':len({tuple(p) for p in changes})>1}
-        except Exception:
-            REPORT['animation']={'error':traceback.format_exc()}
+        if actor is not None:
+            actors.destroy_actor(actor)
+        apply_profile({}, reset=True)
+        actor = must(sub.spawn_meta_human_actor(mh, True), 'Spawn motion preview')
+        yield 3
+        body_component = next(c for c in actor.get_components_by_class(u.SkeletalMeshComponent)
+                              if c.get_name() == 'Body')
+        body_component.set_update_animation_in_editor(True)
+        body_component.visibility_based_anim_tick_option = u.VisibilityBasedAnimTickOption.ALWAYS_TICK_POSE_AND_REFRESH_BONES
+        components = [c for c in actor.get_components_by_class(u.SkinnedMeshComponent)
+                      if c.get_name() in ('Body', 'Face') or isinstance(c, u.ChaosClothComponent)]
+        bind_leader = os.environ.get('NPC02_CAPTURE_MOTION_BIND_LEADER') == '1'
+        REPORT['motion_cloth_leader_override'] = bind_leader
+        if bind_leader:
+            for component in components:
+                if isinstance(component, u.ChaosClothComponent):
+                    component.set_leader_pose_component(body_component, True, False)
+        bones = ('hand_r', 'foot_l', 'foot_r', 'calf_l', 'spine_05', 'pelvis')
+        clips = {
+            'marcha': 'UEFNAnimPreset/Locomotion/AS_MH_Neutral_Walk_Loop_F',
+            'carrera': 'UEFNAnimPreset/Locomotion/AS_MH_Neutral_Run_Loop_F',
+            'rom': 'TemplateAnimations/Technical_Loops/BodyROM/mhc_body_rom_body',
+        }
+        REPORT['animation'] = {}
+        for label, path in clips.items():
+            entry = REPORT['animation'][label] = {}
+            try:
+                clip = must(u.load_asset('/MetaHumanCharacter/Optional/Animation/' + path), 'Load ' + path)
+                entry['clip'] = clip.get_path_name()
+                entry['frames'] = {}
+                body_component.play_animation(clip, False)
+                body_component.set_play_rate(0.0)
+                yield .6
+                for frame, fraction in enumerate((.05, .25, .45, .65, .85)):
+                    body_component.set_position(fraction * clip.get_play_length(), False)
+                    yield .55
+                    tag = f'anim_{label}_{frame}'
+                    entry['frames'][tag] = {
+                        'time_seconds': fraction * clip.get_play_length(),
+                        'joints_cm': {bone: vector(body_component.get_socket_location(bone)) for bone in bones},
+                        'skinning': sample_skinning(actor, tag),
+                    }
+                    render(tag, ANGLES['tres_cuartos'])
+                    yield .3
+                poses = [row['joints_cm'] for row in entry['frames'].values()]
+                entry['max_joint_change_cm'] = round(max(
+                    (sum((a - b) ** 2 for a, b in zip(pose[bone], poses[0][bone])) ** .5)
+                    for pose in poses for bone in bones), 4)
+                entry['motion_observed'] = entry['max_joint_change_cm'] > .1
+            except Exception:
+                entry['error'] = traceback.format_exc()
+            flush()
+        REPORT['lod'] = {}
+        if hasattr(u, 'LODSyncComponent'):
+            sync = actor.get_component_by_class(u.LODSyncComponent)
+            if sync:
+                for lod in (0, 1, 2, 3, 0):
+                    label = f'lod_{lod}_step_{len(REPORT["lod"])}'
+                    try:
+                        sync.set_editor_property('forced_lod', lod)
+                        if bind_leader:
+                            for component in components:
+                                component.set_forced_lod(lod + 1)
+                        yield .8
+                        REPORT['lod'][label] = sample_skinning(actor, label)
+                        render(label, ANGLES['tres_cuartos'])
+                        yield .3
+                    except Exception:
+                        REPORT['lod'][label] = {'error': traceback.format_exc()}
+                    flush()
         flush()
     finally:
         if actor is not None:
@@ -266,7 +317,8 @@ def finish():
         sub.remove_object_to_edit(mh)
     u.unregister_slate_post_tick_callback(handle)
     u.EditorPythonScripting.set_keep_python_script_alive(False)
-    u.SystemLibrary.quit_editor()
+    callback = globals().get('next_capture_job', u.SystemLibrary.quit_editor)
+    callback()
 
 def tick(delta_time):
     global due
