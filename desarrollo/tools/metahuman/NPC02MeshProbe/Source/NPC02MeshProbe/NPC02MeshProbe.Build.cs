@@ -6,6 +6,7 @@ public class NPC02MeshProbe : ModuleRules
     {
         PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
         PublicDependencyModuleNames.AddRange(new[] { "Core", "CoreUObject", "Engine" });
-        PrivateDependencyModuleNames.AddRange(new[] { "RenderCore", "Json", "ChaosClothAsset", "ChaosClothAssetEngine", "Chaos" });
+        PrivateDependencyModuleNames.AddRange(new[] { "RenderCore", "Json", "ChaosClothAsset", "ChaosClothAssetEngine", "Chaos", "DataflowCore", "DataflowEngine", "DataflowEditor",
+            "PhysicsUtilities", "ClothingSystemRuntimeInterface" });
     }
 }

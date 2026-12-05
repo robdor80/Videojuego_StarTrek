@@ -87,7 +87,7 @@ def sample_pose(body, cloth, animation, folder, tag, seconds, export_basis=False
     return sample
 
 
-def motion(job, output, report, save):
+def motion(job, output, report, save, pose_hook=None):
     editor = u.get_editor_subsystem(u.EditorAssetSubsystem)
     asset_editor = u.get_editor_subsystem(u.AssetEditorSubsystem)
     clip_paths = {name: '/MetaHumanCharacter/Optional/Animation/' + path for name, path in CLIPS.items()}
@@ -157,8 +157,10 @@ def motion(job, output, report, save):
                     pose_at(animation, seconds)
                     yield .45
                     tag = f'{name}_{index}'
-                    frames.append(sample_pose(body, cloth, animation, folder, tag, seconds,
-                                              job.get('export_basis', False)))
+                    diagnostics = (yield from pose_hook(body, cloth, folder, tag)) if pose_hook else {}
+                    sample = sample_pose(body, cloth, animation, folder, tag, seconds, job.get('export_basis', False))
+                    sample.update(diagnostics)
+                    frames.append(sample)
                     if job.get('export_weights'):
                         parts = [('cloth', cloth, tag)]
                         if name == next(iter(clips)) and index == 0:
@@ -202,7 +204,7 @@ def motion(job, output, report, save):
         yield 1
 
 
-def start(job_file):
+def start(job_file, pose_hook=None):
     project = Path(u.Paths.project_dir()).resolve()
     if not (project / 'NPC_MetaHuman_LAB.uproject').is_file():
         raise RuntimeError('Ejecutar exclusivamente en NPC_MetaHuman_LAB.')
@@ -218,7 +220,7 @@ def start(job_file):
     def save():
         (output / 'creator.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
 
-    work = motion(job, output, report, save)
+    work = motion(job, output, report, save, pose_hook)
     due = time.monotonic() + 1
 
     def tick(_delta):

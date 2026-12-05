@@ -270,8 +270,12 @@ FString UNPC02MeshProbeLibrary::ApplyClothSourceWeights(UChaosClothAsset* Asset,
 
 FString UNPC02MeshProbeLibrary::SetDiagnosticResizeGraph(UObject* EditorPipeline, UObject* ResizeGraph)
 {
-    if (!EditorPipeline || !ResizeGraph || !EditorPipeline->GetPathName().StartsWith(TEXT("/Game/NPC02_RI01/")) ||
-        !ResizeGraph->GetPathName().StartsWith(TEXT("/Game/NPC02_RI01/")))
+    const auto IsDiagnosticCopy = [](const UObject* Object)
+    {
+        return Object && (Object->GetPathName().StartsWith(TEXT("/Game/NPC02_RI01/")) ||
+            Object->GetPathName().StartsWith(TEXT("/Game/NPC02_RI02/")));
+    };
+    if (!IsDiagnosticCopy(EditorPipeline) || !IsDiagnosticCopy(ResizeGraph))
     {
         return TEXT("error: diagnostic pipeline and graph must be copies");
     }

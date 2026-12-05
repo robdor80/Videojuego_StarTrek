@@ -1,4 +1,6 @@
 #include "NPC02MeshProbeLibrary.h"
+#include "NPC02ClothNodes.h"
+#include "Dataflow/DataflowNodeFactory.h"
 
 #include "Animation/MeshDeformerGeometryReadback.h"
 #include "Components/SkinnedMeshComponent.h"
@@ -287,4 +289,14 @@ void UNPC02MeshProbeLibrary::ReregisterPreviewComponent(USkinnedMeshComponent* C
     }
 }
 
-IMPLEMENT_MODULE(FDefaultModuleImpl, NPC02MeshProbe)
+class FNPC02MeshProbeModule : public FDefaultModuleImpl
+{
+public:
+    void StartupModule() override
+    {
+        UE::Dataflow::FNodeFactory::RegisterNodeFromType<FNPC02PostTransferNode>();
+        UE::Dataflow::FNodeFactory::RegisterNodeFromType<FNPC02AxillaMapNode>();
+    }
+};
+
+IMPLEMENT_MODULE(FNPC02MeshProbeModule, NPC02MeshProbe)

@@ -73,6 +73,23 @@ def geometry(points, faces, surface):
     _, signed=contact_samples(np.asarray(faces)[hits],points,surface)
     return {'faces':len(hits),'pairs':pairs,'max_sample_mm':round(max(0.,-signed.min())*1000,3) if signed.size else 0},hits
 
+def destination_patch(source_edits, collection_to_source, render_to_source, bind_positions):
+    """Match localized edits to Creator's target bind positions, welding render seams."""
+    by_vertex = {}
+    for vertex, position in zip(render_to_source, bind_positions, strict=True):
+        if vertex in by_vertex and np.linalg.norm(by_vertex[vertex] - position) > .000003:
+            raise ValueError(f'La costura redimensionada no coincide en el vértice {vertex}.')
+        by_vertex[vertex] = position
+    edits = {}
+    for source_edit in source_edits:
+        vertex = collection_to_source[source_edit['vertex']]
+        weights = source_edit['weights']
+        if vertex in edits and edits[vertex]['weights'] != weights:
+            raise ValueError(f'Los duplicados de costura tienen pesos diferentes en {vertex}.')
+        edits[vertex] = {'position': by_vertex[vertex].tolist(), 'weights': weights}
+    return {'edits': list(edits.values())}
+
+
 def analyze(config):
     """Compare the worn meshes with the body and estimate a bounded redistribution."""
     started = time.perf_counter()
@@ -274,6 +291,7 @@ def analyze(config):
             'weights':{names[j]:float(sparse[k,j]) for j in np.flatnonzero(sparse[k])}}
            for i,k in enumerate(collection_to_source) if k in changed]
     export(run / 'parche.json', {'edits': edits})
+    export(run / 'parche-destino.json', destination_patch(edits, collection_to_source, mapping, reference))
     preserved = [
         {'vertex': i, 'position': collection[i].tolist(),
          'weights': {names[j]: float(sparse[source_index, j]) for j in np.flatnonzero(sparse[source_index])}}

@@ -7,6 +7,10 @@ class USkinnedMeshComponent;
 class USkeletalMeshComponent;
 class UTextureRenderTarget2D;
 class UChaosClothAsset;
+class UChaosClothComponent;
+class UDataflow;
+class UPhysicsAsset;
+class USkeletalMesh;
 
 UCLASS()
 class UNPC02MeshProbeLibrary : public UBlueprintFunctionLibrary
@@ -39,6 +43,27 @@ public:
     /** Use a copied resize graph on a copied character pipeline for a diagnostic comparison. */
     UFUNCTION(BlueprintCallable, Category = "NPC02|Diagnostics")
     static FString SetDiagnosticResizeGraph(UObject* EditorPipeline, UObject* ResizeGraph);
+
+
+    /** Insert an editor-only probe after the stock resize graph weight transfer. */
+    UFUNCTION(BlueprintCallable, Category = "NPC02|Diagnostics")
+    static FString InsertPostTransferProbe(UDataflow* Graph, const FString& PatchJson);
+
+    /** Generate a native collision asset fitted to the relevant bones without editing the body mesh. */
+    UFUNCTION(BlueprintCallable, Category = "NPC02|Diagnostics")
+    static UPhysicsAsset* CreateClothProbeColliders(USkeletalMesh* Mesh, const FString& PackagePath);
+
+    /** Fit missing arm capsules in an existing diagnostic PhysicsAsset. */
+    UFUNCTION(BlueprintCallable, Category = "NPC02|Diagnostics")
+    static FString AddClothProbeArmColliders(UPhysicsAsset* Asset, USkeletalMesh* Mesh);
+
+    /** Wait for Chaos and export its particle positions and proxy counters. */
+    UFUNCTION(BlueprintCallable, Category = "NPC02|Diagnostics")
+    static FString ExportClothParticles(UChaosClothComponent* Cloth, const FString& FilePath, bool bExportReference = false);
+
+    /** Toggle the native capsule collision property for a paired diagnostic. */
+    UFUNCTION(BlueprintCallable, Category = "NPC02|Diagnostics")
+    static FString SetSimpleClothCollisions(UChaosClothComponent* Cloth, bool bEnabled);
 
     UFUNCTION(BlueprintCallable, Category = "NPC02|Diagnostics")
     static bool QueueGPUCapture(USkinnedMeshComponent* Component, const FString& FilePath);
