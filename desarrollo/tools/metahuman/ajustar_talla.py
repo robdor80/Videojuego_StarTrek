@@ -336,7 +336,7 @@ def main(config):
                    "degenerate_faces": sum(f.calc_area()<1e-10 for f in mesh.faces)})
     report_path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     needs_review = (report["intersections_after"] or report["nonmanifold_edges"]
-                    or report["degenerate_faces"] or final_self > initial_self)
+                    or report["degenerate_faces"] or final_self)
     if needs_review and not config.get("diagnostic_export", False):
         raise RuntimeError(f"Ajuste pendiente de revisiÃ³n. Consulta {report_path}.")
     mesh.normal_update()

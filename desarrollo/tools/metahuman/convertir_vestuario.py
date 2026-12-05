@@ -104,6 +104,8 @@ def resolve_body_mask(value):
     if not path.is_file() or path.suffix.lower() != '.png':
         raise ValueError('body_hidden_face_map requiere un PNG generado por el conversor.')
     report = json.loads(path.with_suffix('.json').read_text(encoding='utf-8'))
+    if report.get('mode', 'strict') != 'strict':
+        raise ValueError('Una máscara regional es un diagnóstico y requiere validación visual en su Outfit.')
     if report.get('candidate') is not True or report.get('png_sha256') != hashlib.sha256(path.read_bytes()).hexdigest():
         raise ValueError('La máscara no tiene una comprobación geométrica válida o ha cambiado.')
     require(getattr(unreal, 'NPC02MeshProbeLibrary', None), 'complemento NPC02MeshProbe')
@@ -231,7 +233,7 @@ def resolve_sizes(config):
                 if report['fbx_sha256'] != hashlib.sha256(garment.read_bytes()).hexdigest():
                     raise ValueError(f"{name}: el informe de ajuste corresponde a otro FBX.")
             if (report["intersections_after"] or report["nonmanifold_edges"] or report["degenerate_faces"]
-                    or report.get("self_contacts_after", 0) > report.get("self_contacts_before", 0)):
+                    or report.get("self_contacts_after", 0)):
                 raise ValueError(f"{name}: el informe de ajuste tiene incidencias pendientes.")
         sizes.append((name, garment, body, materials))
     return sizes

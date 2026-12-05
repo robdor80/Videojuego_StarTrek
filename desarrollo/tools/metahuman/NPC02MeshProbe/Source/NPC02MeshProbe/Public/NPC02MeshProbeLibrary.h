@@ -24,6 +24,9 @@ public:
     UFUNCTION(BlueprintCallable, Category = "NPC02|Wardrobe")
     static bool SetBodyHiddenFaceMap(UMetaHumanWardrobeItem* Wardrobe, UTexture2D* Texture);
 
+    UFUNCTION(BlueprintCallable, Category = "NPC02|Wardrobe")
+    static FString GetWardrobeOutfitPath(const UMetaHumanWardrobeItem* Wardrobe);
+
     /** Export UV0 in the same render vertex order as ExportMatrixSkinning. */
     UFUNCTION(BlueprintCallable, Category = "NPC02|Diagnostics")
     static bool ExportRenderUV0(USkinnedMeshComponent* Component, const FString& FilePath);

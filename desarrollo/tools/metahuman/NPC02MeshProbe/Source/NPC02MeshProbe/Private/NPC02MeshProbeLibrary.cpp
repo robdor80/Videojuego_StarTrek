@@ -90,6 +90,13 @@ bool UNPC02MeshProbeLibrary::SetBodyHiddenFaceMap(UMetaHumanWardrobeItem* Wardro
     return true;
 }
 
+FString UNPC02MeshProbeLibrary::GetWardrobeOutfitPath(const UMetaHumanWardrobeItem* Wardrobe)
+{
+    return Wardrobe && Cast<UMetaHumanOutfitEditorPipeline>(Wardrobe->GetEditorPipeline())
+        ? Wardrobe->PrincipalAsset.ToString()
+        : FString();
+}
+
 bool UNPC02MeshProbeLibrary::ExportRenderUV0(USkinnedMeshComponent* Component, const FString& FilePath)
 {
     if (!Component)

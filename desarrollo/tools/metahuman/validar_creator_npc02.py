@@ -9,6 +9,7 @@ bind positions and the corresponding deformation basis for each clip sample.
 export_weights records effective cloth weights for every sample and body weights
 once per item.
 """
+import hashlib
 import json
 import math
 import os
@@ -89,6 +90,10 @@ def sample_pose(body, cloth, animation, folder, tag, seconds, export_basis=False
         if not u.NPC02MeshProbeLibrary.export_render_uv0(body, str(uv)):
             raise RuntimeError(f'{folder.name}/{tag}: no se pudo exportar UV0 corporal.')
         sample['body_uv'] = uv.name
+        files = [uv, *(folder / f'{tag}_{part}_matrix.obj' for part in ('body', 'cloth'))]
+        if export_basis:
+            files.append(folder / f'{tag}_cloth_bind.obj')
+        sample['sha256'] = {file.name: hashlib.sha256(file.read_bytes()).hexdigest() for file in files}
     return sample
 
 
@@ -127,6 +132,12 @@ def motion(job, output, report, save, pose_hook=None):
         item = u.load_asset(item_path)
         if not copy or not item:
             raise RuntimeError(f'No se pudo preparar la previsualización para {label}.')
+        if job.get('export_body_uv'):
+            row['character'] = u.load_asset(case.get('character', job['character'])).get_path_name()
+            row['wardrobe_item'] = item.get_path_name()
+            row['outfit'] = u.NPC02MeshProbeLibrary.get_wardrobe_outfit_path(item)
+            if not row['outfit']:
+                raise RuntimeError(f'{label}: el Wardrobe Item carece de un Outfit válido.')
         palette = copy.internal_collection
         keys = list(palette.get_item_keys_for_wardrobe_item(item))
         if not keys:

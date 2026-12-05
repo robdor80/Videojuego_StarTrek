@@ -57,22 +57,28 @@ def self_contact_pairs(points, faces, surface):
 
 
 def pose_strain(bind, posed, anchors):
+    current, faces = posed
+    by_region = defaultdict(lambda: {'area_collapse': 0, 'edge_stretch': 0})
+    for (a, b, c), (collapse, stretch) in zip(faces, strain_faces(bind, posed), strict=True):
+        center = (current[a] + current[b] + current[c]) / 3
+        region = by_region[z_region(center.z, anchors)]
+        region['area_collapse'] += collapse
+        region['edge_stretch'] += stretch
+    return dict(by_region)
+
+
+def strain_faces(bind, posed):
     initial, bind_faces = bind
     current, faces = posed
     if bind_faces != faces or len(initial) != len(current):
         raise ValueError('La malla de bind y la pose no comparten topología.')
-    by_region = defaultdict(lambda: {'area_collapse': 0, 'edge_stretch': 0})
     for a, b, c in faces:
         cross_before = (initial[b]-initial[a]).cross(initial[c]-initial[a]).length
         cross_after = (current[b]-current[a]).cross(current[c]-current[a]).length
-        center = (current[a] + current[b] + current[c]) / 3
-        region = by_region[z_region(center.z, anchors)]
-        region['area_collapse'] += cross_before > 1e-10 and cross_after < .35 * cross_before
-        region['edge_stretch'] += any(
-            (current[i]-current[j]).length > 1.5 * (initial[i]-initial[j]).length
-            for i, j in ((a, b), (b, c), (c, a))
-        )
-    return dict(by_region)
+        collapse = cross_before > 1e-10 and cross_after < .35 * cross_before
+        stretch = any((current[i]-current[j]).length > 1.5 * (initial[i]-initial[j]).length
+                      for i, j in ((a, b), (b, c), (c, a)))
+        yield collapse, stretch
 
 
 def compare(garment, parts, anchors):

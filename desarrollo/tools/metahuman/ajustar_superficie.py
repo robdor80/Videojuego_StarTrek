@@ -13,7 +13,7 @@ import time
 
 import bmesh
 import bpy
-from mathutils import Matrix, Vector
+from mathutils import Euler, Matrix, Vector
 from mathutils.bvhtree import BVHTree
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -58,6 +58,17 @@ def centerline(point, joints, category):
         lower, upper = joints['pelvis'], joints['spine_04']
     fraction = min(1.0, max(0.0, (z - lower.z) / (upper.z - lower.z)))
     torso = Vector((0, lower.y + (upper.y - lower.y) * fraction, z))
+    if category in {'pantalon', 'mono'} and z < joints['pelvis'].z:
+        thigh, knee, ankle = (joints[bone + side] for bone in ('thigh_', 'calf_', 'foot_'))
+        start, end = (thigh, knee) if z >= knee.z else (knee, ankle)
+        fraction = min(1.0, max(0.0, (z - start.z) / (end.z - start.z)))
+        leg = start.lerp(end, fraction)
+        leg.z = z
+        influence = smoothstep((joints['pelvis'].z - z) / .12)
+        influence *= smoothstep(abs(point.x) / .04)
+        return torso.lerp(leg, influence), 0.0
+    if category in {'falda', 'pantalon'}:
+        return torso, 0.0
     start, end = (joints[bone + side] for bone in ('upperarm_', 'lowerarm_'))
     axis = end - start
     along = (point - start).dot(axis) / axis.length_squared
@@ -100,7 +111,7 @@ def shift_field(mesh, body, joints, category, clearance, preserve, limit):
     shifts = {}
     for vertex, point in initial.items():
         center, _ = centerline(point, joints, category)
-        hem = category == 'vestido' and point.z < joints['pelvis'].z - .09
+        hem = category in {'vestido', 'falda'} and point.z < joints['pelvis'].z - .09
         margin = clearance + (.006 if hem else 0)
         direction, required = clearance_floor(body, point, center, margin, limit)
         normal[vertex] = direction or Vector((0, 0, 1))
@@ -179,12 +190,13 @@ def fit(source, reference, output, config):
     geometry_options = config.get('geometry')
     offset = config.get('offset_m', (0, 0, 0))
     scale = config.get('scale_xyz', (1, 1, 1))
+    rotation = config.get('rotation_deg', (0, 0, 0))
     if geometry_options is not None and (not isinstance(geometry_options, dict) or subdivision):
         raise ValueError('geometry requiere un objeto de configuración y no admite subdivide.')
-    if (category not in {'camiseta', 'vestido'} or not 0 <= preserve <= 1
+    if (category not in {'camiseta', 'vestido', 'falda', 'pantalon', 'mono'} or not 0 <= preserve <= 1
         or not 0 <= clearance < limit or weld < 0 or subdivision < 0
-        or len(offset) != 3 or len(scale) != 3 or min(scale) <= 0
-        or not all(math.isfinite(value) for value in (clearance, limit, weld, subdivision, *offset, *scale))):
+            or len(offset) != 3 or len(scale) != 3 or len(rotation) != 3 or min(scale) <= 0
+            or not all(math.isfinite(value) for value in (clearance, limit, weld, subdivision, *offset, *scale, *rotation))):
         raise ValueError('Configuración anatómica o transformación inválida.')
     bpy.ops.wm.read_factory_settings(use_empty=True)
     obj = import_garment(source, config.get('object'))
@@ -196,6 +208,7 @@ def fit(source, reference, output, config):
     mesh = bmesh.new()
     mesh.from_mesh(obj.data)
     matrix = Matrix.Translation(Vector(offset))
+    matrix @= Euler(tuple(map(math.radians, rotation)), 'XYZ').to_matrix().to_4x4()
     matrix @= Matrix.Diagonal((*scale, 1.0))
     mesh.transform(matrix)
     report_path = output.with_suffix('.json')
@@ -211,6 +224,7 @@ def fit(source, reference, output, config):
             report_path.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
             mesh.free()
             raise RuntimeError(f'Prenda fuera del presupuesto geométrico. Véase {report_path}.')
+    vertices_before_weld = len(mesh.verts)
     if weld:
         bmesh.ops.remove_doubles(mesh, verts=list(mesh.verts), dist=weld)
     if subdivision:
@@ -224,6 +238,7 @@ def fit(source, reference, output, config):
             for attr in obj.data.attributes
         ))
         geometry['weld_m'] = weld
+        geometry['welded_vertices'] = vertices_before_weld - len(mesh.verts)
         result['geometry'] = geometry
         if geometry['reasons']:
             result.update(accepted=False, seconds=round(time.perf_counter() - start, 3))

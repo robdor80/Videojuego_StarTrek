@@ -7,6 +7,7 @@
 #include "GeometryCollection/ManagedArrayCollection.h"
 #include "GPUSkinPublicDefs.h"
 #include "Misc/FileHelper.h"
+#include "Policies/CondensedJsonPrintPolicy.h"
 #include "Rendering/SkeletalMeshRenderData.h"
 #include "Serialization/JsonSerializer.h"
 #include "UObject/UnrealType.h"
