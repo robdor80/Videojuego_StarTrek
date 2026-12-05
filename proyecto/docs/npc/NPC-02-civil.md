@@ -65,3 +65,5 @@ La repetición en Blender duró 10,72 s dentro del proceso. Fueron 1,06 s de aju
 [Resultados y parámetros](NPC-02-civil-resultados.json)
 
 Conviene continuar de forma acotada con la Basic. El seguimiento nativo y la conversión a dos tallas justifican afinar hombros y axilas. El siguiente umbral de aceptación es reducir los contactos en Body ROM y comprobar asiento, animación sobre anatomías masculinas, LOD superiores y ejecución en un actor ensamblado. El lote confirma que el esfuerzo geométrico puede ser bajo para una prenda simple, mientras que el acabado dinámico domina el coste de aceptación.
+
+La iteración [NPC-02.03-I01](NPC-02.03-I01.md) documenta la corrección guiada por poses, el material PBR y las pruebas que mantienen la Basic en categoría B.
