@@ -1,0 +1,29 @@
+{
+  "report": "multitalla_conversion.json",
+  "jobs": [
+    {
+      "destination": "/Game/NPC02_I04_Civil/NPC02_ReconstruccionChaqueta",
+      "character_template": "/Game/NPC02_I03/NPC02_PrecisionR02/MH_NPC02_Validacion",
+      "sizes": [
+        {
+          "name": "Estandar",
+          "fbx": "ChaquetaEstandar.fbx",
+          "body": "/Game/MetaHumans/MH_Femenino_Pruebas_01_FullBody",
+          "material_template": "/Game/NPC02_I04_Civil/MaterialFuente/red_leather_jacket/StaticMeshes/Jacket_low_LeatherJacket_Mat1_0"
+        },
+        {
+          "name": "Delgada",
+          "fbx": "ChaquetaDelgada.fbx",
+          "body": "/Game/NPC02_I02/Referencias/Delgada/MH_NPC02_Referencia_FullBody",
+          "material_template": "/Game/NPC02_I04_Civil/MaterialFuente/red_leather_jacket/StaticMeshes/Jacket_low_LeatherJacket_Mat1_0"
+        },
+        {
+          "name": "Robusta",
+          "fbx": "ChaquetaRobusta.fbx",
+          "body": "/Game/NPC02_I02/Referencias/Robusta/MH_NPC02_Referencia_FullBody",
+          "material_template": "/Game/NPC02_I04_Civil/MaterialFuente/red_leather_jacket/StaticMeshes/Jacket_low_LeatherJacket_Mat1_0"
+        }
+      ]
+    }
+  ]
+}
