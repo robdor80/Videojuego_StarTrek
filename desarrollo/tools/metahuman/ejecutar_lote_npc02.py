@@ -48,6 +48,8 @@ def main(path):
         destination = job['destination']
         start = time.perf_counter()
         row = result[destination] = {}
+        if 'body_hidden_face_map' in job:
+            job['body_hidden_face_map'] = str(path.parent / job['body_hidden_face_map'])
         for entry in job.get('sizes', ()):
             for key in ('fbx', 'fit_report'):
                 if key in entry:

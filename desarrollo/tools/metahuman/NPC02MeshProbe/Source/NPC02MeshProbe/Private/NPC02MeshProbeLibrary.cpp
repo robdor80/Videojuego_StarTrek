@@ -1,6 +1,9 @@
 #include "NPC02MeshProbeLibrary.h"
 #include "NPC02ClothNodes.h"
 #include "Dataflow/DataflowNodeFactory.h"
+#include "Engine/Texture2D.h"
+#include "Item/MetaHumanOutfitEditorPipeline.h"
+#include "MetaHumanWardrobeItem.h"
 
 #include "Animation/MeshDeformerGeometryReadback.h"
 #include "Components/SkinnedMeshComponent.h"
@@ -65,6 +68,54 @@ bool WriteOBJ(const TArray<FVector3f>& Points, const TArray<uint32>& Indices, co
     }
     return FFileHelper::SaveStringToFile(Text, *Path, FFileHelper::EEncodingOptions::ForceUTF8WithoutBOM);
 }
+}
+
+bool UNPC02MeshProbeLibrary::SetBodyHiddenFaceMap(UMetaHumanWardrobeItem* Wardrobe, UTexture2D* Texture)
+{
+    if (!Wardrobe)
+    {
+        return false;
+    }
+    const auto* Pipeline = Cast<UMetaHumanOutfitEditorPipeline>(Wardrobe->GetEditorPipeline());
+    if (!Pipeline)
+    {
+        return false;
+    }
+    auto* EditorPipeline = const_cast<UMetaHumanOutfitEditorPipeline*>(Pipeline);
+    EditorPipeline->Modify();
+    auto& Map = EditorPipeline->BodyHiddenFaceMapTexture;
+    Map.Texture = Texture;
+    Map.Settings = {};
+    Wardrobe->MarkPackageDirty();
+    return true;
+}
+
+bool UNPC02MeshProbeLibrary::ExportRenderUV0(USkinnedMeshComponent* Component, const FString& FilePath)
+{
+    if (!Component)
+    {
+        return false;
+    }
+    const FSkeletalMeshRenderData* RenderData = Component->GetSkeletalMeshRenderData();
+    const int32 LODIndex = Component->GetPredictedLODLevel();
+    if (!RenderData || !RenderData->LODRenderData.IsValidIndex(LODIndex))
+    {
+        return false;
+    }
+    const auto& Buffer = RenderData->LODRenderData[LODIndex].StaticVertexBuffers.StaticMeshVertexBuffer;
+    if (Buffer.GetNumTexCoords() == 0)
+    {
+        return false;
+    }
+    FString Text;
+    Text.Reserve(Buffer.GetNumVertices() * 26);
+    for (uint32 Index = 0; Index < Buffer.GetNumVertices(); ++Index)
+    {
+        const FVector2f UV = Buffer.GetVertexUV(Index, 0);
+        // Match Blender's convention. PNG rows are emitted starting at the top.
+        Text.Appendf(TEXT("%.9g %.9g\n"), UV.X, 1.0f - UV.Y);
+    }
+    return FFileHelper::SaveStringToFile(Text, *FilePath, FFileHelper::EEncodingOptions::ForceUTF8WithoutBOM);
 }
 
 FString UNPC02MeshProbeLibrary::ExportSkinning(USkinnedMeshComponent* Component, const FString& Directory, const FString& Tag)

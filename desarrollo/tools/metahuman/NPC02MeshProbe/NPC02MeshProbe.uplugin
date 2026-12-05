@@ -16,6 +16,10 @@
     {
       "Name": "ChaosClothAsset",
       "Enabled": true
+    },
+    {
+      "Name": "MetaHumanCharacter",
+      "Enabled": true
     }
   ]
 }

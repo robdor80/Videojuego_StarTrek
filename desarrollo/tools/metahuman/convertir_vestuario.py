@@ -3,6 +3,7 @@
 Run inside NPC_MetaHuman_LAB with PythonScriptPlugin and DataflowAgent enabled.
 NPC02_JOB points to a JSON file with a destination and one or more fitted sizes.
 """
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -98,7 +99,37 @@ def build_outfit(tool, editor, sizes, destination, label):
     return outfit
 
 
-def build_wardrobe(editor, outfit, destination, label):
+def resolve_body_mask(value):
+    path = Path(value).resolve()
+    if not path.is_file() or path.suffix.lower() != '.png':
+        raise ValueError('body_hidden_face_map requiere un PNG generado por el conversor.')
+    report = json.loads(path.with_suffix('.json').read_text(encoding='utf-8'))
+    if report.get('candidate') is not True or report.get('png_sha256') != hashlib.sha256(path.read_bytes()).hexdigest():
+        raise ValueError('La máscara no tiene una comprobación geométrica válida o ha cambiado.')
+    require(getattr(unreal, 'NPC02MeshProbeLibrary', None), 'complemento NPC02MeshProbe')
+    return path
+
+
+def import_body_mask(path, destination, label, editor):
+    task = unreal.AssetImportTask()
+    task.filename = str(path)
+    task.destination_path = destination
+    task.destination_name = 'T_BodyHidden_' + label
+    task.automated = True
+    task.save = False
+    unreal.AssetToolsHelpers.get_asset_tools().import_asset_tasks([task])
+    texture, = [asset for asset in task.get_objects() if isinstance(asset, unreal.Texture2D)]
+    texture.set_editor_properties({
+        'srgb': False,
+        'mip_gen_settings': unreal.TextureMipGenSettings.TMGS_NO_MIPMAPS,
+        'filter': unreal.TextureFilter.TF_NEAREST,
+        'compression_settings': unreal.TextureCompressionSettings.TC_GRAYSCALE,
+    })
+    require(editor.save_loaded_asset(texture, False), 'guardado de la máscara corporal')
+    return texture
+
+
+def build_wardrobe(editor, outfit, destination, label, body_mask=None):
     tools = unreal.AssetToolsHelpers.get_asset_tools()
     wardrobe = require(tools.create_asset(
         "WI_OA_" + label, destination, unreal.MetaHumanWardrobeItem, unreal.MetaHumanWardrobeItemFactory()
@@ -108,11 +139,15 @@ def build_wardrobe(editor, outfit, destination, label):
     ref.import_text(f'(Asset="{path}",AssetIdentifier="{path}")')
     wardrobe.set_editor_property("principal_asset", ref)
     wardrobe.set_editor_property("pipeline", unreal.new_object(unreal.MetaHumanOutfitPipeline, outer=wardrobe))
+    if body_mask is not None:
+        texture = import_body_mask(body_mask, destination, label, editor)
+        require(unreal.NPC02MeshProbeLibrary.set_body_hidden_face_map(wardrobe, texture),
+                'asignación nativa del Body Hidden Face Map')
     require(editor.save_loaded_asset(wardrobe, False), "guardado de Wardrobe Item")
     return wardrobe
 
 
-def import_fitted_mesh(fbx, material_template, destination, name, editor):
+def import_fitted_mesh(fbx, materials, destination, name, editor):
     task = unreal.AssetImportTask()
     task.filename = str(fbx)
     task.destination_path = destination
@@ -133,11 +168,12 @@ def import_fitted_mesh(fbx, material_template, destination, name, editor):
     task.options = options
     unreal.AssetToolsHelpers.get_asset_tools().import_asset_tasks([task])
     mesh, = [asset for asset in task.get_objects() if isinstance(asset, unreal.StaticMesh)]
-    materials = {str(slot.material_slot_name): slot.material_interface
-                 for slot in material_template.get_editor_property("static_materials")}
-    for index, slot in enumerate(mesh.get_editor_property("static_materials")):
-        slot_name = str(slot.material_slot_name)
-        mesh.set_material(index, require(materials.get(slot_name), f"material del slot {slot_name}"))
+    names = [str(slot.material_slot_name) for slot in mesh.get_editor_property("static_materials")]
+    missing = [slot for slot in names if not materials.get(slot)]
+    if not names or missing:
+        raise ValueError(f"{name}: faltan materiales para {missing or 'todos los slots'}.")
+    for index, slot in enumerate(names):
+        mesh.set_material(index, materials[slot])
     require(editor.save_loaded_asset(mesh, False), f"guardado de {mesh.get_name()}")
     return mesh
 
@@ -165,24 +201,39 @@ def resolve_sizes(config):
         body = unreal.load_asset(entry["body"])
         if not isinstance(body, unreal.SkeletalMesh):
             raise TypeError(f"{name}: se requiere una SkeletalMesh Full Body.")
-        template = None
+        materials = {}
         if kind == "fbx":
             garment = Path(entry["fbx"]).resolve()
             if not garment.is_file() or garment.suffix.lower() != ".fbx":
                 raise ValueError(f"{name}: se requiere un FBX existente.")
-            template = unreal.load_asset(entry["material_template"])
-            if not isinstance(template, unreal.StaticMesh):
-                raise TypeError(f"{name}: material_template debe ser una StaticMesh.")
+            if 'material_template' in entry:
+                template = unreal.load_asset(entry['material_template'])
+                if not isinstance(template, unreal.StaticMesh):
+                    raise TypeError(f"{name}: material_template debe ser una StaticMesh.")
+                materials = {str(slot.material_slot_name): slot.material_interface
+                             for slot in template.get_editor_property("static_materials")}
+            for slot, path in entry.get('material_map', {}).items():
+                material = unreal.load_asset(path)
+                if not isinstance(material, unreal.MaterialInterface):
+                    raise TypeError(f"{name}: {slot} requiere un MaterialInterface.")
+                materials[slot] = material
+            if not materials:
+                raise ValueError(f"{name}: configura material_template o material_map para el FBX.")
         else:
             garment = unreal.load_asset(entry[kind])
             if not isinstance(garment, unreal.StaticMesh if kind == "mesh" else unreal.ChaosClothAsset):
                 raise TypeError(f"{name}: tipo de recurso de prenda incorrecto.")
         if "fit_report" in entry:
             report = json.loads(Path(entry["fit_report"]).read_text(encoding="utf-8-sig"))
+            if report.get('accepted') is False:
+                raise ValueError(f"{name}: preparación geométrica rechazada.")
+            if kind == 'fbx' and 'fbx_sha256' in report:
+                if report['fbx_sha256'] != hashlib.sha256(garment.read_bytes()).hexdigest():
+                    raise ValueError(f"{name}: el informe de ajuste corresponde a otro FBX.")
             if (report["intersections_after"] or report["nonmanifold_edges"] or report["degenerate_faces"]
                     or report.get("self_contacts_after", 0) > report.get("self_contacts_before", 0)):
                 raise ValueError(f"{name}: el informe de ajuste tiene incidencias pendientes.")
-        sizes.append((name, garment, body, template))
+        sizes.append((name, garment, body, materials))
     return sizes
 
 
@@ -200,18 +251,19 @@ def convert(config):
     if editor.does_directory_exist(destination) and editor.list_assets(destination, False, False):
         raise FileExistsError(destination)
     sizes = resolve_sizes(config)
+    body_mask = resolve_body_mask(config['body_hidden_face_map']) if 'body_hidden_face_map' in config else None
     tool = unreal.get_default_object(unreal.DataflowAgentToolset)
     sources = []
-    for name, garment, body, template in sizes:
+    for name, garment, body, materials in sizes:
         if isinstance(garment, Path):
-            garment = import_fitted_mesh(garment, template, destination, label + '_' + name, editor)
+            garment = import_fitted_mesh(garment, materials, destination, label + '_' + name, editor)
         cloth = garment
         if isinstance(garment, unreal.StaticMesh):
             cloth_label = label if len(sizes) == 1 else label + "_" + name
             cloth = build_cloth(tool, editor, garment, body, destination, cloth_label, transfer_method)
         sources.append((name, cloth, body))
     outfit = build_outfit(tool, editor, sources, destination, label)
-    wardrobe = build_wardrobe(editor, outfit, destination, label)
+    wardrobe = build_wardrobe(editor, outfit, destination, label, body_mask)
     unreal.log(f"NPC02_CONVERSION_OK {wardrobe.get_path_name()} {[name for name, _, _ in sources]}")
     return wardrobe
 

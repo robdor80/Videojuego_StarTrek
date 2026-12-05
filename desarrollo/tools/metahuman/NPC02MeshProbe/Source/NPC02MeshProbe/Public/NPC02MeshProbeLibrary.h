@@ -11,6 +11,8 @@ class UChaosClothComponent;
 class UDataflow;
 class UPhysicsAsset;
 class USkeletalMesh;
+class UMetaHumanWardrobeItem;
+class UTexture2D;
 
 UCLASS()
 class UNPC02MeshProbeLibrary : public UBlueprintFunctionLibrary
@@ -18,6 +20,14 @@ class UNPC02MeshProbeLibrary : public UBlueprintFunctionLibrary
     GENERATED_BODY()
 
 public:
+    /** Assign or clear the native body mask on an Outfit Wardrobe Item. */
+    UFUNCTION(BlueprintCallable, Category = "NPC02|Wardrobe")
+    static bool SetBodyHiddenFaceMap(UMetaHumanWardrobeItem* Wardrobe, UTexture2D* Texture);
+
+    /** Export UV0 in the same render vertex order as ExportMatrixSkinning. */
+    UFUNCTION(BlueprintCallable, Category = "NPC02|Diagnostics")
+    static bool ExportRenderUV0(USkinnedMeshComponent* Component, const FString& FilePath);
+
     UFUNCTION(BlueprintCallable, Category = "NPC02|Diagnostics")
     static FString ExportSkinning(USkinnedMeshComponent* Component, const FString& Directory, const FString& Tag);
 

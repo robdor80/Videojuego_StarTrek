@@ -67,7 +67,7 @@ def apply_profile(character, requested):
             if str(c.name) in requested}
 
 
-def sample_pose(body, cloth, animation, folder, tag, seconds, export_basis=False):
+def sample_pose(body, cloth, animation, folder, tag, seconds, export_basis=False, export_body_uv=False):
     sample = {'seconds': animation.get_editor_property('current_play_time'),
               'requested_seconds': seconds, 'joints_cm': {}}
     if abs(sample['seconds'] - seconds) > .001:
@@ -84,6 +84,11 @@ def sample_pose(body, cloth, animation, folder, tag, seconds, export_basis=False
         if not info.startswith('lod='):
             raise RuntimeError(f'{folder.name}/{tag}/{part}: {info}')
         sample[part] = info
+    if export_body_uv:
+        uv = folder / f'{tag}_body_uv0.txt'
+        if not u.NPC02MeshProbeLibrary.export_render_uv0(body, str(uv)):
+            raise RuntimeError(f'{folder.name}/{tag}: no se pudo exportar UV0 corporal.')
+        sample['body_uv'] = uv.name
     return sample
 
 
@@ -158,7 +163,7 @@ def motion(job, output, report, save, pose_hook=None):
                     yield .45
                     tag = f'{name}_{index}'
                     diagnostics = (yield from pose_hook(body, cloth, folder, tag)) if pose_hook else {}
-                    sample = sample_pose(body, cloth, animation, folder, tag, seconds, job.get('export_basis', False))
+                    sample = sample_pose(body, cloth, animation, folder, tag, seconds, job.get('export_basis', False), job.get('export_body_uv', False))
                     sample.update(diagnostics)
                     frames.append(sample)
                     if job.get('export_weights'):
@@ -195,7 +200,10 @@ def motion(job, output, report, save, pose_hook=None):
                             save()
                             continue
                         try:
-                            row['lods'][lod] = sample_pose(body, cloth, animation, folder, f'lod_{lod}', seconds)
+                            row['lods'][lod] = sample_pose(
+                                body, cloth, animation, folder, f'lod_{lod}', seconds,
+                                export_body_uv=job.get('export_body_uv', False),
+                            )
                         except RuntimeError as error:
                             row['lods'][lod] = {'error': str(error)}
                         save()

@@ -19,13 +19,14 @@ sys.path.insert(0, str(Path(__file__).parent))
 from perfiles_anatomicos import resolve_fit
 
 
-def load_mesh(path, anchors=None):
+def load_mesh(path, anchors=None, object_name=None):
     existing = set(bpy.data.objects)
     bpy.ops.import_scene.fbx(filepath=str(path), use_anim=False)
     meshes = [obj for obj in bpy.data.objects if obj not in existing and obj.type == "MESH"]
-    if len(meshes) != 1:
-        raise ValueError(f"{path}: se esperaba una Ãºnica malla, se encontraron {len(meshes)}.")
-    obj = meshes[0]
+    candidates = [obj for obj in meshes if object_name is None or obj.name == object_name]
+    if len(candidates) != 1:
+        raise ValueError(f"{path}: selecciona una única malla entre {[obj.name for obj in meshes]}.")
+    obj = candidates[0]
     bpy.context.view_layer.update()
     if anchors is not None:
         rig = obj.find_armature()

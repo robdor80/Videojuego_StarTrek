@@ -4,6 +4,7 @@ The input can be a named BLEND object, GLB or FBX. Coordinates and offsets are
 in metres. Outputs with unresolved intersections require diagnostic mode.
 """
 import argparse
+import hashlib
 import json
 import math
 from pathlib import Path
@@ -18,6 +19,7 @@ from mathutils.bvhtree import BVHTree
 sys.path.insert(0, str(Path(__file__).parent))
 from ajustar_talla import load_mesh, overlap, self_contacts, smoothstep, triangles
 from medir_pose import distribution
+from preparar_geometria import prepare
 
 
 def import_garment(path, name):
@@ -34,7 +36,7 @@ def import_garment(path, name):
         (garment,) = [obj for obj in bpy.data.objects if obj not in previous and obj.type == 'MESH'
                       and (not name or obj.name == name)]
     else:
-        return load_mesh(path)
+        return load_mesh(path, object_name=name)
     bpy.context.view_layer.update()
     world = garment.matrix_world.copy()
     garment.parent = None
@@ -174,8 +176,11 @@ def fit(source, reference, output, config):
     preserve = config.get('preserve', .70)
     weld = config.get('weld_m', 0)
     subdivision = config.get('subdivide', 0)
+    geometry_options = config.get('geometry')
     offset = config.get('offset_m', (0, 0, 0))
     scale = config.get('scale_xyz', (1, 1, 1))
+    if geometry_options is not None and (not isinstance(geometry_options, dict) or subdivision):
+        raise ValueError('geometry requiere un objeto de configuración y no admite subdivide.')
     if (category not in {'camiseta', 'vestido'} or not 0 <= preserve <= 1
         or not 0 <= clearance < limit or weld < 0 or subdivision < 0
         or len(offset) != 3 or len(scale) != 3 or min(scale) <= 0
@@ -193,6 +198,19 @@ def fit(source, reference, output, config):
     matrix = Matrix.Translation(Vector(offset))
     matrix @= Matrix.Diagonal((*scale, 1.0))
     mesh.transform(matrix)
+    report_path = output.with_suffix('.json')
+    result = {'input': source.name, 'body': reference.name, 'config': config}
+    if geometry_options is not None:
+        max_faces = geometry_options.get('max_triangles', 100000)
+        if type(max_faces) is not int or max_faces < 1:
+            raise ValueError('max_triangles debe ser un entero positivo.')
+        triangle_count = sum(len(face.verts) - 2 for face in mesh.faces)
+        if not 0 < triangle_count <= max_faces:
+            result.update(accepted=False, geometry={'reasons': ['triangle_budget'], 'input_triangles': triangle_count},
+                          seconds=round(time.perf_counter() - start, 3))
+            report_path.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+            mesh.free()
+            raise RuntimeError(f'Prenda fuera del presupuesto geométrico. Véase {report_path}.')
     if weld:
         bmesh.ops.remove_doubles(mesh, verts=list(mesh.verts), dist=weld)
     if subdivision:
@@ -200,6 +218,18 @@ def fit(source, reference, output, config):
         bmesh.ops.subdivide_edges(mesh, edges=edges, cuts=1, use_grid_fill=True)
     bmesh.ops.triangulate(mesh, faces=list(mesh.faces))
     mesh.normal_update()
+    if geometry_options is not None:
+        geometry = prepare(mesh, geometry_options, not any(
+            not attr.is_internal and attr.domain == 'CORNER' and attr.name not in obj.data.uv_layers
+            for attr in obj.data.attributes
+        ))
+        geometry['weld_m'] = weld
+        result['geometry'] = geometry
+        if geometry['reasons']:
+            result.update(accepted=False, seconds=round(time.perf_counter() - start, 3))
+            report_path.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+            mesh.free()
+            raise RuntimeError(f'Preparación geométrica rechazada. Véase {report_path}.')
     start_crossings = len(overlap(mesh, surface))
     start_self = self_contacts(mesh)
     initial, directions, neighbors = shift_field(mesh, surface, joints, category, clearance, preserve, limit)
@@ -210,8 +240,7 @@ def fit(source, reference, output, config):
     new_self = self_contacts(mesh)
     new_points = [v.co.copy() for v in mesh.verts]
     start_points = list(initial.values())
-    result = {
-        'input':source.name,'body':reference.name,'config':config,
+    result.update({
         'vertices':len(mesh.verts),'triangles':len(mesh.faces),
         'start_intersections':start_crossings,'initial_fit_intersections':shifted,'intersections_after':now,
         'self_contacts_before':start_self,'self_contacts_after':new_self,'correction_history':history,
@@ -229,18 +258,30 @@ def fit(source, reference, output, config):
                             sorted(initial.items(),key=lambda row:(row[0].co-row[1]).length,reverse=True)[:8]],
         'materials':[slot.name for slot in obj.material_slots],
         'seconds':round(time.perf_counter()-start,3)
-    }
-    output.with_suffix('.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
-    if not config.get('diagnostic') and (now or new_self or result['nonmanifold_edges'] or result['degenerate_faces']):
-        raise RuntimeError(f'Ajuste con defectos pendientes. Véase {output.with_suffix(".json")}.')
+    })
+    accepted = not any(result[key] for key in ('intersections_after', 'self_contacts_after',
+                                                'nonmanifold_edges', 'degenerate_faces'))
+    if geometry_options is not None:
+        result['accepted'] = False
+    report_path.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    if not accepted and not config.get('diagnostic'):
+        mesh.free()
+        raise RuntimeError(f'Ajuste con defectos pendientes. Véase {report_path}.')
     mesh.normal_update()
     mesh.to_mesh(obj.data)
     mesh.free()
     bpy.ops.object.select_all(action='DESELECT')
     obj.select_set(True)
     bpy.context.view_layer.objects.active = obj
-    bpy.ops.export_scene.fbx(filepath=str(output), use_selection=True, object_types={'MESH'},
-                             mesh_smooth_type='FACE', add_leaf_bones=False, path_mode='COPY', embed_textures=True)
+    exported = bpy.ops.export_scene.fbx(filepath=str(output), use_selection=True, object_types={'MESH'},
+                                        mesh_smooth_type='FACE', add_leaf_bones=False,
+                                        path_mode='COPY', embed_textures=True)
+    if 'FINISHED' not in exported:
+        raise RuntimeError(f'No se pudo exportar {output}.')
+    if geometry_options is not None and accepted:
+        result['accepted'] = True
+        result['fbx_sha256'] = hashlib.sha256(output.read_bytes()).hexdigest()
+        report_path.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 
 
 if __name__ == '__main__':

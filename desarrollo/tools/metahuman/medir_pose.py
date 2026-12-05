@@ -13,6 +13,8 @@ from mathutils.bvhtree import BVHTree
 def mesh(path):
     vertices, triangles = [], []
     for line in path.read_text(encoding="utf-8-sig").splitlines():
+        if not line.strip():
+            continue
         label, *values = line.split()
         if label == "v":
             vertices.append(Vector(tuple(map(float, values))))
@@ -49,6 +51,30 @@ def z_region(z, anchors):
     return "falda_bajo"
 
 
+def self_contact_pairs(points, faces, surface):
+    unique = [{tuple(round(float(v), 6) for v in points[i]) for i in tri} for tri in faces]
+    return {(a, b) for a, b in surface.overlap(surface) if a < b and not unique[a] & unique[b]}
+
+
+def pose_strain(bind, posed, anchors):
+    initial, bind_faces = bind
+    current, faces = posed
+    if bind_faces != faces or len(initial) != len(current):
+        raise ValueError('La malla de bind y la pose no comparten topología.')
+    by_region = defaultdict(lambda: {'area_collapse': 0, 'edge_stretch': 0})
+    for a, b, c in faces:
+        cross_before = (initial[b]-initial[a]).cross(initial[c]-initial[a]).length
+        cross_after = (current[b]-current[a]).cross(current[c]-current[a]).length
+        center = (current[a] + current[b] + current[c]) / 3
+        region = by_region[z_region(center.z, anchors)]
+        region['area_collapse'] += cross_before > 1e-10 and cross_after < .35 * cross_before
+        region['edge_stretch'] += any(
+            (current[i]-current[j]).length > 1.5 * (initial[i]-initial[j]).length
+            for i, j in ((a, b), (b, c), (c, a))
+        )
+    return dict(by_region)
+
+
 def compare(garment, parts, anchors):
     points, faces = garment
     cloth = tree(garment)
@@ -68,8 +94,7 @@ def compare(garment, parts, anchors):
     direct = defaultdict(list)
     for index, point in enumerate(points):
         direct[z_region(point.z, anchors)].append(closest[index])
-    unique = [{tuple(round(float(v), 6) for v in points[i]) for i in tri} for tri in faces]
-    self_contacts = sum(a < b and not unique[a] & unique[b] for a, b in cloth.overlap(cloth))
+    self_contacts = len(self_contact_pairs(points, faces, cloth))
     return {"triangle_contacts": {"/".join(key):len(ids) for key,ids in sorted(contacts.items())},
             "unsigned_vertex_gaps": {"/".join(key):distribution(values) for key,values in sorted(nearest.items())},
             "nearest_skin_by_region": {key:distribution(values) for key,values in sorted(direct.items())},
@@ -166,6 +191,9 @@ def measure_creator(folder, output):
                 contacts = compare(samples["cloth"], {"Body": samples["body"]}, frame["joints_cm"])
                 metrics["crossings_by_region"] = contacts["triangle_contacts"]
                 metrics["cloth_self_contacts"] = contacts["self_contacts"]
+                bind = folder / garment / f"{clip}_{index}_cloth_bind.obj"
+                if bind.is_file():
+                    metrics["strain_by_region"] = pose_strain(mesh(bind), samples["cloth"], frame["joints_cm"])
                 rows.append(metrics)
             clips[clip] = rows
     output.write_text(json.dumps(results, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
