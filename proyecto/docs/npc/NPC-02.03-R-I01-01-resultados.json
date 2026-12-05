@@ -1,0 +1,1527 @@
+{
+  "phase": "NPC-02.03-R-I01-01",
+  "date": "2026-12-05",
+  "category": "B",
+  "git": {
+    "base": "669a3755533d556945081cac6750451dd875f1a2",
+    "implementation": "7dd097271f7aa90a7d1e9d752d7437f465577bfb",
+    "pr": 248,
+    "draft": true
+  },
+  "environment": {
+    "host": "MSI",
+    "project": "NPC_MetaHuman_LAB",
+    "Unreal": "5.8.4 CL 58902052",
+    "Blender": "5.2.2 LTS"
+  },
+  "job": {
+    "character": "/Game/NPC02_I05_Movimiento/MH_NPC02_RigPrueba",
+    "clips": {
+      "reposo": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Stand_Idle_Loop"
+    },
+    "fractions": {
+      "reposo": [
+        0.0,
+        0.5
+      ],
+      "marcha": [
+        0.4,
+        0.72
+      ],
+      "carrera": [
+        0.08,
+        0.25,
+        0.32,
+        0.4
+      ],
+      "rom": [
+        0.2,
+        0.24,
+        0.34,
+        0.52,
+        0.7,
+        0.845
+      ]
+    },
+    "output": "referencias",
+    "items": {
+      "OriginalRI01": "/Game/NPC02_I05_Civil/NPC02_CamisetaBasic/WI_OA_NPC02_CamisetaBasic",
+      "GuiadaRI01": "/Game/NPC02_I01/NPC02_BasicGuiada/WI_OA_NPC02_BasicGuiada"
+    },
+    "export_basis": false,
+    "export_weights": true
+  },
+  "fit_frames": [
+    "marcha_0",
+    "carrera_1",
+    "rom_0",
+    "rom_2",
+    "reposo_0"
+  ],
+  "critical_frames": [
+    "rom_0",
+    "rom_2"
+  ],
+  "protected_frames": [
+    "reposo_0",
+    "reposo_1"
+  ],
+  "independent_frames": [
+    "marcha_1",
+    "carrera_0",
+    "carrera_2",
+    "carrera_3",
+    "rom_1",
+    "rom_3",
+    "rom_4",
+    "rom_5"
+  ],
+  "diagnosis": {
+    "render_vertices": 1574,
+    "source_vertices": 1462,
+    "source_cloth_indices": 1574,
+    "render_section_count": 1,
+    "source_to_outfit_max_L1": 1.111344,
+    "source_to_outfit_median_L1": 0.029984,
+    "max_duplicate_L1": 6.245004513516506e-17,
+    "source_max_duplicate_L1": 0.71847957,
+    "critical_region": {
+      "count": 153,
+      "body_L1_half_median": 0.00415,
+      "neighbors_L1_half_median": 0.06797,
+      "groups_mean": {
+        "clavicula": 0.0668,
+        "humero": 0.6251,
+        "otros": 0.0121,
+        "torso": 0.296
+      },
+      "underlying_mean": {
+        "clavicula": 0.0669,
+        "humero": 0.6251,
+        "otros": 0.0121,
+        "torso": 0.2958
+      }
+    },
+    "surrounding_region": {
+      "count": 694,
+      "body_L1_half_median": 0.00442,
+      "neighbors_L1_half_median": 0.05229,
+      "groups_mean": {
+        "clavicula": 0.1484,
+        "humero": 0.5809,
+        "otros": 0.0116,
+        "torso": 0.259
+      },
+      "underlying_mean": {
+        "clavicula": 0.1471,
+        "humero": 0.5839,
+        "otros": 0.0116,
+        "torso": 0.2573
+      }
+    },
+    "nearest_body_distance_mm_median": 8.099,
+    "critical_edge_length_mm_percentiles": [
+      12.454562328061554,
+      22.737550375593994,
+      43.04047356703802,
+      85.84173566966109
+    ],
+    "examples": [
+      {
+        "source_index": 951,
+        "source_position_m": [
+          0.17687414169311524,
+          0.01154471755027771,
+          1.278235549926758
+        ],
+        "hit_poses": 5,
+        "garment": {
+          "upperarm_twistCor_01_l": 0.56863,
+          "upperarm_twistCor_02_l": 0.39608,
+          "upperarm_tricep_l": 0.01176,
+          "upperarm_bicep_l": 0.01176,
+          "upperarm_in_l": 0.00784,
+          "clavicle_l": 0.00392
+        },
+        "body": {
+          "upperarm_twistCor_01_l": 0.56541,
+          "upperarm_twistCor_02_l": 0.39515,
+          "upperarm_tricep_l": 0.01365,
+          "upperarm_bicep_l": 0.01199,
+          "upperarm_in_l": 0.00988,
+          "clavicle_l": 0.00392
+        },
+        "neighbors": {
+          "upperarm_twistCor_01_l": 0.37974,
+          "upperarm_twistCor_02_l": 0.23725,
+          "spine_04_latissimus_l": 0.13856,
+          "spine_03": 0.06209,
+          "clavicle_l": 0.05556,
+          "spine_04": 0.05163
+        }
+      },
+      {
+        "source_index": 953,
+        "source_position_m": [
+          0.1332990074157715,
+          0.016185989379882814,
+          1.2451317596435547
+        ],
+        "hit_poses": 4,
+        "garment": {
+          "spine_03": 0.28627,
+          "spine_04_latissimus_l": 0.27059,
+          "spine_04": 0.25882,
+          "clavicle_l": 0.12941,
+          "upperarm_in_l": 0.03922,
+          "spine_02": 0.01176
+        },
+        "body": {
+          "spine_04_latissimus_l": 0.27978,
+          "spine_03": 0.27751,
+          "spine_04": 0.25969,
+          "clavicle_l": 0.12986,
+          "upperarm_in_l": 0.0388,
+          "spine_02": 0.01045
+        },
+        "neighbors": {
+          "spine_03": 0.25098,
+          "spine_04": 0.22614,
+          "spine_04_latissimus_l": 0.20784,
+          "clavicle_l": 0.10392,
+          "upperarm_twistCor_01_l": 0.09085,
+          "upperarm_twistCor_02_l": 0.06536
+        }
+      },
+      {
+        "source_index": 949,
+        "source_position_m": [
+          0.13399844169616698,
+          0.02872335433959961,
+          1.2571810150146485
+        ],
+        "hit_poses": 4,
+        "garment": {
+          "spine_04": 0.28627,
+          "spine_04_latissimus_l": 0.27059,
+          "spine_03": 0.20392,
+          "clavicle_l": 0.15294,
+          "upperarm_in_l": 0.06275,
+          "upperarm_bck_l": 0.01569
+        },
+        "body": {
+          "spine_04": 0.28374,
+          "spine_04_latissimus_l": 0.26884,
+          "spine_03": 0.20313,
+          "clavicle_l": 0.15047,
+          "upperarm_in_l": 0.06136,
+          "upperarm_bck_l": 0.01677
+        },
+        "neighbors": {
+          "spine_04": 0.21046,
+          "upperarm_twistCor_01_l": 0.18824,
+          "spine_03": 0.1549,
+          "spine_04_latissimus_l": 0.15294,
+          "upperarm_twistCor_02_l": 0.11438,
+          "clavicle_l": 0.1
+        }
+      },
+      {
+        "source_index": 101,
+        "source_position_m": [
+          0.18249675750732422,
+          -0.0012426666915416717,
+          1.2951084899902343
+        ],
+        "hit_poses": 4,
+        "garment": {
+          "upperarm_twistCor_01_l": 0.59216,
+          "upperarm_twistCor_02_l": 0.30196,
+          "upperarm_bicep_l": 0.05882,
+          "upperarm_in_l": 0.02353,
+          "clavicle_l": 0.00784,
+          "upperarm_fwd_l": 0.00784
+        },
+        "body": {
+          "upperarm_twistCor_01_l": 0.5991,
+          "upperarm_twistCor_02_l": 0.30218,
+          "upperarm_bicep_l": 0.0576,
+          "upperarm_in_l": 0.02323,
+          "clavicle_l": 0.00769,
+          "upperarm_fwd_l": 0.00613
+        },
+        "neighbors": {
+          "upperarm_twistCor_01_l": 0.53557,
+          "upperarm_twistCor_02_l": 0.3591,
+          "upperarm_bicep_l": 0.05658,
+          "upperarm_in_l": 0.02073,
+          "clavicle_l": 0.00728,
+          "lowerarm_fwd_l": 0.00672
+        }
+      },
+      {
+        "source_index": 952,
+        "source_position_m": [
+          0.14061725616455079,
+          0.004573008120059967,
+          1.2494818115234374
+        ],
+        "hit_poses": 4,
+        "garment": {
+          "spine_04_latissimus_l": 0.36471,
+          "spine_03": 0.23137,
+          "spine_04": 0.19608,
+          "clavicle_l": 0.14118,
+          "upperarm_in_l": 0.05882,
+          "spine_02": 0.00392
+        },
+        "body": {
+          "spine_04_latissimus_l": 0.36663,
+          "spine_03": 0.22853,
+          "spine_04": 0.19759,
+          "clavicle_l": 0.14005,
+          "upperarm_in_l": 0.05882,
+          "spine_02": 0.00616
+        },
+        "neighbors": {
+          "spine_04_latissimus_l": 0.21895,
+          "upperarm_twistCor_01_l": 0.18627,
+          "spine_03": 0.18235,
+          "spine_04": 0.13529,
+          "upperarm_twistCor_02_l": 0.13137,
+          "clavicle_l": 0.08758
+        }
+      },
+      {
+        "source_index": 313,
+        "source_position_m": [
+          0.14516518592834474,
+          -0.012195154428482055,
+          1.2652622222900392
+        ],
+        "hit_poses": 4,
+        "garment": {
+          "spine_04_latissimus_l": 0.46275,
+          "clavicle_l": 0.16471,
+          "spine_03": 0.14118,
+          "spine_04": 0.11373,
+          "upperarm_in_l": 0.1098,
+          "clavicle_pec_l": 0.00392
+        },
+        "body": {
+          "spine_04_latissimus_l": 0.46224,
+          "clavicle_l": 0.16667,
+          "spine_03": 0.1386,
+          "spine_04": 0.11227,
+          "upperarm_in_l": 0.11114,
+          "clavicle_pec_l": 0.00562
+        },
+        "neighbors": {
+          "spine_04_latissimus_l": 0.27059,
+          "upperarm_twistCor_01_l": 0.20392,
+          "spine_03": 0.11765,
+          "upperarm_twistCor_02_l": 0.11111,
+          "clavicle_l": 0.09869,
+          "spine_04": 0.09477
+        }
+      },
+      {
+        "source_index": 948,
+        "source_position_m": [
+          0.17020355224609374,
+          0.021285812854766845,
+          1.2667075347900392
+        ],
+        "hit_poses": 4,
+        "garment": {
+          "upperarm_twistCor_01_l": 0.5451,
+          "upperarm_twistCor_02_l": 0.39216,
+          "upperarm_tricep_l": 0.05098,
+          "upperarm_bicep_l": 0.00392,
+          "clavicle_l": 0.00392,
+          "upperarm_in_l": 0.00392
+        },
+        "body": {
+          "upperarm_twistCor_01_l": 0.54601,
+          "upperarm_twistCor_02_l": 0.38945,
+          "upperarm_tricep_l": 0.05266,
+          "upperarm_in_l": 0.00594,
+          "upperarm_bicep_l": 0.00392,
+          "clavicle_l": 0.00202
+        },
+        "neighbors": {
+          "upperarm_twistCor_01_l": 0.3042,
+          "upperarm_twistCor_02_l": 0.22521,
+          "spine_04_latissimus_l": 0.12941,
+          "spine_04": 0.10588,
+          "spine_03": 0.10308,
+          "clavicle_l": 0.06218
+        }
+      },
+      {
+        "source_index": 308,
+        "source_position_m": [
+          0.16822961807250977,
+          -0.003154053092002869,
+          1.29828369140625
+        ],
+        "hit_poses": 4,
+        "garment": {
+          "upperarm_twistCor_01_l": 0.63137,
+          "upperarm_twistCor_02_l": 0.27059,
+          "upperarm_in_l": 0.03529,
+          "upperarm_bicep_l": 0.03529,
+          "clavicle_l": 0.01176,
+          "upperarm_fwd_l": 0.00784
+        },
+        "body": {
+          "upperarm_twistCor_01_l": 0.63375,
+          "upperarm_twistCor_02_l": 0.27023,
+          "upperarm_in_l": 0.03602,
+          "upperarm_bicep_l": 0.03495,
+          "clavicle_l": 0.01097,
+          "upperarm_fwd_l": 0.00603
+        },
+        "neighbors": {
+          "upperarm_twistCor_01_l": 0.41307,
+          "upperarm_twistCor_02_l": 0.17582,
+          "spine_04_latissimus_l": 0.15556,
+          "upperarm_in_l": 0.08105,
+          "clavicle_l": 0.06471,
+          "spine_03": 0.03072
+        }
+      },
+      {
+        "source_index": 947,
+        "source_position_m": [
+          0.1759804344177246,
+          0.033435544967651366,
+          1.2772289276123048
+        ],
+        "hit_poses": 4,
+        "garment": {
+          "upperarm_twistCor_01_l": 0.57647,
+          "upperarm_twistCor_02_l": 0.29412,
+          "upperarm_tricep_l": 0.11765,
+          "clavicle_l": 0.00392,
+          "upperarm_bck_l": 0.00392,
+          "upperarm_in_l": 0.00392
+        },
+        "body": {
+          "upperarm_twistCor_01_l": 0.57867,
+          "upperarm_twistCor_02_l": 0.29414,
+          "upperarm_tricep_l": 0.11656,
+          "upperarm_in_l": 0.00392,
+          "clavicle_l": 0.00336,
+          "upperarm_bck_l": 0.00336
+        },
+        "neighbors": {
+          "upperarm_twistCor_01_l": 0.37311,
+          "upperarm_twistCor_02_l": 0.22745,
+          "upperarm_tricep_l": 0.11092,
+          "spine_04": 0.08347,
+          "spine_04_latissimus_l": 0.07395,
+          "spine_03": 0.04874
+        }
+      },
+      {
+        "source_index": 527,
+        "source_position_m": [
+          -0.18055288314819337,
+          -0.012287434339523316,
+          1.2993533325195312
+        ],
+        "hit_poses": 3,
+        "garment": {
+          "upperarm_twistCor_01_r": 0.6,
+          "upperarm_twistCor_02_r": 0.26275,
+          "upperarm_bicep_r": 0.07843,
+          "upperarm_in_r": 0.02745,
+          "upperarm_fwd_r": 0.01176,
+          "clavicle_r": 0.01176
+        },
+        "body": {
+          "upperarm_twistCor_01_r": 0.60647,
+          "upperarm_twistCor_02_r": 0.26074,
+          "upperarm_bicep_r": 0.07786,
+          "upperarm_in_r": 0.02828,
+          "upperarm_fwd_r": 0.01101,
+          "clavicle_r": 0.00943
+        },
+        "neighbors": {
+          "upperarm_twistCor_01_r": 0.46118,
+          "upperarm_twistCor_02_r": 0.23451,
+          "spine_04_latissimus_r": 0.09804,
+          "upperarm_bicep_r": 0.05961,
+          "upperarm_in_r": 0.05176,
+          "clavicle_r": 0.03608
+        }
+      },
+      {
+        "source_index": 105,
+        "source_position_m": [
+          0.18901405334472657,
+          0.02480074644088745,
+          1.2654733276367187
+        ],
+        "hit_poses": 3,
+        "garment": {
+          "upperarm_twistCor_01_l": 0.47843,
+          "upperarm_twistCor_02_l": 0.42745,
+          "upperarm_tricep_l": 0.0902,
+          "upperarm_in_l": 0.00392
+        },
+        "body": {
+          "upperarm_twistCor_01_l": 0.47262,
+          "upperarm_twistCor_02_l": 0.4343,
+          "upperarm_tricep_l": 0.09102,
+          "upperarm_in_l": 0.00179,
+          "upperarm_bicep_l": 0.00027
+        },
+        "neighbors": {
+          "upperarm_twistCor_01_l": 0.46013,
+          "upperarm_twistCor_02_l": 0.42745,
+          "upperarm_tricep_l": 0.10458,
+          "upperarm_bicep_l": 0.00327,
+          "clavicle_l": 0.00196,
+          "upperarm_in_l": 0.00196
+        }
+      },
+      {
+        "source_index": 1129,
+        "source_position_m": [
+          -0.17843191146850587,
+          0.03731351852416992,
+          1.2730490112304687
+        ],
+        "hit_poses": 3,
+        "garment": {
+          "upperarm_twistCor_01_r": 0.54118,
+          "upperarm_twistCor_02_r": 0.2902,
+          "upperarm_tricep_r": 0.15686,
+          "upperarm_bck_r": 0.00392,
+          "upperarm_in_r": 0.00392,
+          "clavicle_r": 0.00392
+        },
+        "body": {
+          "upperarm_twistCor_01_r": 0.54775,
+          "upperarm_twistCor_02_r": 0.2893,
+          "upperarm_tricep_r": 0.15411,
+          "upperarm_in_r": 0.00392,
+          "upperarm_bck_r": 0.0032,
+          "clavicle_r": 0.00172
+        },
+        "neighbors": {
+          "upperarm_twistCor_01_r": 0.42275,
+          "upperarm_twistCor_02_r": 0.22039,
+          "upperarm_tricep_r": 0.15216,
+          "spine_04": 0.05882,
+          "spine_04_latissimus_r": 0.05176,
+          "spine_03": 0.04549
+        }
+      }
+    ],
+    "original": {
+      "marcha_0": {
+        "faces": 21,
+        "pairs": 29,
+        "max_sample_mm": 7.405
+      },
+      "marcha_1": {
+        "faces": 15,
+        "pairs": 23,
+        "max_sample_mm": 7.955
+      },
+      "carrera_0": {
+        "faces": 1,
+        "pairs": 11,
+        "max_sample_mm": 0.485
+      },
+      "carrera_1": {
+        "faces": 12,
+        "pairs": 1,
+        "max_sample_mm": 5.627
+      },
+      "carrera_2": {
+        "faces": 1,
+        "pairs": 2,
+        "max_sample_mm": 0.479
+      },
+      "carrera_3": {
+        "faces": 1,
+        "pairs": 6,
+        "max_sample_mm": 0.111
+      },
+      "rom_0": {
+        "faces": 155,
+        "pairs": 187,
+        "max_sample_mm": 32.344
+      },
+      "rom_1": {
+        "faces": 87,
+        "pairs": 122,
+        "max_sample_mm": 25.203
+      },
+      "rom_2": {
+        "faces": 90,
+        "pairs": 142,
+        "max_sample_mm": 32.75
+      },
+      "rom_3": {
+        "faces": 18,
+        "pairs": 28,
+        "max_sample_mm": 3.338
+      },
+      "rom_4": {
+        "faces": 1,
+        "pairs": 5,
+        "max_sample_mm": 0.384
+      },
+      "rom_5": {
+        "faces": 0,
+        "pairs": 2,
+        "max_sample_mm": 0
+      },
+      "reposo_0": {
+        "faces": 10,
+        "pairs": 33,
+        "max_sample_mm": 3.854
+      },
+      "reposo_1": {
+        "faces": 15,
+        "pairs": 22,
+        "max_sample_mm": 5.783
+      }
+    },
+    "guided": {
+      "marcha_0": {
+        "time": 1.600000023841858,
+        "before": {
+          "faces": 7,
+          "pairs": 1,
+          "max_sample_mm": 1.498
+        },
+        "fit": true,
+        "skinning_max_error_mm": 0.000266,
+        "protected": false,
+        "independent": false
+      },
+      "marcha_1": {
+        "time": 2.880000114440918,
+        "before": {
+          "faces": 12,
+          "pairs": 16,
+          "max_sample_mm": 0.883
+        },
+        "fit": false,
+        "skinning_max_error_mm": 0.00035,
+        "protected": false,
+        "independent": true
+      },
+      "carrera_0": {
+        "time": 0.20000000298023224,
+        "before": {
+          "faces": 1,
+          "pairs": 3,
+          "max_sample_mm": 0.211
+        },
+        "fit": false,
+        "skinning_max_error_mm": 0.000312,
+        "protected": false,
+        "independent": true
+      },
+      "carrera_1": {
+        "time": 0.625,
+        "before": {
+          "faces": 9,
+          "pairs": 1,
+          "max_sample_mm": 5.733
+        },
+        "fit": true,
+        "skinning_max_error_mm": 0.000327,
+        "protected": false,
+        "independent": false
+      },
+      "carrera_2": {
+        "time": 0.800000011920929,
+        "before": {
+          "faces": 1,
+          "pairs": 0,
+          "max_sample_mm": 0.212
+        },
+        "fit": false,
+        "skinning_max_error_mm": 0.000373,
+        "protected": false,
+        "independent": true
+      },
+      "carrera_3": {
+        "time": 1.0,
+        "before": {
+          "faces": 0,
+          "pairs": 0,
+          "max_sample_mm": 0
+        },
+        "fit": false,
+        "skinning_max_error_mm": 0.000289,
+        "protected": false,
+        "independent": true
+      },
+      "rom_0": {
+        "time": 5.646666526794434,
+        "before": {
+          "faces": 151,
+          "pairs": 187,
+          "max_sample_mm": 23.596
+        },
+        "fit": true,
+        "skinning_max_error_mm": 0.000304,
+        "protected": false,
+        "independent": false
+      },
+      "rom_1": {
+        "time": 6.776000022888184,
+        "before": {
+          "faces": 49,
+          "pairs": 86,
+          "max_sample_mm": 16.765
+        },
+        "fit": false,
+        "skinning_max_error_mm": 0.000392,
+        "protected": false,
+        "independent": true
+      },
+      "rom_2": {
+        "time": 9.599333763122559,
+        "before": {
+          "faces": 53,
+          "pairs": 79,
+          "max_sample_mm": 21.163
+        },
+        "fit": true,
+        "skinning_max_error_mm": 0.000318,
+        "protected": false,
+        "independent": false
+      },
+      "rom_3": {
+        "time": 14.681333541870117,
+        "before": {
+          "faces": 18,
+          "pairs": 15,
+          "max_sample_mm": 3.339
+        },
+        "fit": false,
+        "skinning_max_error_mm": 0.000254,
+        "protected": false,
+        "independent": true
+      },
+      "rom_4": {
+        "time": 19.763334274291992,
+        "before": {
+          "faces": 1,
+          "pairs": 5,
+          "max_sample_mm": 0.087
+        },
+        "fit": false,
+        "skinning_max_error_mm": 0.000289,
+        "protected": false,
+        "independent": true
+      },
+      "rom_5": {
+        "time": 23.857166290283203,
+        "before": {
+          "faces": 0,
+          "pairs": 2,
+          "max_sample_mm": 0
+        },
+        "fit": false,
+        "skinning_max_error_mm": 0.00035,
+        "protected": false,
+        "independent": true
+      },
+      "reposo_0": {
+        "time": 0.0,
+        "before": {
+          "faces": 0,
+          "pairs": 11,
+          "max_sample_mm": 0
+        },
+        "fit": true,
+        "skinning_max_error_mm": 0.000309,
+        "protected": true,
+        "independent": false
+      },
+      "reposo_1": {
+        "time": 5.0,
+        "before": {
+          "faces": 0,
+          "pairs": 4,
+          "max_sample_mm": 0
+        },
+        "fit": false,
+        "skinning_max_error_mm": 0.000299,
+        "protected": true,
+        "independent": false
+      }
+    }
+  },
+  "checks_native_defaults": {
+    "*_cloth_matrix.obj": [
+      14,
+      14
+    ],
+    "*_body_matrix.obj": [
+      14,
+      14
+    ],
+    "*_cloth_weights.json": [
+      14,
+      14
+    ],
+    "*body_weights.json": [
+      1,
+      1
+    ],
+    "changed_source": 430,
+    "identical_source_positions": true,
+    "identical_source_faces": true
+  },
+  "conversions": {
+    "default": {
+      "patch": "vertices=430",
+      "item": "/Game/NPC02_RI01/NPC02_BasicPesos/WI_OA_NPC02_BasicPesos.WI_OA_NPC02_BasicPesos",
+      "outfit": "/Game/NPC02_RI01/NPC02_BasicPesos/OA_NPC02_BasicPesos.OA_NPC02_BasicPesos",
+      "seconds": 76.8632204999999
+    },
+    "preserved": {
+      "skin": "vertices=1574",
+      "outfit": "/Game/NPC02_RI01/NPC02_BasicPesosPreservados/OA_NPC02_BasicPesosPreservados.OA_NPC02_BasicPesosPreservados",
+      "item": "/Game/NPC02_RI01/NPC02_BasicPesosPreservados/WI_OA_NPC02_BasicPesosPreservados.WI_OA_NPC02_BasicPesosPreservados",
+      "seconds": 75.2575382
+    }
+  },
+  "patched_weights_persisted_on_reload": true,
+  "patch_sha256": "951d0354a00a0ba18b0255bd178eca7e1b37d24cd7ba39114d97b30877218c6f",
+  "preserved_sha256": "0ef62ea7b550f6a707ac22cc0d731b17c2b7ac40f180f71dafa41021b3a1d995",
+  "preserved_cloth_sim_vertices": 0,
+  "native_sim_feasibility": {
+    "source_body_collision": null,
+    "status": "vertices=1574",
+    "assigned_physics": null,
+    "sim_vertices": 1462,
+    "max_distance": "0 cm, default sin WeightMap",
+    "seconds": 0.371
+  },
+  "prediction": {
+    "frames": {
+      "marcha_0": {
+        "faces": 0,
+        "pairs": 1,
+        "max_sample_mm": 0
+      },
+      "marcha_1": {
+        "faces": 14,
+        "pairs": 14,
+        "max_sample_mm": 1.923
+      },
+      "carrera_0": {
+        "faces": 1,
+        "pairs": 3,
+        "max_sample_mm": 0.211
+      },
+      "carrera_1": {
+        "faces": 15,
+        "pairs": 1,
+        "max_sample_mm": 5.733
+      },
+      "carrera_2": {
+        "faces": 1,
+        "pairs": 0,
+        "max_sample_mm": 0.212
+      },
+      "carrera_3": {
+        "faces": 2,
+        "pairs": 0,
+        "max_sample_mm": 0.0
+      },
+      "rom_0": {
+        "faces": 141,
+        "pairs": 181,
+        "max_sample_mm": 23.596
+      },
+      "rom_1": {
+        "faces": 26,
+        "pairs": 76,
+        "max_sample_mm": 4.125
+      },
+      "rom_2": {
+        "faces": 28,
+        "pairs": 66,
+        "max_sample_mm": 7.882
+      },
+      "rom_3": {
+        "faces": 18,
+        "pairs": 11,
+        "max_sample_mm": 3.339
+      },
+      "rom_4": {
+        "faces": 3,
+        "pairs": 5,
+        "max_sample_mm": 0.087
+      },
+      "rom_5": {
+        "faces": 2,
+        "pairs": 2,
+        "max_sample_mm": 0.0
+      },
+      "reposo_0": {
+        "faces": 0,
+        "pairs": 1,
+        "max_sample_mm": 0
+      },
+      "reposo_1": {
+        "faces": 0,
+        "pairs": 5,
+        "max_sample_mm": 0
+      }
+    },
+    "changed_source_vertices": 382,
+    "edited_collection_vertices": 430,
+    "max_weight_L1_half": 0.2186787993689676,
+    "max_mix": 0.3,
+    "seconds": 5.257204799999727
+  },
+  "measured_pose_comparison": {
+    "marcha_0": {
+      "seconds": 1.600000023841858,
+      "independent": false,
+      "original": {
+        "faces": 21,
+        "pairs": 29,
+        "max_sample_mm": 7.405
+      },
+      "guided": {
+        "faces": 7,
+        "pairs": 1,
+        "max_sample_mm": 1.498
+      },
+      "native_default": {
+        "faces": 7,
+        "pairs": 1,
+        "max_sample_mm": 1.498
+      },
+      "prediction": {
+        "faces": 0,
+        "pairs": 1,
+        "max_sample_mm": 0
+      },
+      "preserved": {
+        "faces": 392,
+        "pairs": 7,
+        "max_sample_mm": 36.928
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.00027770178859094357,
+      "protected": false
+    },
+    "marcha_1": {
+      "seconds": 2.880000114440918,
+      "independent": true,
+      "original": {
+        "faces": 15,
+        "pairs": 23,
+        "max_sample_mm": 7.955
+      },
+      "guided": {
+        "faces": 12,
+        "pairs": 16,
+        "max_sample_mm": 0.883
+      },
+      "native_default": {
+        "faces": 12,
+        "pairs": 16,
+        "max_sample_mm": 0.883
+      },
+      "prediction": {
+        "faces": 14,
+        "pairs": 14,
+        "max_sample_mm": 1.923
+      },
+      "preserved": {
+        "faces": 374,
+        "pairs": 28,
+        "max_sample_mm": 36.582
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.0002760171650091173,
+      "protected": false
+    },
+    "carrera_0": {
+      "seconds": 0.20000000298023224,
+      "independent": true,
+      "original": {
+        "faces": 1,
+        "pairs": 11,
+        "max_sample_mm": 0.485
+      },
+      "guided": {
+        "faces": 1,
+        "pairs": 3,
+        "max_sample_mm": 0.211
+      },
+      "native_default": {
+        "faces": 1,
+        "pairs": 3,
+        "max_sample_mm": 0.211
+      },
+      "prediction": {
+        "faces": 1,
+        "pairs": 3,
+        "max_sample_mm": 0.211
+      },
+      "preserved": {
+        "faces": 358,
+        "pairs": 5,
+        "max_sample_mm": 37.078
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.00033543702897986035,
+      "protected": false
+    },
+    "carrera_1": {
+      "seconds": 0.625,
+      "independent": false,
+      "original": {
+        "faces": 12,
+        "pairs": 1,
+        "max_sample_mm": 5.627
+      },
+      "guided": {
+        "faces": 9,
+        "pairs": 1,
+        "max_sample_mm": 5.733
+      },
+      "native_default": {
+        "faces": 9,
+        "pairs": 1,
+        "max_sample_mm": 5.733
+      },
+      "prediction": {
+        "faces": 15,
+        "pairs": 1,
+        "max_sample_mm": 5.733
+      },
+      "preserved": {
+        "faces": 359,
+        "pairs": 4,
+        "max_sample_mm": 36.182
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.0002622976966493107,
+      "protected": false
+    },
+    "carrera_2": {
+      "seconds": 0.800000011920929,
+      "independent": true,
+      "original": {
+        "faces": 1,
+        "pairs": 2,
+        "max_sample_mm": 0.479
+      },
+      "guided": {
+        "faces": 1,
+        "pairs": 0,
+        "max_sample_mm": 0.212
+      },
+      "native_default": {
+        "faces": 1,
+        "pairs": 0,
+        "max_sample_mm": 0.212
+      },
+      "prediction": {
+        "faces": 1,
+        "pairs": 0,
+        "max_sample_mm": 0.212
+      },
+      "preserved": {
+        "faces": 357,
+        "pairs": 3,
+        "max_sample_mm": 37.122
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.00028606677774521515,
+      "protected": false
+    },
+    "carrera_3": {
+      "seconds": 1.0,
+      "independent": true,
+      "original": {
+        "faces": 1,
+        "pairs": 6,
+        "max_sample_mm": 0.111
+      },
+      "guided": {
+        "faces": 0,
+        "pairs": 0,
+        "max_sample_mm": 0
+      },
+      "native_default": {
+        "faces": 0,
+        "pairs": 0,
+        "max_sample_mm": 0
+      },
+      "prediction": {
+        "faces": 2,
+        "pairs": 0,
+        "max_sample_mm": 0.0
+      },
+      "preserved": {
+        "faces": 371,
+        "pairs": 6,
+        "max_sample_mm": 35.929
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.00025381629392004203,
+      "protected": false
+    },
+    "rom_0": {
+      "seconds": 5.646666526794434,
+      "independent": false,
+      "original": {
+        "faces": 155,
+        "pairs": 187,
+        "max_sample_mm": 32.344
+      },
+      "guided": {
+        "faces": 151,
+        "pairs": 187,
+        "max_sample_mm": 23.596
+      },
+      "native_default": {
+        "faces": 151,
+        "pairs": 187,
+        "max_sample_mm": 23.596
+      },
+      "prediction": {
+        "faces": 141,
+        "pairs": 181,
+        "max_sample_mm": 23.596
+      },
+      "preserved": {
+        "faces": 540,
+        "pairs": 213,
+        "max_sample_mm": 38.045
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.0003116216296035199,
+      "protected": false
+    },
+    "rom_1": {
+      "seconds": 6.776000022888184,
+      "independent": true,
+      "original": {
+        "faces": 87,
+        "pairs": 122,
+        "max_sample_mm": 25.203
+      },
+      "guided": {
+        "faces": 49,
+        "pairs": 86,
+        "max_sample_mm": 16.765
+      },
+      "native_default": {
+        "faces": 49,
+        "pairs": 86,
+        "max_sample_mm": 16.765
+      },
+      "prediction": {
+        "faces": 26,
+        "pairs": 76,
+        "max_sample_mm": 4.125
+      },
+      "preserved": {
+        "faces": 451,
+        "pairs": 197,
+        "max_sample_mm": 37.414
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.00032130233077979877,
+      "protected": false
+    },
+    "rom_2": {
+      "seconds": 9.599333763122559,
+      "independent": false,
+      "original": {
+        "faces": 90,
+        "pairs": 142,
+        "max_sample_mm": 32.75
+      },
+      "guided": {
+        "faces": 53,
+        "pairs": 79,
+        "max_sample_mm": 21.163
+      },
+      "native_default": {
+        "faces": 53,
+        "pairs": 79,
+        "max_sample_mm": 21.163
+      },
+      "prediction": {
+        "faces": 28,
+        "pairs": 66,
+        "max_sample_mm": 7.882
+      },
+      "preserved": {
+        "faces": 469,
+        "pairs": 208,
+        "max_sample_mm": 37.835
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.000267251235636944,
+      "protected": false
+    },
+    "rom_3": {
+      "seconds": 14.681333541870117,
+      "independent": true,
+      "original": {
+        "faces": 18,
+        "pairs": 28,
+        "max_sample_mm": 3.338
+      },
+      "guided": {
+        "faces": 18,
+        "pairs": 15,
+        "max_sample_mm": 3.339
+      },
+      "native_default": {
+        "faces": 18,
+        "pairs": 15,
+        "max_sample_mm": 3.339
+      },
+      "prediction": {
+        "faces": 18,
+        "pairs": 11,
+        "max_sample_mm": 3.339
+      },
+      "preserved": {
+        "faces": 387,
+        "pairs": 12,
+        "max_sample_mm": 36.539
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.00023100612375609708,
+      "protected": false
+    },
+    "rom_4": {
+      "seconds": 19.763334274291992,
+      "independent": true,
+      "original": {
+        "faces": 1,
+        "pairs": 5,
+        "max_sample_mm": 0.384
+      },
+      "guided": {
+        "faces": 1,
+        "pairs": 5,
+        "max_sample_mm": 0.087
+      },
+      "native_default": {
+        "faces": 1,
+        "pairs": 5,
+        "max_sample_mm": 0.087
+      },
+      "prediction": {
+        "faces": 3,
+        "pairs": 5,
+        "max_sample_mm": 0.087
+      },
+      "preserved": {
+        "faces": 347,
+        "pairs": 3,
+        "max_sample_mm": 39.098
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.0002545735154319114,
+      "protected": false
+    },
+    "rom_5": {
+      "seconds": 23.857166290283203,
+      "independent": true,
+      "original": {
+        "faces": 0,
+        "pairs": 2,
+        "max_sample_mm": 0
+      },
+      "guided": {
+        "faces": 0,
+        "pairs": 2,
+        "max_sample_mm": 0
+      },
+      "native_default": {
+        "faces": 0,
+        "pairs": 2,
+        "max_sample_mm": 0
+      },
+      "prediction": {
+        "faces": 2,
+        "pairs": 2,
+        "max_sample_mm": 0.0
+      },
+      "preserved": {
+        "faces": 337,
+        "pairs": 3,
+        "max_sample_mm": 35.819
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.00035080598398448817,
+      "protected": false
+    },
+    "reposo_0": {
+      "seconds": 0.0,
+      "independent": false,
+      "original": {
+        "faces": 10,
+        "pairs": 33,
+        "max_sample_mm": 3.854
+      },
+      "guided": {
+        "faces": 0,
+        "pairs": 11,
+        "max_sample_mm": 0
+      },
+      "native_default": {
+        "faces": 0,
+        "pairs": 11,
+        "max_sample_mm": 0
+      },
+      "prediction": {
+        "faces": 0,
+        "pairs": 1,
+        "max_sample_mm": 0
+      },
+      "preserved": {
+        "faces": 379,
+        "pairs": 21,
+        "max_sample_mm": 37.889
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.0003554372315548199,
+      "protected": true
+    },
+    "reposo_1": {
+      "seconds": 5.0,
+      "independent": false,
+      "original": {
+        "faces": 15,
+        "pairs": 22,
+        "max_sample_mm": 5.783
+      },
+      "guided": {
+        "faces": 0,
+        "pairs": 4,
+        "max_sample_mm": 0
+      },
+      "native_default": {
+        "faces": 0,
+        "pairs": 4,
+        "max_sample_mm": 0
+      },
+      "prediction": {
+        "faces": 0,
+        "pairs": 5,
+        "max_sample_mm": 0
+      },
+      "preserved": {
+        "faces": 385,
+        "pairs": 33,
+        "max_sample_mm": 37.428
+      },
+      "same_body": true,
+      "max_bind_delta_mm": 0.0,
+      "active_weight_edit_vertices": 226,
+      "actual_vs_planned_l1_max": 0.05114789635212946,
+      "source_vs_planned_l1_max": 2.042601474701078e-06,
+      "actual_split_l1_max": 6.245004513516506e-17,
+      "skinning_reconstruction_max_mm": 0.0002871826825721456,
+      "protected": true
+    }
+  },
+  "saved_experimental_resize_graph": {
+    "target_pins": [
+      [
+        "DeleteElement",
+        "Collection"
+      ],
+      [
+        "Branch_StripSimMesh",
+        "FalseValue"
+      ]
+    ],
+    "source_pin": [
+      "Branch_5",
+      "Result"
+    ],
+    "existing_outfit_rebuild": "FAIL HalfEdgeBuffer",
+    "fresh_outfit_rebuild": "PASS"
+  },
+  "checks": {
+    "reconstruct_effective_skinning": "pass",
+    "verify_patch_saved_in_cloth": "pass",
+    "stock_outfit_retains_patch": "fail",
+    "diagnostic_graph_keeps_seams_and_bind_positions": "pass",
+    "diagnostic_graph_visual_animation": "fail",
+    "no_idle_regression": "fail",
+    "no_running_regression": "fail",
+    "full_43_and_full_playback": "not_run_gate_failed",
+    "male_standard_and_athletic": "not_run_gate_failed",
+    "Chaos_cloth_animated_collisions": "not_run_no_collider_or_dynamic_map"
+  },
+  "storage": {
+    "I01_old_residue_bytes": 1594925389,
+    "RI01_temporary_bytes": 2963221692,
+    "RI01_experimental_packages_bytes": 197759876,
+    "freed_bytes": 0,
+    "I01_kept_fbx": "BasicGuiadaF.fbx",
+    "I01_kept_fbx_sha256": "aa456fb30d67b2ba8a73b9a6c733b90a4c4b4cf595e49fef3b46d92051cbe3eb",
+    "cleanup_blocked": "El ejecutor rechazó por política la eliminación acotada del subdirectorio video ya verificado.",
+    "original_dll_and_manifest_restored": true,
+    "I01_directory": "NPC-02.03-I01",
+    "RI01_directory": "NPC-02.03-R-I01-01",
+    "RI01_package_prefix": "/Game/NPC02_RI01"
+  },
+  "relative_reference_diagnostic": {
+    "tag": "rom_0",
+    "seconds": 5.646666526794434,
+    "bones": {
+      "clavicle_l": {
+        "I01_translation_m": [
+          0.025563416481018068,
+          -0.029581472873687745,
+          -0.011182098388671876
+        ],
+        "preserved_translation_m": [
+          0.026609644889831544,
+          -0.025976483821868897,
+          -0.05461776733398437
+        ],
+        "delta_mm": [
+          1.046228,
+          3.604989,
+          -43.435669
+        ]
+      },
+      "upperarm_twistCor_01_l": {
+        "I01_translation_m": [
+          -0.6275481414794922,
+          -0.007139153480529785,
+          0.24691200256347656
+        ],
+        "preserved_translation_m": [
+          -0.6478755187988281,
+          -0.0033563661575317385,
+          0.2106841278076172
+        ],
+        "delta_mm": [
+          -20.327377,
+          3.782787,
+          -36.227875
+        ]
+      },
+      "spine_04_latissimus_l": {
+        "I01_translation_m": [
+          0.14019718170166015,
+          0.005494164228439331,
+          -0.008848342895507812
+        ],
+        "preserved_translation_m": [
+          0.14455153465270995,
+          0.009405907392501831,
+          -0.05022415161132812
+        ],
+        "delta_mm": [
+          4.354353,
+          3.911743,
+          -41.375809
+        ]
+      }
+    }
+  },
+  "material_slots": {
+    "OriginalRI01": [
+      "/Game/NPC02_I05_Civil/MaterialFuente/LowPolyTShirt.LowPolyTShirt"
+    ],
+    "GuiadaRI01": [
+      "/Game/NPC02_I06/PBR_Tejido/M_BasicPBR.M_BasicPBR"
+    ],
+    "PesosRI01": [
+      "/Game/NPC02_I06/PBR_Tejido/M_BasicPBR.M_BasicPBR"
+    ],
+    "PreservadosRI01": [
+      "/Game/NPC02_I06/PBR_Tejido/M_BasicPBR.M_BasicPBR"
+    ]
+  }
+}
