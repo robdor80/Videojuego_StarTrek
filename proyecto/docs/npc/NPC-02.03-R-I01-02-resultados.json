@@ -1,0 +1,2799 @@
+{
+  "phase": "NPC-02.03-R-I01-02",
+  "date": "2026-12-05",
+  "category": "B",
+  "git": {
+    "base": "8753fa9b8ab863a7b685334104554f1e4432b290",
+    "implementation": "85a12affe61065649e534cf940c3237831708594",
+    "pr": 248,
+    "draft": true
+  },
+  "environment": {
+    "host": "MSI",
+    "project": "NPC_MetaHuman_LAB",
+    "Unreal": "5.8.4 CL 58902052",
+    "Blender": "5.2.2 LTS"
+  },
+  "identity": {
+    "*_body_matrix.obj": [
+      14,
+      14
+    ],
+    "*_cloth_matrix.obj": [
+      14,
+      14
+    ],
+    "*_cloth_weights.json": [
+      14,
+      14
+    ],
+    "*body_weights.json": [
+      1,
+      1
+    ]
+  },
+  "jobs": {
+    "identidad": {
+      "character": "/Game/NPC02_RI02/IdentidadControl/MH_RI02",
+      "clips": {
+        "reposo": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Stand_Idle_Loop"
+      },
+      "fractions": {
+        "reposo": [
+          0.0,
+          0.5
+        ],
+        "marcha": [
+          0.4,
+          0.72
+        ],
+        "carrera": [
+          0.08,
+          0.25,
+          0.32,
+          0.4
+        ],
+        "rom": [
+          0.2,
+          0.24,
+          0.34,
+          0.52,
+          0.7,
+          0.845
+        ]
+      },
+      "output": "identidad",
+      "items": {
+        "Identidad": "/Game/NPC02_I01/NPC02_BasicGuiada/WI_OA_NPC02_BasicGuiada"
+      },
+      "export_basis": false,
+      "export_weights": true,
+      "input_patch": false
+    },
+    "pesosnativos": {
+      "character": "/Game/NPC02_RI02/PesosNativos/MH_RI02",
+      "clips": {
+        "reposo": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Stand_Idle_Loop"
+      },
+      "fractions": {
+        "reposo": [
+          0.0,
+          0.5
+        ],
+        "marcha": [
+          0.4,
+          0.72
+        ],
+        "carrera": [
+          0.08,
+          0.25,
+          0.32,
+          0.4
+        ],
+        "rom": [
+          0.2,
+          0.24,
+          0.34,
+          0.52,
+          0.7,
+          0.845
+        ]
+      },
+      "output": "pesosnativos",
+      "items": {
+        "PesosNativos": "/Game/NPC02_I01/NPC02_BasicGuiada/WI_OA_NPC02_BasicGuiada"
+      },
+      "export_basis": false,
+      "export_weights": true,
+      "input_patch": true
+    },
+    "chaosactivo": {
+      "character": "/Game/NPC02_I05_Movimiento/MH_NPC02_RigPrueba",
+      "clips": {
+        "reposo": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Stand_Idle_Loop"
+      },
+      "fractions": {
+        "reposo": [
+          0.0,
+          0.5
+        ],
+        "marcha": [
+          0.4,
+          0.72
+        ],
+        "carrera": [
+          0.08,
+          0.25,
+          0.32,
+          0.4
+        ],
+        "rom": [
+          0.2,
+          0.24,
+          0.34,
+          0.52,
+          0.7,
+          0.845
+        ]
+      },
+      "output": "chaosactivo",
+      "items": {
+        "ChaosActivoRI02": "/Game/NPC02_RI02/NPC02_BasicChaos/WI_OA_NPC02_BasicChaos"
+      },
+      "export_basis": false,
+      "export_weights": false,
+      "input_patch": false
+    },
+    "chaosbrazos": {
+      "character": "/Game/NPC02_I05_Movimiento/MH_NPC02_RigPrueba",
+      "clips": {
+        "reposo": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Stand_Idle_Loop"
+      },
+      "fractions": {
+        "reposo": [
+          0.0
+        ],
+        "carrera": [
+          0.25
+        ],
+        "rom": [
+          0.2,
+          0.34
+        ]
+      },
+      "output": "chaosbrazos",
+      "items": {
+        "ChaosBrazosRI02": "/Game/NPC02_RI02/NPC02_BasicChaos/WI_OA_NPC02_BasicChaos"
+      },
+      "export_basis": false,
+      "export_weights": false,
+      "input_patch": false,
+      "clip_selection": [
+        "reposo",
+        "carrera",
+        "rom"
+      ]
+    },
+    "chaosbind": {
+      "character": "/Game/NPC02_I05_Movimiento/MH_NPC02_RigPrueba",
+      "clips": {
+        "reposo": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Stand_Idle_Loop"
+      },
+      "fractions": {
+        "reposo": [
+          0.0
+        ],
+        "rom": [
+          0.2
+        ]
+      },
+      "output": "chaosbind",
+      "items": {
+        "ChaosBindRI02": "/Game/NPC02_RI02/NPC02_BasicChaos/WI_OA_NPC02_BasicChaos"
+      },
+      "export_basis": false,
+      "export_weights": false,
+      "input_patch": false,
+      "clip_selection": [
+        "reposo",
+        "rom"
+      ]
+    }
+  },
+  "post_transfer": {
+    "graph": {
+      "post_transfer": "output_connections=2",
+      "connections": [
+        {
+          "fromNode": "Branch_TransferSkinWeights",
+          "fromPinGuid": "5DC7EBC041F07931AF1BD1B2D7759491",
+          "toNode": "NPC02_PostTransfer",
+          "toPinGuid": "5DEB78A248F1823384CB329740D45B8F",
+          "fromPin": "Result",
+          "toPin": "Collection"
+        },
+        {
+          "fromNode": "NPC02_PostTransfer",
+          "fromPinGuid": "7A826A994FD7A400D56310802E39F379",
+          "toNode": "DeleteElement",
+          "toPinGuid": "B6D821CE4B52140F33C16E8220E2FE0B",
+          "fromPin": "Collection",
+          "toPin": "Collection"
+        },
+        {
+          "fromNode": "NPC02_PostTransfer",
+          "fromPinGuid": "7A826A994FD7A400D56310802E39F379",
+          "toNode": "Branch_StripSimMesh",
+          "toPinGuid": "DD2AADB84076EF523DB2C58C97557524",
+          "fromPin": "Collection",
+          "toPin": "FalseValue"
+        }
+      ],
+      "graph": "/Game/NPC02_RI02/PesosNativos/DF_BasicPostTransfer.DF_BasicPostTransfer",
+      "rig": "/Game/NPC02_RI02/PesosNativos/MH_RI02.MH_RI02"
+    },
+    "proposed_render_vertices": 430,
+    "measured_render_vertices": 261,
+    "pose_rows": {
+      "marcha_0": {
+        "seconds": 1.600000023841858,
+        "I01": {
+          "faces": 7,
+          "pairs": 1,
+          "max_sample_mm": 1.498
+        },
+        "patch": {
+          "faces": 0,
+          "pairs": 1,
+          "max_sample_mm": 0
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      },
+      "marcha_1": {
+        "seconds": 2.880000114440918,
+        "I01": {
+          "faces": 12,
+          "pairs": 16,
+          "max_sample_mm": 0.883
+        },
+        "patch": {
+          "faces": 14,
+          "pairs": 14,
+          "max_sample_mm": 1.99
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      },
+      "carrera_0": {
+        "seconds": 0.20000000298023224,
+        "I01": {
+          "faces": 1,
+          "pairs": 3,
+          "max_sample_mm": 0.211
+        },
+        "patch": {
+          "faces": 1,
+          "pairs": 3,
+          "max_sample_mm": 0.211
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      },
+      "carrera_1": {
+        "seconds": 0.625,
+        "I01": {
+          "faces": 9,
+          "pairs": 1,
+          "max_sample_mm": 5.733
+        },
+        "patch": {
+          "faces": 12,
+          "pairs": 1,
+          "max_sample_mm": 5.733
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      },
+      "carrera_2": {
+        "seconds": 0.800000011920929,
+        "I01": {
+          "faces": 1,
+          "pairs": 0,
+          "max_sample_mm": 0.212
+        },
+        "patch": {
+          "faces": 1,
+          "pairs": 0,
+          "max_sample_mm": 0.212
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      },
+      "carrera_3": {
+        "seconds": 1.0,
+        "I01": {
+          "faces": 0,
+          "pairs": 0,
+          "max_sample_mm": 0
+        },
+        "patch": {
+          "faces": 2,
+          "pairs": 0,
+          "max_sample_mm": 0.0
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      },
+      "rom_0": {
+        "seconds": 5.646666526794434,
+        "I01": {
+          "faces": 151,
+          "pairs": 187,
+          "max_sample_mm": 23.596
+        },
+        "patch": {
+          "faces": 143,
+          "pairs": 185,
+          "max_sample_mm": 23.596
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      },
+      "rom_1": {
+        "seconds": 6.776000022888184,
+        "I01": {
+          "faces": 49,
+          "pairs": 86,
+          "max_sample_mm": 16.765
+        },
+        "patch": {
+          "faces": 26,
+          "pairs": 81,
+          "max_sample_mm": 4.713
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      },
+      "rom_2": {
+        "seconds": 9.599333763122559,
+        "I01": {
+          "faces": 53,
+          "pairs": 79,
+          "max_sample_mm": 21.163
+        },
+        "patch": {
+          "faces": 38,
+          "pairs": 63,
+          "max_sample_mm": 8.71
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      },
+      "rom_3": {
+        "seconds": 14.681333541870117,
+        "I01": {
+          "faces": 18,
+          "pairs": 15,
+          "max_sample_mm": 3.339
+        },
+        "patch": {
+          "faces": 20,
+          "pairs": 11,
+          "max_sample_mm": 3.339
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      },
+      "rom_4": {
+        "seconds": 19.763334274291992,
+        "I01": {
+          "faces": 1,
+          "pairs": 5,
+          "max_sample_mm": 0.087
+        },
+        "patch": {
+          "faces": 6,
+          "pairs": 4,
+          "max_sample_mm": 0.194
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      },
+      "rom_5": {
+        "seconds": 23.857166290283203,
+        "I01": {
+          "faces": 0,
+          "pairs": 2,
+          "max_sample_mm": 0
+        },
+        "patch": {
+          "faces": 2,
+          "pairs": 2,
+          "max_sample_mm": 0.218
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      },
+      "reposo_0": {
+        "seconds": 0.0,
+        "I01": {
+          "faces": 0,
+          "pairs": 11,
+          "max_sample_mm": 0
+        },
+        "patch": {
+          "faces": 0,
+          "pairs": 2,
+          "max_sample_mm": 0
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      },
+      "reposo_1": {
+        "seconds": 5.0,
+        "I01": {
+          "faces": 0,
+          "pairs": 4,
+          "max_sample_mm": 0
+        },
+        "patch": {
+          "faces": 0,
+          "pairs": 4,
+          "max_sample_mm": 0
+        },
+        "edited_render_vertices": 261,
+        "max_half_l1": 0.20784313725490194,
+        "max_normalization_error": 2.220446049250313e-16
+      }
+    },
+    "same_bone_matrices_and_bind_shape": true,
+    "same_material_and_render_topology": true,
+    "max_weight_normalization_error": 2.220446049250313e-16,
+    "max_half_l1": 0.20784313725490194
+  },
+  "chaos": {
+    "outfit": {
+      "source": "vertices=1574",
+      "physics_asset": "/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos",
+      "female_body_original_physics": "None",
+      "max_distance_cm": 3,
+      "outfit": "/Game/NPC02_RI02/NPC02_BasicChaos/OA_NPC02_BasicChaos.OA_NPC02_BasicChaos",
+      "item": "/Game/NPC02_RI02/NPC02_BasicChaos/WI_OA_NPC02_BasicChaos.WI_OA_NPC02_BasicChaos",
+      "seconds": 77.488
+    },
+    "collider_fit": {
+      "fit": "total=9 added=upperarm_l:4.01,upperarm_r:4.01,lowerarm_l:2.83,lowerarm_r:2.84"
+    },
+    "without_editor_tick": "proxy with 1462 particles but no steps or positions",
+    "editor_tick_enabled_in_control": true,
+    "bound_source_particles": 1462,
+    "auto_fit_5": {
+      "marcha_0": {
+        "seconds": 1.600000023841858,
+        "I01": {
+          "faces": 7,
+          "pairs": 1,
+          "max_sample_mm": 1.498
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 35,
+                "pairs": 1175,
+                "max_sample_mm": 24.332,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 1.951017
+              },
+              {
+                "faces": 35,
+                "pairs": 1218,
+                "max_sample_mm": 24.332,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 1.683902
+              },
+              {
+                "faces": 35,
+                "pairs": 1227,
+                "max_sample_mm": 24.332,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 1.463546
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0010729456902481632,
+              2.31483793258667
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 35,
+                "pairs": 1215,
+                "max_sample_mm": 24.316,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.744381
+              },
+              {
+                "faces": 35,
+                "pairs": 1228,
+                "max_sample_mm": 24.316,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.677287
+              },
+              {
+                "faces": 35,
+                "pairs": 1240,
+                "max_sample_mm": 24.316,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.619053
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0007283775892574345,
+              1.9734203815460205
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          2.0341081142425543,
+          13.727635383605957
+        ]
+      },
+      "marcha_1": {
+        "seconds": 2.880000114440918,
+        "I01": {
+          "faces": 12,
+          "pairs": 16,
+          "max_sample_mm": 0.883
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 67,
+                "pairs": 1020,
+                "max_sample_mm": 28.551,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.603332
+              },
+              {
+                "faces": 67,
+                "pairs": 1021,
+                "max_sample_mm": 28.551,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.579866
+              },
+              {
+                "faces": 67,
+                "pairs": 1024,
+                "max_sample_mm": 28.551,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.534553
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              1.5200494885444644,
+              3.5455715656280518
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 67,
+                "pairs": 1037,
+                "max_sample_mm": 28.551,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.417914
+              },
+              {
+                "faces": 67,
+                "pairs": 1022,
+                "max_sample_mm": 28.551,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.40166
+              },
+              {
+                "faces": 67,
+                "pairs": 1039,
+                "max_sample_mm": 28.551,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.396292
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              1.299289345741272,
+              3.0391292572021484
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.1279236778616905,
+          11.61555290222168
+        ]
+      },
+      "carrera_0": {
+        "seconds": 0.20000000298023224,
+        "I01": {
+          "faces": 1,
+          "pairs": 3,
+          "max_sample_mm": 0.211
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 167,
+                "pairs": 530,
+                "max_sample_mm": 33.127,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.42997
+              },
+              {
+                "faces": 167,
+                "pairs": 544,
+                "max_sample_mm": 33.127,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.548749
+              },
+              {
+                "faces": 165,
+                "pairs": 551,
+                "max_sample_mm": 33.127,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.590365
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0014086838462390018,
+              3.5630736351013184
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 165,
+                "pairs": 545,
+                "max_sample_mm": 33.127,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.375239
+              },
+              {
+                "faces": 168,
+                "pairs": 536,
+                "max_sample_mm": 33.127,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.358136
+              },
+              {
+                "faces": 168,
+                "pairs": 542,
+                "max_sample_mm": 33.127,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.343056
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.002788757090456784,
+              2.1179397106170654
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.05957803986966616,
+          1.729162335395813
+        ]
+      },
+      "carrera_1": {
+        "seconds": 0.625,
+        "I01": {
+          "faces": 9,
+          "pairs": 1,
+          "max_sample_mm": 5.733
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 161,
+                "pairs": 887,
+                "max_sample_mm": 30.67,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.471867
+              },
+              {
+                "faces": 161,
+                "pairs": 889,
+                "max_sample_mm": 30.67,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.456088
+              },
+              {
+                "faces": 161,
+                "pairs": 887,
+                "max_sample_mm": 30.67,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.42455
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0004452243534615264,
+              1.170864224433899
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 160,
+                "pairs": 897,
+                "max_sample_mm": 30.671,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.36893
+              },
+              {
+                "faces": 160,
+                "pairs": 897,
+                "max_sample_mm": 30.671,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.425239
+              },
+              {
+                "faces": 160,
+                "pairs": 899,
+                "max_sample_mm": 30.671,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.425232
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0006113099516369406,
+              1.37127685546875
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.1086713150143624,
+          7.12697696685791
+        ]
+      },
+      "carrera_2": {
+        "seconds": 0.800000011920929,
+        "I01": {
+          "faces": 1,
+          "pairs": 0,
+          "max_sample_mm": 0.212
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 197,
+                "pairs": 511,
+                "max_sample_mm": 28.243,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.360182
+              },
+              {
+                "faces": 197,
+                "pairs": 497,
+                "max_sample_mm": 28.244,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.348726
+              },
+              {
+                "faces": 197,
+                "pairs": 509,
+                "max_sample_mm": 28.244,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.369702
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              1.3363862276077279,
+              3.162003755569458
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 197,
+                "pairs": 498,
+                "max_sample_mm": 28.242,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.493736
+              },
+              {
+                "faces": 203,
+                "pairs": 484,
+                "max_sample_mm": 28.244,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.463338
+              },
+              {
+                "faces": 203,
+                "pairs": 503,
+                "max_sample_mm": 28.246,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.47779
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              1.5326560258865358,
+              4.840145111083984
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.4840715765953066,
+          24.034778594970703
+        ]
+      },
+      "carrera_3": {
+        "seconds": 1.0,
+        "I01": {
+          "faces": 0,
+          "pairs": 0,
+          "max_sample_mm": 0
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 45,
+                "pairs": 928,
+                "max_sample_mm": 31.383,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.492101
+              },
+              {
+                "faces": 44,
+                "pairs": 930,
+                "max_sample_mm": 31.383,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.452092
+              },
+              {
+                "faces": 44,
+                "pairs": 948,
+                "max_sample_mm": 31.383,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.434037
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.00044719076249748543,
+              1.8452657461166382
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 45,
+                "pairs": 922,
+                "max_sample_mm": 31.382,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.382905
+              },
+              {
+                "faces": 44,
+                "pairs": 938,
+                "max_sample_mm": 31.382,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.445741
+              },
+              {
+                "faces": 44,
+                "pairs": 949,
+                "max_sample_mm": 31.382,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.457338
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0010852804407477383,
+              1.7747080326080322
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.06667950451374058,
+          3.9697513580322266
+        ]
+      },
+      "rom_0": {
+        "seconds": 5.646666526794434,
+        "I01": {
+          "faces": 151,
+          "pairs": 187,
+          "max_sample_mm": 23.596
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 15,
+                "pairs": 1423,
+                "max_sample_mm": 23.29,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.374081
+              },
+              {
+                "faces": 15,
+                "pairs": 1423,
+                "max_sample_mm": 23.29,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.402413
+              },
+              {
+                "faces": 15,
+                "pairs": 1423,
+                "max_sample_mm": 23.29,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.376656
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.00026494328049011547,
+              1.2322239875793457
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 15,
+                "pairs": 1423,
+                "max_sample_mm": 23.29,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.387173
+              },
+              {
+                "faces": 15,
+                "pairs": 1421,
+                "max_sample_mm": 23.29,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.376373
+              },
+              {
+                "faces": 15,
+                "pairs": 1421,
+                "max_sample_mm": 23.29,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.399035
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0002747483289567763,
+              1.055208683013916
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.009078205749392516,
+          0.31386077404022217
+        ]
+      },
+      "rom_1": {
+        "seconds": 6.776000022888184,
+        "I01": {
+          "faces": 49,
+          "pairs": 86,
+          "max_sample_mm": 16.765
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 22,
+                "pairs": 1274,
+                "max_sample_mm": 21.813,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.476592
+              },
+              {
+                "faces": 24,
+                "pairs": 1308,
+                "max_sample_mm": 21.813,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.48196
+              },
+              {
+                "faces": 24,
+                "pairs": 1317,
+                "max_sample_mm": 21.813,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.46736
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0011490520322695384,
+              3.9399828910827637
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 22,
+                "pairs": 1271,
+                "max_sample_mm": 21.814,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.452439
+              },
+              {
+                "faces": 24,
+                "pairs": 1308,
+                "max_sample_mm": 21.814,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.427582
+              },
+              {
+                "faces": 24,
+                "pairs": 1320,
+                "max_sample_mm": 21.814,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.461219
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0008577893080655488,
+              3.7559947967529297
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.027339547500014317,
+          0.48689398169517517
+        ]
+      },
+      "rom_2": {
+        "seconds": 9.599333763122559,
+        "I01": {
+          "faces": 53,
+          "pairs": 79,
+          "max_sample_mm": 21.163
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 19,
+                "pairs": 1152,
+                "max_sample_mm": 24.185,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.464128
+              },
+              {
+                "faces": 19,
+                "pairs": 1152,
+                "max_sample_mm": 24.185,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.435703
+              },
+              {
+                "faces": 19,
+                "pairs": 1160,
+                "max_sample_mm": 24.185,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.411261
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0006421474099624929,
+              5.877836227416992
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 19,
+                "pairs": 1151,
+                "max_sample_mm": 24.184,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.444988
+              },
+              {
+                "faces": 19,
+                "pairs": 1152,
+                "max_sample_mm": 24.184,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.453618
+              },
+              {
+                "faces": 19,
+                "pairs": 1146,
+                "max_sample_mm": 24.184,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.423911
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0004902406333712874,
+              5.121280670166016
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.08368974775075926,
+          1.0203332901000977
+        ]
+      },
+      "rom_3": {
+        "seconds": 14.681333541870117,
+        "I01": {
+          "faces": 18,
+          "pairs": 15,
+          "max_sample_mm": 3.339
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 180,
+                "pairs": 735,
+                "max_sample_mm": 31.912,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.345213
+              },
+              {
+                "faces": 181,
+                "pairs": 755,
+                "max_sample_mm": 30.848,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.408233
+              },
+              {
+                "faces": 179,
+                "pairs": 751,
+                "max_sample_mm": 30.351,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.392243
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              2.920082831382752,
+              8.067230224609375
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 182,
+                "pairs": 739,
+                "max_sample_mm": 31.907,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.442363
+              },
+              {
+                "faces": 180,
+                "pairs": 752,
+                "max_sample_mm": 30.85,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.415095
+              },
+              {
+                "faces": 175,
+                "pairs": 753,
+                "max_sample_mm": 30.349,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.418522
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              2.8744382858276367,
+              7.819752216339111
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.10739814266562465,
+          4.865389347076416
+        ]
+      },
+      "rom_4": {
+        "seconds": 19.763334274291992,
+        "I01": {
+          "faces": 1,
+          "pairs": 5,
+          "max_sample_mm": 0.087
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 163,
+                "pairs": 365,
+                "max_sample_mm": 27.337,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.503827
+              },
+              {
+                "faces": 160,
+                "pairs": 361,
+                "max_sample_mm": 27.337,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.493846
+              },
+              {
+                "faces": 158,
+                "pairs": 358,
+                "max_sample_mm": 27.336,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.537615
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.07781474739313159,
+              1.9581938982009888
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 150,
+                "pairs": 364,
+                "max_sample_mm": 27.374,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.441935
+              },
+              {
+                "faces": 146,
+                "pairs": 364,
+                "max_sample_mm": 27.374,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.438482
+              },
+              {
+                "faces": 151,
+                "pairs": 366,
+                "max_sample_mm": 27.375,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.425735
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.04807790555059912,
+              3.4026005268096924
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.27993156909942657,
+          21.52628517150879
+        ]
+      },
+      "rom_5": {
+        "seconds": 23.857166290283203,
+        "I01": {
+          "faces": 0,
+          "pairs": 2,
+          "max_sample_mm": 0
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 136,
+                "pairs": 109,
+                "max_sample_mm": 18.575,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.462563
+              },
+              {
+                "faces": 136,
+                "pairs": 111,
+                "max_sample_mm": 18.473,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.459592
+              },
+              {
+                "faces": 131,
+                "pairs": 111,
+                "max_sample_mm": 18.361,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.428285
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              2.0373809814453137,
+              4.672478675842285
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 134,
+                "pairs": 126,
+                "max_sample_mm": 18.788,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.557447
+              },
+              {
+                "faces": 134,
+                "pairs": 130,
+                "max_sample_mm": 18.788,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.51377
+              },
+              {
+                "faces": 132,
+                "pairs": 130,
+                "max_sample_mm": 18.788,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.480499
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              2.031077671051026,
+              4.512786388397217
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.49631069004535683,
+          24.652652740478516
+        ]
+      },
+      "reposo_0": {
+        "seconds": 0.0,
+        "I01": {
+          "faces": 0,
+          "pairs": 11,
+          "max_sample_mm": 0
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 66,
+                "pairs": 937,
+                "max_sample_mm": 29.629,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.580353
+              },
+              {
+                "faces": 66,
+                "pairs": 933,
+                "max_sample_mm": 29.629,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.538798
+              },
+              {
+                "faces": 66,
+                "pairs": 933,
+                "max_sample_mm": 29.629,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.497717
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0010707076522521715,
+              2.631071090698242
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 66,
+                "pairs": 921,
+                "max_sample_mm": 29.628,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.538462
+              },
+              {
+                "faces": 66,
+                "pairs": 925,
+                "max_sample_mm": 29.628,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.551621
+              },
+              {
+                "faces": 66,
+                "pairs": 924,
+                "max_sample_mm": 29.628,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.520762
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0005347258469555529,
+              2.6800498962402344
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.022319902852177623,
+          0.8047981858253479
+        ]
+      },
+      "reposo_1": {
+        "seconds": 5.0,
+        "I01": {
+          "faces": 0,
+          "pairs": 4,
+          "max_sample_mm": 0
+        },
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 45,
+                "pairs": 820,
+                "max_sample_mm": 30.475,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.583719
+              },
+              {
+                "faces": 45,
+                "pairs": 824,
+                "max_sample_mm": 30.475,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.58086
+              },
+              {
+                "faces": 45,
+                "pairs": 819,
+                "max_sample_mm": 30.475,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.52591
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0017204819014296124,
+              4.073629856109619
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 45,
+                "pairs": 824,
+                "max_sample_mm": 30.48,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.463868
+              },
+              {
+                "faces": 45,
+                "pairs": 825,
+                "max_sample_mm": 30.48,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.443184
+              },
+              {
+                "faces": 45,
+                "pairs": 828,
+                "max_sample_mm": 30.48,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=5",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.429611
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0008680640719830993,
+              2.547213554382324
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.13483965992927557,
+          2.371161699295044
+        ]
+      }
+    },
+    "arm_fit_9": {
+      "reposo_0": {
+        "seconds": 0.0,
+        "I01": {
+          "faces": 0,
+          "pairs": 11,
+          "max_sample_mm": 0
+        },
+        "capture_tag": "reposo_0",
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 26,
+                "pairs": 944,
+                "max_sample_mm": 26.64,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.601384
+              },
+              {
+                "faces": 27,
+                "pairs": 943,
+                "max_sample_mm": 26.64,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.587083
+              },
+              {
+                "faces": 27,
+                "pairs": 944,
+                "max_sample_mm": 26.64,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.59236
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0012246804777532841,
+              8.205782890319824
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 26,
+                "pairs": 869,
+                "max_sample_mm": 26.792,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.468017
+              },
+              {
+                "faces": 27,
+                "pairs": 865,
+                "max_sample_mm": 26.793,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.498084
+              },
+              {
+                "faces": 27,
+                "pairs": 861,
+                "max_sample_mm": 26.792,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.466188
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.000689454341772945,
+              8.224807739257812
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          1.7532270789146442,
+          12.737228393554688
+        ]
+      },
+      "carrera_1": {
+        "seconds": 0.625,
+        "I01": {
+          "faces": 9,
+          "pairs": 1,
+          "max_sample_mm": 5.733
+        },
+        "capture_tag": "carrera_0",
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 49,
+                "pairs": 866,
+                "max_sample_mm": 32.765,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.491839
+              },
+              {
+                "faces": 49,
+                "pairs": 862,
+                "max_sample_mm": 32.763,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.467637
+              },
+              {
+                "faces": 49,
+                "pairs": 864,
+                "max_sample_mm": 32.763,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.4653
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0009701800066977742,
+              0.8855864405632019
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 49,
+                "pairs": 846,
+                "max_sample_mm": 32.741,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.422381
+              },
+              {
+                "faces": 49,
+                "pairs": 849,
+                "max_sample_mm": 32.742,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.423109
+              },
+              {
+                "faces": 49,
+                "pairs": 851,
+                "max_sample_mm": 32.743,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.40467
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0005801501742098488,
+              1.1066471338272095
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.05448411665856839,
+          1.6807459592819214
+        ]
+      },
+      "rom_0": {
+        "seconds": 5.646666526794434,
+        "I01": {
+          "faces": 151,
+          "pairs": 187,
+          "max_sample_mm": 23.596
+        },
+        "capture_tag": "rom_0",
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 15,
+                "pairs": 1424,
+                "max_sample_mm": 23.29,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.494247
+              },
+              {
+                "faces": 15,
+                "pairs": 1424,
+                "max_sample_mm": 23.29,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.465667
+              },
+              {
+                "faces": 15,
+                "pairs": 1426,
+                "max_sample_mm": 23.29,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.557532
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.0001212637573189568,
+              1.2464172840118408
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 15,
+                "pairs": 1424,
+                "max_sample_mm": 23.29,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.476669
+              },
+              {
+                "faces": 15,
+                "pairs": 1424,
+                "max_sample_mm": 23.29,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.453324
+              },
+              {
+                "faces": 15,
+                "pairs": 1426,
+                "max_sample_mm": 23.29,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.422656
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.000247570768988226,
+              1.3614661693572998
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.00047860911581665283,
+          0.21537189185619354
+        ]
+      },
+      "rom_2": {
+        "seconds": 9.599333763122559,
+        "I01": {
+          "faces": 53,
+          "pairs": 79,
+          "max_sample_mm": 21.163
+        },
+        "capture_tag": "rom_1",
+        "same_body": true,
+        "branches": {
+          "control": {
+            "switch": "enabled=0",
+            "stats": [
+              {
+                "faces": 16,
+                "pairs": 1153,
+                "max_sample_mm": 23.615,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.416731
+              },
+              {
+                "faces": 16,
+                "pairs": 1151,
+                "max_sample_mm": 23.615,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.413217
+              },
+              {
+                "faces": 16,
+                "pairs": 1152,
+                "max_sample_mm": 23.615,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.392576
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.00046279770031105733,
+              5.254038333892822
+            ]
+          },
+          "colisiones": {
+            "switch": "enabled=1",
+            "stats": [
+              {
+                "faces": 16,
+                "pairs": 1149,
+                "max_sample_mm": 23.615,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.543632
+              },
+              {
+                "faces": 16,
+                "pairs": 1153,
+                "max_sample_mm": 23.615,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.519396
+              },
+              {
+                "faces": 16,
+                "pairs": 1148,
+                "max_sample_mm": 23.615,
+                "physics": "# physics=/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos.PA_BasicTorsoBrazos colliders=9",
+                "particles": 1462,
+                "triangles": 2800,
+                "dynamic": 608,
+                "kinematic": 854,
+                "iterations": 1,
+                "substeps": 1,
+                "solver_ms": 0.494001
+              }
+            ],
+            "settled_jitter_mm": [
+              0.0,
+              0.00046784679580014215,
+              5.238925933837891
+            ]
+          }
+        },
+        "paired_collision_delta_mm": [
+          0.0,
+          0.018376160599291334,
+          1.4993492364883423
+        ]
+      }
+    },
+    "solver_timings_ms": {
+      "5": {
+        "control": {
+          "samples": 42,
+          "median_ms": 0.4696135,
+          "max_ms": 1.951017
+        },
+        "colisiones": {
+          "samples": 42,
+          "median_ms": 0.442149,
+          "max_ms": 0.744381
+        }
+      },
+      "9": {
+        "control": {
+          "samples": 12,
+          "median_ms": 0.479738,
+          "max_ms": 0.601384
+        },
+        "colisiones": {
+          "samples": 12,
+          "median_ms": 0.4671025,
+          "max_ms": 0.543632
+        }
+      }
+    },
+    "retargeted_bind_audit": {
+      "reposo_0": {
+        "bind_edges_mm": [
+          23.334,
+          36.734,
+          90.047
+        ],
+        "rigged_edges_mm": [
+          23.291,
+          37.014,
+          91.077
+        ],
+        "sim_edges_mm": [
+          24.547,
+          50.821,
+          214.519
+        ],
+        "sim_from_rig_mm": [
+          0.0,
+          118.945,
+          201.121
+        ],
+        "rigged_hits": {
+          "faces": 52,
+          "pairs": 3,
+          "max_sample_mm": 4.095
+        },
+        "sim_hits": {
+          "faces": 27,
+          "pairs": 782,
+          "max_sample_mm": 26.766
+        }
+      },
+      "rom_0": {
+        "bind_edges_mm": [
+          23.334,
+          36.734,
+          90.047
+        ],
+        "rigged_edges_mm": [
+          23.441,
+          36.497,
+          93.787
+        ],
+        "sim_edges_mm": [
+          25.787,
+          52.44,
+          213.756
+        ],
+        "sim_from_rig_mm": [
+          0.0,
+          140.022,
+          220.163
+        ],
+        "rigged_hits": {
+          "faces": 180,
+          "pairs": 158,
+          "max_sample_mm": 20.248
+        },
+        "sim_hits": {
+          "faces": 15,
+          "pairs": 1424,
+          "max_sample_mm": 23.29
+        }
+      }
+    }
+  },
+  "hidden_face_map": {
+    "mechanism": "wardrobe Body Hidden Face Map in the native outfit pipeline",
+    "investigated": "asset interface and 5.8 settings",
+    "deployed": false,
+    "mhpkg_executed": false,
+    "next_validation": "test shared conservative UV coverage on target anatomies, swap the wardrobe item and confirm body restoration"
+  },
+  "checks": {
+    "post_transfer_identity": "pass",
+    "post_transfer_weights_bind_material_slots_and_rest": "pass",
+    "post_transfer_visual_quality": "fail",
+    "chaos_native_particles_and_collision_toggle": "pass",
+    "chaos_garment_shape_and_stability": "fail",
+    "full_43_and_clips": "not_run_gate_failed",
+    "male_profiles": "not_run_gate_failed"
+  },
+  "cleanup": {
+    "areas": {
+      "NPC-02.03-I01": {
+        "bytes": 1594925389,
+        "reparse": [],
+        "subfolders": {
+          "__pycache__": 11376,
+          "base_densa": 115417340,
+          "comparativa": 262672739,
+          "probe": 61824019,
+          "recorridos": 1004000924,
+          "video": 141713326,
+          "vistos": 3690752
+        },
+        "root_disposable_bytes": 5469461
+      },
+      "NPC-02.03-R-I01-01": {
+        "bytes": 2963221692,
+        "reparse": [],
+        "subfolders": {
+          "__pycache__": 24301,
+          "candidato": 41115433,
+          "preservados": 41118804,
+          "probe": 2658418373,
+          "probe-final": 65606464,
+          "probe-graph": 65655285,
+          "referencias": 82231902,
+          "reproduccion": 1023027,
+          "reproduccion-final": 1023801,
+          "vistos": 2028980
+        },
+        "root_disposable_bytes": 4975322
+      },
+      "NPC-02.03-R-I01-02": {
+        "bytes": 2928040144,
+        "reparse": [],
+        "subfolders": {
+          "chaos": 33936109,
+          "chaosactivo": 41802823,
+          "chaosbind": 7357946,
+          "chaosbrazos": 11948347,
+          "identidad": 41115429,
+          "pesosnativos": 41119247,
+          "probe": 2743765062,
+          "repro-pesos": 1220990,
+          "vistos": 2036828
+        },
+        "root_disposable_bytes": 3737363
+      },
+      "NPC02_RI01": {
+        "bytes": 197759876,
+        "external_referencers": {},
+        "package_count": 7
+      },
+      "NPC02_RI02": {
+        "bytes": 285589762,
+        "external_referencers": {},
+        "package_count": 8
+      }
+    },
+    "preserved_fbx_sha256": "aa456fb30d67b2ba8a73b9a6c733b90a4c4b4cf595e49fef3b46d92051cbe3eb",
+    "bytes_freed": 0,
+    "manual_inventory_local_name": "Inventario-NPC-02.03-R-I01-02.md",
+    "automatic_deletion_attempted": false,
+    "original_probe_restored_sha256_verified": true
+  },
+  "asset_registry": {
+    "/Game/NPC02_I01": {
+      "/Game/NPC02_I01/NPC02_BasicGuiada/CA_NPC02_BasicGuiada_Femenina": [
+        "/Game/NPC02_I01/NPC02_BasicGuiada/OA_NPC02_BasicGuiada"
+      ],
+      "/Game/NPC02_I01/NPC02_BasicGuiada/CA_NPC02_BasicGuiada_Masculina": [
+        "/Game/NPC02_I01/NPC02_BasicGuiada/OA_NPC02_BasicGuiada",
+        "/Game/NPC02_RI01/NPC02_BasicPesos/OA_NPC02_BasicPesos",
+        "/Game/NPC02_RI01/NPC02_BasicPesosPreservados/OA_NPC02_BasicPesosPreservados",
+        "/Game/NPC02_RI02/NPC02_BasicChaos/OA_NPC02_BasicChaos"
+      ],
+      "/Game/NPC02_I01/NPC02_BasicGuiada/OA_NPC02_BasicGuiada": [
+        "/Game/NPC02_I01/NPC02_BasicGuiada/WI_OA_NPC02_BasicGuiada"
+      ],
+      "/Game/NPC02_I01/NPC02_BasicGuiada/SM_NPC02_BasicGuiada_Femenina": [
+        "/Game/NPC02_I01/NPC02_BasicGuiada/CA_NPC02_BasicGuiada_Femenina",
+        "/Game/NPC02_RI01/NPC02_BasicPesos/CA_BasicPesos_Femenina",
+        "/Game/NPC02_RI02/NPC02_BasicChaos/CA_BasicChaos_Femenina"
+      ],
+      "/Game/NPC02_I01/NPC02_BasicGuiada/SM_NPC02_BasicGuiada_Masculina": [
+        "/Game/NPC02_I01/NPC02_BasicGuiada/CA_NPC02_BasicGuiada_Masculina"
+      ],
+      "/Game/NPC02_I01/NPC02_BasicGuiada/WI_OA_NPC02_BasicGuiada": [],
+      "/Game/NPC02_I01/NPC02_BasicMaterial/CA_NPC02_BasicMaterial_Femenina": [
+        "/Game/NPC02_I01/NPC02_BasicMaterial/OA_NPC02_BasicMaterial"
+      ],
+      "/Game/NPC02_I01/NPC02_BasicMaterial/CA_NPC02_BasicMaterial_Masculina": [
+        "/Game/NPC02_I01/NPC02_BasicMaterial/OA_NPC02_BasicMaterial"
+      ],
+      "/Game/NPC02_I01/NPC02_BasicMaterial/OA_NPC02_BasicMaterial": [
+        "/Game/NPC02_I01/NPC02_BasicMaterial/WI_OA_NPC02_BasicMaterial"
+      ],
+      "/Game/NPC02_I01/NPC02_BasicMaterial/SM_NPC02_BasicMaterial_Femenina": [
+        "/Game/NPC02_I01/NPC02_BasicMaterial/CA_NPC02_BasicMaterial_Femenina"
+      ],
+      "/Game/NPC02_I01/NPC02_BasicMaterial/SM_NPC02_BasicMaterial_Masculina": [
+        "/Game/NPC02_I01/NPC02_BasicMaterial/CA_NPC02_BasicMaterial_Masculina"
+      ],
+      "/Game/NPC02_I01/NPC02_BasicMaterial/WI_OA_NPC02_BasicMaterial": []
+    },
+    "/Game/NPC02_RI01": {
+      "/Game/NPC02_RI01/Diagnostico/DF_BasicPesosPreservados": [
+        "/Game/NPC02_RI01/Diagnostico/MH_RI01_ConservarPesos"
+      ],
+      "/Game/NPC02_RI01/Diagnostico/MH_RI01_ConservarPesos": [],
+      "/Game/NPC02_RI01/NPC02_BasicPesos/CA_BasicPesos_Femenina": [
+        "/Game/NPC02_RI01/NPC02_BasicPesos/OA_NPC02_BasicPesos",
+        "/Game/NPC02_RI01/NPC02_BasicPesosPreservados/OA_NPC02_BasicPesosPreservados"
+      ],
+      "/Game/NPC02_RI01/NPC02_BasicPesos/OA_NPC02_BasicPesos": [
+        "/Game/NPC02_RI01/NPC02_BasicPesos/WI_OA_NPC02_BasicPesos"
+      ],
+      "/Game/NPC02_RI01/NPC02_BasicPesos/WI_OA_NPC02_BasicPesos": [],
+      "/Game/NPC02_RI01/NPC02_BasicPesosPreservados/OA_NPC02_BasicPesosPreservados": [
+        "/Game/NPC02_RI01/NPC02_BasicPesosPreservados/WI_OA_NPC02_BasicPesosPreservados"
+      ],
+      "/Game/NPC02_RI01/NPC02_BasicPesosPreservados/WI_OA_NPC02_BasicPesosPreservados": []
+    },
+    "/Game/NPC02_RI02": {
+      "/Game/NPC02_RI02/IdentidadControl/DF_BasicPostTransfer": [
+        "/Game/NPC02_RI02/IdentidadControl/MH_RI02"
+      ],
+      "/Game/NPC02_RI02/IdentidadControl/MH_RI02": [],
+      "/Game/NPC02_RI02/NPC02_BasicChaos/CA_BasicChaos_Femenina": [
+        "/Game/NPC02_RI02/NPC02_BasicChaos/OA_NPC02_BasicChaos"
+      ],
+      "/Game/NPC02_RI02/NPC02_BasicChaos/OA_NPC02_BasicChaos": [
+        "/Game/NPC02_RI02/NPC02_BasicChaos/WI_OA_NPC02_BasicChaos"
+      ],
+      "/Game/NPC02_RI02/NPC02_BasicChaos/PA_BasicTorsoBrazos": [
+        "/Game/NPC02_RI02/NPC02_BasicChaos/CA_BasicChaos_Femenina",
+        "/Game/NPC02_RI02/NPC02_BasicChaos/OA_NPC02_BasicChaos"
+      ],
+      "/Game/NPC02_RI02/NPC02_BasicChaos/WI_OA_NPC02_BasicChaos": [],
+      "/Game/NPC02_RI02/PesosNativos/DF_BasicPostTransfer": [
+        "/Game/NPC02_RI02/PesosNativos/MH_RI02"
+      ],
+      "/Game/NPC02_RI02/PesosNativos/MH_RI02": []
+    }
+  }
+}
