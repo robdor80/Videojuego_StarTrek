@@ -5,5 +5,17 @@
   "FriendlyName": "NPC02 Mesh Probe",
   "Description": "Editor diagnostics for evaluated skinned meshes.",
   "EnabledByDefault": false,
-  "Modules": [{"Name": "NPC02MeshProbe", "Type": "Editor", "LoadingPhase": "Default"}]
+  "Modules": [
+    {
+      "Name": "NPC02MeshProbe",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "ChaosClothAsset",
+      "Enabled": true
+    }
+  ]
 }

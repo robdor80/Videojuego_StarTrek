@@ -6,6 +6,8 @@ Items can map to a path or to a record with an item path, optional character
 override, and an optional body profile. Additional clips, per-clip sample times
 (normalized fractions) and LODs are optional. export_basis exports the garment
 bind positions and the corresponding deformation basis for each clip sample.
+export_weights records effective cloth weights for every sample and body weights
+once per item.
 """
 import json
 import math
@@ -154,8 +156,18 @@ def motion(job, output, report, save):
                     seconds = clip.get_play_length() * fraction
                     pose_at(animation, seconds)
                     yield .45
-                    frames.append(sample_pose(body, cloth, animation, folder, f'{name}_{index}', seconds,
+                    tag = f'{name}_{index}'
+                    frames.append(sample_pose(body, cloth, animation, folder, tag, seconds,
                                               job.get('export_basis', False)))
+                    if job.get('export_weights'):
+                        parts = [('cloth', cloth, tag)]
+                        if name == next(iter(clips)) and index == 0:
+                            parts.append(('body', body, 'reference'))
+                        for part, component, suffix in parts:
+                            filename = folder / f'{suffix}_{part}_weights.json'
+                            result = u.NPC02MeshProbeLibrary.export_weight_evidence(component, str(filename))
+                            if not result.startswith('vertices='):
+                                raise RuntimeError(f'{filename.name}: {result}')
                     save()
             if job.get('lods'):
                 row['lods'] = {}
