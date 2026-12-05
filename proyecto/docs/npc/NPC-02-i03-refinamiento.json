@@ -1,0 +1,103 @@
+{
+  "base": {
+    "Estandar": {
+      "profiles": [
+        "01_estandar",
+        "06_transicion_delgada",
+        "07_transicion_centro"
+      ],
+      "garment": "Uniforme_I02_Estandar.fbx",
+      "snapshots": "recreado",
+      "output": "Vestido_I03_Estandar.fbx",
+      "clearance_mm": 1,
+      "report": "refina_Estandar.json",
+      "reference_profile": "01_estandar",
+      "steps": 20
+    },
+    "Robusta": {
+      "profiles": [
+        "05_robusto",
+        "04_mas_pecho_cadera"
+      ],
+      "garment": "Uniforme_I02_Robusta.fbx",
+      "snapshots": "recreado",
+      "output": "Vestido_I03_Robusta.fbx",
+      "clearance_mm": 1,
+      "report": "refina_Robusta.json",
+      "reference_profile": "05_robusto",
+      "steps": 20,
+      "front_relaxation": {
+        "max_mm": 30,
+        "weight": 0.33,
+        "iterations": 20,
+        "half_width_m": 0.156,
+        "height_m": [
+          1.09,
+          1.31
+        ],
+        "front_below_y_m": -0.065
+      },
+      "index_reference_profile": "01_estandar",
+      "index_reference_fbx": "Uniforme_I02_Estandar.fbx"
+    }
+  },
+  "segunda_pasada": {
+    "Estandar": {
+      "garment": "Vestido_I03_Estandar.fbx",
+      "snapshots": "final",
+      "reference_profile": "01_estandar",
+      "profiles": [
+        "01_estandar",
+        "03_atletico",
+        "06_transicion_delgada",
+        "07_transicion_centro",
+        "barrido_delgado_01",
+        "barrido_delgado_03",
+        "barrido_centro_01",
+        "barrido_centro_02",
+        "barrido_centro_03",
+        "barrido_robusto_01",
+        "barrido_robusto_02",
+        "barrido_robusto_03"
+      ],
+      "output": "Vestido_I03_T2_Estandar.fbx",
+      "report": "refina_T2_Estandar.json",
+      "clearance_mm": 1.5,
+      "steps": 36,
+      "max_contact_mm": 14
+    },
+    "Robusta": {
+      "garment": "Vestido_I03_Robusta.fbx",
+      "snapshots": "final",
+      "reference_profile": "05_robusto",
+      "profiles": [
+        "04_mas_pecho_cadera",
+        "05_robusto",
+        "08_transicion_robusta",
+        "09_transicion_punto_medio",
+        "barrido_robusto_04",
+        "barrido_robusto_05",
+        "barrido_robusto_06",
+        "barrido_robusto_07"
+      ],
+      "output": "Vestido_I03_T2_Robusta.fbx",
+      "report": "refina_T2_Robusta.json",
+      "clearance_mm": 1.5,
+      "steps": 36,
+      "max_contact_mm": 14,
+      "index_reference_profile": "01_estandar",
+      "index_reference_fbx": "Vestido_I03_Estandar.fbx",
+      "front_relaxation": {
+        "height_m": [
+          1.09,
+          1.31
+        ],
+        "half_width_m": 0.156,
+        "front_below_y_m": -0.065,
+        "max_mm": 17,
+        "weight": 0.25,
+        "iterations": 15
+      }
+    }
+  }
+}

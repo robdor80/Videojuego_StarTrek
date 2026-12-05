@@ -1,0 +1,3774 @@
+{
+  "date": "2026-12-04",
+  "base": "5963a0b6",
+  "engine": "5.8.4 CL 58902052",
+  "candidate": "/Game/NPC02_I03/NPC02_PrecisionR02",
+  "wardrobe_persistence": "PASS",
+  "final_profiles": {
+    "01_estandar": {
+      "targets": {
+        "Height": 175.0,
+        "Chest": 90.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 61.86615753173828,
+        "Inseam": 80.61886596679688,
+        "Hip": 98.95021057128906,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -1.322709560394287,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Estandar",
+      "dimensions_cm": [
+        56.408,
+        37.164,
+        80.0
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.2368,
+          97.0021
+        ],
+        "spine_05": [
+          0.0,
+          0.8614,
+          132.9534
+        ],
+        "neck_01": [
+          0.0,
+          -1.4614,
+          147.6497
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Estandar",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "02_delgado": {
+      "targets": {
+        "Height": 170.0,
+        "Chest": 82.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 57.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 90.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -2.0,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Delgada",
+      "dimensions_cm": [
+        54.895,
+        34.685,
+        75.97
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.0222,
+          97.2567
+        ],
+        "spine_05": [
+          0.0,
+          0.2155,
+          128.8872
+        ],
+        "neck_01": [
+          0.0,
+          -2.0579,
+          143.1778
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Delgada",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "03_atletico": {
+      "targets": {
+        "Height": 180.0,
+        "Chest": 94.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 67.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 100.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Bicep": 29.0,
+        "Fat": -1.322709560394287,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 1.649999976158142
+      },
+      "source": "Estandar",
+      "dimensions_cm": [
+        57.121,
+        37.8,
+        83.449
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.396,
+          96.9005
+        ],
+        "spine_05": [
+          0.0,
+          1.2949,
+          136.4809
+        ],
+        "neck_01": [
+          0.0,
+          -1.0675,
+          151.4623
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Estandar",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "04_mas_pecho_cadera": {
+      "targets": {
+        "Height": 175.0,
+        "Chest": 103.0,
+        "Bust Span": 19.0,
+        "Underbust": 74.74516296386719,
+        "Waist": 69.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 109.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -0.5,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Robusta",
+      "dimensions_cm": [
+        57.625,
+        42.284,
+        80.382
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.2318,
+          96.9209
+        ],
+        "spine_05": [
+          0.0,
+          0.8992,
+          132.4986
+        ],
+        "neck_01": [
+          0.0,
+          -1.4503,
+          147.4073
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Robusta",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "05_robusto": {
+      "targets": {
+        "Height": 177.0,
+        "Chest": 110.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 93.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 116.0,
+        "High Hip": 98.0,
+        "Thigh": 65.0,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": 1.5,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Robusta",
+      "dimensions_cm": [
+        59.945,
+        45.209,
+        82.576
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.2179,
+          97.3459
+        ],
+        "spine_05": [
+          0.0,
+          0.8729,
+          133.5136
+        ],
+        "neck_01": [
+          0.0,
+          -1.5211,
+          148.7506
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Robusta",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "06_transicion_delgada": {
+      "targets": {
+        "Height": 171.0,
+        "Chest": 84.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 58.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 92.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -1.8600000143051147,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Estandar",
+      "dimensions_cm": [
+        55.174,
+        34.626,
+        76.967
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.0706,
+          97.1542
+        ],
+        "spine_05": [
+          0.0,
+          0.3522,
+          129.7339
+        ],
+        "neck_01": [
+          0.0,
+          -1.9345,
+          144.1612
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Estandar",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "07_transicion_centro": {
+      "targets": {
+        "Height": 173.0,
+        "Chest": 87.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 60.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 96.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -1.5399999618530273,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Estandar",
+      "dimensions_cm": [
+        55.351,
+        35.614,
+        78.366
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.1528,
+          97.099
+        ],
+        "spine_05": [
+          0.0,
+          0.6024,
+          131.2894
+        ],
+        "neck_01": [
+          0.0,
+          -1.7028,
+          145.8403
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Estandar",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "08_transicion_robusta": {
+      "targets": {
+        "Height": 176.0,
+        "Chest": 102.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 81.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 109.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": 0.30000001192092896,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Robusta",
+      "dimensions_cm": [
+        58.411,
+        42.42,
+        81.26
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.2357,
+          97.0973
+        ],
+        "spine_05": [
+          0.0,
+          0.9315,
+          132.9976
+        ],
+        "neck_01": [
+          0.0,
+          -1.4363,
+          148.0314
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Robusta",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "09_transicion_punto_medio": {
+      "targets": {
+        "Height": 176.0,
+        "Chest": 105.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 86.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 112.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": 0.7599999904632568,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Robusta",
+      "dimensions_cm": [
+        59.595,
+        44.185,
+        81.718
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.2209,
+          97.1322
+        ],
+        "spine_05": [
+          0.0,
+          0.8404,
+          133.1076
+        ],
+        "neck_01": [
+          0.0,
+          -1.541,
+          148.2855
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Robusta",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "barrido_delgado_01": {
+      "targets": {
+        "Height": 170.25,
+        "Chest": 82.5,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 57.25,
+        "Inseam": 80.61886596679688,
+        "Hip": 90.5,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -1.965000033378601,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Estandar",
+      "dimensions_cm": [
+        54.263,
+        33.716,
+        76.324
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.0353,
+          97.2256
+        ],
+        "spine_05": [
+          0.0,
+          0.2501,
+          129.1143
+        ],
+        "neck_01": [
+          0.0,
+          -2.0213,
+          143.3996
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Estandar",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "barrido_delgado_02": {
+      "targets": {
+        "Height": 170.5,
+        "Chest": 83.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 57.5,
+        "Inseam": 80.61886596679688,
+        "Hip": 91.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -1.9299999475479126,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Delgada",
+      "dimensions_cm": [
+        54.943,
+        34.765,
+        76.398
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.0501,
+          97.1664
+        ],
+        "spine_05": [
+          0.0,
+          0.2779,
+          129.3962
+        ],
+        "neck_01": [
+          0.0,
+          -1.9965,
+          143.7007
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Delgada",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "barrido_delgado_03": {
+      "targets": {
+        "Height": 170.75,
+        "Chest": 83.5,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 57.75,
+        "Inseam": 80.61886596679688,
+        "Hip": 91.5,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -1.8949999809265137,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Estandar",
+      "dimensions_cm": [
+        54.434,
+        34.118,
+        76.75
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.0595,
+          97.1695
+        ],
+        "spine_05": [
+          0.0,
+          0.3142,
+          129.5546
+        ],
+        "neck_01": [
+          0.0,
+          -1.9675,
+          143.9196
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Estandar",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "barrido_centro_01": {
+      "targets": {
+        "Height": 171.5,
+        "Chest": 84.75,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 58.5,
+        "Inseam": 80.61886596679688,
+        "Hip": 93.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -1.7799999713897705,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Estandar",
+      "dimensions_cm": [
+        54.782,
+        34.782,
+        77.28
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.091,
+          97.1421
+        ],
+        "spine_05": [
+          0.0,
+          0.4165,
+          130.1113
+        ],
+        "neck_01": [
+          0.0,
+          -1.8741,
+          144.5453
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Estandar",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "barrido_centro_02": {
+      "targets": {
+        "Height": 172.0,
+        "Chest": 85.5,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 59.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 94.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -1.7000000476837158,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Estandar",
+      "dimensions_cm": [
+        54.995,
+        35.179,
+        77.632
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.1108,
+          97.1353
+        ],
+        "spine_05": [
+          0.0,
+          0.4791,
+          130.4883
+        ],
+        "neck_01": [
+          0.0,
+          -1.8169,
+          144.9647
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Estandar",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "barrido_centro_03": {
+      "targets": {
+        "Height": 172.5,
+        "Chest": 86.25,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 59.5,
+        "Inseam": 80.61886596679688,
+        "Hip": 95.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -1.6200000047683716,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Estandar",
+      "dimensions_cm": [
+        55.195,
+        35.576,
+        77.981
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.131,
+          97.1249
+        ],
+        "spine_05": [
+          0.0,
+          0.5423,
+          130.8687
+        ],
+        "neck_01": [
+          0.0,
+          -1.7589,
+          145.3853
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Estandar",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "barrido_robusto_01": {
+      "targets": {
+        "Height": 175.25,
+        "Chest": 92.5,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 65.75788879394531,
+        "Inseam": 80.61886596679688,
+        "Hip": 101.08143615722656,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -0.9698712229728699,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Estandar",
+      "dimensions_cm": [
+        56.795,
+        39.182,
+        80.027
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.2366,
+          97.0717
+        ],
+        "spine_05": [
+          0.0,
+          0.8794,
+          132.8923
+        ],
+        "neck_01": [
+          0.0,
+          -1.4577,
+          147.6941
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Estandar",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "barrido_robusto_02": {
+      "targets": {
+        "Height": 175.5,
+        "Chest": 95.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 69.64962005615234,
+        "Inseam": 80.61886596679688,
+        "Hip": 103.21266174316406,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -0.617032527923584,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Estandar",
+      "dimensions_cm": [
+        57.425,
+        40.712,
+        80.32
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.2369,
+          97.0849
+        ],
+        "spine_05": [
+          0.0,
+          0.893,
+          132.9612
+        ],
+        "neck_01": [
+          0.0,
+          -1.4542,
+          147.8419
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Estandar",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "barrido_robusto_03": {
+      "targets": {
+        "Height": 175.75,
+        "Chest": 97.5,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 73.54135131835938,
+        "Inseam": 80.61886596679688,
+        "Hip": 105.34387969970703,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -0.26419374346733093,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Estandar",
+      "dimensions_cm": [
+        57.994,
+        42.244,
+        80.619
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.2385,
+          97.0886
+        ],
+        "spine_05": [
+          0.0,
+          0.9085,
+          133.0457
+        ],
+        "neck_01": [
+          0.0,
+          -1.4477,
+          147.9954
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Estandar",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "barrido_robusto_04": {
+      "targets": {
+        "Height": 176.0,
+        "Chest": 100.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 77.4330825805664,
+        "Inseam": 80.61886596679688,
+        "Hip": 107.47510528564453,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": 0.08864499628543854,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Robusta",
+      "dimensions_cm": [
+        58.122,
+        41.669,
+        81.241
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.2391,
+          97.1036
+        ],
+        "spine_05": [
+          0.0,
+          0.9165,
+          133.1463
+        ],
+        "neck_01": [
+          0.0,
+          -1.4487,
+          148.1673
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Robusta",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "barrido_robusto_05": {
+      "targets": {
+        "Height": 176.25,
+        "Chest": 102.5,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 81.3248062133789,
+        "Inseam": 80.61886596679688,
+        "Hip": 109.60633087158203,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": 0.441483736038208,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Robusta",
+      "dimensions_cm": [
+        58.757,
+        43.069,
+        81.58
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.2392,
+          97.1237
+        ],
+        "spine_05": [
+          0.0,
+          0.9209,
+          133.2573
+        ],
+        "neck_01": [
+          0.0,
+          -1.4548,
+          148.3627
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Robusta",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "barrido_robusto_06": {
+      "targets": {
+        "Height": 176.5,
+        "Chest": 105.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 85.21653747558594,
+        "Inseam": 80.61886596679688,
+        "Hip": 111.73755645751953,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": 0.7943224906921387,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Robusta",
+      "dimensions_cm": [
+        59.745,
+        44.065,
+        82.029
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.2379,
+          97.1584
+        ],
+        "spine_05": [
+          0.0,
+          0.8984,
+          133.4641
+        ],
+        "neck_01": [
+          0.0,
+          -1.4904,
+          148.6961
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Robusta",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    },
+    "barrido_robusto_07": {
+      "targets": {
+        "Height": 176.75,
+        "Chest": 107.5,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 89.10826873779297,
+        "Inseam": 80.61886596679688,
+        "Hip": 113.8687744140625,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": 1.1471612453460693,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "source": "Robusta",
+      "dimensions_cm": [
+        60.101,
+        45.222,
+        82.334
+      ],
+      "bone_positions_cm": {
+        "pelvis": [
+          0.0,
+          2.2362,
+          97.1962
+        ],
+        "spine_05": [
+          0.0,
+          0.8963,
+          133.5743
+        ],
+        "neck_01": [
+          0.0,
+          -1.4992,
+          148.8564
+        ]
+      },
+      "materials": [
+        "MI_NPC02_Robusta",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ]
+    }
+  },
+  "pose": {
+    "01_estandar": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 193,
+          "min_mm": 2.874,
+          "p10_mm": 7.204,
+          "median_mm": 19.019,
+          "p90_mm": 47.866,
+          "max_mm": 55.359
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 5.786,
+          "p10_mm": 12.412,
+          "median_mm": 35.209,
+          "p90_mm": 89.183,
+          "max_mm": 135.795
+        },
+        "torso_inferior_cadera": {
+          "count": 261,
+          "min_mm": 0.906,
+          "p10_mm": 3.164,
+          "median_mm": 8.217,
+          "p90_mm": 33.082,
+          "max_mm": 55.849
+        },
+        "torso_superior": {
+          "count": 438,
+          "min_mm": 2.915,
+          "p10_mm": 14.119,
+          "median_mm": 29.706,
+          "p90_mm": 41.598,
+          "max_mm": 55.239
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 1089,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 28.145
+        },
+        "busto": {
+          "shared_screen_samples": 6741,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 42.872
+        }
+      }
+    },
+    "02_delgado": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 215,
+          "min_mm": 1.912,
+          "p10_mm": 7.874,
+          "median_mm": 28.448,
+          "p90_mm": 50.033,
+          "max_mm": 58.224
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 8.821,
+          "p10_mm": 15.794,
+          "median_mm": 36.486,
+          "p90_mm": 90.149,
+          "max_mm": 131.269
+        },
+        "torso_inferior_cadera": {
+          "count": 278,
+          "min_mm": 1.686,
+          "p10_mm": 3.703,
+          "median_mm": 9.819,
+          "p90_mm": 35.851,
+          "max_mm": 57.854
+        },
+        "torso_superior": {
+          "count": 399,
+          "min_mm": 4.354,
+          "p10_mm": 15.771,
+          "median_mm": 31.528,
+          "p90_mm": 42.68,
+          "max_mm": 57.904
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 265,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 70.924
+        },
+        "busto": {
+          "shared_screen_samples": 6638,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 36.693
+        }
+      }
+    },
+    "03_atletico": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 205,
+          "min_mm": 2.896,
+          "p10_mm": 7.625,
+          "median_mm": 23.177,
+          "p90_mm": 49.818,
+          "max_mm": 57.908
+        },
+        "falda_bajo": {
+          "count": 300,
+          "min_mm": 6.0,
+          "p10_mm": 12.268,
+          "median_mm": 36.564,
+          "p90_mm": 93.191,
+          "max_mm": 140.553
+        },
+        "torso_inferior_cadera": {
+          "count": 269,
+          "min_mm": 0.864,
+          "p10_mm": 3.201,
+          "median_mm": 9.402,
+          "p90_mm": 33.287,
+          "max_mm": 54.243
+        },
+        "torso_superior": {
+          "count": 428,
+          "min_mm": 2.426,
+          "p10_mm": 14.232,
+          "median_mm": 31.362,
+          "p90_mm": 43.865,
+          "max_mm": 61.343
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 260,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 35.096
+        },
+        "busto": {
+          "shared_screen_samples": 6677,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 48.037
+        }
+      }
+    },
+    "04_mas_pecho_cadera": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 211,
+          "min_mm": 1.663,
+          "p10_mm": 6.647,
+          "median_mm": 21.146,
+          "p90_mm": 45.083,
+          "max_mm": 51.755
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 6.003,
+          "p10_mm": 14.147,
+          "median_mm": 32.46,
+          "p90_mm": 87.068,
+          "max_mm": 134.436
+        },
+        "torso_inferior_cadera": {
+          "count": 269,
+          "min_mm": 1.556,
+          "p10_mm": 3.652,
+          "median_mm": 9.107,
+          "p90_mm": 33.044,
+          "max_mm": 58.618
+        },
+        "torso_superior": {
+          "count": 412,
+          "min_mm": 3.488,
+          "p10_mm": 11.576,
+          "median_mm": 23.989,
+          "p90_mm": 38.822,
+          "max_mm": 51.986
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 1171,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 25.258
+        },
+        "busto": {
+          "shared_screen_samples": 6967,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 23.435
+        }
+      }
+    },
+    "05_robusto": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 210,
+          "min_mm": 2.105,
+          "p10_mm": 6.832,
+          "median_mm": 19.676,
+          "p90_mm": 46.661,
+          "max_mm": 54.792
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 6.431,
+          "p10_mm": 14.262,
+          "median_mm": 35.834,
+          "p90_mm": 89.527,
+          "max_mm": 131.633
+        },
+        "torso_inferior_cadera": {
+          "count": 301,
+          "min_mm": 1.675,
+          "p10_mm": 3.732,
+          "median_mm": 9.901,
+          "p90_mm": 33.331,
+          "max_mm": 53.141
+        },
+        "torso_superior": {
+          "count": 381,
+          "min_mm": 4.139,
+          "p10_mm": 11.77,
+          "median_mm": 27.75,
+          "p90_mm": 41.32,
+          "max_mm": 57.995
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 1040,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 26.491
+        },
+        "busto": {
+          "shared_screen_samples": 7016,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 27.133
+        }
+      }
+    },
+    "06_transicion_delgada": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 203,
+          "min_mm": 2.797,
+          "p10_mm": 7.082,
+          "median_mm": 21.458,
+          "p90_mm": 46.054,
+          "max_mm": 52.958
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 5.491,
+          "p10_mm": 11.808,
+          "median_mm": 33.792,
+          "p90_mm": 85.553,
+          "max_mm": 129.375
+        },
+        "torso_inferior_cadera": {
+          "count": 270,
+          "min_mm": 0.798,
+          "p10_mm": 2.952,
+          "median_mm": 7.391,
+          "p90_mm": 31.036,
+          "max_mm": 53.818
+        },
+        "torso_superior": {
+          "count": 419,
+          "min_mm": 3.769,
+          "p10_mm": 14.7,
+          "median_mm": 27.387,
+          "p90_mm": 40.122,
+          "max_mm": 52.873
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 486,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 24.949
+        },
+        "busto": {
+          "shared_screen_samples": 6663,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 36.797
+        }
+      }
+    },
+    "07_transicion_centro": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 204,
+          "min_mm": 2.78,
+          "p10_mm": 7.171,
+          "median_mm": 21.349,
+          "p90_mm": 45.9,
+          "max_mm": 53.845
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 5.636,
+          "p10_mm": 12.13,
+          "median_mm": 34.573,
+          "p90_mm": 87.788,
+          "max_mm": 133.84
+        },
+        "torso_inferior_cadera": {
+          "count": 265,
+          "min_mm": 0.874,
+          "p10_mm": 3.007,
+          "median_mm": 7.683,
+          "p90_mm": 32.481,
+          "max_mm": 55.063
+        },
+        "torso_superior": {
+          "count": 423,
+          "min_mm": 3.747,
+          "p10_mm": 14.163,
+          "median_mm": 28.645,
+          "p90_mm": 40.111,
+          "max_mm": 54.142
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 847,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 26.194
+        },
+        "busto": {
+          "shared_screen_samples": 6819,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 37.902
+        }
+      }
+    },
+    "08_transicion_robusta": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 212,
+          "min_mm": 1.878,
+          "p10_mm": 6.695,
+          "median_mm": 21.345,
+          "p90_mm": 45.566,
+          "max_mm": 53.309
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 6.351,
+          "p10_mm": 13.92,
+          "median_mm": 32.726,
+          "p90_mm": 89.612,
+          "max_mm": 136.382
+        },
+        "torso_inferior_cadera": {
+          "count": 279,
+          "min_mm": 1.636,
+          "p10_mm": 3.506,
+          "median_mm": 9.869,
+          "p90_mm": 31.862,
+          "max_mm": 53.007
+        },
+        "torso_superior": {
+          "count": 401,
+          "min_mm": 3.741,
+          "p10_mm": 11.273,
+          "median_mm": 25.67,
+          "p90_mm": 39.595,
+          "max_mm": 54.408
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 1105,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 24.718
+        },
+        "busto": {
+          "shared_screen_samples": 6923,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 27.668
+        }
+      }
+    },
+    "09_transicion_punto_medio": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 193,
+          "min_mm": 2.04,
+          "p10_mm": 6.632,
+          "median_mm": 17.637,
+          "p90_mm": 46.929,
+          "max_mm": 54.692
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 6.559,
+          "p10_mm": 13.81,
+          "median_mm": 33.276,
+          "p90_mm": 92.021,
+          "max_mm": 138.996
+        },
+        "torso_inferior_cadera": {
+          "count": 293,
+          "min_mm": 1.638,
+          "p10_mm": 3.649,
+          "median_mm": 9.816,
+          "p90_mm": 32.707,
+          "max_mm": 52.497
+        },
+        "torso_superior": {
+          "count": 406,
+          "min_mm": 3.983,
+          "p10_mm": 11.79,
+          "median_mm": 27.394,
+          "p90_mm": 40.614,
+          "max_mm": 56.063
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 1114,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 25.206
+        },
+        "busto": {
+          "shared_screen_samples": 7020,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 28.446
+        }
+      }
+    },
+    "barrido_delgado_01": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 209,
+          "min_mm": 2.649,
+          "p10_mm": 6.995,
+          "median_mm": 21.854,
+          "p90_mm": 45.448,
+          "max_mm": 52.185
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 5.314,
+          "p10_mm": 11.707,
+          "median_mm": 33.257,
+          "p90_mm": 84.287,
+          "max_mm": 127.095
+        },
+        "torso_inferior_cadera": {
+          "count": 276,
+          "min_mm": 0.786,
+          "p10_mm": 2.822,
+          "median_mm": 7.333,
+          "p90_mm": 28.77,
+          "max_mm": 52.635
+        },
+        "torso_superior": {
+          "count": 407,
+          "min_mm": 3.692,
+          "p10_mm": 14.184,
+          "median_mm": 26.522,
+          "p90_mm": 38.839,
+          "max_mm": 52.327
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 326,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 26.027
+        },
+        "busto": {
+          "shared_screen_samples": 6640,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 32.498
+        }
+      }
+    },
+    "barrido_delgado_02": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 204,
+          "min_mm": 1.902,
+          "p10_mm": 7.767,
+          "median_mm": 28.45,
+          "p90_mm": 50.618,
+          "max_mm": 58.015
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 8.772,
+          "p10_mm": 15.62,
+          "median_mm": 36.606,
+          "p90_mm": 91.027,
+          "max_mm": 133.069
+        },
+        "torso_inferior_cadera": {
+          "count": 278,
+          "min_mm": 1.703,
+          "p10_mm": 3.788,
+          "median_mm": 9.86,
+          "p90_mm": 35.431,
+          "max_mm": 58.348
+        },
+        "torso_superior": {
+          "count": 410,
+          "min_mm": 4.312,
+          "p10_mm": 15.864,
+          "median_mm": 32.263,
+          "p90_mm": 43.211,
+          "max_mm": 58.564
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 360,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 66.003
+        },
+        "busto": {
+          "shared_screen_samples": 6673,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 36.969
+        }
+      }
+    },
+    "barrido_delgado_03": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 199,
+          "min_mm": 2.784,
+          "p10_mm": 6.977,
+          "median_mm": 20.884,
+          "p90_mm": 46.103,
+          "max_mm": 52.305
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 5.412,
+          "p10_mm": 11.671,
+          "median_mm": 33.516,
+          "p90_mm": 84.965,
+          "max_mm": 128.778
+        },
+        "torso_inferior_cadera": {
+          "count": 278,
+          "min_mm": 0.804,
+          "p10_mm": 2.87,
+          "median_mm": 7.44,
+          "p90_mm": 29.281,
+          "max_mm": 52.981
+        },
+        "torso_superior": {
+          "count": 415,
+          "min_mm": 3.741,
+          "p10_mm": 14.048,
+          "median_mm": 27.266,
+          "p90_mm": 39.41,
+          "max_mm": 52.384
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 416,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 24.823
+        },
+        "busto": {
+          "shared_screen_samples": 6721,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 33.607
+        }
+      }
+    },
+    "barrido_centro_01": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 199,
+          "min_mm": 2.778,
+          "p10_mm": 6.997,
+          "median_mm": 20.976,
+          "p90_mm": 46.426,
+          "max_mm": 52.837
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 5.495,
+          "p10_mm": 11.833,
+          "median_mm": 33.865,
+          "p90_mm": 85.952,
+          "max_mm": 130.496
+        },
+        "torso_inferior_cadera": {
+          "count": 271,
+          "min_mm": 0.818,
+          "p10_mm": 2.903,
+          "median_mm": 7.458,
+          "p90_mm": 29.759,
+          "max_mm": 53.912
+        },
+        "torso_superior": {
+          "count": 422,
+          "min_mm": 3.78,
+          "p10_mm": 14.292,
+          "median_mm": 27.645,
+          "p90_mm": 39.522,
+          "max_mm": 52.969
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 569,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 24.644
+        },
+        "busto": {
+          "shared_screen_samples": 6824,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 35.568
+        }
+      }
+    },
+    "barrido_centro_02": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 199,
+          "min_mm": 2.773,
+          "p10_mm": 7.012,
+          "median_mm": 21.039,
+          "p90_mm": 46.673,
+          "max_mm": 53.22
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 5.536,
+          "p10_mm": 11.921,
+          "median_mm": 34.098,
+          "p90_mm": 86.469,
+          "max_mm": 131.47
+        },
+        "torso_inferior_cadera": {
+          "count": 271,
+          "min_mm": 0.83,
+          "p10_mm": 2.931,
+          "median_mm": 7.539,
+          "p90_mm": 30.035,
+          "max_mm": 54.427
+        },
+        "torso_superior": {
+          "count": 422,
+          "min_mm": 3.806,
+          "p10_mm": 14.433,
+          "median_mm": 28.127,
+          "p90_mm": 39.729,
+          "max_mm": 53.344
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32335,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 666,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 25.125
+        },
+        "busto": {
+          "shared_screen_samples": 6863,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 36.772
+        }
+      }
+    },
+    "barrido_centro_03": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 200,
+          "min_mm": 2.777,
+          "p10_mm": 7.127,
+          "median_mm": 19.533,
+          "p90_mm": 46.876,
+          "max_mm": 53.557
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 5.586,
+          "p10_mm": 12.019,
+          "median_mm": 34.327,
+          "p90_mm": 87.034,
+          "max_mm": 132.511
+        },
+        "torso_inferior_cadera": {
+          "count": 265,
+          "min_mm": 0.851,
+          "p10_mm": 2.941,
+          "median_mm": 7.568,
+          "p90_mm": 32.416,
+          "max_mm": 54.974
+        },
+        "torso_superior": {
+          "count": 427,
+          "min_mm": 3.704,
+          "p10_mm": 14.068,
+          "median_mm": 28.443,
+          "p90_mm": 39.99,
+          "max_mm": 53.702
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 760,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 25.665
+        },
+        "busto": {
+          "shared_screen_samples": 6866,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 37.854
+        }
+      }
+    },
+    "barrido_robusto_01": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 197,
+          "min_mm": 2.787,
+          "p10_mm": 7.201,
+          "median_mm": 19.652,
+          "p90_mm": 48.435,
+          "max_mm": 56.244
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 5.842,
+          "p10_mm": 12.47,
+          "median_mm": 35.519,
+          "p90_mm": 91.545,
+          "max_mm": 139.723
+        },
+        "torso_inferior_cadera": {
+          "count": 261,
+          "min_mm": 0.909,
+          "p10_mm": 3.182,
+          "median_mm": 8.365,
+          "p90_mm": 34.204,
+          "max_mm": 56.318
+        },
+        "torso_superior": {
+          "count": 434,
+          "min_mm": 2.861,
+          "p10_mm": 14.446,
+          "median_mm": 30.092,
+          "p90_mm": 42.383,
+          "max_mm": 56.509
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 1103,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 28.173
+        },
+        "busto": {
+          "shared_screen_samples": 6766,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 46.059
+        }
+      }
+    },
+    "barrido_robusto_02": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 195,
+          "min_mm": 2.779,
+          "p10_mm": 7.237,
+          "median_mm": 19.503,
+          "p90_mm": 48.607,
+          "max_mm": 57.347
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 5.865,
+          "p10_mm": 12.387,
+          "median_mm": 35.673,
+          "p90_mm": 93.304,
+          "max_mm": 141.686
+        },
+        "torso_inferior_cadera": {
+          "count": 269,
+          "min_mm": 0.897,
+          "p10_mm": 3.212,
+          "median_mm": 9.311,
+          "p90_mm": 38.247,
+          "max_mm": 57.991
+        },
+        "torso_superior": {
+          "count": 428,
+          "min_mm": 2.738,
+          "p10_mm": 14.824,
+          "median_mm": 30.35,
+          "p90_mm": 43.246,
+          "max_mm": 57.835
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 1098,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 27.73
+        },
+        "busto": {
+          "shared_screen_samples": 6808,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 44.071
+        }
+      }
+    },
+    "barrido_robusto_03": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 193,
+          "min_mm": 2.773,
+          "p10_mm": 7.244,
+          "median_mm": 19.429,
+          "p90_mm": 48.675,
+          "max_mm": 58.339
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 5.861,
+          "p10_mm": 12.285,
+          "median_mm": 35.952,
+          "p90_mm": 95.198,
+          "max_mm": 144.039
+        },
+        "torso_inferior_cadera": {
+          "count": 271,
+          "min_mm": 0.886,
+          "p10_mm": 3.272,
+          "median_mm": 9.392,
+          "p90_mm": 37.242,
+          "max_mm": 58.33
+        },
+        "torso_superior": {
+          "count": 428,
+          "min_mm": 2.605,
+          "p10_mm": 14.623,
+          "median_mm": 30.746,
+          "p90_mm": 44.18,
+          "max_mm": 59.146
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 1090,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 27.316
+        },
+        "busto": {
+          "shared_screen_samples": 6850,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 41.641
+        }
+      }
+    },
+    "barrido_robusto_04": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 209,
+          "min_mm": 1.827,
+          "p10_mm": 6.697,
+          "median_mm": 21.106,
+          "p90_mm": 45.969,
+          "max_mm": 53.039
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 6.225,
+          "p10_mm": 14.039,
+          "median_mm": 32.578,
+          "p90_mm": 87.981,
+          "max_mm": 134.29
+        },
+        "torso_inferior_cadera": {
+          "count": 275,
+          "min_mm": 1.615,
+          "p10_mm": 3.616,
+          "median_mm": 9.734,
+          "p90_mm": 31.831,
+          "max_mm": 54.638
+        },
+        "torso_superior": {
+          "count": 408,
+          "min_mm": 3.699,
+          "p10_mm": 11.138,
+          "median_mm": 25.198,
+          "p90_mm": 39.204,
+          "max_mm": 53.701
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 1081,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 25.047
+        },
+        "busto": {
+          "shared_screen_samples": 6904,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 27.321
+        }
+      }
+    },
+    "barrido_robusto_05": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 207,
+          "min_mm": 1.953,
+          "p10_mm": 6.695,
+          "median_mm": 21.047,
+          "p90_mm": 46.169,
+          "max_mm": 53.857
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 6.387,
+          "p10_mm": 13.916,
+          "median_mm": 32.841,
+          "p90_mm": 89.865,
+          "max_mm": 136.606
+        },
+        "torso_inferior_cadera": {
+          "count": 289,
+          "min_mm": 1.672,
+          "p10_mm": 3.617,
+          "median_mm": 9.867,
+          "p90_mm": 32.816,
+          "max_mm": 52.067
+        },
+        "torso_superior": {
+          "count": 396,
+          "min_mm": 3.872,
+          "p10_mm": 11.562,
+          "median_mm": 26.043,
+          "p90_mm": 40.012,
+          "max_mm": 54.938
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 1072,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 25.108
+        },
+        "busto": {
+          "shared_screen_samples": 6938,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 26.749
+        }
+      }
+    },
+    "barrido_robusto_06": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 193,
+          "min_mm": 2.054,
+          "p10_mm": 6.653,
+          "median_mm": 17.676,
+          "p90_mm": 47.03,
+          "max_mm": 54.871
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 6.55,
+          "p10_mm": 13.862,
+          "median_mm": 33.308,
+          "p90_mm": 91.716,
+          "max_mm": 138.742
+        },
+        "torso_inferior_cadera": {
+          "count": 291,
+          "min_mm": 1.658,
+          "p10_mm": 3.653,
+          "median_mm": 9.783,
+          "p90_mm": 32.796,
+          "max_mm": 52.519
+        },
+        "torso_superior": {
+          "count": 408,
+          "min_mm": 3.996,
+          "p10_mm": 11.925,
+          "median_mm": 27.267,
+          "p90_mm": 40.645,
+          "max_mm": 56.144
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 1045,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 25.846
+        },
+        "busto": {
+          "shared_screen_samples": 7000,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 28.281
+        }
+      }
+    },
+    "barrido_robusto_07": {
+      "triangle_contacts": {},
+      "self_contacts": 0,
+      "nearest_skin_by_region": {
+        "cuello_hombros": {
+          "count": 195,
+          "min_mm": 2.164,
+          "p10_mm": 6.702,
+          "median_mm": 18.279,
+          "p90_mm": 47.585,
+          "max_mm": 54.966
+        },
+        "falda_bajo": {
+          "count": 310,
+          "min_mm": 6.622,
+          "p10_mm": 13.776,
+          "median_mm": 33.517,
+          "p90_mm": 92.895,
+          "max_mm": 140.74
+        },
+        "torso_inferior_cadera": {
+          "count": 297,
+          "min_mm": 1.614,
+          "p10_mm": 3.654,
+          "median_mm": 9.977,
+          "p90_mm": 32.874,
+          "max_mm": 49.776
+        },
+        "torso_superior": {
+          "count": 400,
+          "min_mm": 4.085,
+          "p10_mm": 12.008,
+          "median_mm": 27.729,
+          "p90_mm": 40.923,
+          "max_mm": 57.136
+        }
+      },
+      "skinning_movement_mm": {
+        "Body": {
+          "count": 32334,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "Face": {
+          "count": 34657,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        },
+        "ChaosClothComponent_0": {
+          "count": 1202,
+          "min_mm": 0.0,
+          "p10_mm": 0.0,
+          "median_mm": 0.0,
+          "p90_mm": 0.0,
+          "max_mm": 0.0
+        }
+      },
+      "render_depth": {
+        "cuello_lateral": {
+          "shared_screen_samples": 1036,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 25.976
+        },
+        "busto": {
+          "shared_screen_samples": 7036,
+          "skin_in_front_samples": 0,
+          "skin_without_cloth_along_ray": 0,
+          "median_clearance_along_view_mm": 26.944
+        }
+      }
+    }
+  },
+  "depth_neck_control": {
+    "02_delgado": {
+      "reused": {
+        "shared_screen_samples": 391,
+        "skin_in_front_samples": 113,
+        "skin_without_cloth_along_ray": 677,
+        "median_clearance_along_view_mm": 2.954
+      },
+      "fresh": {
+        "shared_screen_samples": 265,
+        "skin_in_front_samples": 0,
+        "skin_without_cloth_along_ray": 0,
+        "median_clearance_along_view_mm": 70.924
+      }
+    },
+    "06_transicion_delgada": {
+      "reused": {
+        "shared_screen_samples": 401,
+        "skin_in_front_samples": 397,
+        "skin_without_cloth_along_ray": 665,
+        "median_clearance_along_view_mm": -23.571
+      },
+      "fresh": {
+        "shared_screen_samples": 486,
+        "skin_in_front_samples": 0,
+        "skin_without_cloth_along_ray": 0,
+        "median_clearance_along_view_mm": 24.949
+      }
+    },
+    "07_transicion_centro": {
+      "reused": {
+        "shared_screen_samples": 784,
+        "skin_in_front_samples": 262,
+        "skin_without_cloth_along_ray": 297,
+        "median_clearance_along_view_mm": 1.777
+      },
+      "fresh": {
+        "shared_screen_samples": 847,
+        "skin_in_front_samples": 0,
+        "skin_without_cloth_along_ray": 0,
+        "median_clearance_along_view_mm": 26.194
+      }
+    }
+  },
+  "uv": {
+    "Estandar": {
+      "vertices": 1051,
+      "faces": 2002,
+      "uv_corners": 6006,
+      "topology_identical": true,
+      "uv_max_change": 0.0,
+      "material_indices_unchanged": true
+    },
+    "Robusta": {
+      "vertices": 1051,
+      "faces": 2002,
+      "uv_corners": 6006,
+      "topology_identical": true,
+      "uv_max_change": 0.0,
+      "material_indices_unchanged": true
+    }
+  },
+  "subdivision_trial": {
+    "before": {
+      "vertices": 1051,
+      "faces": 2002,
+      "body_contacts": 50,
+      "self_contacts": 0,
+      "boundary_edges": 104
+    },
+    "after": {
+      "vertices": 1249,
+      "faces": 2398,
+      "body_contacts": 50,
+      "self_contacts": 0,
+      "boundary_edges": 104
+    },
+    "edges_refined": 198
+  },
+  "feedback": {
+    "Estandar": {
+      "predicted_contacts_before": {
+        "01_estandar": {
+          "Body": 0,
+          "Face": 0
+        },
+        "06_transicion_delgada": {
+          "Body": 6,
+          "Face": 2
+        },
+        "07_transicion_centro": {
+          "Body": 2,
+          "Face": 2
+        }
+      },
+      "predicted_contacts_after": {
+        "01_estandar": {
+          "Body": 0,
+          "Face": 0
+        },
+        "06_transicion_delgada": {
+          "Body": 0,
+          "Face": 0
+        },
+        "07_transicion_centro": {
+          "Body": 0,
+          "Face": 0
+        }
+      },
+      "iterations": 2,
+      "self_contacts_before": 0,
+      "self_contacts_after": 0,
+      "front_relaxation_max_mm": 0,
+      "total_max_mm": 1.682
+    },
+    "Robusta": {
+      "predicted_contacts_before": {
+        "05_robusto": {
+          "Body": 0,
+          "Face": 0
+        },
+        "04_mas_pecho_cadera": {
+          "Body": 1,
+          "Face": 0
+        }
+      },
+      "predicted_contacts_after": {
+        "05_robusto": {
+          "Body": 0,
+          "Face": 0
+        },
+        "04_mas_pecho_cadera": {
+          "Body": 0,
+          "Face": 0
+        }
+      },
+      "iterations": 3,
+      "self_contacts_before": 0,
+      "self_contacts_after": 0,
+      "front_relaxation_max_mm": 21.072,
+      "total_max_mm": 21.072
+    },
+    "T2_Estandar": {
+      "predicted_contacts_before": {
+        "01_estandar": {
+          "Body": 0,
+          "Face": 0
+        },
+        "03_atletico": {
+          "Body": 6,
+          "Face": 2
+        },
+        "06_transicion_delgada": {
+          "Body": 1,
+          "Face": 0
+        },
+        "07_transicion_centro": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_delgado_01": {
+          "Body": 7,
+          "Face": 4
+        },
+        "barrido_delgado_03": {
+          "Body": 2,
+          "Face": 2
+        },
+        "barrido_centro_01": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_centro_02": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_centro_03": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_robusto_01": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_robusto_02": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_robusto_03": {
+          "Body": 0,
+          "Face": 0
+        }
+      },
+      "predicted_contacts_after": {
+        "01_estandar": {
+          "Body": 0,
+          "Face": 0
+        },
+        "03_atletico": {
+          "Body": 0,
+          "Face": 0
+        },
+        "06_transicion_delgada": {
+          "Body": 0,
+          "Face": 0
+        },
+        "07_transicion_centro": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_delgado_01": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_delgado_03": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_centro_01": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_centro_02": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_centro_03": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_robusto_01": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_robusto_02": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_robusto_03": {
+          "Body": 0,
+          "Face": 0
+        }
+      },
+      "iterations": 2,
+      "self_contacts_before": 0,
+      "self_contacts_after": 0,
+      "front_relaxation_max_mm": 0,
+      "total_max_mm": 1.015
+    },
+    "T2_Robusta": {
+      "predicted_contacts_before": {
+        "04_mas_pecho_cadera": {
+          "Body": 0,
+          "Face": 0
+        },
+        "05_robusto": {
+          "Body": 0,
+          "Face": 0
+        },
+        "08_transicion_robusta": {
+          "Body": 0,
+          "Face": 0
+        },
+        "09_transicion_punto_medio": {
+          "Body": 2,
+          "Face": 0
+        },
+        "barrido_robusto_04": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_robusto_05": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_robusto_06": {
+          "Body": 2,
+          "Face": 0
+        },
+        "barrido_robusto_07": {
+          "Body": 2,
+          "Face": 0
+        }
+      },
+      "predicted_contacts_after": {
+        "04_mas_pecho_cadera": {
+          "Body": 0,
+          "Face": 0
+        },
+        "05_robusto": {
+          "Body": 0,
+          "Face": 0
+        },
+        "08_transicion_robusta": {
+          "Body": 0,
+          "Face": 0
+        },
+        "09_transicion_punto_medio": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_robusto_04": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_robusto_05": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_robusto_06": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_robusto_07": {
+          "Body": 0,
+          "Face": 0
+        }
+      },
+      "iterations": 2,
+      "self_contacts_before": 0,
+      "self_contacts_after": 0,
+      "front_relaxation_max_mm": 16.276,
+      "total_max_mm": 16.276
+    },
+    "T2_Delgada": {
+      "predicted_contacts_before": {
+        "02_delgado": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_delgado_02": {
+          "Body": 0,
+          "Face": 0
+        }
+      },
+      "predicted_contacts_after": {
+        "02_delgado": {
+          "Body": 0,
+          "Face": 0
+        },
+        "barrido_delgado_02": {
+          "Body": 0,
+          "Face": 0
+        }
+      },
+      "iterations": 1,
+      "self_contacts_before": 0,
+      "self_contacts_after": 0,
+      "front_relaxation_max_mm": 0,
+      "total_max_mm": 0.0
+    }
+  },
+  "normalized_fits": {
+    "muy_cenido": {
+      "iterations": [
+        12,
+        0
+      ],
+      "intersections_after": 0,
+      "vertices_corrected": 14,
+      "max_displacement_mm": 1.3878,
+      "source_vertices": 51619,
+      "source_triangles": 95330,
+      "normalized_fit": true,
+      "regional_clearance": [
+        {
+          "height_m": [
+            1.4734874367713928,
+            1.559859323501587
+          ],
+          "blend_m": 0.030847102403640747,
+          "max_abs_x_m": 0.1257387866079807,
+          "clearance_mm": 1.5
+        },
+        {
+          "height_m": [
+            1.0347330582141876,
+            1.207299634218216
+          ],
+          "blend_m": 0.05392705500125885,
+          "max_abs_x_m": 0.12866294443607332,
+          "scale_xy": [
+            0.962,
+            1
+          ],
+          "clearance_mm": 2.0
+        },
+        {
+          "height_m": [
+            0.8693567562103272,
+            1.0455184692144395
+          ],
+          "blend_m": 0.05392705500125885,
+          "max_abs_x_m": 0.14913204923272133,
+          "clearance_mm": 2.0
+        }
+      ],
+      "vertices_remapped": 0,
+      "intersections_before": 0,
+      "intersections_after_transfer": 12,
+      "self_contacts_before": 0,
+      "self_contacts_after": 0,
+      "boundary_edges": 104,
+      "garment_bounds_m": [
+        [
+          -0.2820391356945038,
+          -0.20223838090896606,
+          0.7098495960235596
+        ],
+        [
+          0.2820391356945038,
+          0.16940604150295258,
+          1.5098494291305542
+        ]
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0
+    },
+    "entallado": {
+      "iterations": [
+        0
+      ],
+      "intersections_after": 0,
+      "vertices_corrected": 0,
+      "max_displacement_mm": 0.0,
+      "source_vertices": 51619,
+      "source_triangles": 95330,
+      "normalized_fit": true,
+      "regional_clearance": [
+        {
+          "height_m": [
+            1.4734874367713928,
+            1.559859323501587
+          ],
+          "blend_m": 0.030847102403640747,
+          "max_abs_x_m": 0.1257387866079807,
+          "clearance_mm": 2.5
+        },
+        {
+          "height_m": [
+            1.0347330582141876,
+            1.207299634218216
+          ],
+          "blend_m": 0.05392705500125885,
+          "max_abs_x_m": 0.12866294443607332,
+          "scale_xy": [
+            0.985,
+            1
+          ],
+          "clearance_mm": 3.0
+        },
+        {
+          "height_m": [
+            0.8693567562103272,
+            1.0455184692144395
+          ],
+          "blend_m": 0.05392705500125885,
+          "max_abs_x_m": 0.14913204923272133,
+          "clearance_mm": 3.0
+        }
+      ],
+      "vertices_remapped": 0,
+      "intersections_before": 0,
+      "intersections_after_transfer": 0,
+      "self_contacts_before": 0,
+      "self_contacts_after": 0,
+      "boundary_edges": 104,
+      "garment_bounds_m": [
+        [
+          -0.2820391356945038,
+          -0.20223838090896606,
+          0.7098495960235596
+        ],
+        [
+          0.2820391356945038,
+          0.16940604150295258,
+          1.5098494291305542
+        ]
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0
+    },
+    "normal": {
+      "iterations": [
+        0
+      ],
+      "intersections_after": 0,
+      "vertices_corrected": 0,
+      "max_displacement_mm": 0.0,
+      "source_vertices": 51619,
+      "source_triangles": 95330,
+      "normalized_fit": true,
+      "regional_clearance": [
+        {
+          "height_m": [
+            1.4734874367713928,
+            1.559859323501587
+          ],
+          "blend_m": 0.030847102403640747,
+          "max_abs_x_m": 0.1257387866079807,
+          "clearance_mm": 5.0
+        },
+        {
+          "height_m": [
+            1.0347330582141876,
+            1.207299634218216
+          ],
+          "blend_m": 0.05392705500125885,
+          "max_abs_x_m": 0.12866294443607332,
+          "scale_xy": [
+            1.0,
+            1
+          ],
+          "clearance_mm": 6.0
+        },
+        {
+          "height_m": [
+            0.8693567562103272,
+            1.0455184692144395
+          ],
+          "blend_m": 0.05392705500125885,
+          "max_abs_x_m": 0.14913204923272133,
+          "clearance_mm": 6.0
+        }
+      ],
+      "vertices_remapped": 0,
+      "intersections_before": 0,
+      "intersections_after_transfer": 0,
+      "self_contacts_before": 0,
+      "self_contacts_after": 0,
+      "boundary_edges": 104,
+      "garment_bounds_m": [
+        [
+          -0.2820391356945038,
+          -0.20223838090896606,
+          0.7098495960235596
+        ],
+        [
+          0.2820391356945038,
+          0.16940604150295258,
+          1.5098494291305542
+        ]
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0
+    },
+    "holgado": {
+      "iterations": [
+        0
+      ],
+      "intersections_after": 0,
+      "vertices_corrected": 0,
+      "max_displacement_mm": 0.0,
+      "source_vertices": 51619,
+      "source_triangles": 95330,
+      "normalized_fit": true,
+      "regional_clearance": [
+        {
+          "height_m": [
+            1.4734874367713928,
+            1.559859323501587
+          ],
+          "blend_m": 0.030847102403640747,
+          "max_abs_x_m": 0.1257387866079807,
+          "clearance_mm": 10.0
+        },
+        {
+          "height_m": [
+            1.0347330582141876,
+            1.207299634218216
+          ],
+          "blend_m": 0.05392705500125885,
+          "max_abs_x_m": 0.12866294443607332,
+          "scale_xy": [
+            1.025,
+            1
+          ],
+          "clearance_mm": 12.0
+        },
+        {
+          "height_m": [
+            0.8693567562103272,
+            1.0455184692144395
+          ],
+          "blend_m": 0.05392705500125885,
+          "max_abs_x_m": 0.14913204923272133,
+          "clearance_mm": 12.0
+        }
+      ],
+      "vertices_remapped": 0,
+      "intersections_before": 0,
+      "intersections_after_transfer": 0,
+      "self_contacts_before": 0,
+      "self_contacts_after": 0,
+      "boundary_edges": 104,
+      "garment_bounds_m": [
+        [
+          -0.2820391356945038,
+          -0.20223838090896606,
+          0.7098495960235596
+        ],
+        [
+          0.2820391356945038,
+          0.16940604150295258,
+          1.5098494291305542
+        ]
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0
+    },
+    "amplio": {
+      "iterations": [
+        0
+      ],
+      "intersections_after": 0,
+      "vertices_corrected": 0,
+      "max_displacement_mm": 0.0,
+      "source_vertices": 51619,
+      "source_triangles": 95330,
+      "normalized_fit": true,
+      "regional_clearance": [
+        {
+          "height_m": [
+            1.4734874367713928,
+            1.559859323501587
+          ],
+          "blend_m": 0.030847102403640747,
+          "max_abs_x_m": 0.1257387866079807,
+          "clearance_mm": 16.0
+        },
+        {
+          "height_m": [
+            1.0347330582141876,
+            1.207299634218216
+          ],
+          "blend_m": 0.05392705500125885,
+          "max_abs_x_m": 0.12866294443607332,
+          "scale_xy": [
+            1.055,
+            1
+          ],
+          "clearance_mm": 20.0
+        },
+        {
+          "height_m": [
+            0.8693567562103272,
+            1.0455184692144395
+          ],
+          "blend_m": 0.05392705500125885,
+          "max_abs_x_m": 0.14913204923272133,
+          "clearance_mm": 20.0
+        }
+      ],
+      "vertices_remapped": 0,
+      "intersections_before": 0,
+      "intersections_after_transfer": 0,
+      "self_contacts_before": 0,
+      "self_contacts_after": 0,
+      "boundary_edges": 104,
+      "garment_bounds_m": [
+        [
+          -0.2820391356945038,
+          -0.20223838090896606,
+          0.7098495960235596
+        ],
+        [
+          0.2820391356945038,
+          0.16940604150295258,
+          1.5098494291305542
+        ]
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0
+    }
+  },
+  "civil_preflight": {
+    "vertices": 4243,
+    "faces": 7504,
+    "boundary_edges": 948,
+    "edges_with_more_than_two_faces": 0,
+    "degenerate_faces": 0,
+    "category": "chaqueta",
+    "classification": "pendiente_de_alinear_cuerpo"
+  },
+  "transitions": {
+    "02_delgado/barrido_delgado_01": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.004,
+        "p10_mm": 0.523,
+        "median_mm": 2.305,
+        "p90_mm": 7.35,
+        "max_mm": 20.98
+      },
+      "cuerpo": {
+        "count": 64668,
+        "min_mm": 0.0,
+        "p10_mm": 0.15,
+        "median_mm": 0.738,
+        "p90_mm": 1.973,
+        "max_mm": 8.368
+      }
+    },
+    "barrido_delgado_01/barrido_delgado_02": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.006,
+        "p10_mm": 0.75,
+        "median_mm": 2.783,
+        "p90_mm": 7.766,
+        "max_mm": 23.55
+      },
+      "cuerpo": {
+        "count": 64668,
+        "min_mm": 0.0,
+        "p10_mm": 0.167,
+        "median_mm": 0.825,
+        "p90_mm": 2.05,
+        "max_mm": 7.637
+      }
+    },
+    "barrido_delgado_02/barrido_delgado_03": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.006,
+        "p10_mm": 0.559,
+        "median_mm": 2.18,
+        "p90_mm": 6.488,
+        "max_mm": 21.624
+      },
+      "cuerpo": {
+        "count": 64668,
+        "min_mm": 0.0,
+        "p10_mm": 0.091,
+        "median_mm": 0.514,
+        "p90_mm": 2.121,
+        "max_mm": 5.271
+      }
+    },
+    "barrido_delgado_03/06_transicion_delgada": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.0,
+        "p10_mm": 0.207,
+        "median_mm": 1.062,
+        "p90_mm": 3.589,
+        "max_mm": 11.144
+      },
+      "cuerpo": {
+        "count": 64668,
+        "min_mm": 0.0,
+        "p10_mm": 0.103,
+        "median_mm": 0.691,
+        "p90_mm": 3.691,
+        "max_mm": 12.275
+      }
+    },
+    "06_transicion_delgada/barrido_centro_01": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.003,
+        "p10_mm": 0.357,
+        "median_mm": 1.161,
+        "p90_mm": 3.072,
+        "max_mm": 7.325
+      },
+      "cuerpo": {
+        "count": 64668,
+        "min_mm": 0.0,
+        "p10_mm": 0.184,
+        "median_mm": 0.93,
+        "p90_mm": 2.986,
+        "max_mm": 10.913
+      }
+    },
+    "barrido_centro_01/barrido_centro_02": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.002,
+        "p10_mm": 0.489,
+        "median_mm": 1.213,
+        "p90_mm": 3.447,
+        "max_mm": 4.783
+      },
+      "cuerpo": {
+        "count": 64669,
+        "min_mm": 0.0,
+        "p10_mm": 0.178,
+        "median_mm": 0.894,
+        "p90_mm": 3.069,
+        "max_mm": 4.547
+      }
+    },
+    "barrido_centro_02/barrido_centro_03": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.0,
+        "p10_mm": 0.414,
+        "median_mm": 1.177,
+        "p90_mm": 3.438,
+        "max_mm": 4.786
+      },
+      "cuerpo": {
+        "count": 64669,
+        "min_mm": 0.0,
+        "p10_mm": 0.179,
+        "median_mm": 0.908,
+        "p90_mm": 3.05,
+        "max_mm": 4.534
+      }
+    },
+    "barrido_centro_03/07_transicion_centro": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.001,
+        "p10_mm": 0.212,
+        "median_mm": 1.21,
+        "p90_mm": 3.498,
+        "max_mm": 5.103
+      },
+      "cuerpo": {
+        "count": 64668,
+        "min_mm": 0.0,
+        "p10_mm": 0.2,
+        "median_mm": 1.028,
+        "p90_mm": 3.148,
+        "max_mm": 4.782
+      }
+    },
+    "barrido_robusto_01/barrido_robusto_02": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.0,
+        "p10_mm": 0.552,
+        "median_mm": 2.618,
+        "p90_mm": 6.003,
+        "max_mm": 12.02
+      },
+      "cuerpo": {
+        "count": 64668,
+        "min_mm": 0.0,
+        "p10_mm": 0.18,
+        "median_mm": 1.03,
+        "p90_mm": 3.322,
+        "max_mm": 12.16
+      }
+    },
+    "barrido_robusto_02/barrido_robusto_03": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.002,
+        "p10_mm": 0.55,
+        "median_mm": 2.81,
+        "p90_mm": 6.227,
+        "max_mm": 11.685
+      },
+      "cuerpo": {
+        "count": 64668,
+        "min_mm": 0.0,
+        "p10_mm": 0.19,
+        "median_mm": 1.09,
+        "p90_mm": 3.311,
+        "max_mm": 11.975
+      }
+    },
+    "barrido_robusto_03/barrido_robusto_04": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.003,
+        "p10_mm": 0.554,
+        "median_mm": 2.867,
+        "p90_mm": 6.368,
+        "max_mm": 15.356
+      },
+      "cuerpo": {
+        "count": 64668,
+        "min_mm": 0.0,
+        "p10_mm": 0.192,
+        "median_mm": 1.099,
+        "p90_mm": 3.461,
+        "max_mm": 11.524
+      }
+    },
+    "barrido_robusto_04/barrido_robusto_05": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.015,
+        "p10_mm": 0.718,
+        "median_mm": 3.071,
+        "p90_mm": 6.192,
+        "max_mm": 9.706
+      },
+      "cuerpo": {
+        "count": 64668,
+        "min_mm": 0.0,
+        "p10_mm": 0.19,
+        "median_mm": 1.12,
+        "p90_mm": 3.661,
+        "max_mm": 9.676
+      }
+    },
+    "barrido_robusto_05/barrido_robusto_06": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.0,
+        "p10_mm": 0.552,
+        "median_mm": 3.193,
+        "p90_mm": 6.045,
+        "max_mm": 7.967
+      },
+      "cuerpo": {
+        "count": 64668,
+        "min_mm": 0.0,
+        "p10_mm": 0.214,
+        "median_mm": 1.363,
+        "p90_mm": 4.741,
+        "max_mm": 7.932
+      }
+    },
+    "barrido_robusto_06/barrido_robusto_07": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.004,
+        "p10_mm": 0.447,
+        "median_mm": 2.445,
+        "p90_mm": 5.865,
+        "max_mm": 10.593
+      },
+      "cuerpo": {
+        "count": 64668,
+        "min_mm": 0.0,
+        "p10_mm": 0.167,
+        "median_mm": 0.944,
+        "p90_mm": 3.062,
+        "max_mm": 11.741
+      }
+    },
+    "barrido_robusto_07/05_robusto": {
+      "vestido": {
+        "count": 2404,
+        "min_mm": 0.012,
+        "p10_mm": 0.963,
+        "median_mm": 4.9,
+        "p90_mm": 21.596,
+        "max_mm": 33.916
+      },
+      "cuerpo": {
+        "count": 64668,
+        "min_mm": 0.0,
+        "p10_mm": 0.383,
+        "median_mm": 2.023,
+        "p90_mm": 8.724,
+        "max_mm": 35.328
+      }
+    }
+  },
+  "artist_reference": {
+    "original_width_cm": 49.17,
+    "standard_width_cm": 56.408,
+    "original_height_cm": 80.0,
+    "standard_height_cm": 80.0
+  },
+  "runtime_cooked": "SKIP",
+  "checks": {
+    "native_outfit_wardrobe": "PASS",
+    "wardrobe_persistence": "PASS",
+    "static_geometry_lod0": "PASS",
+    "neck_render_regions": "PASS",
+    "static_art": "OPEN",
+    "source_continuity": "OPEN",
+    "source_uv_and_material_indices": "PASS",
+    "material_references": "PASS",
+    "motion": "SKIP",
+    "lod_1_3": "SKIP",
+    "civil_audit": "PASS",
+    "civil_outfit_and_wardrobe": "SKIP",
+    "male_anatomy": "SKIP",
+    "cooked_runtime": "SKIP"
+  },
+  "final_source_materials": {
+    "Estandar": {
+      "matches_i02": true,
+      "paths": [
+        "/Game/NPC02_I02/Mallas/MI_NPC02_Estandar.MI_NPC02_Estandar",
+        "/Game/Uniformes_Pruebas/Uniforme_Costura_Negra.Uniforme_Costura_Negra",
+        "/Game/Uniformes_Pruebas/Uniforme_PBR_Negro.Uniforme_PBR_Negro"
+      ]
+    },
+    "Robusta": {
+      "matches_i02": true,
+      "paths": [
+        "/Game/NPC02_I02/Mallas/MI_NPC02_Robusta.MI_NPC02_Robusta",
+        "/Game/Uniformes_Pruebas/Uniforme_Costura_Negra.Uniforme_Costura_Negra",
+        "/Game/Uniformes_Pruebas/Uniforme_PBR_Negro.Uniforme_PBR_Negro"
+      ]
+    }
+  },
+  "fbx_import_sources": {
+    "Estandar": [
+      "Uniforme_I03_Estandar.fbx"
+    ],
+    "Robusta": [
+      "Uniforme_I03_Robusta.fbx"
+    ]
+  },
+  "rejected_underbust_trial": {
+    "local_max_delta_mm": 25.52,
+    "poses_measured": 22,
+    "body_face_intersections": 0,
+    "self_intersections": 0,
+    "decision": "discarded: accentuated the visible crease in the robust profile"
+  }
+}

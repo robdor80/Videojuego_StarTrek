@@ -1,0 +1,7 @@
+{
+  "size": [750, 850],
+  "regions": {
+    "cuello_lateral": {"component": "Face","boxes": [[312, 286, 341, 310], [409, 286, 438, 310]]},
+    "busto": {"component": "Body","boxes": [[313, 329, 437, 387]]}
+  }
+}

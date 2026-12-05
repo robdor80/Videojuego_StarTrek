@@ -1,0 +1,20 @@
+{
+  "01_estandar": {},
+  "06_masculino": {
+    "Masculine/Feminine": -2,
+    "Height": 180,
+    "Chest": 98,
+    "Waist": 81,
+    "Hip": 99,
+    "Fat": -0.8
+  },
+  "07_masculino_atletico": {
+    "Masculine/Feminine": -1.6,
+    "Height": 178,
+    "Chest": 101,
+    "Waist": 78,
+    "Hip": 101,
+    "Fat": -1.15,
+    "Muscularity": 1.2
+  }
+}
