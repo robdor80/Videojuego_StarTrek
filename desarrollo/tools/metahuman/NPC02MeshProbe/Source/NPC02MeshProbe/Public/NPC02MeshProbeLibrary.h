@@ -22,7 +22,7 @@ public:
 
     /** Evaluate skinning matrices without switching the component's render path. */
     UFUNCTION(BlueprintCallable, Category = "NPC02|Diagnostics")
-    static FString ExportMatrixSkinning(USkinnedMeshComponent* Component, const FString& Directory, const FString& Tag);
+    static FString ExportMatrixSkinning(USkinnedMeshComponent* Component, const FString& Directory, const FString& Tag, bool bExportBasis = false);
 
     UFUNCTION(BlueprintCallable, Category = "NPC02|Diagnostics")
     static bool QueueGPUCapture(USkinnedMeshComponent* Component, const FString& FilePath);

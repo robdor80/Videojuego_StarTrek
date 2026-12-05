@@ -135,7 +135,7 @@ bool UNPC02MeshProbeLibrary::EvaluatePreviewAnimation(USkeletalMeshComponent* Bo
     return true;
 }
 
-FString UNPC02MeshProbeLibrary::ExportMatrixSkinning(USkinnedMeshComponent* Component, const FString& Directory, const FString& Tag)
+FString UNPC02MeshProbeLibrary::ExportMatrixSkinning(USkinnedMeshComponent* Component, const FString& Directory, const FString& Tag, bool bExportBasis)
 {
     if (!Component || !Component->IsRegistered() || !Component->GetMeshObject())
     {
@@ -168,6 +168,51 @@ FString UNPC02MeshProbeLibrary::ExportMatrixSkinning(USkinnedMeshComponent* Comp
     }
     float MaxDisplacementCm = 0.0f;
     const auto& Buffer = LOD.StaticVertexBuffers.PositionVertexBuffer;
+    if (bExportBasis)
+    {
+        const FTransform Transform = Component->GetComponentTransform();
+        TArray<FVector3f> BindPoints;
+        BindPoints.Reserve(Points.Num());
+        for (int32 Index = 0; Index < Points.Num(); ++Index)
+        {
+            BindPoints.Add(Buffer.VertexPosition(Index));
+        }
+        const FString Root = FPaths::Combine(Directory, Tag);
+        if (!WriteOBJ(BindPoints, Indices, Transform, Root + TEXT("_bind.obj")))
+        {
+            return TEXT("error: failed to write bind geometry");
+        }
+
+        // Translate the input to each bone by one centimetre along a common
+        // OBJ axis. Reusing the engine evaluation preserves section bone maps
+        // and weight normalization. Subtracting the pose gives the linear map.
+        const FVector Axes[] = {FVector(1, 0, 0), FVector(0, -1, 0), FVector(0, 0, 1)};
+        TArray<FVector3f> Shifted[3];
+        for (int32 Axis = 0; Axis < 3; ++Axis)
+        {
+            const FVector3f Step(Transform.InverseTransformVector(Axes[Axis]));
+            TArray<FMatrix44f> ShiftedMatrices = RefToLocal;
+            for (FMatrix44f& Bone : ShiftedMatrices)
+            {
+                Bone.SetOrigin(Bone.GetOrigin() + FVector3f(Bone.TransformVector(Step)));
+            }
+            USkinnedMeshComponent::ComputeSkinnedPositions(Component, Shifted[Axis], ShiftedMatrices, LOD, *Weights);
+        }
+        FString Basis;
+        Basis.Reserve(Points.Num() * 110);
+        for (int32 Index = 0; Index < Points.Num(); ++Index)
+        {
+            for (int32 Axis = 0; Axis < 3; ++Axis)
+            {
+                const FVector Delta = Transform.TransformVector(FVector(Shifted[Axis][Index] - Points[Index]));
+                Basis.Appendf(TEXT("%.8f %.8f %.8f%c"), Delta.X, -Delta.Y, Delta.Z, Axis == 2 ? '\n' : ' ');
+            }
+        }
+        if (!FFileHelper::SaveStringToFile(Basis, *(Root + TEXT("_basis.txt")), FFileHelper::EEncodingOptions::ForceUTF8WithoutBOM))
+        {
+            return TEXT("error: failed to write skinning basis");
+        }
+    }
     for (int32 Index = 0; Index < Points.Num(); ++Index)
     {
         MaxDisplacementCm = FMath::Max(MaxDisplacementCm, FVector3f::Distance(Points[Index], Buffer.VertexPosition(Index)));

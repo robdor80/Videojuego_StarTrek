@@ -2,8 +2,13 @@
 
 Run inside NPC_MetaHuman_LAB with a rigged test character and NPC02MeshProbe.
 NPC02_CREATOR_JOB points to the JSON with character, output and wardrobe items.
+Items can map to a path or to a record with an item path, optional character
+override, and an optional body profile. Additional clips, per-clip sample times
+(normalized fractions) and LODs are optional. export_basis exports the garment
+bind positions and the corresponding deformation basis for each clip sample.
 """
 import json
+import math
 import os
 from pathlib import Path
 import re
@@ -20,11 +25,20 @@ CLIPS = {
 }
 FRACTIONS = (.12, .25, .40, .55, .72, .85)
 BONES = ('clavicle_r', 'upperarm_r', 'lowerarm_r', 'hand_r', 'thigh_l',
-         'calf_l', 'foot_l', 'pelvis', 'spine_05', 'neck_01', 'clavicle_l')
+         'calf_l', 'foot_l', 'pelvis', 'spine_05', 'neck_01', 'clavicle_l',
+         'upperarm_l', 'lowerarm_l', 'hand_l', 'thigh_r')
 
 
 def skeleton(actor):
     return actor.get_component_by_class(u.SkeletalMeshComponent)
+
+
+def play_clip(animation, clip):
+    animation.set_editor_properties({
+        'primary_animation': clip, 'secondary_animation': clip, 'play_rate': 1.0,
+        'current_play_time': 0.0, 'is_scrubbing': False, 'is_paused': False,
+        'is_animation_playing': True,
+    })
 
 
 def pose_at(animation, seconds):
@@ -33,19 +47,76 @@ def pose_at(animation, seconds):
     })
 
 
+def apply_profile(character, requested):
+    subsystem = u.get_editor_subsystem(u.MetaHumanCharacterEditorSubsystem)
+    constraints = list(subsystem.get_body_constraints(character))
+    unknown = set(requested) - {str(constraint.name) for constraint in constraints}
+    if unknown:
+        raise ValueError(f'Medidas corporales desconocidas: {sorted(unknown)}')
+    for constraint in constraints:
+        label = str(constraint.name)
+        if label in requested:
+            constraint.target_measurement = requested[label]
+            constraint.is_active = True
+    subsystem.set_body_constraints(character, constraints)
+    subsystem.commit_body_state(character)
+    subsystem.assemble_for_preview(character=character)
+    return {str(c.name): c.target_measurement for c in subsystem.get_body_constraints(character)
+            if str(c.name) in requested}
+
+
+def sample_pose(body, cloth, animation, folder, tag, seconds, export_basis=False):
+    sample = {'seconds': animation.get_editor_property('current_play_time'),
+              'requested_seconds': seconds, 'joints_cm': {}}
+    if abs(sample['seconds'] - seconds) > .001:
+        raise RuntimeError(f'{folder.name}/{tag}: Creator cambió el tiempo solicitado.')
+    for bone in BONES:
+        joint = body.get_socket_location(bone)
+        sample['joints_cm'][bone] = [joint.x, joint.y, joint.z]
+    for part, component in (('body', body), ('cloth', cloth)):
+        args = (component, str(folder), f'{tag}_{part}')
+        if export_basis and part == 'cloth':
+            info = u.NPC02MeshProbeLibrary.export_matrix_skinning(*args, True)
+        else:
+            info = u.NPC02MeshProbeLibrary.export_matrix_skinning(*args)
+        if not info.startswith('lod='):
+            raise RuntimeError(f'{folder.name}/{tag}/{part}: {info}')
+        sample[part] = info
+    return sample
+
+
 def motion(job, output, report, save):
     editor = u.get_editor_subsystem(u.EditorAssetSubsystem)
     asset_editor = u.get_editor_subsystem(u.AssetEditorSubsystem)
-    clips = {name: u.load_asset('/MetaHumanCharacter/Optional/Animation/' + path)
-             for name, path in CLIPS.items()}
-    for label, item_path in job['items'].items():
+    clip_paths = {name: '/MetaHumanCharacter/Optional/Animation/' + path for name, path in CLIPS.items()}
+    clip_paths.update(job.get('clips', {}))
+    if 'clip_selection' in job:
+        clip_paths = {name: clip_paths[name] for name in job['clip_selection']}
+    fractions = job.get('fractions', {})
+    if fractions.keys() - clip_paths.keys() or any(
+        not values or any(not isinstance(value, (int, float)) or not math.isfinite(value)
+                          or not 0 <= value < 1 for value in values)
+        or values != sorted(set(values)) for values in fractions.values()
+    ):
+        raise ValueError('Cada clip requiere fracciones únicas y crecientes dentro de [0, 1).')
+    clips = {name: u.load_asset(path) for name, path in clip_paths.items()}
+    missing = [clip_paths[name] for name, clip in clips.items() if not isinstance(clip, u.AnimSequence)]
+    if missing:
+        raise ValueError(f'AnimSequence no disponible: {missing}')
+    if any(not isinstance(lod, int) or lod < 1 for lod in job.get('lods', [])):
+        raise ValueError('Los LOD adicionales deben ser enteros positivos.')
+    if job.get('lods') and 'rom' not in clips:
+        raise ValueError('La comparación de LOD requiere el clip rom.')
+    for label, item in job['items'].items():
+        case = {'item': item} if isinstance(item, str) else item
+        item_path = case['item']
         row = report['items'][label] = {'clips': {}}
         folder = output / label
         folder.mkdir()
         destination = f'/Game/NPC02_Civil_Preview/MH_Civil_{label}'
         if editor.does_asset_exist(destination):
             raise FileExistsError(destination)
-        copy = editor.duplicate_asset(job['character'], destination)
+        copy = editor.duplicate_asset(case.get('character', job['character']), destination)
         item = u.load_asset(item_path)
         if not copy or not item:
             raise RuntimeError(f'No se pudo preparar la previsualización para {label}.')
@@ -60,6 +131,9 @@ def motion(job, output, report, save):
         asset_editor.open_editor_for_assets([copy])
         try:
             yield 8
+            if case.get('profile'):
+                row['profile'] = apply_profile(copy, case['profile'])
+                yield 4
             driver, = (actor for actor in u.ObjectIterator(u.MetaHumanInvisibleDrivingActor)
                        if actor.get_path_name() not in before and actor.get_world() and
                        skeleton(actor) and skeleton(actor).get_anim_instance())
@@ -74,29 +148,43 @@ def motion(job, output, report, save):
                                      for i in range(cloth.get_num_materials()) if cloth.get_material(i)]
             for name, clip in clips.items():
                 frames = row['clips'][name] = []
-                animation.set_editor_properties({
-                    'primary_animation': clip, 'secondary_animation': clip, 'play_rate': 1.0,
-                    'current_play_time': 0.0, 'is_scrubbing': False, 'is_paused': False,
-                    'is_animation_playing': True,
-                })
+                play_clip(animation, clip)
                 yield .4
-                for index, fraction in enumerate(FRACTIONS):
+                for index, fraction in enumerate(fractions.get(name, FRACTIONS)):
                     seconds = clip.get_play_length() * fraction
                     pose_at(animation, seconds)
                     yield .45
-                    sample = {'seconds': animation.get_editor_property('current_play_time'),
-                              'requested_seconds': seconds, 'joints_cm': {}}
-                    for bone in BONES:
-                        joint = body.get_socket_location(bone)
-                        sample['joints_cm'][bone] = [joint.x, joint.y, joint.z]
-                    for part, component in (('body', body), ('cloth', cloth)):
-                        info = u.NPC02MeshProbeLibrary.export_matrix_skinning(
-                            component, str(folder), f'{name}_{index}_{part}')
-                        if info.startswith('error:'):
-                            raise RuntimeError(f'{label}/{name}/{part}: {info}')
-                        sample[part] = info
-                    frames.append(sample)
+                    frames.append(sample_pose(body, cloth, animation, folder, f'{name}_{index}', seconds,
+                                              job.get('export_basis', False)))
                     save()
+            if job.get('lods'):
+                row['lods'] = {}
+                sync = cloth.get_owner().get_component_by_class(u.LODSyncComponent)
+                if sync is None:
+                    row['lod_error'] = 'El actor de Creator carece de LODSyncComponent.'
+                else:
+                    for lod in job['lods']:
+                        sync.set_editor_property('forced_lod', lod)
+                        for part in (body, cloth):
+                            part.set_forced_lod(lod + 1)
+                        yield .8
+                        animation = skeleton(driver).get_anim_instance()
+                        play_clip(animation, clips['rom'])
+                        yield .4
+                        seconds = clips['rom'].get_play_length() * FRACTIONS[-1]
+                        pose_at(animation, seconds)
+                        yield .45
+                        actual = animation.get_editor_property('current_play_time')
+                        if abs(actual - seconds) > .001:
+                            row['lods'][lod] = {'error': 'Creator no mantuvo el tiempo solicitado.',
+                                                'seconds': actual, 'requested_seconds': seconds}
+                            save()
+                            continue
+                        try:
+                            row['lods'][lod] = sample_pose(body, cloth, animation, folder, f'lod_{lod}', seconds)
+                        except RuntimeError as error:
+                            row['lods'][lod] = {'error': str(error)}
+                        save()
         finally:
             asset_editor.close_all_editors_for_asset(copy)
         yield 1

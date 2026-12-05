@@ -192,4 +192,9 @@ def refine(config):
 
 if __name__ == "__main__":
     path = Path(sys.argv[sys.argv.index("--") + 1])
-    refine(json.loads(path.read_text(encoding="utf-8-sig")))
+    config = json.loads(path.read_text(encoding="utf-8-sig"))
+    if "creator" in config:
+        from refinar_poses_creator import refine_creator
+        refine_creator(config)
+    else:
+        refine(config)
