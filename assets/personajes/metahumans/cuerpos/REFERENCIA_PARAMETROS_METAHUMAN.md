@@ -97,4 +97,18 @@ Inventario: 28 parámetros editables, 2 diagnósticos y 5 opciones de configurac
 
 ## Pendientes
 
-Comprobar límites y dirección de los tres controles globales, significado geométrico exacto de Transición y Longitud de intersección frontal, comportamiento de chinchetas, unidades y nombres oficiales de API, exportación y compatibilidad real en tiempo de ejecución. No se han ejecutado pruebas ni modificado recursos Unreal al redactar esta referencia.
+Comprobar si los límites observados se mantienen en otras configuraciones, significado geométrico exacto de Transición y Longitud de intersección frontal, comportamiento de chinchetas, unidades y nombres oficiales de API, exportación y compatibilidad real en tiempo de ejecución. No se han ejecutado pruebas ni modificado recursos Unreal al redactar esta referencia.
+
+## Calibración de controles generales — 2026-12-07
+
+Pruebas manuales en el laboratorio con los límites de rango normales (Unlock Body Ranges desactivado). Los rangos son los observados en las condiciones ensayadas, no garantía para todas las configuraciones.
+
+| Control | Mínimo solicitado | Máximo solicitado | Efectivo mínimo observado | Efectivo máximo observado |
+|---|---:|---:|---:|---:|
+| Masculino/Femenino | -2.000 | 2.000 | -1.94 | 1.94 |
+| Musculatura | -2.323 | 2.323 | -2.26 | 2.27 |
+| Obesidad | -2.753 | 2.753 | -2.70 | 2.61 |
+
+Masculino/Femenino: negativo masculino, positivo femenino. Musculatura y Obesidad: negativo reduce, positivo aumenta el rasgo. Pruebas de musculatura con Masculino/Femenino solicitado -2; pruebas de obesidad con Masculino/Femenino -2 y Musculatura 0. En cada prueba se observan variaciones automáticas en medidas y otros controles; por ejemplo, la altura pasa de 187.01 a 192.76 en los extremos de obesidad. No interpretar los controles como kg, porcentajes de grasa o medidas fisiológicas. 
+
+Registrar en el JSON tanto el objetivo solicitado como el resultado efectivo mostrado cuando ambos estén disponibles; capturar todas las medidas finales tras los ajustes. Para el catálogo ordinario utilizar rangos moderados, mantener Unlock Body Ranges desactivado y comprobar la altura después de configurar los tres controles de forma. La calibración no equivale a validación de compatibilidad de ropa o ensamblado.
