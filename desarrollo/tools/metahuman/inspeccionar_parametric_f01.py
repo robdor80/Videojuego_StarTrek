@@ -5,8 +5,9 @@ PARAMETRIC_F01_JOB points to a JSON manifest:
 {"controls": {"epic": ["/Game/.../WI_...", "/Game/.../OA_..."],
               "male": ["/Game/..."], "female": ["/Game/..."]},
  "output": "C:/.../inventory.json"}
-Supply actual asset paths. No asset save, regeneration or editing.
-This is a first-pass probe, not a complete graph/geometry/weight inspector.
+Supply actual asset paths. Enable DataflowAgent to record nodes, pin connections
+and graph variable defaults. Asset-instance overrides may require C++ inspection.
+The probe only reads metadata and writes the requested JSON report.
 """
 import json
 import os
@@ -44,7 +45,24 @@ def api_surface(obj, keywords):
                   and any(word in name.lower() for word in keywords))
 
 
-def inspect_asset(path, registry):
+def inspect_graph(graph, agent):
+    result = {"asset": describe(graph),
+              "graph_properties": {name: probe(graph, name)
+                                   for name in ("nodes", "render_targets", "reference_asset")},
+              "graph_api": api_surface(graph, ("node", "variable", "pin", "connect"))}
+    if agent is None:
+        result["agent"] = {"status": "unavailable", "reason": "DataflowAgent is not loaded"}
+        return result
+    try:
+        result["agent"] = {"status": "read",
+                           "structure": json.loads(agent.call_method("GetGraphStructure", (graph,))),
+                           "graph_variable_defaults": json.loads(agent.call_method("ListVariables", (graph,)))}
+    except Exception as exc:
+        result["agent"] = {"status": "unavailable", "reason": str(exc)}
+    return result
+
+
+def inspect_asset(path, registry, agent=None):
     asset = u.load_asset(path)
     if asset is None:
         return {"requested": path, "status": "not_loaded"}
@@ -62,24 +80,26 @@ def inspect_asset(path, registry):
         try:
             instance = asset.get_editor_property("dataflow_instance")
             graph = instance.get_editor_property("dataflow_asset")
-            result["dataflow"] = {
-                "asset": describe(graph),
+            result["dataflow"] = inspect_graph(graph, agent) | {
                 "instance": describe(instance),
-                "graph_properties": {name: probe(graph, name)
-                                     for name in ("nodes", "render_targets", "reference_asset")},
                 "instance_properties": {name: probe(instance, name)
                                         for name in ("variable_overrides",)},
-                "graph_api": api_surface(graph, ("node", "variable", "pin", "connect")),
             }
         except Exception as exc:
             result["dataflow"] = {"status": "unavailable", "reason": str(exc)}
+    elif kind == "Dataflow":
+        result["dataflow"] = inspect_graph(asset, agent)
     if kind == "MetaHumanWardrobeItem":
         try:
             pipeline = asset.get_editor_property("pipeline")
+            editor_pipeline = pipeline.get_editor_property("editor_pipeline")
             result["pipeline_probe"] = {
                 "asset": describe(pipeline),
+                "editor_pipeline": describe(editor_pipeline),
                 "properties": {name: probe(pipeline, name) for name in
-                               ("editor_pipeline", "body_hidden_face_map")},
+                               ("runtime_material_parameters", "override_materials")},
+                "editor_properties": {name: probe(editor_pipeline, name) for name in
+                                      ("body_hidden_face_map_texture", "head_hidden_face_map_texture")},
                 "api": api_surface(pipeline, ("editor", "pipeline", "mask", "outfit")),
             }
         except Exception as exc:
@@ -115,19 +135,22 @@ def main():
     if output.suffix.lower() != ".json" or output.exists():
         raise ValueError("Choose a new JSON output; existing reports are not overwritten.")
     registry = u.AssetRegistryHelpers.get_asset_registry()
+    registry.search_all_assets(True)
+    agent_class = getattr(u, "DataflowAgentToolset", None)
+    agent = u.get_default_object(agent_class) if agent_class else None
     report = {
         "scope": "metadata only; missing fields are not evidence of absence",
-        "api": {name: api_surface(getattr(u, name, None), ("dataflow", "node", "variable", "weight", "mesh", "outfit"))
+        "api": {name: api_surface(getattr(u, name, None), ("dataflow", "node", "variable", "weight", "mesh", "outfit", "export", "call_method"))
                 for name in ("DataflowBlueprintLibrary", "DataflowEditorBlueprintLibrary",
                              "DataflowAgentToolset", "NPC02MeshProbeLibrary",
-                             "GeometryScriptLibrary_MeshBoneWeightFunctions")},
+                             "GeometryScript_BoneWeights")},
         "controls": {},
     }
     for label, paths in controls.items():
         rows = []
         for path in paths:
             try:
-                rows.append(inspect_asset(path, registry))
+                rows.append(inspect_asset(path, registry, agent))
             except Exception as exc:
                 rows.append({"requested": path, "status": "error", "reason": str(exc)})
         report["controls"][label] = rows
