@@ -2,7 +2,7 @@
 
 Star Trek Legends / UE 5.8.4. Centro de control documental.
 
-**Estado 2026-12-08:** hoja de ruta aprobada. F01 superada técnicamente; F02 autorizada. Sin conversor completo.
+**Estado 2026-12-08:** hoja de ruta aprobada. F01 y F02 cerradas en su alcance experimental; F03 autorizada. Sin conversor completo.
 
 ## Objetivo
 
@@ -13,8 +13,8 @@ Convertir prendas externas en vestuario paramétrico nativo de MetaHuman: analiz
 | Fase | Objetivo | Estado |
 | --- | --- | --- |
 | 01 | Inspeccionar prendas funcionales y API/grafos nativos; comparar con el código existente | Superada — [F01](F01.md) / [PR #252](https://github.com/robdor80/Videojuego_StarTrek/pull/252) |
-| 02 | Reconstruir prendas conocidas; comparar StaticMeshImport + transferencia con SkeletalMeshImport preponderada | Autorizada |
-| 03 | Analizar prendas externas: escala, pose, geometría, materiales, regiones de sujeción y holgura | Bloqueada |
+| 02 | Reconstruir prendas conocidas; comparar StaticMeshImport + transferencia con SkeletalMeshImport preponderada | Superada — [F02](F02.md) / [PR #257](https://github.com/robdor80/Videojuego_StarTrek/pull/257) |
+| 03 | Analizar prendas externas: escala, pose, geometría, materiales, regiones de sujeción y holgura | Autorizada |
 | 04 | Probador anatómico inverso: seleccionar y justificar referencia compatible | Bloqueada |
 | 05 | Automatizar la parametrización nativa de prendas compatibles | Bloqueada |
 | 06 | Integrar y demostrar el conversor con entradas independientes | Bloqueada |
@@ -39,4 +39,4 @@ Una fase cada vez, una conversación por fase. Dentro de cada fase se permiten c
 - [Olar Krjukov](https://www.youtube.com/watch?v=-lK4hKoL9vU) y [Joey Lombardi](https://www.youtube.com/watch?v=InknBH1e_i0): rutas candidatas de preparación esquelética anterior al Cloth Asset; pendientes de reproducción en UE 5.8.4.
 - [Garment Tool](https://garmenttool.thuanksqs31.workers.dev/docs/) y [MetaBridge Forge](https://mayalhc.github.io/MetaBridgeForge_Wiki/): referencias técnicas, sin integración ni compra autorizada.
 
-**Siguiente actuación:** F02, reconstrucción de una prenda conocida con idéntica geometría y cuerpo fuente para comparar las rutas estática y esquelética contra el original. Ampliar a una segunda prenda antes de cerrar F02. Resolver captura dinámica válida y revisar visualmente en movimiento. No iniciar F03. PR #248 intacta. F01 aprobada sobre `ca9bb86cbb787c6bd05317451d7b40b3740009b1`; no se requieren más ensayos en esa fase.
+**Siguiente actuación:** F03, analizador de prendas externas (sin fitting ni selección automática de cuerpos todavía). F02 selecciona Ruta A con malla auxiliar, transferencia nativa y recálculo de normales; pruebas de producción, LOD, simulación activa cuando proceda y ensamblado final quedan pendientes. PR #248 intacta. F02 aprobada sobre `59ebb105268dfd3b12d51de638d6671699cbf99e` con aceptación artística del propietario; cambio de valor predeterminado de A documentado al cierre.
