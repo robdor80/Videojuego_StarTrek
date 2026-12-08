@@ -8,7 +8,7 @@
 |---|---|---|
 | [#176](https://github.com/robdor80/Videojuego_StarTrek/pull/176) | **FUSIONADA** 08-12; 37/37 checks; R0 estado, 16 fases/80 pasos y validador | No cierra F05–F15 |
 | [#177](https://github.com/robdor80/Videojuego_StarTrek/pull/177) | **FUSIONADA** 08-12; 19/19 checks; R1 expediente P05B | No es acta F05 |
-| [#179](https://github.com/robdor80/Videojuego_StarTrek/pull/179) | R2–R7: rama reconstruida sobre R0/R1, sin cambios duplicados; comprobar CI e integrar solo si pasa | No ejecuta UE5 ni sensores |
+| [#179](https://github.com/robdor80/Videojuego_StarTrek/pull/179) | **FUSIONADA** 08-12; 14 workflows satisfactorios; R2–R7 integradas | No ejecuta UE5 ni sensores |
 
 ## PR antiguas abiertas: clasificación y destino, sin fusiones imprudentes
 
@@ -44,4 +44,4 @@
 
 La fecha de esta revisión **no cambia** estados de fases o pasos sin evidencias. La única fase administrativa completada de manera consecutiva sigue siendo **F04**; la fase actual de gobierno **F05**. Un `CERRADA` en un subpaso solo significa su alcance declarado, nunca aceptación global UE5. Se conserva la separación CoreRPG/StarTrek Fxx/HOST/UE5, el carácter exclusivamente privado de F15 y el destino Enterprise-D **Galaxy refit**.
 
-**Próxima intervención permitida:** únicamente resolver pruebas y merges documentales de R2–R7, sin arrancar un proyecto funcional nuevo.
+**Actualización 08-12:** R0–R7 integradas. Propietario autoriza cierre técnico F05 con excepción de arranque Unreal, condicionado al cotejo de evidencias. No se declara F05 cerrada todavía.
