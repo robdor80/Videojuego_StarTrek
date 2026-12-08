@@ -226,7 +226,7 @@ def convert(job):
     if route == "B":
         prepared = prepare_skeletal_mesh(working_mesh, body, destination, label, editor)
     preparation = time.perf_counter() - start
-    cloth = build_cloth(tool, editor, prepared, body, destination, label, job.get("include_sim_mesh", False))
+    cloth = build_cloth(tool, editor, prepared, body, destination, label, job.get("include_sim_mesh", route == "A"))
     outfit = build_outfit(tool, editor, cloth, body, size, destination, label)
     item = build_wardrobe(editor, outfit, destination, label)
     return {
