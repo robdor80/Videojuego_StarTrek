@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "body_id": "BODY_F_16",
+  "sex": "female",
+  "complexion": "overweight_special",
+  "project": "NPC_MetaHuman_LAB",
+  "engine_version_reported": "5.8.4",
+  "capture_date": "2026-12-08",
+  "unreal_asset_path": "/Game/NPC/Cuerpos/Femeninos/BODY_F_16/MHC_BODY_F_16",
+  "body_type": "parametric",
+  "units": {
+    "measurements": "cm",
+    "shape_controls": "unitless",
+    "note": "cm is the working convention; not explicitly displayed in screenshots."
+  },
+  "general": {
+    "sex_blend": {
+      "requested": 2,
+      "effective": 1.92,
+      "pinned": true
+    },
+    "muscularity": {
+      "requested": -0.25,
+      "effective": -0.24,
+      "pinned": true
+    },
+    "obesity": {
+      "requested": 1.95,
+      "effective": 1.93,
+      "pinned": true
+    },
+    "height": {
+      "requested": 175,
+      "effective": 174.95,
+      "pinned": true
+    }
+  },
+  "upper_torso": {
+    "across_shoulder": 32.62,
+    "shoulder_to_apex": 32.63,
+    "front_intersection_length": 35.85,
+    "chest": 114.86,
+    "bust_span": 24.93,
+    "underbust": 95.21,
+    "neck_to_waist": 37.72
+  },
+  "lower_torso": {
+    "waist": 96.53,
+    "high_hip": 115.69,
+    "hip": 120.81
+  },
+  "neck": {
+    "neck": 34.57,
+    "neck_base": 37.77,
+    "neck_length": 8.11
+  },
+  "arms": {
+    "upper_arm_length": 33.67,
+    "lower_arm_length": 24.56,
+    "forearm": 25.16,
+    "biceps": 33.64,
+    "elbow": 25.70,
+    "wrist": 16.63,
+    "hand_circumference": 19.58
+  },
+  "legs": {
+    "inseam": 74.65,
+    "thigh": 67.29,
+    "transition": 39.80,
+    "calf": 39.00
+  },
+  "diagnostics": {
+    "shoulder_height": 150.04,
+    "rise": 84.20
+  },
+  "editor_settings": {
+    "show_measurements": true,
+    "scale_ranges_by_height": true,
+    "unlock_body_ranges": false,
+    "parameters_range_multiplier": 2.5,
+    "body_delta": 1.0
+  },
+  "regional_parameters_pinned": false,
+  "skin_profile_id": null,
+  "weight_kg": null,
+  "validation": {
+    "visual_front": "pending",
+    "visual_side": "pending",
+    "visual_back": "pending",
+    "owner_approval": "pending",
+    "rig": "not_generated",
+    "asset_saved": "not_confirmed",
+    "source_export": "pending",
+    "runtime_assembly": "not_tested",
+    "clothing_compatibility": "not_tested",
+    "skin_compatibility": "not_tested",
+    "parameter_capture": "complete"
+  },
+  "notes": [
+    "All 35 parameter values captured from the two supplied editor screenshots.",
+    "F16 is the special overweight female body in the fabrication catalogue.",
+    "Per the fabrication plan, no regional target controls were intentionally pinned; the observed regional measurements are the natural result of the global settings.",
+    "Skin appearance provisional; no skin profile assigned. No body weight inferred from screenshots.",
+    "Visual review, asset saving, export and modular compatibility not verified from these captures."
+  ],
+  "regional_parameter_targets": {
+    "chest": {
+      "requested": null,
+      "effective": 114.86,
+      "pinned": false
+    },
+    "bust_span": {
+      "requested": null,
+      "effective": 24.93,
+      "pinned": false
+    },
+    "underbust": {
+      "requested": null,
+      "effective": 95.21,
+      "pinned": false
+    },
+    "waist": {
+      "requested": null,
+      "effective": 96.53,
+      "pinned": false
+    },
+    "high_hip": {
+      "requested": null,
+      "effective": 115.69,
+      "pinned": false
+    },
+    "hip": {
+      "requested": null,
+      "effective": 120.81,
+      "pinned": false
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "body_id": "BODY_F_13",
+  "sex": "female",
+  "complexion": "athletic",
+  "project": "NPC_MetaHuman_LAB",
+  "engine_version_reported": "5.8.4",
+  "capture_date": "2026-12-08",
+  "unreal_asset_path": "/Game/NPC/Cuerpos/Femeninos/BODY_F_13/MHC_BODY_F_13",
+  "body_type": "parametric",
+  "units": {
+    "measurements": "cm",
+    "shape_controls": "unitless",
+    "note": "cm is the working convention; not explicitly displayed in screenshots."
+  },
+  "general": {
+    "sex_blend": {
+      "requested": 2,
+      "effective": 1.88,
+      "pinned": true
+    },
+    "muscularity": {
+      "requested": 0.75,
+      "effective": 0.76,
+      "pinned": true
+    },
+    "obesity": {
+      "requested": -1.15,
+      "effective": -1.07,
+      "pinned": true
+    },
+    "height": {
+      "requested": 172,
+      "effective": 171.96,
+      "pinned": true
+    }
+  },
+  "upper_torso": {
+    "across_shoulder": 28.55,
+    "shoulder_to_apex": 27.87,
+    "front_intersection_length": 32.69,
+    "chest": 95.02,
+    "bust_span": 21.68,
+    "underbust": 74.11,
+    "neck_to_waist": 33.66
+  },
+  "lower_torso": {
+    "waist": 65.71,
+    "high_hip": 78.94,
+    "hip": 98.01
+  },
+  "neck": {
+    "neck": 30.42,
+    "neck_base": 31.1,
+    "neck_length": 9.1
+  },
+  "arms": {
+    "upper_arm_length": 33.44,
+    "lower_arm_length": 25.35,
+    "forearm": 21.77,
+    "biceps": 27.45,
+    "elbow": 22.08,
+    "wrist": 12.67,
+    "hand_circumference": 17.76
+  },
+  "legs": {
+    "inseam": 78.22,
+    "thigh": 57.72,
+    "transition": 31.96,
+    "calf": 32.2
+  },
+  "diagnostics": {
+    "shoulder_height": 146.1,
+    "rise": 70.86
+  },
+  "editor_settings": {
+    "show_measurements": true,
+    "scale_ranges_by_height": true,
+    "unlock_body_ranges": false,
+    "parameters_range_multiplier": 2.5,
+    "body_delta": 1.0
+  },
+  "regional_parameters_pinned": true,
+  "skin_profile_id": null,
+  "weight_kg": null,
+  "validation": {
+    "visual_front": "pending",
+    "visual_side": "pending",
+    "visual_back": "pending",
+    "owner_approval": "pending",
+    "rig": "not_generated",
+    "asset_saved": "not_confirmed",
+    "source_export": "pending",
+    "runtime_assembly": "not_tested",
+    "clothing_compatibility": "not_tested",
+    "skin_compatibility": "not_tested",
+    "parameter_capture": "complete"
+  },
+  "notes": [
+    "All 35 parameter values captured from the two supplied editor screenshots. Regional requested and effective values are recorded separately.",
+    "Skin appearance provisional; no skin profile assigned. No body weight or bra size inferred.",
+    "Internal JSON keys follow the existing catalogue convention, not official Epic API identifiers.",
+    "Visual review, asset saving, export and modular compatibility not verified from these captures.",
+    "F13 is the first athletic (atletica) female body in the fabrication plan. Hip effective value 98.01 is visible in the second screenshot."
+  ],
+  "regional_parameter_targets": {
+    "chest": {
+      "requested": 95,
+      "effective": 95.02,
+      "pinned": true
+    },
+    "bust_span": {
+      "requested": 22.5,
+      "effective": 21.68,
+      "pinned": true
+    },
+    "underbust": {
+      "requested": 74,
+      "effective": 74.11,
+      "pinned": true
+    },
+    "waist": {
+      "requested": 65,
+      "effective": 65.71,
+      "pinned": true
+    },
+    "high_hip": {
+      "requested": 79,
+      "effective": 78.94,
+      "pinned": true
+    },
+    "hip": {
+      "requested": 98,
+      "effective": 98.01,
+      "pinned": true
+    }
+  }
+}
