@@ -2,18 +2,18 @@
 
 Star Trek Legends / UE 5.8.4. Centro de control documental.
 
-**Estado 2026-12-07:** hoja de ruta propuesta, pendiente de aprobación. F01 no autorizada. Sin implementación nueva.
+**Estado 2026-12-08:** hoja de ruta aprobada. F01 superada técnicamente; F02 autorizada. Sin conversor completo.
 
 ## Objetivo
 
 Convertir prendas externas en vestuario paramétrico nativo de MetaHuman: analizar la geometría, identificar pose y diseño, elegir una referencia compatible del catálogo cerrado de 30 cuerpos ordinarios, preservar holguras y materiales, y aprovechar CA/OA/WI y el redimensionado de Epic. Los dos cuerpos especiales son opcionales. No se exige compatibilidad universal. El producto es el conversor, no las prendas de prueba.
 
-## Hoja de ruta propuesta
+## Hoja de ruta aprobada
 
 | Fase | Objetivo | Estado |
 | --- | --- | --- |
-| 01 | Inspeccionar prendas funcionales y API/grafos nativos; comparar con el código existente | Pendiente de autorización |
-| 02 | Reconstruir prendas conocidas; comparar StaticMeshImport + transferencia con SkeletalMeshImport preponderada | Bloqueada |
+| 01 | Inspeccionar prendas funcionales y API/grafos nativos; comparar con el código existente | Superada — [F01](F01.md) / [PR #252](https://github.com/robdor80/Videojuego_StarTrek/pull/252) |
+| 02 | Reconstruir prendas conocidas; comparar StaticMeshImport + transferencia con SkeletalMeshImport preponderada | Autorizada |
 | 03 | Analizar prendas externas: escala, pose, geometría, materiales, regiones de sujeción y holgura | Bloqueada |
 | 04 | Probador anatómico inverso: seleccionar y justificar referencia compatible | Bloqueada |
 | 05 | Automatizar la parametrización nativa de prendas compatibles | Bloqueada |
@@ -39,4 +39,4 @@ Una fase cada vez, una conversación por fase. Dentro de cada fase se permiten c
 - [Olar Krjukov](https://www.youtube.com/watch?v=-lK4hKoL9vU) y [Joey Lombardi](https://www.youtube.com/watch?v=InknBH1e_i0): rutas candidatas de preparación esquelética anterior al Cloth Asset; pendientes de reproducción en UE 5.8.4.
 - [Garment Tool](https://garmenttool.thuanksqs31.workers.dev/docs/) y [MetaBridge Forge](https://mayalhc.github.io/MetaBridgeForge_Wiki/): referencias técnicas, sin integración ni compra autorizada.
 
-**Siguiente actuación:** aprobar la hoja de ruta y autorizar exclusivamente F01. No hay orden de implementación emitida.
+**Siguiente actuación:** F02, reconstrucción de una prenda conocida con idéntica geometría y cuerpo fuente para comparar las rutas estática y esquelética contra el original. Ampliar a una segunda prenda antes de cerrar F02. Resolver captura dinámica válida y revisar visualmente en movimiento. No iniciar F03. PR #248 intacta. F01 aprobada sobre `ca9bb86cbb787c6bd05317451d7b40b3740009b1`; no se requieren más ensayos en esa fase.
