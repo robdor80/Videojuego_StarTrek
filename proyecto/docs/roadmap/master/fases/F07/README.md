@@ -53,3 +53,16 @@ Se conservan las fuentes y la auditoría estática F02 (170 mallas, 19.501 triá
 `desarrollo/tools/assets/f07_pbr_plate.py` genera un ejemplo GLB PBR/UV; `desarrollo/tools/assets/f07_gltf_audit.py` lo audita, `desarrollo/tools/validation/test_f07_pbr_pipeline.py` ejerce regresiones y `.github/workflows/f07-pbr-reference.yml` corre la CI.
 
 **Esa CI sigue probando únicamente la referencia procedural; no prueba escenas UE5, materiales de Sutherland, animaciones, ni blindaje de Valhalla.** La edición PBR local reportada queda diferenciada de la referencia CI.
+
+
+## Regularización documental LCARS — 08-12-2026
+
+**F07 permanece EN_REVISION; no está certificada UE5_JUGABLE.** Esta conciliación no modifica código ni acredita nuevas pruebas MSI/UE5.
+
+- **PR #48:** diagnóstico ergonómico preliminar del puente Sutherland, Draft con conflictos. No constituye validación metrológica independiente ni corrección de geometría. Mantener el antecedente separado de la interfaz LCARS y del bloqueo F07-SEAT-01.
+- **PR #95:** interfaz LCARS panorámica de sensores azul/cian (~6:1), HTML/CSS/JS y contrato de observación `f07.observer.v1`, Draft con conflictos. Se declaran 25/25 pruebas de laboratorio superadas, **no** aceptación UE5. La PR exige aceptación visual y de comportamiento en Sutherland antes de fusionarse.
+- **F06:** fuente de observaciones y experiencia operativa ASTER; las decisiones funcionales posteriores de F06 deben conciliarse con la maqueta de #95 antes de cualquier adopción, sin sustituir el diseño aprobado ni presentar datos de demostración como reales.
+- **HOST/CoreRPG:** autoridad de hechos, permisos, revisiones y órdenes. F07 debe limitarse a visualizar datos observables autorizados y emitir solicitudes verificadas; el contrato propuesto en #95 no acredita integración HOST de producción.
+- **UE5/MSI:** pendientes medidas reales de pantalla inclinada, integración Widget/Material, entrada/salida de foco, render de modelos reales verificados, rendimiento y aceptación UE07-05…09. UE07-01…04 requieren cotejo de evidencia primaria. El CI de HTML/JS no valida Unreal.
+
+**Resolución administrativa:** no fusionar #48 ni #95 con conflictos y condiciones de aceptación incumplidas; no cerrar una entrega de código como si fuese solo documental. Conservar su trazabilidad y resolver futuras discrepancias de diseño con el propietario, sin rediseñar ni implementar en esta regularización.
