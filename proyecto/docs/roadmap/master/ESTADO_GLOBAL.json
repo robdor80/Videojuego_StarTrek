@@ -560,7 +560,7 @@
     "authority": "No reemplaza decisiones, certificaciones ni evidencias históricas",
     "global_gameplay_acceptance": "NO_ACREDITADA",
     "prior_snapshot_date": "2026-11-19",
-    "administrative_review": "R0 y R1 integradas; R2-R7 PR #179 pendiente de CI e integración; no hay nuevas fases cerradas"
+    "administrative_review": "R0–R7 integradas; PR #179 fusionada con 14 workflows satisfactorios; no hay nuevas fases cerradas"
   },
   "tracked_pull_requests": [
     {
@@ -674,11 +674,11 @@
     {
       "number": 179,
       "phase": "F00",
-      "status": "DRAFT",
+      "status": "FUSIONADA",
       "head_sha": "55e46d009ed31fb43d5d65eb21b0f25e61aef3f8",
-      "merge_commit_sha": null,
-      "merged_at": null,
-      "scope": "R2–R7, pruebas 36 checks en curso, no implementación"
+      "merge_commit_sha": "33e0e48457151cbbc4e12cd4ebfa2586450fafc9",
+      "merged_at": "2026-12-08",
+      "scope": "R2–R7, 14 workflows satisfactorios, no implementación"
     }
   ],
   "cross_boundaries": {
@@ -698,6 +698,6 @@
     "R4": "F08 E2E MSI no ejecutado/certificado",
     "R5": "F10 protagonista fijo sin migración; F11 emisor #110 Draft",
     "R6": "F09/F12/F13/F14 sin certificación UE5; P2 B01–B10 solo referencia",
-    "R7": "PR #179 pendiente de integración; F15 privada sin ejecución MSI"
+    "R7": "PR #179 fusionada; F15 privada sin ejecución MSI"
   }
 }
