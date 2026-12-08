@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "body_id": "BODY_M_03",
+  "sex": "male",
+  "complexion": "slim",
+  "project": "NPC_MetaHuman_LAB",
+  "engine_version_reported": "5.8.4",
+  "capture_date": "2026-12-08",
+  "unreal_asset_path": "/Game/NPC/Cuerpos/Masculinos/BODY_M_03/MHC_BODY_M_03",
+  "body_type": "parametric",
+  "units": {
+    "measurements": "cm",
+    "shape_controls": "unitless",
+    "note": "cm is the working convention; not explicitly displayed in screenshots."
+  },
+  "general": {
+    "sex_blend": {
+      "requested": -2,
+      "effective": -1.94,
+      "pinned": true
+    },
+    "muscularity": {
+      "requested": -0.65,
+      "effective": -0.63,
+      "pinned": true
+    },
+    "obesity": {
+      "requested": -1.55,
+      "effective": -1.52,
+      "pinned": true
+    },
+    "height": {
+      "requested": 183,
+      "effective": 183.01,
+      "pinned": true
+    }
+  },
+  "upper_torso": {
+    "across_shoulder": 37.46,
+    "shoulder_to_apex": 27.16,
+    "front_intersection_length": 38.62,
+    "chest": 96.52,
+    "bust_span": 21.4,
+    "underbust": 91.91,
+    "neck_to_waist": 36.15
+  },
+  "lower_torso": {
+    "waist": 80.69,
+    "high_hip": 78.74,
+    "hip": 91.37
+  },
+  "neck": {
+    "neck": 39.47,
+    "neck_base": 42.63,
+    "neck_length": 8.09
+  },
+  "arms": {
+    "upper_arm_length": 37.76,
+    "lower_arm_length": 28.68,
+    "forearm": 26.98,
+    "biceps": 30.83,
+    "elbow": 27.42,
+    "wrist": 16.9,
+    "hand_circumference": 21.95
+  },
+  "legs": {
+    "inseam": 75.34,
+    "thigh": 49.79,
+    "transition": 34.96,
+    "calf": 36.56
+  },
+  "diagnostics": {
+    "shoulder_height": 156.92,
+    "rise": 84.42
+  },
+  "editor_settings": {
+    "show_measurements": true,
+    "scale_ranges_by_height": true,
+    "unlock_body_ranges": false,
+    "parameters_range_multiplier": 2.5,
+    "body_delta": 1.0
+  },
+  "regional_parameters_pinned": false,
+  "skin_profile_id": null,
+  "weight_kg": null,
+  "validation": {
+    "visual_front": "pending",
+    "visual_side": "pending",
+    "visual_back": "pending",
+    "owner_approval": "pending",
+    "rig": "not_generated",
+    "asset_saved": "not_confirmed",
+    "source_export": "pending",
+    "runtime_assembly": "not_tested",
+    "clothing_compatibility": "not_tested",
+    "skin_compatibility": "not_tested"
+  },
+  "notes": [
+    "Regional values are displayed measurements, not independently requested targets.",
+    "Skin appearance provisional; no skin profile assigned.",
+    "Internal JSON keys follow REFERENCIA_PARAMETROS_METAHUMAN.md, not official Epic API identifiers.",
+    "Effective height 183.01 cm displayed in editor; requested height 183 cm."
+  ]
+}
