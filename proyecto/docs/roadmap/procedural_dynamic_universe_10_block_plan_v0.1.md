@@ -2,8 +2,8 @@
 
 > **ESTADO VIGENTE — 19/11/2026 (reconciliación de auditoría):** B01–B10 están cerrados históricamente como **referencia offline**, 10/10 bloques y 177/177 paquetes, no como universo jugable. **No hay ningún «bloque siguiente» de P2 ni se inicia F13 ahora.** Consultar [vista normalizada de madurez](P2_B01_B10_MADUREZ_NORMALIZADA_20261119.json), [reparación R1–R5 y traspaso R6](P2_RECONCILIACION_CONTRATOS_Y_TRASPASO_R6_20261119.md) y [auditoría independiente](../auditorias/AUDITORIA_PLANIFICACION_2_B01_B10_2026-11-19.md). Las referencias posteriores a «siguiente elegible» son fotografías **históricas fechadas**, no instrucciones actuales. CoreRPG mantiene la única autoridad de WorldState/tiempo/persistencia.
 
-**Status:** ACTIVE  
-**Execution rule:** blocks are implemented strictly in order. A later block may be documented as a dependency, but implementation does not start until the current block is COMPLETE, validated, cross-referenced and recorded in `CONTENT_STATUS.md`.
+**Status:** REFERENCE_RECONCILED_OFFLINE — CERRADA COMO PLANIFICACIÓN; RUNTIME F13 PENDIENTE  
+**Execution rule (histórica, ya satisfecha para B01–B10 en referencia):** blocks are implemented strictly in order. A later block may be documented as a dependency, but implementation does not start until the current block is COMPLETE, validated, cross-referenced and recorded in `CONTENT_STATUS.md`.
 
 | Block | Scope | Status |
 |---|---|---|
@@ -96,3 +96,11 @@ Pruebas iniciales [Actions #43277716336](https://github.com/robdor80/Videojuego_
 La [PR #122](https://github.com/robdor80/Videojuego_StarTrek/pull/122) quedó **fusionada** en main con squash `e3ae738d9ae14f949982b49ef3b2786dfcdf18db`. El último HEAD premerge `8b1683542fdb8025f46d7322256ff99b53fefa0f` pasó **26/26 workflows SUCCESS**. Sobre el commit real de fusión, la CI volvió a terminar con **21/21 SUCCESS**, incluido [P2-B10 posfusión #43279008660](https://github.com/robdor80/Videojuego_StarTrek/actions/runs/43279008660), así como F13 y Academia. La suite B10 ampliada cuenta 54/54 casos, 383/383 regresiones B01–B10, 30/30 F13 y 9/9 Academia (medido sobre el HEAD endurecido anterior a la última revisión documental).
 
 **Decisión:** B10 = REFERENCE_COMPLETE, GS001–GS020 (20/20). **Planificación 2 cierra los diez bloques exclusivamente en madurez de referencia**, no como motor galáctico nativo. F13 global continúa PLANIFICADA, capas 119 PARTIAL/120 BLOCKED_RUNTIME, CoreRPG/HOST/UE5 y NPC offscreen jugables sin acreditar. Las referencias previas a CI/merge pendientes eran controles históricos y quedan reemplazadas por esta certificación.
+
+## Regularización administrativa — 08/12/2026 (Control Maestro)
+
+**Resultado:** Planificación 2 no tiene bloques de referencia pendientes: B01–B10, 177/177 paquetes históricos. Auditoría independiente PR #180; subsanación H01–H20 mediante PR #181, fusionada el 19/11. La vista `P2_B01_B10_MADUREZ_NORMALIZADA_20261119.json` registra `REFERENCE_RECONCILED_OFFLINE_R5_CI_PASS`, 411 pruebas P2, 30 F13 y 9 Academia en run 44566769866, y posfusión sin fallos en run 44567650496. Estas son evidencias **históricas ancladas a SHA**, no reejecución el 08/12.
+
+**Cierre administrativo:** no reabrir B01–B10, ni crear B11 como continuación de esta planificación. El ensayo B11 de HOST (PR #236, borrador) es un trabajo nativo independiente, no certifica por sí mismo la cadena dinámica de producción. No se detecta una PR abierta exclusiva de subsanación P2 que deba fusionarse o cerrarse en este corte; la PR #181 ya está fusionada. Los textos de seguimiento anteriores se conservan como historia, sin autoridad sobre el estado vigente.
+
+**Pendientes reales fuera de P2:** CoreRPG debe acreditar WorldState, reloj, transacciones, permisos, persistencia y replay; F13 integrar dominios y scheduler real; HOST enlazar sesión/órdenes autorizadas; Planificación 1/F06 aportar sensores y otras interfaces propietarias; UE5 y MSI requieren aceptación jugable y rendimiento. R7 sigue pendiente del propietario de integración. Ninguno de estos pendientes degrada el cierre de referencia ni autoriza a declararlos implementados.
