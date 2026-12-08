@@ -1,0 +1,25 @@
+{
+  "report": "conversion.json",
+  "jobs": [
+    {
+      "destination": "/Game/NPC02_I05_Civil/NPC02_ReproI05",
+      "character_template": "/Game/NPC02_I03/NPC02_PrecisionR02/MH_NPC02_Validacion",
+      "sizes": [
+        {
+          "name": "Femenina",
+          "fbx": "BasicFemeninaBase.fbx",
+          "fit_report": "BasicFemeninaBase.json",
+          "material_template": "/Game/NPC02_I05_Civil/MaterialFuente/t_shirt_market.t_shirt_market",
+          "body": "/Game/MetaHumans/MH_Femenino_Pruebas_01_FullBody"
+        },
+        {
+          "name": "Masculina",
+          "fbx": "BasicMasculina.fbx",
+          "fit_report": "BasicMasculina.json",
+          "material_template": "/Game/NPC02_I05_Civil/MaterialFuente/t_shirt_market.t_shirt_market",
+          "body": "/Game/NPC02_I04_Civil/NPC02_ReferenciaMasculina/MH_NPC02_Masculino_FullBody"
+        }
+      ]
+    }
+  ]
+}

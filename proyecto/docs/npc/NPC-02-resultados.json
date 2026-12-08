@@ -1,0 +1,1291 @@
+{
+  "task": "NPC-02",
+  "date": "2026-12-03",
+  "project_base": "5f6bff9c7edf4002262293e84759caa4abda6f50",
+  "engine": "5.8.4 CL 58902052",
+  "blender": "5.2.2 LTS d13f752e3b9c",
+  "source_sha256": {
+    "Uniforme_Femenino_Alternativo_V03.blend": "595f62062d49fd72381e095a1fe2c6bb0b76bbfd6c248188ce1b93118a116df5",
+    "Uniforme_Femenino_Parametrico_V01.blend": "31d5d5b222ca4e102a15744eca1360179df1556a0858854f1893ed9ac7059b0b",
+    "Uniforme_Femenino_Parametrico_V01.fbx": "138c7001b8e57d9a45685cb2756d57d5a8e7f4d42d8ffcb7730fd4309607105a"
+  },
+  "meshes": {
+    "original": {
+      "vertices": 1155,
+      "faces": 2004,
+      "bounds_m": [
+        [
+          -0.24585,
+          -0.150792,
+          -0.09015
+        ],
+        [
+          0.24585,
+          0.171408,
+          0.70985
+        ]
+      ],
+      "near_duplicate_pairs_10um": 112,
+      "boundary_edges": 298,
+      "boundary_components": [
+        {
+          "vertices": 44,
+          "bounds_m": [
+            [
+              -0.24585,
+              -0.034611,
+              0.470611
+            ],
+            [
+              -0.12038,
+              0.116094,
+              0.655155
+            ]
+          ],
+          "valences": {
+            "2": 44
+          }
+        },
+        {
+          "vertices": 130,
+          "bounds_m": [
+            [
+              -0.191893,
+              -0.128774,
+              -0.09015
+            ],
+            [
+              0.192006,
+              0.1545,
+              0.701481
+            ]
+          ],
+          "valences": {
+            "2": 130
+          }
+        },
+        {
+          "vertices": 80,
+          "bounds_m": [
+            [
+              -0.144854,
+              0.029156,
+              -0.082331
+            ],
+            [
+              0.144854,
+              0.169641,
+              0.70985
+            ]
+          ],
+          "valences": {
+            "2": 80
+          }
+        },
+        {
+          "vertices": 44,
+          "bounds_m": [
+            [
+              0.12038,
+              -0.033671,
+              0.470611
+            ],
+            [
+              0.24585,
+              0.116094,
+              0.655155
+            ]
+          ],
+          "valences": {
+            "2": 44
+          }
+        }
+      ],
+      "edges_with_more_than_two_faces": 0,
+      "degenerate_faces": 0,
+      "inconsistent_winding_edges": 0,
+      "uv_layers": [
+        "UVMap"
+      ]
+    },
+    "original_aligned_and_welded": {
+      "vertices": 1053,
+      "faces": 2004,
+      "bounds_m": [
+        [
+          -0.24585,
+          -0.175792,
+          0.70985
+        ],
+        [
+          0.24585,
+          0.146408,
+          1.50985
+        ]
+      ],
+      "near_duplicate_pairs_10um": 0,
+      "boundary_edges": 106,
+      "boundary_components": [
+        {
+          "vertices": 16,
+          "bounds_m": [
+            [
+              -0.24585,
+              -0.034803,
+              1.270611
+            ],
+            [
+              -0.168452,
+              0.091094,
+              1.377797
+            ]
+          ],
+          "valences": {
+            "2": 16
+          }
+        },
+        {
+          "vertices": 40,
+          "bounds_m": [
+            [
+              -0.191893,
+              -0.153774,
+              0.70985
+            ],
+            [
+              0.192006,
+              0.144641,
+              0.849153
+            ]
+          ],
+          "valences": {
+            "2": 40
+          }
+        },
+        {
+          "vertices": 34,
+          "bounds_m": [
+            [
+              -0.067101,
+              -0.084493,
+              1.428591
+            ],
+            [
+              0.067101,
+              0.035469,
+              1.50985
+            ]
+          ],
+          "valences": {
+            "2": 34
+          }
+        },
+        {
+          "vertices": 16,
+          "bounds_m": [
+            [
+              0.168452,
+              -0.034803,
+              1.270611
+            ],
+            [
+              0.24585,
+              0.091094,
+              1.377797
+            ]
+          ],
+          "valences": {
+            "2": 16
+          }
+        }
+      ],
+      "edges_with_more_than_two_faces": 0,
+      "degenerate_faces": 0,
+      "inconsistent_winding_edges": 0,
+      "uv_layers": {
+        "UVMap": {
+          "nonfinite_corners": 0,
+          "faces_with_zero_uv_area": 0
+        }
+      },
+      "source_material_faces": {
+        "Fabric059_2K-PNG_NORMAL.001": 1793,
+        "Uniforme_PBR_Negro.001": 180,
+        "Uniforme_Costura_Negra.001": 31
+      },
+      "intersection_faces_rest": 382
+    },
+    "experimental": {
+      "vertices": 1051,
+      "faces": 2002,
+      "bounds_m": [
+        [
+          -0.29502,
+          -0.198571,
+          0.70985
+        ],
+        [
+          0.29502,
+          0.17212,
+          1.50985
+        ]
+      ],
+      "near_duplicate_pairs_10um": 0,
+      "boundary_edges": 104,
+      "boundary_components": [
+        {
+          "vertices": 16,
+          "bounds_m": [
+            [
+              -0.29502,
+              -0.036274,
+              1.270611
+            ],
+            [
+              -0.202143,
+              0.108508,
+              1.377797
+            ]
+          ],
+          "valences": {
+            "2": 16
+          }
+        },
+        {
+          "vertices": 40,
+          "bounds_m": [
+            [
+              -0.230271,
+              -0.17309,
+              0.70985
+            ],
+            [
+              0.230407,
+              0.170087,
+              0.849153
+            ]
+          ],
+          "valences": {
+            "2": 40
+          }
+        },
+        {
+          "vertices": 32,
+          "bounds_m": [
+            [
+              -0.080521,
+              -0.093192,
+              1.430167
+            ],
+            [
+              0.080521,
+              0.044539,
+              1.50985
+            ]
+          ],
+          "valences": {
+            "2": 32
+          }
+        },
+        {
+          "vertices": 16,
+          "bounds_m": [
+            [
+              0.202143,
+              -0.036274,
+              1.270611
+            ],
+            [
+              0.29502,
+              0.108508,
+              1.377797
+            ]
+          ],
+          "valences": {
+            "2": 16
+          }
+        }
+      ],
+      "edges_with_more_than_two_faces": 0,
+      "degenerate_faces": 0,
+      "inconsistent_winding_edges": 0,
+      "uv_layers": {
+        "UVMap": {
+          "nonfinite_corners": 0,
+          "faces_with_zero_uv_area": 0
+        }
+      },
+      "source_material_faces": {
+        "Fabric059_2K-PNG_NORMAL": 1793,
+        "Uniforme_PBR_Negro": 178,
+        "Uniforme_Costura_Negra": 31
+      },
+      "intersection_faces_rest": 18
+    },
+    "experimental_fbx": {
+      "vertices": 1051,
+      "faces": 2002,
+      "bounds_m": [
+        [
+          -0.29502,
+          -0.198571,
+          0.70985
+        ],
+        [
+          0.29502,
+          0.17212,
+          1.50985
+        ]
+      ],
+      "near_duplicate_pairs_10um": 0,
+      "boundary_edges": 104,
+      "boundary_components": [
+        {
+          "vertices": 16,
+          "bounds_m": [
+            [
+              -0.29502,
+              -0.036274,
+              1.270611
+            ],
+            [
+              -0.202143,
+              0.108508,
+              1.377797
+            ]
+          ],
+          "valences": {
+            "2": 16
+          }
+        },
+        {
+          "vertices": 40,
+          "bounds_m": [
+            [
+              -0.230271,
+              -0.17309,
+              0.70985
+            ],
+            [
+              0.230407,
+              0.170087,
+              0.849153
+            ]
+          ],
+          "valences": {
+            "2": 40
+          }
+        },
+        {
+          "vertices": 32,
+          "bounds_m": [
+            [
+              -0.080521,
+              -0.093192,
+              1.430167
+            ],
+            [
+              0.080521,
+              0.044539,
+              1.50985
+            ]
+          ],
+          "valences": {
+            "2": 32
+          }
+        },
+        {
+          "vertices": 16,
+          "bounds_m": [
+            [
+              0.202143,
+              -0.036274,
+              1.270611
+            ],
+            [
+              0.29502,
+              0.108508,
+              1.377797
+            ]
+          ],
+          "valences": {
+            "2": 16
+          }
+        }
+      ],
+      "edges_with_more_than_two_faces": 0,
+      "degenerate_faces": 0,
+      "inconsistent_winding_edges": 0,
+      "uv_layers": [
+        "UVMap"
+      ]
+    },
+    "original_projection_trial": {
+      "0.015": {
+        "moved_vertices": 353,
+        "max_mm": 15.0,
+        "mean_mm": 3.0988033277307445,
+        "intersecting_faces": 211,
+        "bounds_m": [
+          [
+            -0.24585,
+            -0.17728,
+            0.70985
+          ],
+          [
+            0.24585,
+            0.146408,
+            1.509646
+          ]
+        ],
+        "nonmanifold_edges": 0
+      },
+      "0.035": {
+        "moved_vertices": 353,
+        "max_mm": 31.825548710301522,
+        "mean_mm": 3.847738539227671,
+        "intersecting_faces": 112,
+        "bounds_m": [
+          [
+            -0.24585,
+            -0.17728,
+            0.70985
+          ],
+          [
+            0.24585,
+            0.146408,
+            1.509646
+          ]
+        ],
+        "nonmanifold_edges": 0
+      },
+      "0.06": {
+        "moved_vertices": 353,
+        "max_mm": 31.825548710301522,
+        "mean_mm": 3.847738539227671,
+        "intersecting_faces": 112,
+        "bounds_m": [
+          [
+            -0.24585,
+            -0.17728,
+            0.70985
+          ],
+          [
+            0.24585,
+            0.146408,
+            1.509646
+          ]
+        ],
+        "nonmanifold_edges": 0
+      }
+    },
+    "v02_local_adjustment": [
+      {
+        "step": 0,
+        "intersections": 18,
+        "moved": 0,
+        "max_mm": 0.0
+      },
+      {
+        "step": 1,
+        "intersections": 14,
+        "moved": 20,
+        "max_mm": 6.993367708803102
+      },
+      {
+        "step": 2,
+        "intersections": 10,
+        "moved": 20,
+        "max_mm": 10.2984017762744
+      },
+      {
+        "step": 3,
+        "intersections": 6,
+        "moved": 20,
+        "max_mm": 12.822435602001697
+      },
+      {
+        "step": 4,
+        "intersections": 2,
+        "moved": 20,
+        "max_mm": 14.87422395507477
+      },
+      {
+        "step": 5,
+        "intersections": 2,
+        "moved": 20,
+        "max_mm": 16.000024119945852
+      },
+      {
+        "step": 6,
+        "intersections": 2,
+        "moved": 20,
+        "max_mm": 16.000020329066846
+      },
+      {
+        "step": 7,
+        "intersections": 2,
+        "moved": 20,
+        "max_mm": 15.999980150762319
+      },
+      {
+        "step": 8,
+        "intersections": 0,
+        "moved": 20,
+        "max_mm": 16.000016894096312
+      }
+    ],
+    "v03_local_clearance": {
+      "vertices": 1051,
+      "faces": 2002,
+      "bounds_m": [
+        [
+          -0.29502,
+          -0.202238,
+          0.70985
+        ],
+        [
+          0.29502,
+          0.17212,
+          1.50985
+        ]
+      ],
+      "near_duplicate_pairs_10um": 0,
+      "boundary_edges": 104,
+      "boundary_components": [
+        {
+          "vertices": 16,
+          "bounds_m": [
+            [
+              -0.29502,
+              -0.036274,
+              1.263373
+            ],
+            [
+              -0.189793,
+              0.108508,
+              1.377797
+            ]
+          ],
+          "valences": {
+            "2": 16
+          }
+        },
+        {
+          "vertices": 40,
+          "bounds_m": [
+            [
+              -0.230271,
+              -0.17309,
+              0.70985
+            ],
+            [
+              0.230407,
+              0.170087,
+              0.849153
+            ]
+          ],
+          "valences": {
+            "2": 40
+          }
+        },
+        {
+          "vertices": 32,
+          "bounds_m": [
+            [
+              -0.080521,
+              -0.093317,
+              1.430167
+            ],
+            [
+              0.080521,
+              0.044539,
+              1.50985
+            ]
+          ],
+          "valences": {
+            "2": 32
+          }
+        },
+        {
+          "vertices": 16,
+          "bounds_m": [
+            [
+              0.18978,
+              -0.036274,
+              1.263411
+            ],
+            [
+              0.29502,
+              0.108508,
+              1.377797
+            ]
+          ],
+          "valences": {
+            "2": 16
+          }
+        }
+      ],
+      "edges_with_more_than_two_faces": 0,
+      "degenerate_faces": 0,
+      "inconsistent_winding_edges": 0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "intersection_faces_rest": 0
+    }
+  },
+  "profiles_v01": {
+    "01_estandar": {
+      "targets": {
+        "Height": 175.0,
+        "Chest": 90.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 61.86615753173828,
+        "Inseam": 80.61886596679688,
+        "Hip": 98.95021057128906,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -1.322709560394287,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "head_joint_cm": [
+        0.0,
+        1.0419,
+        159.5773
+      ],
+      "garment_center_cm": [
+        0.0,
+        1.322563,
+        110.984966
+      ],
+      "garment_dimensions_cm": [
+        59.004,
+        37.069,
+        80.0
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    },
+    "02_delgado": {
+      "targets": {
+        "Height": 170.0,
+        "Chest": 82.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 57.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 90.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -2.0,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "head_joint_cm": [
+        0.0,
+        0.3649,
+        154.7225
+      ],
+      "garment_center_cm": [
+        0.009903,
+        0.29257,
+        107.797081
+      ],
+      "garment_dimensions_cm": [
+        56.525,
+        33.451,
+        76.124
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    },
+    "03_atletico": {
+      "targets": {
+        "Height": 180.0,
+        "Chest": 94.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 67.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 100.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Bicep": 29.0,
+        "Fat": -1.322709560394287,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 1.649999976158142
+      },
+      "head_joint_cm": [
+        0.0,
+        1.5384,
+        163.878
+      ],
+      "garment_center_cm": [
+        -0.001605,
+        1.436034,
+        113.313431
+      ],
+      "garment_dimensions_cm": [
+        59.841,
+        37.757,
+        83.448
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    },
+    "04_mas_pecho_cadera": {
+      "targets": {
+        "Height": 175.0,
+        "Chest": 103.0,
+        "Bust Span": 19.0,
+        "Underbust": 74.74516296386719,
+        "Waist": 69.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 109.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -0.5,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "head_joint_cm": [
+        0.0,
+        1.0382,
+        159.2645
+      ],
+      "garment_center_cm": [
+        -0.007422,
+        2.446476,
+        110.993965
+      ],
+      "garment_dimensions_cm": [
+        60.66,
+        44.034,
+        80.087
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    },
+    "05_robusto": {
+      "targets": {
+        "Height": 177.0,
+        "Chest": 110.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 93.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 116.0,
+        "High Hip": 98.0,
+        "Thigh": 65.0,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": 1.5,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "head_joint_cm": [
+        0.0,
+        0.9672,
+        160.607
+      ],
+      "garment_center_cm": [
+        -0.03334,
+        3.018952,
+        112.372421
+      ],
+      "garment_dimensions_cm": [
+        63.212,
+        47.48,
+        82.388
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    }
+  },
+  "profiles_v02": {
+    "01_estandar": {
+      "targets": {
+        "Height": 175.0,
+        "Chest": 90.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 61.86615753173828,
+        "Inseam": 80.61886596679688,
+        "Hip": 98.95021057128906,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -1.322709560394287,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "head_joint_cm": [
+        0.0,
+        1.0419,
+        159.5773
+      ],
+      "garment_center_cm": [
+        8e-06,
+        1.322549,
+        110.985073
+      ],
+      "garment_dimensions_cm": [
+        59.004,
+        37.069,
+        80.0
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    },
+    "02_delgado": {
+      "targets": {
+        "Height": 170.0,
+        "Chest": 82.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 57.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 90.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -2.0,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "head_joint_cm": [
+        0.0,
+        0.3649,
+        154.7225
+      ],
+      "garment_center_cm": [
+        0.010034,
+        0.292595,
+        107.796963
+      ],
+      "garment_dimensions_cm": [
+        56.525,
+        33.451,
+        76.123
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    },
+    "03_atletico": {
+      "targets": {
+        "Height": 180.0,
+        "Chest": 94.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 67.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 100.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Bicep": 29.0,
+        "Fat": -1.322709560394287,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 1.649999976158142
+      },
+      "head_joint_cm": [
+        0.0,
+        1.5384,
+        163.878
+      ],
+      "garment_center_cm": [
+        -0.001609,
+        1.43598,
+        113.313847
+      ],
+      "garment_dimensions_cm": [
+        59.841,
+        37.757,
+        83.447
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    },
+    "04_mas_pecho_cadera": {
+      "targets": {
+        "Height": 175.0,
+        "Chest": 103.0,
+        "Bust Span": 19.0,
+        "Underbust": 74.74516296386719,
+        "Waist": 69.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 109.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -0.5,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "head_joint_cm": [
+        0.0,
+        1.0382,
+        159.2645
+      ],
+      "garment_center_cm": [
+        -0.007472,
+        2.446439,
+        110.993927
+      ],
+      "garment_dimensions_cm": [
+        60.66,
+        44.034,
+        80.087
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    },
+    "05_robusto": {
+      "targets": {
+        "Height": 177.0,
+        "Chest": 110.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 93.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 116.0,
+        "High Hip": 98.0,
+        "Thigh": 65.0,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": 1.5,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "head_joint_cm": [
+        0.0,
+        0.9672,
+        160.607
+      ],
+      "garment_center_cm": [
+        -0.033113,
+        3.018972,
+        112.372608
+      ],
+      "garment_dimensions_cm": [
+        63.212,
+        47.48,
+        82.389
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    }
+  },
+  "profiles_delivered": {
+    "01_estandar": {
+      "targets": {
+        "Height": 175.0,
+        "Chest": 90.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 61.86615753173828,
+        "Inseam": 80.61886596679688,
+        "Hip": 98.95021057128906,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -1.322709560394287,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "head_joint_cm": [
+        0.0,
+        1.0419,
+        159.5773
+      ],
+      "garment_center_cm": [
+        0.0,
+        1.50592,
+        110.984966
+      ],
+      "garment_dimensions_cm": [
+        59.004,
+        37.436,
+        80.0
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    },
+    "02_delgado": {
+      "targets": {
+        "Height": 170.0,
+        "Chest": 82.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 57.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 90.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -2.0,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "head_joint_cm": [
+        0.0,
+        0.3649,
+        154.7225
+      ],
+      "garment_center_cm": [
+        0.009913,
+        0.319079,
+        107.797077
+      ],
+      "garment_dimensions_cm": [
+        56.525,
+        33.504,
+        76.124
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    },
+    "03_atletico": {
+      "targets": {
+        "Height": 180.0,
+        "Chest": 94.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 67.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 100.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Bicep": 29.0,
+        "Fat": -1.322709560394287,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 1.649999976158142
+      },
+      "head_joint_cm": [
+        0.0,
+        1.5384,
+        163.878
+      ],
+      "garment_center_cm": [
+        -0.001605,
+        1.624828,
+        113.313427
+      ],
+      "garment_dimensions_cm": [
+        59.841,
+        38.135,
+        83.448
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    },
+    "04_mas_pecho_cadera": {
+      "targets": {
+        "Height": 175.0,
+        "Chest": 103.0,
+        "Bust Span": 19.0,
+        "Underbust": 74.74516296386719,
+        "Waist": 69.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 109.0,
+        "High Hip": 73.22051239013672,
+        "Thigh": 52.22452926635742,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": -0.5,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "head_joint_cm": [
+        0.0,
+        1.0382,
+        159.2645
+      ],
+      "garment_center_cm": [
+        -0.007401,
+        2.662379,
+        110.993927
+      ],
+      "garment_dimensions_cm": [
+        60.66,
+        44.466,
+        80.087
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    },
+    "05_robusto": {
+      "targets": {
+        "Height": 177.0,
+        "Chest": 110.0,
+        "Bust Span": 14.664153099060059,
+        "Underbust": 74.74516296386719,
+        "Waist": 93.0,
+        "Inseam": 80.61886596679688,
+        "Hip": 116.0,
+        "High Hip": 98.0,
+        "Thigh": 65.0,
+        "Knee": 32.18337631225586,
+        "Calf": 38.380645751953125,
+        "Front Interscye Length": 31.923946380615234,
+        "Fat": 1.5,
+        "Masculine/Feminine": 2.0,
+        "Muscularity": 0.2323145866394043
+      },
+      "head_joint_cm": [
+        0.0,
+        0.9672,
+        160.607
+      ],
+      "garment_center_cm": [
+        -0.033294,
+        3.269919,
+        112.372387
+      ],
+      "garment_dimensions_cm": [
+        63.212,
+        47.982,
+        82.388
+      ],
+      "material_slots": [
+        "Fabric059_2K-PNG_NORMAL",
+        "Uniforme_Costura_Negra",
+        "Uniforme_PBR_Negro"
+      ],
+      "automatic_resize": "PASS"
+    }
+  },
+  "delivered_version": "V03",
+  "animation": {
+    "clip": "/MetaHumanCharacter/Optional/Animation/TemplateAnimations/Technical_Loops/BodyROM/mhc_body_rom_body.mhc_body_rom_body",
+    "right_hand_cm": [
+      [
+        -44.5629,
+        14.1892,
+        102.4492
+      ],
+      [
+        -44.5629,
+        14.1892,
+        102.4492
+      ],
+      [
+        -44.5629,
+        14.1892,
+        102.4492
+      ]
+    ],
+    "motion_observed": false
+  },
+  "conversion_reuse": {
+    "TechwearRopa": {
+      "status": "PASS",
+      "input": "/Game/Fab/MetaHuman/techwearOutfit/Meshes/techwear_bodyShapeG_outfit_LOD0",
+      "body": "/Game/Fab/MetaHuman/techwearOutfit/Meshes/bodyShapeG_CombinedSkelMesh"
+    },
+    "TechwearCalzado": {
+      "status": "PASS",
+      "input": "/Game/Fab/MetaHuman/techwearOutfit/Meshes/techwear_bodyShapeG_shoes_LOD0",
+      "body": "/Game/Fab/MetaHuman/techwearOutfit/Meshes/bodyShapeG_CombinedSkelMesh"
+    }
+  },
+  "output_status": {
+    "cloth_asset_built": "PASS",
+    "resizable_outfit_built": "PASS",
+    "wardrobe_worn": "PASS",
+    "wardrobe_persistence_after_reopen": "PASS",
+    "visual_review_ten_captures": "PASS",
+    "visual_fit_all_profiles": "FAIL",
+    "lod1_3_and_animation_certification": "SKIP",
+    "cooked_runtime_resize": "SKIP"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "01_estandar": {},
+  "02_delgado": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2.0
+  },
+  "03_atletico": {
+    "Height": 180,
+    "Chest": 94,
+    "Waist": 67,
+    "Hip": 100,
+    "Muscularity": 1.65,
+    "Bicep": 29
+  },
+  "04_mas_pecho_cadera": {
+    "Height": 175,
+    "Chest": 103,
+    "Waist": 69,
+    "Hip": 109,
+    "Bust Span": 19,
+    "Fat": -0.5
+  },
+  "05_robusto": {
+    "Height": 177,
+    "Chest": 110,
+    "Waist": 93,
+    "Hip": 116,
+    "Fat": 1.5,
+    "High Hip": 98,
+    "Thigh": 65
+  },
+  "06_transicion_delgada": {
+    "Height": 171,
+    "Chest": 84,
+    "Waist": 58,
+    "Hip": 92,
+    "Fat": -1.86
+  },
+  "07_transicion_centro": {
+    "Height": 173,
+    "Chest": 87,
+    "Waist": 60,
+    "Hip": 96,
+    "Fat": -1.54
+  },
+  "08_transicion_robusta": {
+    "Height": 176,
+    "Chest": 102,
+    "Waist": 81,
+    "Hip": 109,
+    "Fat": 0.3
+  },
+  "09_transicion_punto_medio": {
+    "Height": 176,
+    "Chest": 105,
+    "Waist": 86,
+    "Hip": 112,
+    "Fat": 0.76
+  },
+  "barrido_delgado_01": {
+    "Height": 170.25,
+    "Chest": 82.5,
+    "Waist": 57.25,
+    "Hip": 90.5,
+    "Fat": -1.965
+  },
+  "barrido_delgado_02": {
+    "Height": 170.5,
+    "Chest": 83.0,
+    "Waist": 57.5,
+    "Hip": 91.0,
+    "Fat": -1.9300000000000002
+  },
+  "barrido_delgado_03": {
+    "Height": 170.75,
+    "Chest": 83.5,
+    "Waist": 57.75,
+    "Hip": 91.5,
+    "Fat": -1.895
+  },
+  "barrido_centro_01": {
+    "Height": 171.5,
+    "Chest": 84.75,
+    "Waist": 58.5,
+    "Hip": 93.0,
+    "Fat": -1.78
+  },
+  "barrido_centro_02": {
+    "Height": 172.0,
+    "Chest": 85.5,
+    "Waist": 59.0,
+    "Hip": 94.0,
+    "Fat": -1.7000000000000002
+  },
+  "barrido_centro_03": {
+    "Height": 172.5,
+    "Chest": 86.25,
+    "Waist": 59.5,
+    "Hip": 95.0,
+    "Fat": -1.62
+  },
+  "barrido_robusto_01": {
+    "Height": 175.25,
+    "Chest": 92.5,
+    "Waist": 65.75788825,
+    "Hip": 101.081434625,
+    "Fat": -0.9698712500000001
+  },
+  "barrido_robusto_02": {
+    "Height": 175.5,
+    "Chest": 95.0,
+    "Waist": 69.6496185,
+    "Hip": 103.21265825,
+    "Fat": -0.6170325000000001
+  },
+  "barrido_robusto_03": {
+    "Height": 175.75,
+    "Chest": 97.5,
+    "Waist": 73.54134875,
+    "Hip": 105.343881875,
+    "Fat": -0.2641937500000002
+  },
+  "barrido_robusto_04": {
+    "Height": 176.0,
+    "Chest": 100.0,
+    "Waist": 77.43307899999999,
+    "Hip": 107.4751055,
+    "Fat": 0.08864499999999986
+  },
+  "barrido_robusto_05": {
+    "Height": 176.25,
+    "Chest": 102.5,
+    "Waist": 81.32480925,
+    "Hip": 109.606329125,
+    "Fat": 0.44148374999999995
+  },
+  "barrido_robusto_06": {
+    "Height": 176.5,
+    "Chest": 105.0,
+    "Waist": 85.2165395,
+    "Hip": 111.73755274999999,
+    "Fat": 0.7943224999999996
+  },
+  "barrido_robusto_07": {
+    "Height": 176.75,
+    "Chest": 107.5,
+    "Waist": 89.10826975,
+    "Hip": 113.868776375,
+    "Fat": 1.1471612499999997
+  }
+}

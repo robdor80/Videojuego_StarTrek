@@ -1,0 +1,77 @@
+{
+  "report": "conversion_uniforme.json",
+  "jobs": [
+    {
+      "destination": "/Game/NPC02_I04_Uniforme/NPC02_Cenido",
+      "character_template": "/Game/NPC02_I03/NPC02_PrecisionR02/MH_NPC02_Validacion",
+      "sizes": [
+        {
+          "name": "Estandar",
+          "body": "/Game/MetaHumans/MH_Femenino_Pruebas_01_FullBody",
+          "material_template": "/Game/NPC02_I03/NPC02_PrecisionR02/SM_NPC02_PrecisionR02_Estandar",
+          "fbx": "Cenido/Estandar.fbx"
+        },
+        {
+          "name": "Delgada",
+          "body": "/Game/NPC02_I02/Referencias/Delgada/MH_NPC02_Referencia_FullBody",
+          "material_template": "/Game/NPC02_I02/NPC02_Entallado/SM_Delgada_Local",
+          "fbx": "Cenido/Delgada.fbx"
+        },
+        {
+          "name": "Robusta",
+          "body": "/Game/NPC02_I02/Referencias/Robusta/MH_NPC02_Referencia_FullBody",
+          "material_template": "/Game/NPC02_I03/NPC02_PrecisionR02/SM_NPC02_PrecisionR02_Robusta",
+          "fbx": "Cenido/Robusta.fbx"
+        }
+      ]
+    },
+    {
+      "destination": "/Game/NPC02_I04_Uniforme/NPC02_Entallado",
+      "character_template": "/Game/NPC02_I03/NPC02_PrecisionR02/MH_NPC02_Validacion",
+      "sizes": [
+        {
+          "name": "Estandar",
+          "body": "/Game/MetaHumans/MH_Femenino_Pruebas_01_FullBody",
+          "material_template": "/Game/NPC02_I03/NPC02_PrecisionR02/SM_NPC02_PrecisionR02_Estandar",
+          "fbx": "Entallado/Estandar.fbx"
+        },
+        {
+          "name": "Delgada",
+          "body": "/Game/NPC02_I02/Referencias/Delgada/MH_NPC02_Referencia_FullBody",
+          "material_template": "/Game/NPC02_I02/NPC02_Entallado/SM_Delgada_Local",
+          "fbx": "Entallado/Delgada.fbx"
+        },
+        {
+          "name": "Robusta",
+          "body": "/Game/NPC02_I02/Referencias/Robusta/MH_NPC02_Referencia_FullBody",
+          "material_template": "/Game/NPC02_I03/NPC02_PrecisionR02/SM_NPC02_PrecisionR02_Robusta",
+          "fbx": "Entallado/Robusta.fbx"
+        }
+      ]
+    },
+    {
+      "destination": "/Game/NPC02_I04_Uniforme/NPC02_MuyCenido",
+      "character_template": "/Game/NPC02_I03/NPC02_PrecisionR02/MH_NPC02_Validacion",
+      "sizes": [
+        {
+          "name": "Estandar",
+          "body": "/Game/MetaHumans/MH_Femenino_Pruebas_01_FullBody",
+          "material_template": "/Game/NPC02_I03/NPC02_PrecisionR02/SM_NPC02_PrecisionR02_Estandar",
+          "fbx": "MuyCenido/Estandar.fbx"
+        },
+        {
+          "name": "Delgada",
+          "body": "/Game/NPC02_I02/Referencias/Delgada/MH_NPC02_Referencia_FullBody",
+          "material_template": "/Game/NPC02_I02/NPC02_Entallado/SM_Delgada_Local",
+          "fbx": "MuyCenido/Delgada.fbx"
+        },
+        {
+          "name": "Robusta",
+          "body": "/Game/NPC02_I02/Referencias/Robusta/MH_NPC02_Referencia_FullBody",
+          "material_template": "/Game/NPC02_I03/NPC02_PrecisionR02/SM_NPC02_PrecisionR02_Robusta",
+          "fbx": "MuyCenido/Robusta.fbx"
+        }
+      ]
+    }
+  ]
+}

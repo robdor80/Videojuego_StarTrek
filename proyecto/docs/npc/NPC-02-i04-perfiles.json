@@ -1,0 +1,19 @@
+{
+  "01_estandar": {},
+  "02_delgado": {
+    "Height": 170,
+    "Chest": 82,
+    "Waist": 57,
+    "Hip": 90,
+    "Fat": -2
+  },
+  "05_robusto": {
+    "Height": 177,
+    "Chest": 110,
+    "Waist": 93,
+    "Hip": 116,
+    "Fat": 1.5,
+    "High Hip": 98,
+    "Thigh": 65
+  }
+}
