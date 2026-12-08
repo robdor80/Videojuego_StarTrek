@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "body_id": "BODY_F_04",
+  "sex": "female",
+  "complexion": "slender",
+  "project": "NPC_MetaHuman_LAB",
+  "engine_version_reported": "5.8.4",
+  "capture_date": "2026-12-08",
+  "unreal_asset_path": "/Game/NPC/Cuerpos/Femeninos/BODY_F_04/MHC_BODY_F_04",
+  "body_type": "parametric",
+  "units": {
+    "measurements": "cm",
+    "shape_controls": "unitless",
+    "note": "cm is the working convention; not explicitly displayed in screenshots."
+  },
+  "general": {
+    "sex_blend": {
+      "requested": 2,
+      "effective": 1.88,
+      "pinned": true
+    },
+    "muscularity": {
+      "requested": -0.65,
+      "effective": -0.55,
+      "pinned": true
+    },
+    "obesity": {
+      "requested": -1.35,
+      "effective": -1.21,
+      "pinned": true
+    },
+    "height": {
+      "requested": 177,
+      "effective": 177.06,
+      "pinned": true
+    }
+  },
+  "upper_torso": {
+    "across_shoulder": 27.09,
+    "shoulder_to_apex": 32.04,
+    "front_intersection_length": 31.37,
+    "chest": 99.62,
+    "bust_span": 23.68,
+    "underbust": 73.72,
+    "neck_to_waist": 34.87
+  },
+  "lower_torso": {
+    "waist": 64.58,
+    "high_hip": 71.53,
+    "hip": 89.47
+  },
+  "neck": {
+    "neck": 28.57,
+    "neck_base": 28.09,
+    "neck_length": 9.83
+  },
+  "arms": {
+    "upper_arm_length": 35.32,
+    "lower_arm_length": 27.01,
+    "forearm": 17.94,
+    "biceps": 22.08,
+    "elbow": 19.1,
+    "wrist": 11.34,
+    "hand_circumference": 17.62
+  },
+  "legs": {
+    "inseam": 82.63,
+    "thigh": 50.3,
+    "transition": 30.85,
+    "calf": 28.8
+  },
+  "diagnostics": {
+    "shoulder_height": 150.21,
+    "rise": 68.54
+  },
+  "editor_settings": {
+    "show_measurements": true,
+    "scale_ranges_by_height": true,
+    "unlock_body_ranges": false,
+    "parameters_range_multiplier": 2.5,
+    "body_delta": 1.0
+  },
+  "regional_parameters_pinned": true,
+  "skin_profile_id": null,
+  "weight_kg": null,
+  "validation": {
+    "visual_front": "pending",
+    "visual_side": "pending",
+    "visual_back": "pending",
+    "owner_approval": "pending",
+    "rig": "not_generated",
+    "asset_saved": "not_confirmed",
+    "source_export": "pending",
+    "runtime_assembly": "not_tested",
+    "clothing_compatibility": "not_tested",
+    "skin_compatibility": "not_tested"
+  },
+  "notes": [
+    "All 35 parameters captured from the two final editor screenshots; regional measurements use displayed effective values.",
+    "Regional parameter targets record the displayed pinned target values, not the earlier design proposals.",
+    "Displayed regional targets match the proposed targets; effective measurements differ as calculated by the solver.",
+    "Skin appearance provisional; no skin profile assigned. No body weight or bra size inferred.",
+    "Internal JSON keys follow the existing catalogue convention, not official Epic API identifiers.",
+    "Visual review, asset saving, export and modular compatibility not verified from these captures."
+  ],
+  "regional_parameter_targets": {
+    "chest": {
+      "requested": 100,
+      "effective": 99.62,
+      "pinned": true
+    },
+    "bust_span": {
+      "requested": 23.5,
+      "effective": 23.68,
+      "pinned": true
+    },
+    "underbust": {
+      "requested": 74,
+      "effective": 73.72,
+      "pinned": true
+    },
+    "waist": {
+      "requested": 63,
+      "effective": 64.58,
+      "pinned": true
+    }
+  }
+}

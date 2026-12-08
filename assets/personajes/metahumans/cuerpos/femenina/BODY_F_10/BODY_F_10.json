@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "body_id": "BODY_F_10",
+  "sex": "female",
+  "complexion": "toned",
+  "project": "NPC_MetaHuman_LAB",
+  "engine_version_reported": "5.8.4",
+  "capture_date": "2026-12-08",
+  "unreal_asset_path": "/Game/NPC/Cuerpos/Femeninos/BODY_F_10/MHC_BODY_F_10",
+  "body_type": "parametric",
+  "units": {
+    "measurements": "cm",
+    "shape_controls": "unitless",
+    "note": "cm is the working convention; not explicitly displayed in screenshots."
+  },
+  "general": {
+    "sex_blend": {
+      "requested": 2,
+      "effective": 1.87,
+      "pinned": true
+    },
+    "muscularity": {
+      "requested": 0.45,
+      "effective": 0.49,
+      "pinned": true
+    },
+    "obesity": {
+      "requested": -1.6,
+      "effective": -1.48,
+      "pinned": true
+    },
+    "height": {
+      "requested": 174,
+      "effective": 174.02,
+      "pinned": true
+    }
+  },
+  "upper_torso": {
+    "across_shoulder": 27.86,
+    "shoulder_to_apex": 28.66,
+    "front_intersection_length": 32.07,
+    "chest": 94.93,
+    "bust_span": 22.0,
+    "underbust": 72.91,
+    "neck_to_waist": 33.75
+  },
+  "lower_torso": {
+    "waist": 64.03,
+    "high_hip": 73.36,
+    "hip": 94.96
+  },
+  "neck": {
+    "neck": 29.44,
+    "neck_base": 29.42,
+    "neck_length": 9.55
+  },
+  "arms": {
+    "upper_arm_length": 34.19,
+    "lower_arm_length": 26.08,
+    "forearm": 20.24,
+    "biceps": 25.27,
+    "elbow": 20.8,
+    "wrist": 11.82,
+    "hand_circumference": 17.57
+  },
+  "legs": {
+    "inseam": 80.42,
+    "thigh": 54.85,
+    "transition": 30.77,
+    "calf": 30.4
+  },
+  "diagnostics": {
+    "shoulder_height": 147.64,
+    "rise": 69.57
+  },
+  "editor_settings": {
+    "show_measurements": true,
+    "scale_ranges_by_height": true,
+    "unlock_body_ranges": false,
+    "parameters_range_multiplier": 2.5,
+    "body_delta": 1.0
+  },
+  "regional_parameters_pinned": true,
+  "skin_profile_id": null,
+  "weight_kg": null,
+  "validation": {
+    "visual_front": "pending",
+    "visual_side": "pending",
+    "visual_back": "pending",
+    "owner_approval": "pending",
+    "rig": "not_generated",
+    "asset_saved": "not_confirmed",
+    "source_export": "pending",
+    "runtime_assembly": "not_tested",
+    "clothing_compatibility": "not_tested",
+    "skin_compatibility": "not_tested",
+    "parameter_capture": "complete"
+  },
+  "notes": [
+    "All 35 parameter values captured from the two supplied editor screenshots. Regional requested and effective values are recorded separately.",
+    "Skin appearance provisional; no skin profile assigned. No body weight or bra size inferred.",
+    "Internal JSON keys follow the existing catalogue convention, not official Epic API identifiers.",
+    "Visual review, asset saving, export and modular compatibility not verified from these captures.",
+    "F10 is the second toned (fibrada) female body in the fabrication plan. High hip requested value has been recorded as 73.341 from the editor field and effective value as 73.36."
+  ],
+  "regional_parameter_targets": {
+    "chest": {
+      "requested": 95,
+      "effective": 94.93,
+      "pinned": true
+    },
+    "bust_span": {
+      "requested": 22.5,
+      "effective": 22.0,
+      "pinned": true
+    },
+    "underbust": {
+      "requested": 73,
+      "effective": 72.91,
+      "pinned": true
+    },
+    "waist": {
+      "requested": 63,
+      "effective": 64.03,
+      "pinned": true
+    },
+    "high_hip": {
+      "requested": 73.341,
+      "effective": 73.36,
+      "pinned": true
+    },
+    "hip": {
+      "requested": 95,
+      "effective": 94.96,
+      "pinned": true
+    }
+  }
+}
