@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "date": "2026-11-19",
+  "date": "2026-12-08",
   "repo": "robdor80/Videojuego_StarTrek",
   "baseline_commit": "0800322d4321cc781f0d9603f9a900dcb2f2bc27",
   "source_inventory": "INVENTARIO_BASELINE_2026-10-11.json",
@@ -553,12 +553,14 @@
     "evidence": "fases/F03/INFORME_EJECUCION_2026-10-30.md"
   },
   "snapshot": {
-    "date": "2026-11-19",
+    "date": "2026-12-08",
     "source_audit": "proyecto/docs/auditorias/AUDITORIA_PLANIFICACION_1_F00_F15_2026-11-19.md",
     "source_audit_pr": 174,
     "supersedes_state_date": "2026-11-03",
     "authority": "No reemplaza decisiones, certificaciones ni evidencias históricas",
-    "global_gameplay_acceptance": "NO_ACREDITADA"
+    "global_gameplay_acceptance": "NO_ACREDITADA",
+    "prior_snapshot_date": "2026-11-19",
+    "administrative_review": "R0 y R1 integradas; R2-R7 PR #179 pendiente de CI e integración; no hay nuevas fases cerradas"
   },
   "tracked_pull_requests": [
     {
@@ -650,6 +652,33 @@
       "merge_commit_sha": "51f8aa33999fa1ded65b4052ce9bb2d5dda689ed",
       "merged_at": "2026-11-19",
       "scope": "Auditoría independiente R0-R7"
+    },
+    {
+      "number": 176,
+      "phase": "F00",
+      "status": "FUSIONADA",
+      "head_sha": "7b7f5e00be798e86d7ad22b9a0da870542532a4c",
+      "merge_commit_sha": "b2b0f0bed02a542b6891c3a32e07110a7b86821a",
+      "merged_at": "2026-12-08",
+      "scope": "R0 gobernanza, no cierra fases"
+    },
+    {
+      "number": 177,
+      "phase": "F05",
+      "status": "FUSIONADA",
+      "head_sha": "6327fca53fcd9253b9ed0752991359ab9b6dc1a8",
+      "merge_commit_sha": "3e34778c4d00707ae301e7d749ab9103e54994fe",
+      "merged_at": "2026-12-08",
+      "scope": "R1 revisión documental F05, no acta"
+    },
+    {
+      "number": 179,
+      "phase": "F00",
+      "status": "DRAFT",
+      "head_sha": "55e46d009ed31fb43d5d65eb21b0f25e61aef3f8",
+      "merge_commit_sha": null,
+      "merged_at": null,
+      "scope": "R2–R7, pruebas 36 checks en curso, no implementación"
     }
   ],
   "cross_boundaries": {
@@ -662,13 +691,13 @@
     "Otros": "Los defectos internos de HOST, Lore, Sistemas y P2 requieren sus auditorías propias"
   },
   "gates": {
-    "R0": "PR de reconciliación y pruebas de validador pendientes de CI",
-    "R1": "F05 P05B verificación documental y cierre formal pendiente",
-    "R2": "F06 #91→#96→#97 + fuente espacial real",
-    "R3": "F07 #95, Sutherland y pruebas UE5",
-    "R4": "F08 E2E MSI sin evidencias",
-    "R5": "F10/F11 progreso persistente real",
-    "R6": "F09/F12/F13/F14 incremento medido",
-    "R7": "F15 aceptación privada"
+    "R0": "CERRADO_ADMINISTRATIVO: PR #176 fusionada, 37/37 PASS",
+    "R1": "REVISADO_DOCUMENTALMENTE: PR #177 fusionada, 19/19 PASS; F05 acta, hashes y excepción Unreal pendientes",
+    "R2": "F06 #91→#96→#97, #206/#212/#213/#215 Draft y aceptación visual MSI pendientes",
+    "R3": "F07 #95 Draft; asiento Sutherland sin aceptación MSI",
+    "R4": "F08 E2E MSI no ejecutado/certificado",
+    "R5": "F10 protagonista fijo sin migración; F11 emisor #110 Draft",
+    "R6": "F09/F12/F13/F14 sin certificación UE5; P2 B01–B10 solo referencia",
+    "R7": "PR #179 pendiente de integración; F15 privada sin ejecución MSI"
   }
 }
