@@ -1,6 +1,6 @@
 # Sistemas S01–S21 — catálogo conceptual vigente (S01–S19 formalizados; S20 y S21 añadidos posteriormente)
 
-**Fecha:** 19-11-2026 · **Ámbito:** exclusivamente SISTEMAS · **Estado:** revisión documental posterior a auditoría, sin implementación nueva.
+**Base histórica:** 19-11-2026 · **Catálogo ampliado:** 09-12-2026 · **Ámbito:** exclusivamente SISTEMAS · **Estado:** revisión y ampliación conceptual, sin implementación nueva.
 
 Este directorio es la **entrada de referencia** para los sistemas funcionales del videojuego Star Trek RPG: S01–S19 formalizados en la auditoría histórica, S20 aprobado el 20/11 y S21 incorporado conceptualmente el 09/12/2026. Consolida la auditoría [AUDITORIA_SISTEMAS_S01_S19_2026-11-19](../auditorias/AUDITORIA_SISTEMAS_S01_S19_2026-11-19.md) (PR #172, fusionada), sin reescribir decisiones históricas, Lore, Planificación 1, Planificación 2, HOST, CoreRPG ni código UE5.
 
