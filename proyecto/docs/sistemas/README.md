@@ -1,8 +1,8 @@
-# Sistemas S01–S19 — catálogo conceptual formalizado; S20 incorporado después
+# Sistemas S01–S21 — catálogo conceptual vigente (S01–S19 formalizados; S20 y S21 añadidos posteriormente)
 
-**Fecha:** 19-11-2026 · **Ámbito:** exclusivamente SISTEMAS · **Estado:** revisión documental posterior a auditoría, sin implementación nueva.
+**Base histórica:** 19-11-2026 · **Catálogo ampliado:** 09-12-2026 · **Ámbito:** exclusivamente SISTEMAS · **Estado:** revisión y ampliación conceptual, sin implementación nueva.
 
-Este directorio es la **entrada de referencia** para los 19 sistemas funcionales aprobados conceptualmente en las conversaciones de diseño del videojuego Star Trek RPG. Consolida la auditoría [AUDITORIA_SISTEMAS_S01_S19_2026-11-19](../auditorias/AUDITORIA_SISTEMAS_S01_S19_2026-11-19.md) (PR #172, fusionada), sin reescribir decisiones históricas, Lore, Planificación 1, Planificación 2, HOST, CoreRPG ni código UE5.
+Este directorio es la **entrada de referencia** para los sistemas funcionales del videojuego Star Trek RPG: S01–S19 formalizados en la auditoría histórica, S20 aprobado el 20/11 y S21 incorporado conceptualmente el 09/12/2026. Consolida la auditoría [AUDITORIA_SISTEMAS_S01_S19_2026-11-19](../auditorias/AUDITORIA_SISTEMAS_S01_S19_2026-11-19.md) (PR #172, fusionada), sin reescribir decisiones históricas, Lore, Planificación 1, Planificación 2, HOST, CoreRPG ni código UE5.
 
 ## Documentos
 
@@ -10,7 +10,8 @@ Este directorio es la **entrada de referencia** para los 19 sistemas funcionales
 2. [Gobierno transversal, matriz de autoridad y pendientes](MATRIZ_TRANSVERSAL_Y_PENDIENTES_S01_S19_2026-11-19.md): rutas de acciones, servicios compartidos, conflictos/duplicidades resueltos documentalmente y avisos a otras auditorías.
 3. [S19 — Audio, música y ambientación dinámica](S19_AUDIO_MUSICA_AMBIENTACION_DINAMICA_2026-11-19.md): alcance ya aprobado por el autor, efectos prioritarios y música condicionada a calidad.
 4. [S20 — Sistema de Voz de NPC y gestión dinámica de recursos](S20_SISTEMA_VOZ_NPC_Y_GESTION_DINAMICA_RECURSOS_2026-11-20.md): **nueva aprobación conceptual del 20-11-2026**, posterior a la revisión original. Revisión autoral 26-11-2026: casting de voces preentrenadas en castellano de España (sin entrenamiento propio), CPU base y conmutación dinámica CPU/GPU, presupuesto VRAM, streaming seguro y pruebas futuras; no implementación.
-5. [Acta de formalización](ACTA_REVISION_S01_S19_2026-11-19.md): trazabilidad A01–A16, conservación de decisiones, estados reales y decisiones que siguen abiertas.
+5. [S21 — Generación procedural de nombres de NPC](S21_GENERACION_PROCEDURAL_NOMBRES_NPC_2026-12-09.md): **aprobación conceptual del 09-12-2026**; nacionalidades y culturas humanas, reglas extraterrestres por especie/planeta, porcentajes configurables por población y contratos propuestos CoreRPG. Sin porcentajes aprobados, sin catálogo masivo y sin implementación.
+6. [Acta de formalización](ACTA_REVISION_S01_S19_2026-11-19.md): trazabilidad A01–A16, conservación de decisiones, estados reales y decisiones que siguen abiertas.
 
 ## Precedencia y alcance de la aprobación
 
@@ -89,3 +90,10 @@ La revisión S01–S19, su matriz, fichas y acta **permanecen como fotografía v
 ### Revisión autoral S20 — 26-11-2026
 
 La estrategia vigente sustituye la creación de voces originales por un casting de modelos preentrenados locales en castellano de España, seleccionados por semejanza acústica y escucha, con perfiles persistentes y ajustes ligeros. Se conservan los diálogos dinámicos y la dirección emocional dentro de las capacidades de cada motor. La CPU es la ruta base; el modo automático puede acelerar por GPU cuando exista soporte y margen medido, con retorno seguro a CPU y prioridad gráfica UE5. No se entrenan modelos propios ni se fija un proveedor. Véanse §§3.1 y 5.1 de S20 para el procedimiento y las condiciones de aceptación. La revisión es exclusivamente documental.
+
+
+## Ampliación posterior — S21 (09-12-2026)
+
+Por decisión autoral se incorpora [**S21 — Generación procedural de nombres e identidad onomástica de NPC**](S21_GENERACION_PROCEDURAL_NOMBRES_NPC_2026-12-09.md) como sistema **conceptualmente aprobado**. La composición de especies y la distribución de nacionalidades de cada nave se definirán con el propietario; los ejemplos de la ficha no son porcentajes ni nombres definitivos. Se preserva la separación entre nacionalidad española y los países latinoamericanos, así como entre EE. UU., Reino Unido, Australia y Canadá. Para especies extraterrestres se definen perfiles dependientes de especie/planeta, empezando por la propuesta vulcana de nombre simple o prefijo con apóstrofo.
+
+**Madurez S21: SOLO DISEÑO.** Las bibliotecas masivas, los pesos, el contrato de producción, CoreRPG, HOST, Unreal, pruebas y aceptación están pendientes. CoreRPG conservará la autoridad sobre la identidad persistente y podrá ofrecer el mecanismo reutilizable a otros juegos; los datos culturales específicos serán del paquete Star Trek. No se altera la auditoría histórica S01–S19 ni el alcance de S20, ni se abre una fase funcional nueva por esta incorporación documental.
