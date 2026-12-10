@@ -1,6 +1,6 @@
 # S05 — Puesto 03/08: CONN
 
-**Fecha:** 10/12/2026. **Estado:** propuesta funcional remitida por el propietario a Control Maestro General para validación; requisitos de acceso y reglas generales de relevo ya aprobados. No implementado.  
+**Fecha:** 10/12/2026. **Estado:** **APROBADO EN DISEÑO** por Control Maestro General tras revisión de 10/12/2026. Los requisitos de acceso, funciones, autonomía, modalidades conceptuales de pilotaje y suplencias quedan aceptados. **No implementado**.  
 **Ámbito:** puente principal de la USS Enterprise NCC-1701-D modernizada (Valhalla, Galaxy Refit A2).  
 **Base:** [ocho puestos](./DOTACION_PUENTE_Y_CRITICIDAD.md), [política específica](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json), [cuadrante 3×3](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md), [MANDO](./PUESTO_01_MANDO.md) y [OPS](./PUESTO_02_OPS.md), estos dos últimos aprobados en diseño.
 
@@ -171,4 +171,4 @@ No constituye un itinerario obligatorio, ascenso automático ni garantía de des
 
 Star Trek fija funciones de CONN, rangos, rama, cualificaciones, protocolos y reglas específicas de la nave. CoreRPG conserva estado autoritativo, identidad, decisiones, órdenes, capacidades, agenda y consecuencias; Navegación existente resuelve rutas y desplazamiento conforme a esa autoridad. HOST y Unreal representan el resultado. No se crea un motor de vuelo, órdenes, agendas ni mando alternativo.
 
-**Solicitud a Control Maestro General:** validar funciones, autonomía profesional y límites, modalidades de pilotaje propuestas, coordinación, formación y sustituciones, respetando los requisitos ya aprobados. Pendientes: identificador técnico exacto de cualificación de vuelo, permisos y capacidades de modalidades de pilotaje, interfaz y consumo integrado. No iniciar TÁCTICA hasta visto bueno de CONN. Sin Codex, implementación ni pruebas funcionales nuevas.
+**DICTAMEN DE CONTROL MAESTRO GENERAL — APROBADO EN DISEÑO (10/12/2026):** validada la ficha funcional completa, incluyendo límites de autonomía, modalidades conceptuales automática/asistida/manual, coordinación con Ingeniería, OPS, S11, sistema existente de Navegación, prevención de colisiones y suplencias. Se confirma que dichas modalidades no constituyen una implementación de pilotaje manual ni confieren permisos de mando. Pendientes para la integración posterior: identificador técnico exacto de cualificación de vuelo, capacidades ejecutables, permisos e interfaz LCARS/UE. **S05 autorizado a preparar TÁCTICA 04/08**, de uno en uno. PR #274 permanece en borrador, sin fusionar. Sin Codex ni implementación o pruebas funcionales nuevas.
