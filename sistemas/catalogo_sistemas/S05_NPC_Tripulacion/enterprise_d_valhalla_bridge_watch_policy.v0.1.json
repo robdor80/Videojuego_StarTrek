@@ -267,5 +267,28 @@
       "revocation_or_end"
     ],
     "architecture": "StarTrek assigns command and limits; CoreRPG validates authority and persists; HOST/UE present; NO_NEW_ENGINE"
+  },
+  "ops_temporary_technical_relief": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "ordinary_ops_officer_must_meet_full_assignment_requirements": true,
+    "temporary_console_operator_is_not_ops_post_holder": true,
+    "requires": [
+      "actual_ops_console_technical_qualification",
+      "individual_authorized_temporary_assignment",
+      "current_fitness_and_availability",
+      "effective_handoff",
+      "respect_station_permissions_and_scope",
+      "no_conflicting_critical_post_abandonment"
+    ],
+    "may_come_from": [
+      "science",
+      "engineering_aux",
+      "other_real_qualified_personnel"
+    ],
+    "inherits_ops_second_in_command": false,
+    "inherits_ops_command_qualification": false,
+    "temporary_ops_console_coverage_does_not_create_new_second_in_command": true,
+    "any_new_acting_command_requires": "SEPARATE_VALID_NOMINATION_AND_AUTHORITY",
+    "note_es": "La suplencia operativa de la consola no crea titular de OPS ni segundo al mando. Todo titular ordinario de OPS cumple rango mínimo teniente, cualificación OPS y mando temporal. La sucesión del mando se verifica por separado."
   }
 }
