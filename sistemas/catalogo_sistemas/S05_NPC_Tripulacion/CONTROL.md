@@ -9,7 +9,7 @@
 | Dimensión | Estado | Evidencia / condición de actualización |
 |---|---|---|
 | Sistema catalogado y concepto | Aprobado conceptualmente | Ficha original enlazada más abajo. |
-| Creación independiente | **Análisis inicial realizado; pendiente de aprobación** | No iniciado desarrollo funcional. |
+| Creación independiente | **Diseño del puente aprobado; definición funcional de puestos en curso** | No iniciado desarrollo funcional. |
 | Creación terminada | **No acreditada por este control** | Entregables, pruebas pertinentes y aceptación documentada. |
 | Integración CoreRPG | **Por acreditar** | Contratos, código consumidor, validación y PR/commit verificables. |
 | Integración Star Trek | **Por acreditar** | Evidencia de uso funcional real en el juego, no solo diseño. |
@@ -18,7 +18,8 @@
 
 - [Informe completo de apertura y propuesta S05](./INFORME_APERTURA_2026-12-10.md).
 - [Organización de turnos, guardias y Servicio General](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md): criterio organizativo aprobado por Control Maestro General según orden transmitida el 10/12/2026.
-- [Dimensionamiento del puente y criticidad dinámica](./DOTACION_PUENTE_Y_CRITICIDAD.md): ocho puestos establecidos como definitivos por el propietario, 48 profesionales rotatorios; capitán, primer oficial y consejero/a excluidos del conteo; pendiente de visto bueno del Control Maestro General.
+- [Dimensionamiento del puente y criticidad dinámica](./DOTACION_PUENTE_Y_CRITICIDAD.md): ocho puestos y 48 profesionales rotatorios aprobados definitivamente por propietario y Control Maestro General; capitán, primer oficial y consejero/a excluidos del conteo.
+- [Contrato específico de Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json): diseño aprobado, no runtime.
 
 - [Ficha conceptual aprobada](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
 - [Catálogo y precedencia S01–S21](../../../proyecto/docs/sistemas/README.md).
@@ -47,6 +48,8 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 | 10-12-2026 | Propietario (decisión expresa) | Confirma de forma definitiva ocho puestos para el puente de la Enterprise-D modernizada, descarta sustituirlos por las nueve estaciones de la plantilla Galaxy y excluye al capitán, primer oficial y consejero/a (si existe) del conteo de estaciones y de los 48 rotatorios. | [Dotación definitiva propuesta](./DOTACION_PUENTE_Y_CRITICIDAD.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Decisión autoral registrada; pendiente evaluación/autorización superior; sin modificar plantilla Galaxy ni código. |
 
 | 10-12-2026 | Propietario y Control Maestro General | **Aprobación definitiva del cuadrante 3×3** de Valhalla: M→T→N→Saliente→Libre→Libre, seis turnos estables, tres guardias de ocho horas y cobertura diaria sin huecos. | [Cuadrante formalizado](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Patrón laboral fijado en diseño. Pendientes vacaciones/bajas, refuerzos y ejecución CoreRPG; sin implementación. |
+
+| 10-12-2026 | Propietario y Control Maestro General | Aprobación definitiva de MANDO, OPS, CONN, TÁCTICA, COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA; OPS segundo habitual, COMUNICACIONES independiente, matriz de formación cruzada y criticidad aprobadas. Sustituye propuestas anteriores. | [Dotación](./DOTACION_PUENTE_Y_CRITICIDAD.md) · [contrato](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | 8/48 y 3×3 aprobados documentalmente; pendientes funciones detalladas, habilitación táctica complementaria y runtime. |
 
 ## Decisiones, bloqueos y próximos pasos
 
