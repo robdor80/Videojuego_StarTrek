@@ -31,7 +31,7 @@
 | [S02](./S02_Interaccion_LCARS/CONTROL.md) | Interacción e interfaces LCARS | Por verificar | Por acreditar | Por acreditar |
 | [S03](./S03_Universo_Vivo/CONTROL.md) | Universo Vivo | Por verificar | Por acreditar | Por acreditar |
 | [S04](./S04_Personaje_Carrera/CONTROL.md) | Protagonista y carrera | Por verificar | Por acreditar | Por acreditar |
-| [S05](./S05_NPC_Tripulacion/CONTROL.md) | NPC y tripulación | Análisis inicial realizado; pendiente de aprobación general | Por acreditar | Por acreditar |
+| [S05](./S05_NPC_Tripulacion/CONTROL.md) | NPC y tripulación | Organización y dotación del puente aprobadas en diseño; funciones en estudio | Por acreditar | Por acreditar |
 | [S06](./S06_Relaciones/CONTROL.md) | Relaciones sociales | Por verificar | Por acreditar | Por acreditar |
 | [S07](./S07_Misiones_Narrativa/CONTROL.md) | Misiones y narrativa | Por verificar | Por acreditar | Por acreditar |
 | [S08](./S08_Vuelo_Navegacion/CONTROL.md) | Vuelo y navegación | Por verificar | Por acreditar | Por acreditar |
@@ -98,9 +98,11 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 
 | 10-12-2026 | Propietario y Control Maestro General **formalizan el 3×3** de Valhalla: M→T→N→Saliente→Libre→Libre, ciclo de seis días y seis turnos estables, tres guardias diarias 24/7. | [S05 — Cuadrante aprobado](./S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Patrón laboral aprobado **como diseño** y tabla de seis días comprobada; vacaciones, sustituciones detalladas, implementación CoreRPG y otros departamentos pendientes. |
 
+| 10-12-2026 | Propietario y Control Maestro General aprueban definitivamente ocho puestos del puente: MANDO, OPS, CONN, TÁCTICA, COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA; OPS segundo al mando, comunicaciones independientes, formación cruzada y criticidad contextual. | [Dotación definitiva](./S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md) · [contrato](./S05_NPC_Tripulacion/enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Diseño 8/48 aprobado, 3×3 intacto; siguiente: funciones MANDO. Sin certificación runtime. |
+
 ## Próxima coordinación
 
 - Estructura inicial #268 ya fusionada. Revisar cada entrega nueva por su alcance, evidencias y dependencias con CoreRPG antes de autorizar su fusión.
 - **S21 CERRADO EN SISTEMAS**: las tres bibliotecas/configuraciones JSON están fusionadas y aceptadas. CoreRPG [#56](https://github.com/robdor80/CoreRPG/issues/56) recibe S21.04–S21.05 como backlog diferido; no certificar integración runtime hasta evidencias reales.
-- **S05 (NPC y tripulación):** análisis de apertura realizado y [propuesta publicada](./S05_NPC_Tripulacion/INFORME_APERTURA_2026-12-10.md). [Organización de turnos y Servicio General](./S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) aprobada en su criterio organizativo según orden transmitida el 10/12/2026; [dimensionamiento del puente](./S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md) revisado favorablemente por Control Maestro General; cuadrante 3×3 formalizado para Valhalla. El informe de apertura conserva su alcance documental. No comenzar implementación ni duplicar competencias.
+- **S05 (NPC y tripulación):** análisis de apertura realizado y [propuesta publicada](./S05_NPC_Tripulacion/INFORME_APERTURA_2026-12-10.md). [Organización de turnos y Servicio General](./S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) aprobada en su criterio organizativo según orden transmitida el 10/12/2026; [dimensionamiento del puente](./S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md) aprobado definitivamente por propietario y Control Maestro General; cuadrante 3×3 intacto para Valhalla. Siguiente: funciones de MANDO y demás estaciones una a una, antes de Ingeniería principal. El informe de apertura conserva su alcance documental. No comenzar implementación ni duplicar competencias.
 - Conciliar progresivamente evidencias anteriores sin repetir auditorías generales.
