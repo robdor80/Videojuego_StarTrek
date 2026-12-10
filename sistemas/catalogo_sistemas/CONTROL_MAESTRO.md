@@ -76,8 +76,9 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 |---|---|---|---|
 | 09-12-2026 | Registro conceptual S21 previo a esta estructura. | [PR #267](https://github.com/robdor80/Videojuego_StarTrek/pull/267) | Ficha S21 fusionada; no implementación acreditada. |
 | 10-12-2026 | Preparar 21 carpetas operativas y sus controles, sin alterar los diseños previos. | [PR #268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) · rama `sistemas/control-maestro-s01-s21-20261210` | Estructura documental propuesta para revisión y posterior fusión. |
+| 10-12-2026 | Activar S21 y consolidar las distribuciones aprobadas: 42 estilos nominales humanos y dos especies (humanos y vulcanos). | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [datos](./S21_Generacion_Nombres/poblaciones.v1.json) · rama `sistemas/s21-poblaciones-20261210` | S21.01 definido; S21.02 pendiente; integración no acreditada. |
 
-| 10-12-2026 | Activar S21 y consolidar las distribuciones aprobadas: 42 países, humanos y vulcanos. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [datos](./S21_Generacion_Nombres/poblaciones.v1.json) · rama `sistemas/s21-poblaciones-20261210` | S21.01 definido; S21.02 pendiente; integración no acreditada. |
+| 10-12-2026 | Aclaración autoral S21: los perfiles humanos son tradiciones de nombres y apellidos, no nacionalidades políticas; Tierra unificada. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) | Pesos intactos; comunicar criterio a CoreRPG y Lore; sin cambio runtime. |
 
 ## Próxima coordinación
 
