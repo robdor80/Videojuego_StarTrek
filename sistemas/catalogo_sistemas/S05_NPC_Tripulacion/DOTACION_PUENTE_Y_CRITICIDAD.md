@@ -51,7 +51,7 @@ Se fija **alférez (`ensign`) como rango mínimo** para ocupar ordinariamente CO
 
 Esta plaza está concebida como **destino inicial de aprendizaje profesional**: los oficiales jóvenes de Mando adquieren experiencia real en la operación de una nave, los procedimientos del puente, comunicación de órdenes, trabajo en equipo y responsabilidades progresivas, sin obtener mando operativo automáticamente. Un alférez de Ciencias u Operaciones se especializa inicialmente en su propia rama y **no se asigna como titular ordinario de CONN**. Puede optar a un cambio de destino y división a Mando en otra etapa de su carrera (por ejemplo, siendo teniente), con cualificación de vuelo, autorización y vacante; **ascender de rango por sí solo no cambia de división ni concede CONN**.
 
-**Excepción ya aprobada para suplencias de minutos:** COMUNICACIONES —u otro tripulante con habilitación real de CONN— puede cubrir temporalmente **la consola de pilotaje** aunque pertenezca a otra división, con permiso, aptitud y relevo efectivos, sin convertirse en titular ordinario ni trasladarse de rama. En ausencia prolongada se solicita preferentemente un **sustituto titular cualificado para CONN** a Servicios Generales u otra dotación disponible, respetando la política de bajas. No se rompe la matriz COMUNICACIONES → CONN ni se confunde pilotaje con mando del puente. Las funciones completas del puesto 03/08 están redactadas en [ficha CONN](./PUESTO_03_CONN.md) y remitidas para validación general.
+**Excepción ya aprobada para suplencias de minutos:** COMUNICACIONES —u otro tripulante con habilitación real de CONN— puede cubrir temporalmente **la consola de pilotaje** aunque pertenezca a otra división, con permiso, aptitud y relevo efectivos, sin convertirse en titular ordinario ni trasladarse de rama. En ausencia prolongada se solicita preferentemente un **sustituto titular cualificado para CONN** a Servicios Generales u otra dotación disponible, respetando la política de bajas. No se rompe la matriz COMUNICACIONES → CONN ni se confunde pilotaje con mando del puente. Las funciones completas del puesto 03/08 están aprobadas en diseño; véase [ficha CONN](./PUESTO_03_CONN.md).
 
 ### TÁCTICA — titular y relevo aprobado (10/12/2026)
 
@@ -114,7 +114,10 @@ Una supuesta orden del capitán presentada verbalmente por un visitante **no bas
 
 CoreRPG: cualificaciones, disponibilidad, sustituciones, decisiones autorizadas, agendas y persistencia genéricas. Star Trek: las ocho estaciones, funciones, formación de Flota, criticidad y reglas particulares. HOST/UE: representación autorizada. No se modifica CoreRPG ni código funcional.
 
-**Seguimiento funcional:** [MANDO 01/08](./PUESTO_01_MANDO.md), [OPS 02/08](./PUESTO_02_OPS.md) y [CONN 03/08](./PUESTO_03_CONN.md) **aprobados en diseño**. [TÁCTICA 04/08](./PUESTO_04_TACTICA.md) **aprobada en diseño**, con relevo técnico de SENSORES condicionado; siguiente **COMUNICACIONES 05/08**, luego SENSORES, CIENCIA e INGENIERÍA, uno a uno. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. Sin certificación runtime ni pruebas funcionales nuevas.
+**Seguimiento funcional:** [MANDO 01/08](./PUESTO_01_MANDO.md), [OPS 02/08](./PUESTO_02_OPS.md) y [CONN 03/08](./PUESTO_03_CONN.md) **aprobados en diseño**. [TÁCTICA 04/08](./PUESTO_04_TACTICA.md) **aprobada en diseño**, con relevo técnico de SENSORES condicionado; [COMUNICACIONES 05/08](./PUESTO_05_COMUNICACIONES.md) remitida a validación general; tras su visto bueno, SENSORES, CIENCIA e INGENIERÍA, uno a uno. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. Sin certificación runtime ni pruebas funcionales nuevas.
 
 
 
+
+
+**Propuesta en revisión 10/12/2026 — COMUNICACIONES:** titular mínimo alférez de Operaciones con cualificación profesional de comunicaciones; se propone hacer obligatoria la habilitación complementaria efectiva CONN para sus titulares ordinarios. La formación cruzada COMUNICACIONES → CONN ya está aprobada; su obligatoriedad como requisito de acceso queda pendiente de dictamen general. No se altera aún la matriz ni el contrato definitivo. Véase [ficha 05](./PUESTO_05_COMUNICACIONES.md).
