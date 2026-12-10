@@ -55,7 +55,7 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General debe revisar la configuración definitiva elegida por el propietario para el puente (8/48, sin capitán, primer oficial ni consejero/a), su jerarquía, sustituciones y criticidad dinámica. El puente ha recibido dictamen favorable de diseño; cuadrante 3×3 aprobado. Ingeniería principal puede estudiarse a continuación. Pendientes refuerzos, vacaciones, bajas e implementación. Sin desarrollo funcional.
+- **Próximo paso:** definir y revisar exclusivamente las funciones de MANDO, después OPS, CONN, TÁCTICA, COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA, una por una. No estudiar Ingeniería principal hasta completar el puente. Sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
