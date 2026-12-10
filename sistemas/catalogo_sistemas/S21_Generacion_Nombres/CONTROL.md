@@ -2,7 +2,7 @@
 
 **Control operativo iniciado:** 10-12-2026. **Responsable del seguimiento:** conversación SISTEMAS (Control Maestro).  
 **Conversación de desarrollo:** S21 — Generación procedural de nombres (asignada 10-12-2026).  
-**Rama del desarrollo:** `sistemas/s21-poblaciones-20261210`, dependiente de la PR #268 aún en borrador.
+**Rama del desarrollo:** `sistemas/s21-poblaciones-20261210`, basada en la estructura de la PR #268, ya fusionada; entrega S21.01 propuesta en PR #269.
 
 ## Situación verificable
 
@@ -33,9 +33,8 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 | Fecha | Responsable | Trabajo realizado / decisión | Evidencia (archivo, PR, commit o prueba) | Resultado / pendientes |
 |---|---|---|---|---|
 | 09-12-2026 (antecedente) | Diseño S21 | Formalización conceptual de reglas por cultura y especie y propuesta de contrato CoreRPG. | [PR #267](https://github.com/robdor80/Videojuego_StarTrek/pull/267) | Diseño incorporado; desarrollo efectivo pendiente. |
-| 10-12-2026 | Control Maestro SISTEMAS | Alta de la ficha operativa de seguimiento. No se modifica la funcionalidad del sistema. | [PR #268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) | Registro abierto; desarrollo e integraciones por verificar. |
+| 10-12-2026 | Control Maestro SISTEMAS | Alta de la ficha operativa de seguimiento. No se modifica la funcionalidad del sistema. | [PR #268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) | Registro abierto y estructura #268 fusionada; desarrollo e integraciones por verificar. |
 | 10-12-2026 | Propietario / conversación S21 | S21.01: aprobación de especies y los seis bloques culturales, con 42 perfiles nominales (referencias geográficas históricas). España reducida a 5%; anglosajones 50% y resto de Europa 20%. | [poblaciones.v1.json](./poblaciones.v1.json) · commit `370341143cda1a5beff35fccdf5a172ee75da1c1` | PASS: sumas de cada nivel y 42 códigos únicos; sin prueba runtime. |
-
 | 10-12-2026 | Propietario / conversación S21 | Aclaración de Lore: Tierra unificada; no estados nacionales actuales. Los 42 perfiles solo determinan la tradición de nombres y apellidos. | [poblaciones.v1.json](./poblaciones.v1.json) · commit `1118cd7b5f9a02ec24dccaee00ea90239efcdccf` | PASS: pesos originales preservados, 42 estilos únicos; sin cambio funcional. |
 
 ## Decisiones, bloqueos y próximos pasos
