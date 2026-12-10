@@ -1,7 +1,7 @@
 # S05 — Organización de turnos, guardias y Servicio General
 
 **Fecha:** 10-12-2026  
-****Estado:** criterio organizativo, cuadrante 3×3 y dotación del puente aprobados en diseño; no implementados.nizativo aprobado por Control Maestro General según orden transmitida por el propietario el 10/12/2026; dimensionamiento del puente actualizado, pendiente de visto bueno específico.  
+**Estado:** criterio organizativo, cuadrante 3×3 y dotación del puente aprobados en diseño; no implementados.  
 **Alcance:** organización del servicio a bordo. No constituye una especificación de implementación ni una aprobación definitiva de dotaciones por clase.
 
 ## 1. Principio general
@@ -69,7 +69,7 @@ Primero se identifican los puestos ordinarios de guardia por dependencia, distin
 
 **Dotación base rotatoria = suma de plazas ordinarias asignadas a cada guardia de las dependencias × 6 turnos.**
 
-Si una dependencia necesita P plazas ordinarias por guardia, cada turno aporta P personas cualificadas y su dotación base es 6 × P. La cifra no incluye automáticamente refuerzos, jefaturas ni personal adicional de Servicio General. Los puestos no permanentes se dimensionan según actividad, no multiplicándolos por seis indiscriminadamente.
+Si una dependencia necesita P plazas ordinarias por guardia, cada turno aporta P personas cualificadas y su dotación base es 6 × P. La cifra no incluye automáticamente refuerzos, jefaturas ni personal adicional de Servicio General. Las plazas adicionales que no formen parte de la guardia ordinaria se dimensionan según actividad, sin multiplicarlas por seis indiscriminadamente.
 
 No se divide la población total de la nave entre seis: se parte de las necesidades de servicio, diferenciando los civiles, plazas de trabajo ordinario, especialistas y reservas. Se comprobará la cualificación por puesto y se evitará el doble conteo de personas que puedan actuar en varias dependencias. La cifra base no acredita por sí sola cobertura de vacaciones, permisos, bajas o emergencias. Si existe una carencia real se buscarán sustitutos válidos o se comunicará al mando; no se inventará personal.
 
