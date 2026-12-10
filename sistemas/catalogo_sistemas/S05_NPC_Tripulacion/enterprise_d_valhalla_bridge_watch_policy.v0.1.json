@@ -154,7 +154,19 @@
       "minimum_continuous_coverage": false,
       "primary_responsibility_es": "Detección, vigilancia y seguimiento de contactos",
       "complementary_training_es": "COMUNICACIONES; TÁCTICA para suplencia técnica breve, solo con habilitación real y permisos autorizados",
-      "ordinary_staff_per_team": 1
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "minimum_rank_id": "ensign",
+        "higher_ranks_allowed": true,
+        "mandatory_division_id": "sciences",
+        "required_professional_qualification_es": "Sensores",
+        "exact_qualification_id": "PENDING_CATALOG_MAPPING",
+        "qualification_required_before_assignment": true,
+        "actual_assignment_fitness_and_availability_required": true,
+        "bridge_temporary_command_qualification_required": false,
+        "communications_and_tactical_qualification_not_universal_assignment_requirements": true,
+        "note_es": "Alférez de Ciencias habilitado puede ser titular de Sensores; formación cruzada de otras consolas no crea permisos ni requisitos obligatorios universales."
+      }
     },
     {
       "station_id": "science",
@@ -216,6 +228,15 @@
         "candidate_scope": "SHORT_TECHNICAL_RELIEF_ONLY_WITH_ACTUAL_TACTICAL_CONSOLE_QUALIFICATION",
         "requires_sufficient_capabilities_for_current_critical_operations": true,
         "no_automatic_firing_or_command_authority": true
+      },
+      {
+        "absent": "sensors",
+        "candidate": "science",
+        "candidate_scope": "SHORT_TECHNICAL_RELIEF_ONLY_WITH_ACTUAL_SENSORS_CONSOLE_QUALIFICATION",
+        "requires_actual_sensor_qualification": true,
+        "requires_science_station_releasable_or_really_covered": true,
+        "no_automatic_ordinary_sensor_station_post": true,
+        "fallback": "qualified_available_general_service_or_other_real_person"
       }
     ],
     "tactical_internal_relief": "SENSORS_FIRST_IF_ACTUALLY_QUALIFIED_AVAILABLE_AND_STATION_RELEASABLE",
@@ -430,5 +451,40 @@
     "if_no_qualified_conn_relief": "SEEK_AVAILABLE_REAL_QUALIFIED_PERSON_OR_GENERAL_SERVICE; DO_NOT_LEAVE_CRITICAL_CONN_UNCOVERED",
     "extended_absence": "REQUEST_QUALIFIED_REPLACEMENT_FROM_GENERAL_SERVICE_OR_OTHER_AVAILABLE_CREW",
     "persistent_sick_leave": "REPLAN_EACH_FUTURE_SCHEDULED_WATCH"
+  },
+  "sensors_short_relief_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "preferred_internal_console_reliever": "science",
+    "requires": [
+      "actual_sensors_console_qualification",
+      "individual_authorized_temporary_assignment",
+      "current_fitness_and_availability",
+      "effective_handoff",
+      "science_station_releasable_or_really_covered",
+      "capacity_for_currently_critical_sensors_operations"
+    ],
+    "no_automatic_cross_qualification_for_any_officer": true,
+    "sensor_personnel_can_relieve": [
+      "communications",
+      "tactical"
+    ],
+    "other_stations_require_separate_specific_qualification_and_permissions": true,
+    "no_simultaneous_tactical_and_communications_or_sensor_station_occupation": true,
+    "sensors_contextually_critical_if_ordered": true,
+    "if_sensor_station_critical_or_science_not_releasable": "SEEK_OTHER_REAL_QUALIFIED_REPLACEMENT",
+    "long_absence": "REQUEST_QUALIFIED_REPLACEMENT_FROM_GENERAL_SERVICE_OR_OTHER_AVAILABLE_CREW",
+    "persistent_sick_leave": "REPLAN_EACH_FUTURE_SCHEDULED_WATCH"
+  },
+  "sensors_operational_doctrine": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "decision_ref": "sistemas/gameplay/ship_operations/sensor_resolution/enterprise_d_valhalla_sensor_superiority_v0.1.json",
+    "scope": "USS_ENTERPRISE_NCC_1701_D_REFIT_ONLY_WHEN_INSTALLED_AND_OPERATIVE",
+    "ordinary_contact_correct_complete_immediate_readout": true,
+    "no_random_ordinarily_false_reads_due_to_operator_rank": true,
+    "no_artificial_repeated_scan_grind": true,
+    "no_unrevealed_world_truth_or_classified_data": true,
+    "preserve_F06_sensor_menu_families": true,
+    "operational_results_shared_for_NPC_and_player": true,
+    "readiness_does_not_certify_implementation": true
   }
 }
