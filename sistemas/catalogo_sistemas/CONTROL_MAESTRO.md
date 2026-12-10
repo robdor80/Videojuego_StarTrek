@@ -12,12 +12,12 @@
 
 ## Estado del control (actualizado 10-12-2026)
 
-| Indicador | Registro al abrir la estructura |
+| Indicador | Estado actualizado 10-12-2026 |
 |---|---|
 | Sistemas del catálogo conceptual | **21** (S01–S21) |
 | Carpetas independientes con `CONTROL.md` | **21** creadas en PR #268 y fusionadas |
-| Sistemas terminados **acreditados por este control** | **0** (sin auditoría de cierre; no implica inexistencia de trabajos previos) |
-| Sistemas en creación **asignados a una conversación activa** | **1: S21** |
+| Sistemas cerrados en su **alcance SISTEMAS** | **1: S21 (datos JSON terminados, no generador funcional)**; los otros 20 siguen por verificar. |
+| Sistemas en creación **asignados a una conversación activa** | **0** tras el cierre de S21; autorizado preparar S05 como siguiente, sin iniciar desarrollo funcional. |
 | Integraciones CoreRPG **acreditadas por este control** | **0** (pendiente de conciliación) |
 | Integraciones Star Trek **acreditadas por este control** | **0** (pendiente de conciliación) |
 
@@ -47,7 +47,7 @@
 | [S18](./S18_Identidad_Accesos/CONTROL.md) | Identidad, autenticación y control de accesos | Por verificar | Por acreditar | Por acreditar |
 | [S19](./S19_Audio_Musica/CONTROL.md) | Audio, música y ambientación dinámica | Por verificar | Por acreditar | Por acreditar |
 | [S20](./S20_Voces_NPC/CONTROL.md) | Voz de NPC y gestión dinámica de recursos | Por verificar | Por acreditar | Por acreditar |
-| [S21](./S21_Generacion_Nombres/CONTROL.md) | Generación procedural de nombres de NPC | En curso (S21.01 y S21.02 datos aceptados; S21.03 datos elaborados) | Por acreditar | Por acreditar |
+| [S21](./S21_Generacion_Nombres/CONTROL.md) | Generación procedural de nombres de NPC | **CERRADO EN SISTEMAS (datos S21.01–S21.03)** | Pendiente, [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56) | Pendiente, [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56) |
 
 ## Fuentes históricas obligatorias
 
@@ -86,8 +86,11 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 
 | 10-12-2026 | S21.03: 200 bases vulcanas y reglas de formato/prefijos aprobadas; 1.800 combinaciones estáticas únicas. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas vulcanas](./S21_Generacion_Nombres/bibliotecas_vulcanas.v1.json) | PASS de estructura y reservas iniciales; revisión superior y traspaso a CoreRPG pendientes. Sin integración runtime. |
 
+| 10-12-2026 | Control Maestro General acepta el traspaso de S21 y cierra sus datos (S21.01–S21.03) en SISTEMAS; transfiere generador S21.04 y pruebas S21.05 a CoreRPG. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56) · PR #269/#270/#272 fusionadas | **1 sistema terminado en alcance de datos**, 0 integraciones acreditadas por este control; siguiente apertura preliminar autorizada: S05. |
+
 ## Próxima coordinación
 
 - Estructura inicial #268 ya fusionada. Revisar cada entrega nueva por su alcance, evidencias y dependencias con CoreRPG antes de autorizar su fusión.
-- S21 en curso: S21.01 y S21.02 incorporados; las 42 bibliotecas humanas se aceptan como datos suficientes por decisión autoral. S21.03 contiene datos vulcanos elaborados y pendientes de revisión superior; el generador funcional y su persistencia se desarrollarán posteriormente en CoreRPG. No certificar integración runtime ni cierre funcional antes de comprobarlos.
+- **S21 CERRADO EN SISTEMAS**: las tres bibliotecas/configuraciones JSON están fusionadas y aceptadas. CoreRPG [#56](https://github.com/robdor80/CoreRPG/issues/56) recibe S21.04–S21.05 como backlog diferido; no certificar integración runtime hasta evidencias reales.
+- **Siguiente sistema autorizado para apertura acotada: S05 (NPC y tripulación)**, por su relación con el desarrollo actual de NPC. Primero inventario de diseños/contratos existentes y fronteras con CoreRPG, Fxx, INV-10, S03/S06/S16 y HOST. No comenzar implementación, duplicar personalidad o generar otra planificación enorme sin revisión de Control Maestro General.
 - Conciliar progresivamente evidencias anteriores sin repetir auditorías generales.
