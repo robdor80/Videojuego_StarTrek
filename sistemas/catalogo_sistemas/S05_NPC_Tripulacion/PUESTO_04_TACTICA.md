@@ -1,6 +1,6 @@
 # S05 — Puesto 04/08: TÁCTICA
 
-**Fecha:** 10/12/2026. **Estado:** propuesta funcional y formación cruzada SENSORES → TÁCTICA aprobadas por el propietario para remisión a Control Maestro General; pendientes de su visto bueno. No implementado.  
+**Fecha:** 10/12/2026. **Estado:** **APROBADO EN DISEÑO** por Control Maestro General el 10/12/2026, incluida la formación cruzada SENSORES → TÁCTICA bajo requisitos de habilitación real y autoridad limitada. No implementado.  
 **Ámbito:** puente principal de la USS Enterprise NCC-1701-D modernizada (Valhalla, Galaxy Refit A2).  
 **Base:** [ocho puestos](./DOTACION_PUENTE_Y_CRITICIDAD.md), [política específica](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json), [cuadrante 3×3](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md); MANDO, OPS y CONN aprobados en diseño.
 
@@ -8,7 +8,7 @@
 
 TÁCTICA es el puesto responsable del armamento, escudos, defensa y coordinación táctica. Es una plaza de cobertura efectiva permanente.
 
-| Concepto | Requisito acordado con el propietario, pendiente de validación general |
+| Concepto | Requisito definitivo aprobado en diseño |
 |---|---|
 | Rango mínimo de titular ordinario | Teniente (`lieutenant`); admite rangos superiores |
 | División | Operaciones (`operations`), obligatoria para titular ordinario |
@@ -134,7 +134,7 @@ Formación profesional requerida propuesta: táctica espacial, armamento, defens
 
 ## 11. Relevo técnico breve SENSORES → TÁCTICA
 
-**Propuesta de formación cruzada adicional APROBADA POR EL PROPIETARIO el 10/12/2026, pendiente de visto bueno de Control Maestro General. No activar como política definitiva hasta dicho dictamen.**
+**Formación cruzada SENSORES → TÁCTICA APROBADA EN DISEÑO por propietario y Control Maestro General (10/12/2026).** Su ejecución no se considera implementada y no acredita que el personal ya tenga dicha habilitación.
 
 Se propone SENSORES como primera opción de relevo técnico interno de TÁCTICA por su familiaridad con contactos y seguimiento. Se añade formación complementaria específica en Táctica a la ya prevista para cubrir COMUNICACIONES. La familiaridad con sensores no es cualificación táctica: debe existir habilitación efectiva para las operaciones que asumirá, aptitud, disponibilidad y autorización válida.
 
@@ -142,7 +142,7 @@ Se propone SENSORES como primera opción de relevo técnico interno de TÁCTICA 
 - Si SENSORES es crítico, está cubriendo otra estación o carece de habilitación, no se deja desatendido ni se duplica su identidad; buscar otro candidato real cualificado. No imponer una cadena de relevos inviable.
 - Si no existe candidato interno, solicitar refuerzo cualificado y gestionar la carencia conforme a las reglas ya aprobadas. Ausencia prolongada: personal disponible de Servicio General u otra dotación, con requisitos de titular ordinario cuando se cubra la plaza durante el resto de la guardia. Baja persistente: reemplazo guardia por guardia, respetando aptitud, descansos y disponibilidad.
 - TÁCTICA no queda sin cobertura ordinaria ni se emplea como donante dejando otro puesto crítico sin atención. Los desplazamientos y relevos consumen tiempo; no hay doble asignación incompatible ni cambio permanente de turno.
-- Mantener la separación entre suplencia técnica limitada y titularidad ordinaria, como OPS y CONN. El rango mínimo de teniente y rama Operaciones son requisitos propuestos del titular ordinario; el alcance concreto y mínimo de rango de una suplencia técnica de SENSORES deben ser ratificados por Control General, sin presuponer autorización de fuego o cualificación completa de Seguridad.
+- **Decisión definitiva sobre suplencia técnica:** rango mínimo de teniente y división Operaciones aplican al **titular ordinario** de TÁCTICA. Para una **suplencia brevísima de consola** desde SENSORES no se exige automáticamente el rango o la división del titular, pero sí **habilitación táctica de consola comprobada**, formación en seguridad del puesto y reglas de enfrentamiento, autorización individual y aptitud efectiva. La habilitación tendrá que cubrir las acciones necesarias para **mantener realmente atendida la estación crítica en la situación de ese momento**: si no permite una respuesta táctica indispensable, no se contará como cobertura suficiente. Operar la consola no crea cargo de titular TÁCTICA ni de jefe de Seguridad; **tampoco autoriza a disparar** por sí mismo. Cualquier fuego requiere habilitación para armas/operación concreta, autoridad de mando o legítima defensa aplicable, validaciones de sistemas y reglas de enfrentamiento vigentes. Formación y permisos se verifican por persona y momento, nunca se infieren de trabajar en SENSORES.
 
 La propuesta resuelve un hueco de formación cruzada en diseño, pero no acredita que cada turno tenga ya personal con esa habilitación ni cubre todas las ausencias simultáneas. La suficiencia de la dotación se verificará cuando estén definidos los ocho puestos y los refuerzos.
 
@@ -150,4 +150,4 @@ La propuesta resuelve un hueco de formación cruzada en diseño, pero no acredit
 
 Star Trek fija puestos, formación, requisitos, normas específicas y competencias. CoreRPG conserva identidad, cualificaciones, disponibilidad, órdenes, autoridad, decisiones y consecuencias persistentes; S09 resuelve el dominio de combate, S18 aporta identidad/accesos, HOST y UE representan el estado autorizado. Reutilizar contratos de F04/F05/F11 y no duplicar motores.
 
-**Solicitud a Control Maestro General:** validar ficha completa TÁCTICA, requisitos de titular (teniente, Operaciones, formación Táctica y Seguridad), compatibilidad con jefe de Seguridad, autonomía y límites, y formación cruzada SENSORES → TÁCTICA aprobada por el propietario. Precisar alcance de la habilitación técnica breve y requisitos de rango si procede. Solo tras dictamen favorable se actualizará como regla definitiva de la matriz. Pendientes técnicos: identificadores de cualificación, permisos LCARS, disponibilidad real de sistemas, integración CoreRPG/S09 y pruebas. No iniciar COMUNICACIONES hasta visto bueno de TÁCTICA. Sin Codex, implementación ni pruebas funcionales nuevas.
+**DICTAMEN DE CONTROL MAESTRO GENERAL — APROBADO EN DISEÑO (10/12/2026):** aceptados requisitos de titular (mínimo teniente, Operaciones, Táctica y Seguridad), funciones, límites de autoridad/uso de fuerza, compatibilidad del jefe de Seguridad y **SENSORES → TÁCTICA como primera opción condicionada de relevo breve**. No suponer que la formación de SENSORES basta, no otorgar fuego automático ni mantener la estación como cubierta si no se pueden ejercer las funciones críticas necesarias. Pendientes técnicos no bloqueantes de diseño: identificadores de cualificación, permisos LCARS, disponibilidad real de sistemas, integración CoreRPG/S09/S18 y pruebas. **S05 autorizado a preparar COMUNICACIONES 05/08**. Sin Codex ni implementación; la PR permanece Draft.
