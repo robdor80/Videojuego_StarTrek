@@ -110,6 +110,8 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 
 | 10-12-2026 | **S05 — Cobertura de ausencias aprobada por el propietario:** minutos/aseo mediante relevo interno cualificado; baja larga mediante refuerzo cualificado desde Servicios Generales u otra dotación disponible, para el resto de la guardia y cada guardia futura programada mientras dure la baja. Puede rotar el sustituto, respetando descansos; sin suplencias en días libres ni traslados definitivos de turno. | [S05 dotación y ausencias](./S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md) · [Contrato Valhalla](./S05_NPC_Tripulacion/enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | MANDO/OPS cerrados en diseño; CONN 03/08 autorizado. Sin implementación funcional. |
 
+| 10-12-2026 | **S05 — CONN 03/08:** el propietario fija alférez y rama Mando como mínimos para titulares ordinarios, con habilitación real de pilotaje/navegación; destino formativo de oficiales jóvenes. Cambios de rama futuros formales. Una suplencia de minutos por COMUNICACIONES habilitada no convierte al sustituto en titular de CONN ni requiere cambiar de rama. | [Dotación S05](./S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md) · [Contrato Valhalla](./S05_NPC_Tripulacion/enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Solo requisitos aprobados; ficha funcional CONN pendiente, no runtime. |
+
 ## Próxima coordinación
 
 - Estructura inicial #268 ya fusionada. Revisar cada entrega nueva por su alcance, evidencias y dependencias con CoreRPG antes de autorizar su fusión.
