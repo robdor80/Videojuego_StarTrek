@@ -17,7 +17,7 @@
 | Sistemas del catálogo conceptual | **21** (S01–S21) |
 | Carpetas independientes con `CONTROL.md` | **21** creadas en PR #268 y fusionadas |
 | Sistemas cerrados en su **alcance SISTEMAS** | **1: S21 (datos JSON terminados, no generador funcional)**; los otros 20 siguen por verificar. |
-| Sistemas en creación **asignados a una conversación activa** | **0** tras el cierre de S21; autorizado preparar S05 como siguiente, sin iniciar desarrollo funcional. |
+| Sistemas en creación **asignados a una conversación activa** | **1: S05**, exclusivamente análisis y propuesta de apertura; sin iniciar desarrollo funcional. |
 | Integraciones CoreRPG **acreditadas por este control** | **0** (pendiente de conciliación) |
 | Integraciones Star Trek **acreditadas por este control** | **0** (pendiente de conciliación) |
 
@@ -31,7 +31,7 @@
 | [S02](./S02_Interaccion_LCARS/CONTROL.md) | Interacción e interfaces LCARS | Por verificar | Por acreditar | Por acreditar |
 | [S03](./S03_Universo_Vivo/CONTROL.md) | Universo Vivo | Por verificar | Por acreditar | Por acreditar |
 | [S04](./S04_Personaje_Carrera/CONTROL.md) | Protagonista y carrera | Por verificar | Por acreditar | Por acreditar |
-| [S05](./S05_NPC_Tripulacion/CONTROL.md) | NPC y tripulación | Por verificar | Por acreditar | Por acreditar |
+| [S05](./S05_NPC_Tripulacion/CONTROL.md) | NPC y tripulación | Análisis inicial realizado; pendiente de aprobación general | Por acreditar | Por acreditar |
 | [S06](./S06_Relaciones/CONTROL.md) | Relaciones sociales | Por verificar | Por acreditar | Por acreditar |
 | [S07](./S07_Misiones_Narrativa/CONTROL.md) | Misiones y narrativa | Por verificar | Por acreditar | Por acreditar |
 | [S08](./S08_Vuelo_Navegacion/CONTROL.md) | Vuelo y navegación | Por verificar | Por acreditar | Por acreditar |
@@ -88,9 +88,11 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 
 | 10-12-2026 | Control Maestro General acepta el traspaso de S21 y cierra sus datos (S21.01–S21.03) en SISTEMAS; transfiere generador S21.04 y pruebas S21.05 a CoreRPG. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56) · PR #269/#270/#272 fusionadas | **1 sistema terminado en alcance de datos**, 0 integraciones acreditadas por este control; siguiente apertura preliminar autorizada: S05. |
 
+| 10-12-2026 | Conversación S05: informe de apertura, inventario reutilizable y propuesta de seis etapas; publicación documental solicitada por el propietario. | [S05 CONTROL](./S05_NPC_Tripulacion/CONTROL.md) · [Informe](./S05_NPC_Tripulacion/INFORME_APERTURA_2026-12-10.md) · rama `sistemas/s05-informe-apertura-20261210` | Pendiente de aprobación del Control Maestro General; sin implementación ni nuevas pruebas; integraciones no acreditadas. |
+
 ## Próxima coordinación
 
 - Estructura inicial #268 ya fusionada. Revisar cada entrega nueva por su alcance, evidencias y dependencias con CoreRPG antes de autorizar su fusión.
 - **S21 CERRADO EN SISTEMAS**: las tres bibliotecas/configuraciones JSON están fusionadas y aceptadas. CoreRPG [#56](https://github.com/robdor80/CoreRPG/issues/56) recibe S21.04–S21.05 como backlog diferido; no certificar integración runtime hasta evidencias reales.
-- **Siguiente sistema autorizado para apertura acotada: S05 (NPC y tripulación)**, por su relación con el desarrollo actual de NPC. Primero inventario de diseños/contratos existentes y fronteras con CoreRPG, Fxx, INV-10, S03/S06/S16 y HOST. No comenzar implementación, duplicar personalidad o generar otra planificación enorme sin revisión de Control Maestro General.
+- **S05 (NPC y tripulación):** análisis de apertura realizado y [propuesta publicada](./S05_NPC_Tripulacion/INFORME_APERTURA_2026-12-10.md). Pendiente de aprobación del Control Maestro General y autorización de S05.01. No comenzar implementación ni duplicar competencias.
 - Conciliar progresivamente evidencias anteriores sin repetir auditorías generales.
