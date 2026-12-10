@@ -41,7 +41,17 @@
       "minimum_continuous_coverage": true,
       "primary_responsibility_es": "Dirección operativa de la guardia y decisiones",
       "complementary_training_es": "Dirección y coordinación del puente",
-      "ordinary_staff_per_team": 1
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "minimum_rank_id": "lieutenant_commander",
+        "higher_ranks_allowed": true,
+        "commander_rank_eligible_without_executive_officer_position": true,
+        "command_qualification_id": "command_qualified",
+        "requires_actual_assignment": true,
+        "requires_current_fitness_and_authorization": true,
+        "executive_officer_appointment_not_implied": true,
+        "note_es": "Teniente comandante es el mínimo, no el único rango: un comandante puede ocupar MANDO de guardia sin ser primer oficial. Rango, cargo institucional y autoridad efectiva son distintos."
+      }
     },
     {
       "station_id": "ops",
