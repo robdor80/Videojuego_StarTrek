@@ -94,6 +94,8 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 
 | 10-12-2026 | Orden del Control Maestro General: organización de seis departamentos críticos aprobada; propietario revisa el puente a ocho puestos por turno, 48 de base, CONN con comunicaciones y criticidad dinámica bajo mando autorizado. | [S05 — Puente](./S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Pendiente de visto bueno específico del puente; Ingeniería y demás departamentos pendientes. Sin implementación. |
 
+| 10-12-2026 | Decisión expresa del propietario S05: el puente de la Enterprise-D modernizada tiene definitivamente ocho puestos, sin contabilizar capitán, primer oficial ni consejero/a (si existe); no se reemplaza por plantilla Galaxy histórica de nueve estaciones. | [S05 — Puente](./S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Registrada preferencia definitiva del propietario (8 puestos × 6 turnos = 48 rotatorios); evaluación de idoneidad/aceptación superior pendiente; no integración. |
+
 ## Próxima coordinación
 
 - Estructura inicial #268 ya fusionada. Revisar cada entrega nueva por su alcance, evidencias y dependencias con CoreRPG antes de autorizar su fusión.
