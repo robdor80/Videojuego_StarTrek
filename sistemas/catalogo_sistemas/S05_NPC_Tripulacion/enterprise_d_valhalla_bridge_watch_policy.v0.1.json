@@ -203,7 +203,7 @@
       "complementary_training_es": "OPS cuando esté habilitado",
       "ordinary_staff_per_team": 1,
       "assignment_requirements": {
-        "status": "PROPOSED_PENDING_GENERAL_APPROVAL",
+        "status": "DESIGN_APPROVED_NOT_RUNTIME",
         "minimum_rank_id": "lieutenant",
         "higher_ranks_allowed": true,
         "mandatory_division_id": "operations",
@@ -218,7 +218,7 @@
         "bridge_temporary_command_qualification_required": false,
         "ops_cross_qualification_not_universal_assignment_requirement": true,
         "engineering_chief_position_not_required": true,
-        "note_es": "Propuesta de titular mínimo teniente con experiencia operativa acreditada según F11; la criticidad sigue siendo contextual. Pendiente aprobación general; no es autorización runtime."
+        "note_es": "Titular ordinario: mínimo teniente de Operaciones, especialidad Ingeniería, cualificación profesional vigente, experiencia operativa pertinente acreditada con F11 y evaluación profesional favorable. La criticidad es contextual; no autoriza mando ni ejecución fuera de permisos."
       }
     }
   ],
@@ -569,7 +569,7 @@
     "runtime_qualification_evaluation_implementation_pending": true
   },
   "engineering_experience_accreditation_policy": {
-    "status": "PROPOSED_PENDING_GENERAL_APPROVAL",
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
     "authoritative_evidence_model_ref": "sistemas/gameplay/careers/starfleet_service/professional_evidence_model.json",
     "career_rules_ref": "sistemas/gameplay/careers/starfleet_service/career_progression_rules.json",
     "dossier_evidence_types": [
@@ -617,5 +617,29 @@
     "no_favoritism_as_substitute_for_evidence": true,
     "technical_outcome_ids_not_created": true,
     "runtime_qualification_evaluation_implementation_pending": true
+  },
+  "engineering_bridge_scope_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "engineering_bridge_station_id": "engineering_aux",
+    "bridge_engineering_focus": [
+      "technical_telemetry",
+      "damage_assessment",
+      "propulsion_and_power_generation_health",
+      "technical_limits_and_feasibility",
+      "authorized_remote_technical_actions",
+      "coordination_with_main_engineering"
+    ],
+    "ops_remains_authority_for": "mission_resource_priorities_and_power_allocations_within_delegated_scope",
+    "command_remains_authority_for": "higher_mission_risks_and_out_of_scope_priorities",
+    "main_engineering_retains": [
+      "hands_on_technical_work",
+      "department_team_management",
+      "maintenance_and_repairs_under_its_competence"
+    ],
+    "ordinary_post_does_not_confer_command_or_chief_engineer_role": true,
+    "technical_action_requires": "ACTUAL_CAPABILITY_PERMISSION_AND_VALID_AUTHORITY",
+    "engineering_station_contextually_critical": true,
+    "brief_ops_console_relief_requires": "ACTUAL_OPS_TECHNICAL_QUALIFICATION_AVAILABILITY_AND_AUTHORIZATION_NO_SECOND_IN_COMMAND",
+    "extended_absence": "REQUEST_AVAILABLE_QUALIFIED_REPLACEMENT_FROM_GENERAL_SERVICE_OR_OTHER_PERSONNEL_PER_SCHEDULED_WATCH"
   }
 }
