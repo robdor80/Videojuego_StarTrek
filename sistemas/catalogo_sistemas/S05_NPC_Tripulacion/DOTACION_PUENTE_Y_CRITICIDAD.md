@@ -56,6 +56,20 @@ El oficial al mando autoriza ausencias ordinarias, verifica criticidad efectiva 
 
 El relevo y el desplazamiento consumen tiempo; no hay dos asignaciones presenciales incompatibles ni duplicación de NPC. Se transmite información conocida y tareas pendientes. La sustitución no cambia la pertenencia habitual al turno. El Servicio General proporciona refuerzo cualificado y disponible, sin doble conteo ni garantía ficticia de cobertura.
 
+## 4 bis. Dos modalidades de cobertura de ausencias — decisión autoral definitiva (10/12/2026)
+
+**A. Ausencia brevísima o de minutos, con retorno inmediato previsto.** Se resuelve **dentro de los ocho oficiales de la misma guardia** mediante formación cruzada real, criticidad efectiva y relevos autorizados. Ejemplo: MANDO acude al aseo situado junto al puente; OPS ya habilitado pasa a MANDO y CIENCIA habilitada cubre temporalmente la consola técnica OPS. El reemplazo de CIENCIA **no se convierte en segundo al mando**, no asume la titularidad ordinaria de OPS ni la cualificación de mando. Cuando vuelve MANDO, se restituyen de forma ordenada los puestos. Mientras se ocupa MANDO, su ocupante temporal no puede abandonar simultáneamente el puente para una ausencia voluntaria: no se liberan dos puestos críticos sin soluciones reales. El ejemplo de un único aseo ocupado es ilustrativo; no se añade un gestor complejo de aseos o restricciones biológicas artificiales.
+
+**B. Ausencia prolongada, indisposición o imposibilidad de terminar una guardia.** Si MANDO u otro titular debe abandonar el puesto durante el resto de la guardia (por ejemplo, enferma tras 2 de 8 horas y quedan 6), **activar una sustitución formal de duración suficiente, normalmente desde Servicios Generales u otro profesional apto y disponible**. Para MANDO hay dos vías válidas:
+1. Llega **un oficial cualificado para MANDO** que asume la plaza hasta el relevo ordinario; OPS continúa en su estación.
+2. El titular de **OPS pasa a ejercer MANDO** con relevo autorizado y **un oficial cualificado para OPS llega de refuerzo** para cubrir su consola hasta el relevo ordinario.
+
+Mientras llega el relevo externo puede aplicarse el encadenamiento interno **solo como cobertura transitoria segura** (OPS → MANDO; CIENCIA/INGENIERÍA habilitada → controles OPS). No se mantiene por inercia durante horas una cobertura improvisada que vacíe permanentemente otras estaciones y perjudique su función normal. La baja no altera la adscripción del titular a su turno; se comprueban disponibilidad, aptitud, descanso y cualificación del refuerzo. El Servicio General no es una reserva infinita. Si no hay refuerzo real, se declara la carencia y se escala, sin inventar cobertura.
+
+**Criterio de selección:** duración y retorno previsibles, motivo médico/operativo, criticidad actual, cualificaciones, turnos y recursos reales. No fijar un umbral artificial universal de cinco o diez minutos; si una ausencia inicialmente breve se prolonga, **se reclasifica** y se activa el relevo de larga duración. Una emergencia médica no se retiene artificialmente por falta de relevo: se presta asistencia y se usa la cadena de contingencia. Una sola persona ejerce MANDO efectivo en cada instante, y la cobertura técnica de OPS no concede automáticamente segunda autoridad de guardia.
+
+Estas reglas son específicas de la guardia de Valhalla; **CoreRPG** será el responsable de los mecanismos genéricos de disponibilidad, agenda, sustitución y persistencia cuando se integren. No añaden plazas a los 48 del puente ni alteran el 3×3.
+
 ## 5. Guardias y dotación acumulada
 
 Se mantiene íntegramente el [cuadrante 3×3 aprobado](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md): Mañana → Tarde → Noche → Saliente → Libre → Libre; seis turnos estables, tres guardias de ocho horas y relevos coordinados de todos los servicios críticos. No se modifica la tabla temporal ni su interpretación de medianoche.
