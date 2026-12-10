@@ -113,7 +113,19 @@ MANDO es siempre crítico. Para una ausencia ordinaria, el titular de OPS (cuyos
 
 El mando efectivo debe evaluar y puede elevar temporalmente la criticidad de COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA. No puede rebajar MANDO, OPS, CONN ni TÁCTICA. Una estación elevada no presta personal si queda desatendida; motivo, autoridad y vigencia/revisión quedan registrados. Si surge criticidad durante una ausencia, se procura recuperar cobertura; si no es posible se declara la carencia real. Si no existe relevo apto, se recurre a Servicio General u otro profesional disponible y habilitado; no se inventan NPC. Una urgencia o incapacidad se gestiona conforme al estado real y reglas de sucesión, sin fingir cobertura.
 
-## 10. Reutilización y revisión
+## 10. Autoridad de visitantes y verificación del relevo — APROBADO
+
+En el puente, **rango, cargo, destino, cualificación, nombramiento y mando efectivo son cosas distintas**. Un comandante de otro departamento puede tener mayor rango que el teniente comandante que ejerce MANDO, pero **no se sienta ni lo releva** por rango, aunque tenga cualificación de puente. El titular conserva su asiento y su autoridad hasta una transferencia válida. Un comandante cualificado y formalmente destinado a MANDO puede ocupar ese puesto **sin ser primer oficial**.
+
+El capitán o el primer oficial, en el ejercicio de su competencia institucional, pueden asumir el mando del puente. Al hacerlo, el titular de guardia informa de la situación y cede mando y asiento de forma efectiva. **Si solo entran a consultar o visitar el puente, su presencia no crea automáticamente un relevo**. Sigue existiendo un solo mando operativo efectivo y los ocho puestos rotatorios no aumentan.
+
+**No fiarse de la palabra del solicitante.** Antes de ceder el mando a un tercero, el oficial verifica, mediante la computadora o una orden recibida por canal autenticado, quién ha autorizado la cesión, a quién, en qué ámbito y hasta cuándo; se contrastan identidad, cualificación, rango exigido, aptitud, designación y revocaciones. Una orden verbal del capitán autenticado también puede originar la autorización, sin burocracia ficticia, **pero no basta que el visitante diga «me envía el capitán»**.
+
+La autorización y la transferencia efectiva son acontecimientos diferentes: hasta completar relevo e información de servicio, no cambia el responsable efectivo. Se preserva la cobertura de OPS y las demás estaciones críticas. Ante denegación, caducidad o verificación imposible se mantiene MANDO y se solicita confirmación, salvo aplicación legítima de protocolos de sucesión/emergencia; éstos también requieren justificación y registro. No se inventan permisos ni transferencias por un asistente de IA.
+
+Procedimiento transversal aprobado: [Verificación y relevo de autoridad](../../gameplay/chain_of_command/VERIFICACION_Y_RELEVO_DE_AUTORIDAD_2026-12-10.md). Su uso por otros departamentos respeta sus propias competencias y no generaliza permisos de puente.
+
+## 11. Reutilización y revisión
 
 - [F04 — autoridad y nombramientos](../../../proyecto/docs/roadmap/master/fases/F04/MANDO_NOMBRAMIENTOS_P03.md): diferencia mando permanente, mando de guardia y sucesión/delegación.
 - [Protocolo de informes](../../gameplay/chain_of_command/bridge_watch_reporting_protocol_v0.1.md): destinatario es el mando efectivo, no siempre capitán.
@@ -122,4 +134,6 @@ El mando efectivo debe evaluar y puede elevar temporalmente la criticidad de COM
 
 Star Trek define puestos, mínimos de rango, formación, protocolos y reglas de Flota. CoreRPG decide y persiste identidades, cualificaciones, habilitaciones, autoridad efectiva, acciones, agendas, sustituciones y consecuencias. HOST y Unreal consumen y representan estado autorizado. No se crea un motor nuevo de mando ni se certifica que las capacidades pendientes existan en runtime.
 
-**Decisión posterior del propietario y Control Maestro General:** queda fijado que todo titular de OPS tiene rango mínimo teniente, cualificación de OPS y de mando temporal como requisitos obligatorios de acceso al puesto; no se redactará la ficha OPS como si su habilitación de mando fuera opcional. Se mantiene la diferencia entre estar cualificado y ejercer efectivamente la autoridad (designación/relevo). Pendientes: habilitaciones concretas de otros puestos, matriz final de sustitución táctica, permisos técnicos LCARS y ejecución integrada. No se inicia OPS hasta el visto bueno de MANDO; no se estudian otros departamentos. Sin Codex, implementación ni pruebas funcionales nuevas.
+**MANDO: DISEÑO APROBADO POR CONTROL MAESTRO GENERAL (10/12/2026)**, incluidos mínimos de rango, autoridad efectiva, verificación y relevo. **Autorizado S05 a continuar por OPS (02/08)** de uno en uno. Sin implementación funcional.
+
+**Decisión posterior del propietario y Control Maestro General:** queda fijado que todo titular de OPS tiene rango mínimo teniente, cualificación de OPS y de mando temporal como requisitos obligatorios de acceso al puesto; no se redactará la ficha OPS como si su habilitación de mando fuera opcional. Se mantiene la diferencia entre estar cualificado y ejercer efectivamente la autoridad (designación/relevo). Pendientes: habilitaciones concretas de otros puestos, matriz final de sustitución táctica, permisos técnicos LCARS y ejecución integrada. El visto bueno de MANDO está concedido; OPS es el siguiente puesto autorizado, sin iniciar otros departamentos. Sin Codex, implementación ni pruebas funcionales nuevas.
