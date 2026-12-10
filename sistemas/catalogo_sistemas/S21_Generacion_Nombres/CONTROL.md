@@ -2,14 +2,14 @@
 
 **Control operativo iniciado:** 10-12-2026. **Responsable del seguimiento:** conversación SISTEMAS (Control Maestro).  
 **Conversación de desarrollo:** S21 — Generación procedural de nombres (asignada 10-12-2026).  
-**Rama del desarrollo:** `sistemas/s21-poblaciones-20261210`, basada en la estructura de la PR #268, ya fusionada; entrega S21.01 propuesta en PR #269.
+**Rama del desarrollo:** `sistemas/s21-bibliotecas-humanas-20261210`; S21.01 fusionado en [PR #269](https://github.com/robdor80/Videojuego_StarTrek/pull/269).
 
 ## Situación verificable
 
 | Dimensión | Estado | Evidencia / condición de actualización |
 |---|---|---|
 | Sistema catalogado y concepto | Aprobado conceptualmente | Ficha original enlazada más abajo. |
-| Creación independiente | **En curso** | S21.01 aprobado por propietario; configuración registrada; S21.02 pendiente. |
+| Creación independiente | **En curso** | S21.01 fusionado; S21.02 en curso: dimensiones aprobadas, seis bibliotecas A elaboradas. |
 | Creación terminada | **No acreditada por este control** | Entregables, pruebas pertinentes y aceptación documentada. |
 | Integración CoreRPG | **Por acreditar** | Contratos, código consumidor, validación y PR/commit verificables. |
 | Integración Star Trek | **Por acreditar** | Evidencia de uso funcional real en el juego, no solo diseño. |
@@ -37,6 +37,8 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 | 10-12-2026 | Propietario / conversación S21 | S21.01: aprobación de especies y los seis bloques culturales, con 42 perfiles nominales (referencias geográficas históricas). España reducida a 5%; anglosajones 50% y resto de Europa 20%. | [poblaciones.v1.json](./poblaciones.v1.json) · commit `370341143cda1a5beff35fccdf5a172ee75da1c1` | PASS: sumas de cada nivel y 42 códigos únicos; sin prueba runtime. |
 | 10-12-2026 | Propietario / conversación S21 | Aclaración de Lore: Tierra unificada; no estados nacionales actuales. Los 42 perfiles solo determinan la tradición de nombres y apellidos. | [poblaciones.v1.json](./poblaciones.v1.json) · commit `1118cd7b5f9a02ec24dccaee00ea90239efcdccf` | PASS: pesos originales preservados, 42 estilos únicos; sin cambio funcional. |
 
+| 10-12-2026 | Propietario / conversación S21 | S21.02 autorizado y dimensionamiento A/B/C/D aprobado: 50/50/100, 30/30/60, 20/20/40, 15/15/30 respectivamente (masculinos/femeninos/apellidos). Primer lote editorial A: US, GB, CA, AU, IE, NZ. | [bibliotecas_humanas.v1.json](./bibliotecas_humanas.v1.json) · commit `d283ea7be177407d523d8db8055f41b0a50be2d1` | PASS: 42 códigos objetivo coinciden con S21.01; 6×200 entradas sin duplicados internos por lista. Pendientes 36 estilos, revisión editorial y contrato runtime. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S21, según su ficha oficial.
@@ -44,7 +46,8 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 - **S21.01:** datos aprobados por propietario: Enterprise y Federación por defecto 95% humanos/5% vulcanos; localizaciones vulcanas 100% vulcanos. Otras especies desactivadas por defecto. Los pesos se aplican a nuevas identidades, no a personajes existentes o predefinidos.
 - **Precedencia autoral 10-12-2026:** los términos «país», «nacionalidad» y «origen» de la ficha histórica #267 se interpretan, para el generador humano S21, exclusivamente como referencias a tradiciones nominales. Tierra unificada y Federación; no modelar estados actuales ni deducir ciudadanía, lugar de nacimiento, apariencia, idioma, personalidad o capacidades del estilo. CoreRPG conserva la autoridad sobre la identidad y demás datos. Todos los porcentajes se mantienen.
 - **Formato técnico provisional:** JSON versionado con pesos relativos al padre y códigos históricos ISO alfa-2 como identificadores editoriales de estilos nominales, no de ciudadanía. No es aún contrato de CoreRPG; los bloques son agrupaciones de diseño, no categorías étnicas ni inferencias de apariencia. Las localizaciones pueden sobrescribir las plantillas.
-- **Próximo paso:** S21.02, acordar tamaño de bibliotecas humanas y revisar datos/código reutilizables antes de crear listas. S21.03 vulcanos; S21.04 generador; S21.05 pruebas y entrega. Aprobación definitiva del sistema reservada a los controles superiores.
+- **S21.02:** objetivo 4.200 entradas (1.050 masculinas, 1.050 femeninas, 2.100 apellidos) distribuidas entre 42 estilos. Primer lote A de 1.200 entradas, selección editorial sin frecuencias estadísticas. Combinaciones teóricas brutas 127.800 antes de restricciones, coincidencias y reservas. Canadá tiene subperfiles en/fr, pesos internos pendientes (no deducirlos de los tamaños); estilos de AU/NZ cubren tradición anglófona, no todas las tradiciones de esos lugares. Las búsquedas GitHub `surname`, `nombres`, `name_generator` no devolvieron coincidencias; no prueban ausencia de código anterior. README de CoreRPG confirma frontera Core/Content Pack; no se modificó el núcleo.
+- **Próximo paso:** completar los niveles B, C y D y revisión editorial de los 42 estilos, incluyendo reglas de emparejamiento cultural, grafías y nombres protegidos. No activar generación con catálogo incompleto. S21.03 vulcanos; S21.04 generador; S21.05 pruebas y entrega. Aprobación definitiva del sistema reservada a los controles superiores.
 
 ## Avisos al Control Maestro absoluto del videojuego
 
