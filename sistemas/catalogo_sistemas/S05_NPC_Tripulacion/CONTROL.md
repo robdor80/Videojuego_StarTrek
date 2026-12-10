@@ -46,11 +46,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Propietario (decisión expresa) | Confirma de forma definitiva ocho puestos para el puente de la Enterprise-D modernizada, descarta sustituirlos por las nueve estaciones de la plantilla Galaxy y excluye al capitán, primer oficial y consejero/a (si existe) del conteo de estaciones y de los 48 rotatorios. | [Dotación definitiva propuesta](./DOTACION_PUENTE_Y_CRITICIDAD.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Decisión autoral registrada; pendiente evaluación/autorización superior; sin modificar plantilla Galaxy ni código. |
 
+| 10-12-2026 | Propietario y Control Maestro General | **Aprobación definitiva del cuadrante 3×3** de Valhalla: M→T→N→Saliente→Libre→Libre, seis turnos estables, tres guardias de ocho horas y cobertura diaria sin huecos. | [Cuadrante formalizado](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Patrón laboral fijado en diseño. Pendientes vacaciones/bajas, refuerzos y ejecución CoreRPG; sin implementación. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General debe revisar la configuración definitiva elegida por el propietario para el puente (8/48, sin capitán, primer oficial ni consejero/a), su jerarquía, sustituciones y criticidad dinámica. No iniciar Ingeniería principal hasta visto bueno; cuadrante exacto y refuerzos pendientes. Sin implementación.
+- **Próximo paso:** Control Maestro General debe revisar la configuración definitiva elegida por el propietario para el puente (8/48, sin capitán, primer oficial ni consejero/a), su jerarquía, sustituciones y criticidad dinámica. El puente ha recibido dictamen favorable de diseño; cuadrante 3×3 aprobado. Ingeniería principal puede estudiarse a continuación. Pendientes refuerzos, vacaciones, bajas e implementación. Sin desarrollo funcional.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
