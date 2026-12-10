@@ -20,6 +20,7 @@
 - [Organización de turnos, guardias y Servicio General](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md): criterio organizativo aprobado por Control Maestro General según orden transmitida el 10/12/2026.
 - [Dimensionamiento del puente y criticidad dinámica](./DOTACION_PUENTE_Y_CRITICIDAD.md): ocho puestos y 48 profesionales rotatorios aprobados definitivamente por propietario y Control Maestro General; capitán, primer oficial y consejero/a excluidos del conteo.
 - [Contrato específico de Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json): diseño aprobado, no runtime.
+- [Puesto 01 — MANDO](./PUESTO_01_MANDO.md): ficha funcional y rangos mínimos acordados con el propietario, pendientes de dictamen general.
 
 - [Ficha conceptual aprobada](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
 - [Catálogo y precedencia S01–S21](../../../proyecto/docs/sistemas/README.md).
@@ -51,11 +52,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Propietario y Control Maestro General | Aprobación definitiva de MANDO, OPS, CONN, TÁCTICA, COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA; OPS segundo habitual, COMUNICACIONES independiente, matriz de formación cruzada y criticidad aprobadas. Sustituye propuestas anteriores. | [Dotación](./DOTACION_PUENTE_Y_CRITICIDAD.md) · [contrato](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | 8/48 y 3×3 aprobados documentalmente; pendientes funciones detalladas, habilitación táctica complementaria y runtime. |
 
+| 10-12-2026 | Propietario y conversación S05 | Definir MANDO: responsabilidades, información, tareas, autoridad, emergencias, coordinación, formación y sustitución. Titular mínimo teniente comandante; sustituto temporal mínimo teniente habilitado. | [Ficha MANDO](./PUESTO_01_MANDO.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Remitido para análisis general; no iniciar OPS hasta visto bueno. Sin implementación. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** definir y revisar exclusivamente las funciones de MANDO, después OPS, CONN, TÁCTICA, COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA, una por una. No estudiar Ingeniería principal hasta completar el puente. Sin implementación.
+- **Próximo paso:** Control Maestro General debe revisar [MANDO](./PUESTO_01_MANDO.md). Tras su visto bueno, estudiar exclusivamente OPS y después las restantes estaciones una a una. Sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
