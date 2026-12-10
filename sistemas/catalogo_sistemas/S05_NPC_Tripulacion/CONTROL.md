@@ -22,6 +22,7 @@
 - [Contrato específico de Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json): diseño aprobado, no runtime.
 - [Puesto 01 — MANDO](./PUESTO_01_MANDO.md): aprobado en diseño por Control Maestro General.
 - [Puesto 02 — OPS](./PUESTO_02_OPS.md): **APROBADO en diseño**; mínimo teniente, cualificación OPS y mando temporal para titulares; relevo técnico temporal distinto de segundo al mando.
+- [Puesto 03 — CONN](./PUESTO_03_CONN.md): requisitos de acceso aprobados; ficha funcional remitida a validación general.
 
 - [Ficha conceptual aprobada](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
 - [Catálogo y precedencia S01–S21](../../../proyecto/docs/sistemas/README.md).
@@ -69,11 +70,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Propietario y Control Maestro General | **CONN 03/08 — requisitos de acceso aprobados:** alférez como mínimo y división Mando obligatoria para el titular ordinario, más cualificación real de pilotaje/navegación. Destino formativo para jóvenes oficiales; cambio de rama posible con traslado y capacitación, no por ascenso automático. Se mantiene la cobertura de minutos desde COMUNICACIONES habilitada, sin exigir cambio de rama para suplencia técnica. | [Dotación](./DOTACION_PUENTE_Y_CRITICIDAD.md) · [Política Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | **Requisitos CONN cerrados en diseño; funciones detalladas pendientes de S05**. Sin implementación. |
 
+| 10-12-2026 | Propietario y conversación S05 | Definición funcional CONN 03/08: pilotaje/navegación, modalidades, tareas, autonomía y límites, órdenes, emergencias, coordinación S11, formación, carrera y relevos. Se reutilizan contratos de Navegación existentes y catálogo Flota (división `command`). | [Ficha CONN](./PUESTO_03_CONN.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Remitido para validación general; pendiente identificador técnico de cualificación de vuelo, permisos y capacidades efectivas. TÁCTICA no iniciado; sin implementación. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General ha aprobado [OPS](./PUESTO_02_OPS.md) con reglas de relevo técnico delimitadas. MANDO y OPS aprobados en diseño. Estudiar ahora CONN y las restantes estaciones una a una. Sin implementación.
+- **Próximo paso:** Control Maestro General debe validar [CONN 03/08](./PUESTO_03_CONN.md). MANDO y OPS aprobados en diseño. Tras visto bueno, estudiar TÁCTICA y las restantes estaciones una a una. Sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
