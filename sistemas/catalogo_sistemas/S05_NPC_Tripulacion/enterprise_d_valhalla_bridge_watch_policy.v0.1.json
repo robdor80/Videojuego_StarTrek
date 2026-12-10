@@ -132,7 +132,20 @@
       "minimum_continuous_coverage": false,
       "primary_responsibility_es": "Comunicaciones internas y externas, canales y transmisiones",
       "complementary_training_es": "CONN",
-      "ordinary_staff_per_team": 1
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "minimum_rank_id": "ensign",
+        "higher_ranks_allowed": true,
+        "mandatory_division_id": "operations",
+        "required_professional_qualification_es": "Comunicaciones",
+        "exact_qualification_id": "PENDING_CATALOG_MAPPING",
+        "qualification_required_before_assignment": true,
+        "actual_assignment_fitness_and_availability_required": true,
+        "bridge_temporary_command_qualification_required": false,
+        "conn_flight_qualification_required_for_ordinary_communications_post": false,
+        "complementary_conn_training_recommended": true,
+        "note_es": "Ser titular de COMUNICACIONES no exige ser piloto; la habilitación CONN solo es imprescindible para quien realmente cubra CONN."
+      }
     },
     {
       "station_id": "sensors",
@@ -400,5 +413,22 @@
     "if_insufficient_qualification_or_current_criticality": "DO_NOT_COUNT_AS_EFFECTIVE_COVER; REQUEST_OTHER_QUALIFIED_PERSON",
     "extended_absence": "CALL_AVAILABLE_FULLY_QUALIFIED_GENERAL_SERVICE_OR_OTHER_PERSONNEL_PER_WATCH",
     "persistent_illness": "PLAN_REPLACEMENT_EACH_FUTURE_SCHEDULED_WATCH"
+  },
+  "communications_short_relief_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "communications_station_contextually_releasable": true,
+    "communications_station_may_become_critical": true,
+    "conn_relief_candidate": "communications",
+    "flight_navigation_qualification_required_to_actually_cover_conn": true,
+    "generic_conn_complementary_training_does_not_confer_qualification": true,
+    "all_communications_officers_flight_qualified_not_assumed": true,
+    "recommend_qualified_backup_per_watch_when_available_not_guaranteed": true,
+    "communications_console_must_have_safe_cover_or_authorized_automation_when_reliever_absent": true,
+    "sensors_may_cover_communications_if_authorized_qualified_and_releasable": true,
+    "sensors_may_also_cover_tactical_but_no_simultaneous_incompatible_assignments": true,
+    "no_automatic_change_of_division_or_command_permission": true,
+    "if_no_qualified_conn_relief": "SEEK_AVAILABLE_REAL_QUALIFIED_PERSON_OR_GENERAL_SERVICE; DO_NOT_LEAVE_CRITICAL_CONN_UNCOVERED",
+    "extended_absence": "REQUEST_QUALIFIED_REPLACEMENT_FROM_GENERAL_SERVICE_OR_OTHER_AVAILABLE_CREW",
+    "persistent_sick_leave": "REPLAN_EACH_FUTURE_SCHEDULED_WATCH"
   }
 }
