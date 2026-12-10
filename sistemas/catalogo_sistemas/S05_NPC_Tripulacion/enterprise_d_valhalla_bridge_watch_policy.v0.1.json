@@ -48,9 +48,26 @@
       "display_es": "OPS",
       "station_type": "operations",
       "minimum_continuous_coverage": true,
-      "primary_responsibility_es": "Operaciones y coordinación de sistemas; segundo al mando habitual si está habilitado",
-      "complementary_training_es": "Mando temporal",
-      "ordinary_staff_per_team": 1
+      "primary_responsibility_es": "Operaciones y coordinación de sistemas; segundo al mando habitual de guardia (OPS exige rango mínimo teniente y cualificación de OPS y mando temporal)",
+      "complementary_training_es": "Cualificación profesional de OPS y habilitación de mando temporal obligatorias para acceder a la estación",
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "minimum_rank_id": "lieutenant",
+        "required_qualification_es": [
+          "OPS",
+          "mando temporal"
+        ],
+        "known_existing_command_qualification_id": "command_qualified",
+        "ops_specific_qualification_id": "PENDING_MAPPING",
+        "required_before_assignment": true,
+        "temporary_command_execution_requires": [
+          "valid_designation_or_delegation",
+          "current_availability",
+          "medical_fitness",
+          "effective_handoff"
+        ],
+        "institutional_second_officer_appointment_not_implied": true
+      }
     },
     {
       "station_id": "conn",
