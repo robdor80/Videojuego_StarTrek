@@ -86,7 +86,20 @@
       "minimum_continuous_coverage": true,
       "primary_responsibility_es": "Pilotaje, navegación, rumbos y maniobras",
       "complementary_training_es": "Procedimientos de operaciones",
-      "ordinary_staff_per_team": 1
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "minimum_rank_id": "ensign",
+        "higher_ranks_allowed": true,
+        "mandatory_division_es": "Mando",
+        "mandatory_division_id": "PENDING_CATALOG_MAPPING",
+        "flight_and_navigation_qualification_required": true,
+        "exact_qualification_id": "PENDING_CATALOG_MAPPING",
+        "actual_appointment_fitness_and_availability_required": true,
+        "officer_formation_role": "early_command_division_bridge_flight_service",
+        "other_division_ordinary_post_requires_formal_transfer_and_flight_qualification": true,
+        "promotion_alone_not_sufficient": true,
+        "pilot_role_does_not_confer_bridge_command": true
+      }
     },
     {
       "station_id": "tactical",
@@ -334,5 +347,15 @@
       "no_auto_callup_of_resting_crew": true
     },
     "architecture": "Star Trek defines staffing and role requirements; CoreRPG owns generic leave, assignment, availability, scheduling, persistence. No runtime claimed."
+  },
+  "conn_short_relief_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "ordinary_post_requirements_differ_from_temporary_console_operation": true,
+    "communications_officer_can_cover_conn_if_flight_qualified_available_authorized": true,
+    "alternative_division_permitted_for_temporary_console_cover": true,
+    "no_formal_command_division_transfer_for_short_relief": true,
+    "no_automatic_ordinary_conn_post_title": true,
+    "long_absence": "REQUEST_QUALIFIED_REPLACEMENT_FROM_GENERAL_SERVICE_OR_OTHER_AVAILABLE_CREW",
+    "flight_console_does_not_grant_bridge_command": true
   }
 }
