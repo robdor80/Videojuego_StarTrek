@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "approved_on": "2026-12-10",
+  "status": "author_approved_data_pending_corerpg_contract",
+  "weight_unit": "percent_within_parent",
+  "scope": "Star Trek Legends; nuevas identidades procedurales; no censo de NPC existentes",
+  "species_profiles": {
+    "enterprise": {
+      "human": 95,
+      "vulcan": 5
+    },
+    "federacion_default": {
+      "human": 95,
+      "vulcan": 5
+    },
+    "vulcano_local": {
+      "human": 0,
+      "vulcan": 100
+    }
+  },
+  "human_origin_groups": [
+    {
+      "id": "anglosajones",
+      "weight": 50,
+      "countries": {
+        "US": 40,
+        "GB": 30,
+        "CA": 10,
+        "AU": 10,
+        "IE": 5,
+        "NZ": 5
+      }
+    },
+    {
+      "id": "espana",
+      "weight": 5,
+      "countries": {
+        "ES": 100
+      }
+    },
+    {
+      "id": "latinoamerica",
+      "weight": 10,
+      "countries": {
+        "MX": 25,
+        "AR": 20,
+        "CO": 15,
+        "BR": 15,
+        "CL": 10,
+        "PE": 5,
+        "VE": 5,
+        "CU": 5
+      }
+    },
+    {
+      "id": "resto_europa",
+      "weight": 20,
+      "countries": {
+        "FR": 20,
+        "DE": 20,
+        "IT": 15,
+        "RU": 10,
+        "PT": 5,
+        "NL": 5,
+        "SE": 5,
+        "NO": 5,
+        "PL": 5,
+        "GR": 5,
+        "UA": 5
+      }
+    },
+    {
+      "id": "asia",
+      "weight": 10,
+      "countries": {
+        "CN": 25,
+        "JP": 25,
+        "IN": 20,
+        "KR": 15,
+        "PH": 5,
+        "VN": 5,
+        "TH": 5
+      }
+    },
+    {
+      "id": "africa_otras",
+      "weight": 5,
+      "countries": {
+        "ZA": 20,
+        "NG": 15,
+        "EG": 15,
+        "KE": 10,
+        "MA": 10,
+        "ET": 10,
+        "IL": 10,
+        "TR": 5,
+        "IR": 5
+      }
+    }
+  ],
+  "policy": {
+    "local_profiles_configurable": true,
+    "unlisted_species_default_weight": 0,
+    "predefined_identities_excluded_from_random_assignment": true,
+    "existing_identities_unchanged": true,
+    "authority": "CoreRPG",
+    "runtime_contract": "pending"
+  }
+}
