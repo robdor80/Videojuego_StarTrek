@@ -21,7 +21,7 @@
 - [Dimensionamiento del puente y criticidad dinámica](./DOTACION_PUENTE_Y_CRITICIDAD.md): ocho puestos y 48 profesionales rotatorios aprobados definitivamente por propietario y Control Maestro General; capitán, primer oficial y consejero/a excluidos del conteo.
 - [Contrato específico de Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json): diseño aprobado, no runtime.
 - [Puesto 01 — MANDO](./PUESTO_01_MANDO.md): aprobado en diseño por Control Maestro General.
-- [Puesto 02 — OPS](./PUESTO_02_OPS.md): requisitos de acceso ya aprobados; ficha funcional pendiente de dictamen general.
+- [Puesto 02 — OPS](./PUESTO_02_OPS.md): **APROBADO en diseño**; mínimo teniente, cualificación OPS y mando temporal para titulares; relevo técnico temporal distinto de segundo al mando.
 
 - [Ficha conceptual aprobada](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
 - [Catálogo y precedencia S01–S21](../../../proyecto/docs/sistemas/README.md).
@@ -63,11 +63,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Propietario y conversación S05 | Definir OPS 02/08: coordinación operativa, recursos/energía, sistemas, tareas, autonomía, órdenes, emergencias, formación y sustituciones; frontera con Ingeniería y demás estaciones. Requisitos de acceso ordinario ya aprobados: teniente y doble cualificación OPS/mando temporal. | [Ficha OPS](./PUESTO_02_OPS.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Remitido para dictamen general. Pendiente precisar requisitos de cobertura temporal de OPS y segunda autoridad durante el relevo. CONN no iniciado; sin implementación. |
 
+| 10-12-2026 | Control Maestro General | **OPS 02/08 aprobado en diseño:** funciones, recursos/energía, atribuciones y límites, enlace Ingeniería. Todo titular de OPS exige teniente + doble cualificación; el relevo temporal de la consola por profesional técnico habilitado no crea titular de OPS ni segundo al mando. | [Ficha OPS](./PUESTO_02_OPS.md) · [contrato Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | OPS cerrado en diseño; CONN 03/08 autorizado. Pendiente implementación y pruebas. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General debe revisar [OPS](./PUESTO_02_OPS.md), incluidos los requisitos de cobertura temporal. MANDO aprobado en diseño. Tras visto bueno, estudiar CONN y las restantes estaciones una a una. Sin implementación.
+- **Próximo paso:** Control Maestro General ha aprobado [OPS](./PUESTO_02_OPS.md) con reglas de relevo técnico delimitadas. MANDO y OPS aprobados en diseño. Estudiar ahora CONN y las restantes estaciones una a una. Sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
