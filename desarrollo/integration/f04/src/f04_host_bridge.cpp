@@ -16,7 +16,19 @@
 // F11_HOST_READ_ONLY excludes the commit entry point and its write helpers.
 #define F11_ENABLE_PROMOTIONS 1
 #endif
+#ifdef F04_HOST_B11_TESTING
+#include <bit>
+#include "metric.h"
+#include <chrono>
+#include <iostream>
+#include "f04_b11_bridge.inc"
+#else
 #include "f04_navigation_bridge.inc"
+#endif
 #include "f04_host_snapshot.inc"
 #include "../../f05/src/f05_player_binding.inc"
 #include "f04_host_navigation.inc"
+
+#ifdef F04_HOST_B11_TESTING
+#include "world_tests.inc"
+#endif
