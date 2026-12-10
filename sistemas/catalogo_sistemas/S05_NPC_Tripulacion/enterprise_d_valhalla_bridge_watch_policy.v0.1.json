@@ -91,7 +91,7 @@
         "minimum_rank_id": "ensign",
         "higher_ranks_allowed": true,
         "mandatory_division_es": "Mando",
-        "mandatory_division_id": "PENDING_CATALOG_MAPPING",
+        "mandatory_division_id": "command",
         "flight_and_navigation_qualification_required": true,
         "exact_qualification_id": "PENDING_CATALOG_MAPPING",
         "actual_appointment_fitness_and_availability_required": true,
