@@ -7,7 +7,7 @@
 | N.º | Puesto | Responsabilidad principal | Por turno | Seis turnos | Criticidad mínima |
 |---:|---|---|---:|---:|---|
 | 1 | MANDO | Dirección operativa de la guardia y decisiones | 1 | 6 | Permanente |
-| 2 | OPS | Operaciones, coordinación de sistemas y segundo al mando habitual si está habilitado (funciones equivalentes a Data en TNG) | 1 | 6 | Permanente |
+| 2 | OPS | Operaciones, coordinación de sistemas y segundo al mando ordinario de la guardia; todos sus titulares deben ser como mínimo tenientes y estar cualificados para OPS y mando temporal (funciones equivalentes a Data en TNG) | 1 | 6 | Permanente |
 | 3 | CONN | Pilotaje, navegación, rumbos y maniobras | 1 | 6 | Permanente |
 | 4 | TÁCTICA | Armamento, escudos, defensa y coordinación táctica | 1 | 6 | Permanente |
 | 5 | COMUNICACIONES | Comunicaciones internas y externas, canales y transmisiones (función inspirada en Uhura) | 1 | 6 | Temporalmente liberable |
@@ -18,7 +18,7 @@
 
 Las ocho plazas se cubren ordinariamente por guardia; cuatro pueden liberarse durante ausencias breves autorizadas. CONN integra pilotaje y navegación, sin consola separada de Timón-Navegación. COMUNICACIONES es un puesto independiente y responsable del servicio ordinario de comunicaciones; ni CONN ni OPS duplican esa responsabilidad. Sensores adquiere y vigila datos; Ciencia los interpreta. No se cuenta dos veces a los profesionales del puente en otros departamentos.
 
-Capitán, primer oficial y consejero/a si existe están fuera de las ocho plazas y los 48 rotatorios, con agenda propia. Pueden estar en el puente, y el capitán o primer oficial pueden asumir o devolver el mando conforme a F04/F05, sin crear una novena estación de guardia. La presencia física de un superior no constituye por sí sola transferencia efectiva. OPS es el segundo al mando habitual **si está habilitado**, sin autoridad automática por rango o puesto. El oficial al mando dirige operativamente los otros siete puestos.
+Capitán, primer oficial y consejero/a si existe están fuera de las ocho plazas y los 48 rotatorios, con agenda propia. Pueden estar en el puente, y el capitán o primer oficial pueden asumir o devolver el mando conforme a F04/F05, sin crear una novena estación de guardia. La presencia física de un superior no constituye por sí sola transferencia efectiva. **OPS es el segundo al mando habitual de la guardia por requisito obligatorio del puesto:** todos sus titulares tendrán como mínimo rango de teniente y las cualificaciones vigentes de OPS y mando temporal. Nadie podrá ser asignado como titular ordinario de OPS sin cumplir las tres condiciones. El ejercicio temporal de MANDO exige además nombramiento/delegación válida, aptitud y disponibilidad; esto no confiere automáticamente el cargo institucional de segundo oficial de la nave. El oficial al mando dirige operativamente los otros siete puestos.
 
 ## 2. Criticidad y autorización contextual
 
@@ -35,7 +35,7 @@ La decisión debe funcionar autónomamente para mando NPC y para el jugador auto
 | Especialidad | Habilitación complementaria de base |
 |---|---|
 | MANDO | Dirección y coordinación del puente |
-| OPS | Mando temporal |
+| OPS | **Obligatorias para acceder al puesto: cualificación profesional OPS y mando temporal; rango mínimo teniente** |
 | CONN | Procedimientos de operaciones |
 | TÁCTICA | Seguridad y respuesta a emergencias |
 | COMUNICACIONES | CONN |
@@ -49,7 +49,7 @@ Esta tabla define formación, no otorga por sí sola habilitaciones efectivas. R
 
 El oficial al mando autoriza ausencias ordinarias, verifica criticidad efectiva y designa relevos válidos. El titular no abandona un puesto crítico hasta que exista cobertura efectiva. Una estación liberable puede quedar desocupada brevemente si las capacidades y circunstancias lo permiten.
 
-- **MANDO:** OPS habilitado asume mando después de quedar OPS cubierto por CIENCIA habilitada y liberable; si no, INGENIERÍA habilitada y liberable u otro candidato válido. Mantener cobertura durante ambas transferencias. El regreso restablece los puestos habituales.
+- **MANDO:** el titular de OPS, ya cualificado por obligación del puesto, asume mando tras comprobar designación y aptitud, y después de quedar OPS cubierto por CIENCIA habilitada y liberable; si no, INGENIERÍA habilitada y liberable u otro candidato válido. Mantener cobertura durante ambas transferencias. El regreso restablece los puestos habituales.
 - **CONN:** COMUNICACIONES habilitado puede asumir el pilotaje. Las comunicaciones quedan atendidas mediante automatización o transferencia autorizada; si es necesario, SENSORES habilitado puede cubrirlas si ello no desatiende una estación crítica.
 - **TÁCTICA:** buscar exclusivamente un sustituto con habilitación táctica real; si no existe uno interno, Servicio General u otro profesional cualificado disponible. Estudiar ampliaciones justificadas de formación táctica complementaria más adelante. Táctica no abandona su puesto para sustituir a otro sin cobertura.
 - **Puesto liberable elevado a crítico:** queda fuera de las opciones de cesión sin cobertura; buscar otro candidato válido. Si no hay solución, aplazar una ausencia voluntaria cuando sea razonable; una urgencia o incapacidad obliga a gestionar una carencia real, sin inventar personas.
