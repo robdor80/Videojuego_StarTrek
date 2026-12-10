@@ -25,6 +25,7 @@
 - [Puesto 03 — CONN](./PUESTO_03_CONN.md): **APROBADO EN DISEÑO**; funciones completas y requisitos aceptados; implementación pendiente.
 - [Puesto 04 — TÁCTICA](./PUESTO_04_TACTICA.md): **APROBADA EN DISEÑO** por Control General, incluido relevo técnico SENSORES → TÁCTICA condicionado.
 - [Puesto 05 — COMUNICACIONES](./PUESTO_05_COMUNICACIONES.md): **APROBADO EN DISEÑO**; mínimo alférez de Operaciones, cualificación Comunicaciones, CONN complementario no obligatorio para titular.
+- [Puesto 06 — SENSORES](./PUESTO_06_SENSORES.md): ficha funcional remitida a análisis general; rango mínimo alférez propuesto por el propietario.
 
 - [Ficha conceptual aprobada](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
 - [Catálogo y precedencia S01–S21](../../../proyecto/docs/sistemas/README.md).
@@ -84,11 +85,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Control Maestro General | **COMUNICACIONES 05/08 APROBADO EN DISEÑO:** rango mínimo alférez de Operaciones, cualificación profesional obligatoria; funciones internas/externas, subespacio, cifrado, privacidad y lingüística/primer contacto, con límites diplomáticos y de acceso. **No se aprueba cualificación CONN obligatoria para todos los titulares**; formación cruzada recomendada, habilitación efectiva obligatoria para cada sustituto real de CONN. No duplicar personal ni dejar COMUNICACIONES/SENSORES críticos desatendidos. | [Ficha COMUNICACIONES](./PUESTO_05_COMUNICACIONES.md) · [dotación](./DOTACION_PUENTE_Y_CRITICIDAD.md) · [política Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | **5/8 aprobados en diseño; SENSORES 06/08 autorizado**. Sin runtime, pendientes mapeos y pruebas. |
 
+| 10-12-2026 | Propietario y conversación S05 | Definir SENSORES 06/08: mínimo alférez de Ciencias, cualificación Sensores, tareas, autonomía, fronteras con CIENCIA/TÁCTICA, reutilización F06 y DEC-0021, informes, energía, transferencias y sustituciones condicionadas. | [Ficha SENSORES](./PUESTO_06_SENSORES.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Remitido para dictamen general; CIENCIA 07/08 no iniciada. Sin implementación ni modificación de F06. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General ha aprobado [COMUNICACIONES 05/08](./PUESTO_05_COMUNICACIONES.md), dejando CONN como formación complementaria recomendada y exigiendo habilitación real solo cuando se cubra CONN. MANDO, OPS, CONN, TÁCTICA y COMUNICACIONES aprobados en diseño. Estudiar ahora SENSORES y restantes estaciones una a una. Sin implementación.
+- **Próximo paso:** Control Maestro General debe validar [SENSORES 06/08](./PUESTO_06_SENSORES.md). MANDO, OPS, CONN, TÁCTICA y COMUNICACIONES aprobados en diseño. Tras visto bueno, estudiar CIENCIA 07/08 y después INGENIERÍA 08/08. Sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
