@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "complete_base_libraries_pending_editorial_review_and_runtime_contract",
+  "status": "base_libraries_accepted_for_s21_data_scope_pending_corerpg_integration",
   "description": "Tradiciones nominales humanas, no ciudadanías; selección editorial de nombres de uso conocido, sin pesos estadísticos. Las listas de cada estilo son independientes y pueden compartir entradas reales. Sin inferencia de apariencia, procedencia ni atributos.",
   "approved_dimensions_on": "2026-12-10",
   "tiers": {
@@ -5343,14 +5343,15 @@
     }
   },
   "notes": [
-    "Niveles A, B, C y D disponibles: 42 estilos y 4.200 entradas base. Catálogo estructural completo, validación editorial global y contrato runtime pendientes.",
+    "Bibliotecas humanas A+B+C+D: 42 estilos y 4.200 componentes nominales. Datos base aceptados por decisión autoral del 10-12-2026; no se exige revisión cultural exhaustiva. Pendiente contrato y generador funcional CoreRPG.",
     "La cobertura de estilos anglófonos es una selección editorial, no representa toda la diversidad cultural actual; Canadá incluye subperfiles en/fr sin pesos aprobados.",
-    "La revisión editorial y protección de nombres reservados completos quedan pendientes; CoreRPG conserva la autoridad.",
+    "La fidelidad editorial exacta y la protección de nombres reservados completos son mejoras opcionales del catálogo, no bloqueos de S21.02. CoreRPG conserva la autoridad sobre la identidad persistente y sobre posibles identidades predefinidas.",
     "Rusia: 60 familias con formas femeninas explícitas (variantes no contabilizadas como familias nuevas), sin patronímico en visualización simplificada. China y Japón: orden apellido-nombre, formas latinas editoriales; India: alcance inicial norte, no cobertura de todas las tradiciones. Las restricciones y adaptaciones deben ser respetadas por el futuro consumidor.",
     "Nivel C: PL y GR disponen de 40 formas femeninas explícitas por familia (sin contar como familias nuevas). UA usa apellidos invariantes en su selección inicial; KR muestra apellido primero; NL conserva partículas. ZA tiene subperfiles afrikáans y nguni, pesos internos pendientes y alcance limitado; no inferir atributos personales.",
     "Nivel D: PE/VE/CU cubren tradiciones nominales editoriales, no ciudadanía ni origen del personaje; PH conserva partículas; VN coloca apellido primero y necesita revisar el nombre intermedio; TH preserva apellidos y separa apodos del nombre oficial.",
     "Nivel D: NG y KE usan subperfiles nominales compatibles para evitar combinaciones culturales arbitrarias; sus pesos internos quedan pendientes. EG incluye simplificaciones patronímicas; MA es una selección árabe-magrebí inicial; IL hebreo moderno; TR grafía turca; IR transliteración editorial.",
-    "ET: el segundo componente es un nombre paterno, NO un apellido heredado. El nombre del padre y la filiación son autoritativos de CoreRPG. El consumidor NO debe tratar family_names de ET como apellidos sin contrato especial y aprobación."
+    "ET: el segundo componente es un nombre paterno, NO un apellido heredado. El nombre del padre y la filiación son autoritativos de CoreRPG. El consumidor NO debe tratar family_names de ET como apellidos sin contrato especial y aprobación.",
+    "Decisión del autor 10-12-2026: S21 entrega bibliotecas y reglas en JSON, sin exigencia de precisión académica. Los matices culturales se conservan como metadatos orientativos; no justifican retrasar la entrega. La integración con CoreRPG y la persistencia se atenderán en su desarrollo posterior."
   ],
   "convention_references": [
     {
