@@ -39,11 +39,11 @@ La decisión debe funcionar autónomamente para mando NPC y para el jugador auto
 | CONN | Procedimientos de operaciones |
 | TÁCTICA | Seguridad y respuesta a emergencias |
 | COMUNICACIONES | CONN |
-| SENSORES | COMUNICACIONES |
+| SENSORES | COMUNICACIONES; **TÁCTICA para relevo técnico breve solo con habilitación real y permisos autorizados** |
 | CIENCIA | OPS y SENSORES |
 | INGENIERÍA | OPS, cuando esté habilitado |
 
-Esta tabla define formación, no otorga por sí sola habilitaciones efectivas. Registrar cualificaciones reales por persona, su vigencia, aptitud y autorización. Se conserva la distinción rango, cargo, destino, especialidad y autoridad. La formación complementaria en procedimientos OPS de CONN tampoco autoriza automáticamente a ocupar OPS. La [ficha TÁCTICA 04/08](./PUESTO_04_TACTICA.md) propone SENSORES como primera opción de relevo técnico breve con habilitación táctica específica; el propietario la aprueba y queda pendiente del visto bueno de Control General antes de alterar la matriz definitiva. No se asigna a nadie sin cualificación. La antigua secuencia universal Ciencias→Operaciones→Ingeniería→Sensores no se aplica a la configuración definitiva, pues OPS es ahora crítico: la selección depende del puesto concreto, las habilitaciones, criticidad y disponibilidad.
+Esta tabla define formación, no otorga por sí sola habilitaciones efectivas. Registrar cualificaciones reales por persona, su vigencia, aptitud y autorización. Se conserva la distinción rango, cargo, destino, especialidad y autoridad. La formación complementaria en procedimientos OPS de CONN tampoco autoriza automáticamente a ocupar OPS. La [ficha TÁCTICA 04/08](./PUESTO_04_TACTICA.md) incorpora **SENSORES como primera opción de relevo técnico breve**, aprobada por el propietario y Control Maestro General: solo con habilitación táctica real, permisos aplicables y estación de origen liberable. La formación complementaria por sí sola no acredita competencia ni autorización de fuego. No se asigna a nadie sin cualificación. La antigua secuencia universal Ciencias→Operaciones→Ingeniería→Sensores no se aplica a la configuración definitiva, pues OPS es ahora crítico: la selección depende del puesto concreto, las habilitaciones, criticidad y disponibilidad.
 
 ### CONN — Requisitos de acceso al puesto titular (decisión del propietario, 10/12/2026)
 
@@ -53,13 +53,17 @@ Esta plaza está concebida como **destino inicial de aprendizaje profesional**: 
 
 **Excepción ya aprobada para suplencias de minutos:** COMUNICACIONES —u otro tripulante con habilitación real de CONN— puede cubrir temporalmente **la consola de pilotaje** aunque pertenezca a otra división, con permiso, aptitud y relevo efectivos, sin convertirse en titular ordinario ni trasladarse de rama. En ausencia prolongada se solicita preferentemente un **sustituto titular cualificado para CONN** a Servicios Generales u otra dotación disponible, respetando la política de bajas. No se rompe la matriz COMUNICACIONES → CONN ni se confunde pilotaje con mando del puente. Las funciones completas del puesto 03/08 están redactadas en [ficha CONN](./PUESTO_03_CONN.md) y remitidas para validación general.
 
+### TÁCTICA — titular y relevo aprobado (10/12/2026)
+
+**Titular ordinario:** rango mínimo **teniente**, división **Operaciones**, cualificaciones/habilitaciones efectivas de **Táctica y Seguridad**. También puede ocupar la plaza el jefe de Seguridad si cumple requisitos y agenda; cargo departamental y estación son distintos. **Suplencia de minutos:** SENSORES será primera opción interna **solo** con formación/habilitación táctica comprobada y si SENSORES puede dejarse temporalmente sin titular sin crear una carencia crítica. Quien solo cubre la consola técnica no es el titular ordinario ni recibe permisos de fuego o mando por ocuparla. Ver [ficha TÁCTICA](./PUESTO_04_TACTICA.md) y contrato de Valhalla. Para bajas prolongadas, sustituir mediante personal cualificado real de Servicios Generales u otra dotación disponible, guardia por guardia.
+
 ## 4. Ausencias y relevos encadenados
 
 El oficial al mando autoriza ausencias ordinarias, verifica criticidad efectiva y designa relevos válidos. El titular no abandona un puesto crítico hasta que exista cobertura efectiva. Una estación liberable puede quedar desocupada brevemente si las capacidades y circunstancias lo permiten.
 
 - **MANDO:** el titular de OPS, ya cualificado por obligación del puesto, asume mando tras comprobar designación y aptitud, y después de quedar OPS cubierto por CIENCIA habilitada y liberable; si no, INGENIERÍA habilitada y liberable u otro candidato válido. Mantener cobertura durante ambas transferencias. El regreso restablece los puestos habituales.
 - **CONN:** COMUNICACIONES habilitado puede asumir el pilotaje. Las comunicaciones quedan atendidas mediante automatización o transferencia autorizada; si es necesario, SENSORES habilitado puede cubrirlas si ello no desatiende una estación crítica.
-- **TÁCTICA:** buscar exclusivamente un sustituto con habilitación táctica real; si no existe uno interno, Servicio General u otro profesional cualificado disponible. La ampliación de formación cruzada SENSORES → TÁCTICA está aprobada por el propietario, pendiente de dictamen general; no se activa todavía como regla definitiva. Táctica no abandona su puesto para sustituir a otro sin cobertura.
+- **TÁCTICA:** primera opción interna **SENSORES**, solo si posee habilitación táctica real, está disponible, su puesto puede liberarse y tiene competencias suficientes para las funciones tácticas críticas del contexto; en caso contrario, otro oficial habilitado o refuerzo de Servicio General. No obtiene titularidad ordinaria, mando ni autorización de fuego automática; disparar exige habilitación de arma, autoridad válida y reglas de enfrentamiento. Si no puede cubrir realmente las funciones críticas, declarar la carencia y solicitar relevo. TÁCTICA no abandona su puesto para sustituir a otro sin cobertura.
 - **Puesto liberable elevado a crítico:** queda fuera de las opciones de cesión sin cobertura; buscar otro candidato válido. Si no hay solución, aplazar una ausencia voluntaria cuando sea razonable; una urgencia o incapacidad obliga a gestionar una carencia real, sin inventar personas.
 
 El relevo y el desplazamiento consumen tiempo; no hay dos asignaciones presenciales incompatibles ni duplicación de NPC. Se transmite información conocida y tareas pendientes. La sustitución no cambia la pertenencia habitual al turno. El Servicio General proporciona refuerzo cualificado y disponible, sin doble conteo ni garantía ficticia de cobertura.
@@ -110,7 +114,7 @@ Una supuesta orden del capitán presentada verbalmente por un visitante **no bas
 
 CoreRPG: cualificaciones, disponibilidad, sustituciones, decisiones autorizadas, agendas y persistencia genéricas. Star Trek: las ocho estaciones, funciones, formación de Flota, criticidad y reglas particulares. HOST/UE: representación autorizada. No se modifica CoreRPG ni código funcional.
 
-**Seguimiento funcional:** [MANDO 01/08](./PUESTO_01_MANDO.md), [OPS 02/08](./PUESTO_02_OPS.md) y [CONN 03/08](./PUESTO_03_CONN.md) **aprobados en diseño**. [TÁCTICA 04/08](./PUESTO_04_TACTICA.md) remitida a Control General; tras su visto bueno, COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA, uno a uno. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. Sin certificación runtime ni pruebas funcionales nuevas.
+**Seguimiento funcional:** [MANDO 01/08](./PUESTO_01_MANDO.md), [OPS 02/08](./PUESTO_02_OPS.md) y [CONN 03/08](./PUESTO_03_CONN.md) **aprobados en diseño**. [TÁCTICA 04/08](./PUESTO_04_TACTICA.md) **aprobada en diseño**, con relevo técnico de SENSORES condicionado; siguiente **COMUNICACIONES 05/08**, luego SENSORES, CIENCIA e INGENIERÍA, uno a uno. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. Sin certificación runtime ni pruebas funcionales nuevas.
 
 
 
