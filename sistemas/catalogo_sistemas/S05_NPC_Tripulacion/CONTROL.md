@@ -26,7 +26,7 @@
 - [Puesto 04 — TÁCTICA](./PUESTO_04_TACTICA.md): **APROBADA EN DISEÑO** por Control General, incluido relevo técnico SENSORES → TÁCTICA condicionado.
 - [Puesto 05 — COMUNICACIONES](./PUESTO_05_COMUNICACIONES.md): **APROBADO EN DISEÑO**; mínimo alférez de Operaciones, cualificación Comunicaciones, CONN complementario no obligatorio para titular.
 - [Puesto 06 — SENSORES](./PUESTO_06_SENSORES.md): **APROBADO EN DISEÑO**; mínimo alférez de Ciencias, cualificación real, DEC-0021 y relevo técnico CIENCIA condicionado.
-- [Puesto 07 — CIENCIA](./PUESTO_07_CIENCIA.md): mínimo teniente y experiencia profesional aprobados por propietario; ficha remitida a dictamen general.
+- [Puesto 07 — CIENCIA](./PUESTO_07_CIENCIA.md): **APROBADO EN DISEÑO**; mínimo teniente de Ciencias, cualificación científica vigente, experiencia relevante acreditada por F11 y evaluación profesional favorable.
 
 - [Ficha conceptual aprobada](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
 - [Catálogo y precedencia S01–S21](../../../proyecto/docs/sistemas/README.md).
