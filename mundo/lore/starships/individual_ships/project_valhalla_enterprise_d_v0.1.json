@@ -139,5 +139,10 @@
     "publicity": "publicly_known_to_major_federation_and_nonmember_powers; actual service only after live commissioning event",
     "sensory": "instant_complete_correct_ordinary_contact_reports_automatic_and_manual",
     "scope": "active_modernized_configuration_only; generic Galaxy and other ship classes unchanged"
+  },
+  "author_decision_2026_12_10_bridge": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "bridge_watch_policy_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/enterprise_d_valhalla_bridge_watch_policy.v0.1.json",
+    "scope": "active galaxy_refit_a2 only; historical Galaxy and legacy class unchanged"
   }
 }
