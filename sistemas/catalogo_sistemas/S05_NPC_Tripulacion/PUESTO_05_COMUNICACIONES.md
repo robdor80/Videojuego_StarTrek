@@ -1,6 +1,6 @@
 # S05 — Puesto 05/08: COMUNICACIONES
 
-**Fecha:** 10/12/2026. **Estado:** propuesta funcional remitida por el propietario para revisión de Control Maestro General. No implementado.  
+**Fecha:** 10/12/2026. **Estado:** **APROBADO EN DISEÑO** por Control Maestro General el 10/12/2026; no implementado.  
 **Ámbito:** puente principal de la USS Enterprise NCC-1701-D modernizada (Valhalla, Galaxy Refit A2).  
 **Base:** [ocho puestos](./DOTACION_PUENTE_Y_CRITICIDAD.md), [política específica](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json), [cuadrante 3×3](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md). MANDO, OPS, CONN y TÁCTICA aprobados en diseño.
 
@@ -8,13 +8,13 @@
 
 COMUNICACIONES es el puesto independiente responsable de comunicaciones internas y externas, canales y transmisiones. Referencia profesional: Uhura en Star Trek (2009), línea Kelvin, como inspiración del puesto, sin trasladar automáticamente sus rangos ni reglas históricas al juego.
 
-| Concepto | Requisito propuesto para validación |
+| Concepto | Requisito definitivo aprobado en diseño |
 |---|---|
-| Rango mínimo de titular ordinario | Alférez (`ensign`), según propuesta del propietario; admite rangos superiores |
+| Rango mínimo de titular ordinario | Alférez (`ensign`); admite rangos superiores |
 | División | Operaciones (`operations`) |
 | Departamento relacionado | Comunicaciones (`communications`) |
 | Cualificación principal | Comunicaciones, efectiva y vigente |
-| Formación complementaria | CONN; se propone hacer obligatoria la habilitación efectiva de pilotaje/navegación para titulares ordinarios |
+| Formación complementaria | CONN recomendable y prevista para la cobertura cruzada, **no obligatoria para ocupar COMUNICACIONES**. La suplencia real de CONN sí exige habilitación vigente de pilotaje/navegación |
 | Asignación | Destino válido, disponibilidad, aptitud y permisos vigentes |
 | Criticidad | Variable: temporalmente liberable bajo condiciones aprobadas; MANDO puede elevarla a crítica |
 | Dotación | Una plaza ordinaria por turno; seis profesionales rotatorios, incluidos en los 48 del puente |
@@ -143,7 +143,7 @@ Coordinar con departamentos y servicios localizables cuando corresponda; no se d
 
 Formación profesional propuesta: sistemas de comunicaciones, comunicaciones subespaciales, protocolos de transmisión, lingüística y traducción, cifrado y seguridad de comunicaciones, procedimientos de emergencia y primer contacto. Competencia lingüística variable según persona; no todos deben alcanzar idéntico dominio de idiomas.
 
-Formación cruzada CONN ya prevista por la matriz aprobada. **Propuesta adicional de S05 para dictamen:** exigir a cada titular ordinario de COMUNICACIONES habilitación complementaria efectiva de CONN, para que cada turno disponga de un posible relevo interno del piloto. No se considera aprobada definitivamente por la mera remisión de esta ficha. No equivale a pertenecer a Mando, titularidad de CONN ni autoridad de mando. La disponibilidad real y criticidad se verifican en cada relevo; una doble cualificación no garantiza que ambas consolas puedan cubrirse simultáneamente.
+**Resolución del Control Maestro General (10/12/2026):** se mantiene la **formación cruzada CONN como preparación complementaria recomendada**, **sin exigir a todos los titulares ordinarios de COMUNICACIONES la habilitación completa de vuelo**. La plaza conserva su especialidad principal y puede ser ocupada por un alférez de Operaciones cualificado en Comunicaciones sin ser piloto. Para efectuar **una sustitución real de CONN**, el oficial de COMUNICACIONES que la asuma **sí debe poseer habilitación efectiva vigente de pilotaje/navegación**, aptitud, disponibilidad y autorización; estar formado de modo introductorio o ser oficial de comunicaciones no otorga por sí solo esa habilitación. Es conveniente planificar cualificados de refuerzo por guardia cuando los haya, **sin prometer cobertura interna universal ni forzar una doble cualificación en los seis titulares**. Si no existe sustituto habilitado y liberable, recurrir a otro personal real autorizado/Servicio General y no permitir una ausencia voluntaria que deje CONN crítico sin cobertura. La doble cualificación no implica pertenecer a Mando, titularidad de CONN ni autoridad operativa del puente. Si Comunicaciones es crítica en ese momento, no se abandona sin cobertura efectiva.
 
 Quedan por conciliar los identificadores técnicos de cualificación, formación y permisos específicos con el catálogo existente; no se crea otra Academia.
 
@@ -159,4 +159,4 @@ Quedan por conciliar los identificadores técnicos de cualificación, formación
 
 Star Trek fija funciones profesionales, requisitos, normas específicas y competencias. CoreRPG conserva identidad, conocimientos, cualificaciones, permisos, autoridad, agenda, decisiones, estado y consecuencias persistentes. Los contratos existentes de Comunicaciones, idiomas, primer contacto, S18 y F04/F05/F11 se reutilizan; HOST y Unreal representan el resultado. No se duplica ningún motor de comunicaciones, traducción, diálogo, mando o acceso.
 
-**Solicitud a Control Maestro General:** validar ficha funcional, mínimo alférez de Operaciones, cualificación principal, autonomía, confidencialidad, coordinación y relevos; decidir expresamente si la habilitación complementaria efectiva CONN debe ser obligatoria para todo titular ordinario de COMUNICACIONES. La matriz y requisitos definitivos no se alteran antes de ese dictamen. Pendientes: identificadores de cualificación, permisos técnicos, alcance de automatismos y consumo runtime. No iniciar SENSORES 06/08 hasta el visto bueno de COMUNICACIONES. Sin Codex, implementación ni pruebas funcionales nuevas.
+**DICTAMEN DE CONTROL MAESTRO GENERAL — APROBADO EN DISEÑO (10/12/2026):** aprobados puesto, rango mínimo alférez, división Operaciones, cualificación profesional de Comunicaciones, funciones internas/externas, privacidad, cifrado, lingüística, primer contacto, autonomía, coordinación y régimen de relevos. **No se aprueba exigir habilitación CONN a todos los titulares como requisito de acceso**, aunque se mantiene su formación complementaria y la habilitación efectiva obligatoria para quien cubra CONN realmente. El sistema podrá fomentar una cobertura interna cualificada por turno, sin generar personas o permisos inexistentes. Pendientes técnicos no bloqueantes: identificadores de cualificación, permisos, automatismos realmente disponibles, integración y pruebas funcionales. **S05 autorizado a preparar SENSORES 06/08.** Sin Codex ni implementación; la PR permanece Draft.
