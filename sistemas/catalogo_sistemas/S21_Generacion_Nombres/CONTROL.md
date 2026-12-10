@@ -2,17 +2,17 @@
 
 **Control operativo iniciado:** 10-12-2026. **Responsable del seguimiento:** conversación SISTEMAS (Control Maestro).  
 **Conversación de desarrollo:** S21 — Generación procedural de nombres (asignada 10-12-2026).  
-**Rama del desarrollo:** `sistemas/s21-vulcanos-20261210`; S21.01 y S21.02 fusionados en [PR #269](https://github.com/robdor80/Videojuego_StarTrek/pull/269) y [PR #270](https://github.com/robdor80/Videojuego_StarTrek/pull/270).
+**Entregas de datos cerradas:** [PR #269](https://github.com/robdor80/Videojuego_StarTrek/pull/269), [PR #270](https://github.com/robdor80/Videojuego_StarTrek/pull/270) y [PR #272](https://github.com/robdor80/Videojuego_StarTrek/pull/272), fusionadas. Generador y pruebas de integración transferidos a [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56).
 
 ## Situación verificable
 
 | Dimensión | Estado | Evidencia / condición de actualización |
 |---|---|---|
 | Sistema catalogado y concepto | Aprobado conceptualmente | Ficha original enlazada más abajo. |
-| Creación independiente | **En curso** | S21.01 fusionado; S21.02 aceptado para datos; S21.03 datos elaborados y validados, pendientes de revisión superior; contrato runtime de CoreRPG pendiente. |
-| Creación terminada | **No acreditada por este control** | Entregables, pruebas pertinentes y aceptación documentada. |
-| Integración CoreRPG | **Por acreditar** | Contratos, código consumidor, validación y PR/commit verificables. |
-| Integración Star Trek | **Por acreditar** | Evidencia de uso funcional real en el juego, no solo diseño. |
+| Creación independiente | **TERMINADA (alcance SISTEMAS: datos JSON S21.01–S21.03)** | Control Maestro General acepta el traspaso de los tres JSON; sin implementación runtime. |
+| Creación terminada | **ACREDITADA para el proveedor de datos S21** | PR #269/#270/#272 fusionadas; auditoría estructural y aceptación superior 10-12-2026. **No equivale a generador funcional.** |
+| Integración CoreRPG | **PENDIENTE — backlog CoreRPG #56** | S21.04 generador nominal genérico y persistente; no iniciado. |
+| Integración Star Trek | **PENDIENTE — backlog CoreRPG #56** | S21.05 pruebas de integración con consumidor/HOST/UE5 futuro; sin funcionalidad acreditada. |
 
 ## Referencias oficiales y trabajos previos
 
@@ -52,7 +52,7 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 - **Formato técnico provisional:** JSON versionado con pesos relativos al padre y códigos históricos ISO alfa-2 como identificadores editoriales de estilos nominales, no de ciudadanía. No es aún contrato de CoreRPG; los bloques son agrupaciones de diseño, no categorías étnicas ni inferencias de apariencia. Las localizaciones pueden sobrescribir las plantillas.
 - **S21.02:** objetivo 4.200 entradas (1.050 masculinas, 1.050 femeninas, 2.100 apellidos) distribuidas entre 42 estilos. Lotes A+B+C+D: 4.200 entradas base para los 42 estilos, selección editorial sin frecuencias estadísticas. El catálogo base está completo y ACEPTADO PARA EL ALCANCE DE DATOS S21.02 por decisión expresa del propietario del 10-12-2026. No se exige auditoría cultural exhaustiva, revisión lingüística individual ni perfección de emparejamientos culturales como criterios de cierre. Las 60 variantes femeninas rusas no cuentan como nuevas familias. Se documentan órdenes nominales CN/JP y transliteraciones latinas editoriales, e IN se limita a tradición norteña de nombre y apellido; ampliar subtradiciones solo si se acuerda. Combinaciones teóricas brutas 127.800 antes de restricciones, coincidencias y reservas. Canadá tiene subperfiles en/fr y Sudáfrica afrikáans/nguni, pesos internos pendientes (no deducirlos de los tamaños); estilos de AU/NZ cubren tradición anglófona, no todas las tradiciones de esos lugares. Las búsquedas GitHub `surname`, `nombres`, `name_generator` no devolvieron coincidencias; no prueban ausencia de código anterior. README de CoreRPG confirma frontera Core/Content Pack; no se modificó el núcleo.
 - **S21.03:** 200 bases ficticias, formato simple o letra + apóstrofo ASCII + base, sin apellidos por defecto; reglas aprobadas en JSON. Pesos de prefijo condicionales al formato compuesto. Selección uniforme de base como propuesta técnica por defecto, sin pesos adicionales aprobados. Reserva inicial no exhaustiva de 38 nombres del canon y 2 de Lore; el consumidor deberá respetar identidades manuales y reservas autoritativas, además de gestionar colisiones en su contexto. Las 1.800 combinaciones son capacidad estática antes de otras reservas o restricciones futuras.
-- **Próximo paso:** revisión superior de S21.03 y consolidación del traspaso de datos S21 al Control Maestro General de CoreRPG; no desarrollar un generador independiente en SISTEMAS. Las preferencias culturales, ponderaciones internas, variantes y exactitud lingüística se tratarán como mejoras opcionales, no como bloqueos. El generador funcional genérico, la identidad persistente y los contratos definitivos corresponderán a CoreRPG cuando llegue su fase; HOST/UE5 solo consumirán los resultados autorizados. No activar generación runtime antes de esa integración. Cierre del alcance de datos S21 sujeto a consistencia técnica de JSON, cobertura pactada y entrega clara; aceptación de la integración funcional queda separada en CoreRPG/Star Trek.
+- **Cierre y próximo paso:** Control Maestro General ACEPTA el proveedor de datos S21.01–S21.03 y CIERRA su trabajo en SISTEMAS. S21.04 (generador) y S21.05 (pruebas/integración) se transfieren a [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56) como backlog diferido, sin Codex ni implementación inmediata. Cuando exista el modelo nominal persistente de NPC, CoreRPG consumirá los JSON desde Content Packs sin incorporar nombres específicos al núcleo. HOST/UE5 solo representarán el resultado autorizado. Los matices culturales editoriales se mantienen opcionales. No acreditar integración funcional sin evidencia.
 
 - **Protecciones nuevas del nivel D:** NG/KE tienen tres subperfiles nominales cada uno y pesos sin aprobar; Vietnam conserva orden apellido-nombre, pero falta definir nombre intermedio; Tailandia distingue apodo y nombre oficial. Etiopía exige nombre del padre, no un apellido hereditario: CoreRPG debe decidir filiación autoritativa. Ningún estilo prueba origen, ciudadanía, religión, etnia, lengua o personalidad del NPC.
 
@@ -65,6 +65,21 @@ Por indicación expresa del propietario, **quedan levantadas como bloqueos las t
 **Única dependencia de integración:** el mecanismo genérico que elija nombres, los atribuya a NPC reales, los vincule a EntityID y los persista será responsabilidad del desarrollo de **CoreRPG**, coordinado por Control Maestro General cuando corresponda. La ausencia actual de ese generador **NO bloquea la aceptación del alcance documental/datos S21.02**; sí impide afirmar integración runtime o S21 completo como funcionalidad jugable.
 
 **Comprobaciones técnicas que permanecen:** JSON legible/válido, claves y cantidades acordadas, ausencia de errores de estructura graves y contrato de traspaso claro. Esta decisión posterior prevalece sobre referencias históricas a auditoría editorial/cultural «pendiente» de la PR #270, que se conservan como evidencia de su estado al fusionarse.
+
+## Acta de aceptación y traspaso — Control Maestro General (10-12-2026)
+
+**Dictamen:** S21 queda **TERMINADO Y CERRADO EN EL PROYECTO SISTEMAS para su alcance de bibliotecas/reglas JSON**. No hacen falta nuevos datos ni auditoría cultural exhaustiva. Se acepta el informe de traspaso recibido.
+
+**Entregables oficiales de la rama `main`:**
+- [poblaciones.v1.json](./poblaciones.v1.json) — especies y pesos por población; 42 estilos de nombres humanos.
+- [bibliotecas_humanas.v1.json](./bibliotecas_humanas.v1.json) — 42 bibliotecas, 4.200 componentes nominales.
+- [bibliotecas_vulcanas.v1.json](./bibliotecas_vulcanas.v1.json) — 200 bases, 8 prefijos y 1.800 combinaciones únicas de catálogo.
+
+**Verificaciones:** PR #269, #270 y #272 fusionadas; coherencia de las sumas y estructuras JSON documentada en sus revisiones previas. La suma de 129.600 combinaciones es **capacidad bruta teórica** (127.800 humanas + 1.800 vulcanas), no promesa de igual número de identidades válidas/únicas tras restricciones y colisiones. Ningún código de CoreRPG, HOST o UE5 modificado por estas entregas.
+
+**Responsabilidad trasladada:** [CoreRPG issue #56](https://github.com/robdor80/CoreRPG/issues/56) recoge S21.04 y S21.05 como una sola iniciativa de backlog diferida. CoreRPG implementará el generador genérico, el vínculo de nombre con EntityId, la persistencia y el contrato de consumo de Content Packs cuando haya un primer consumidor y modelo de NPC preparados. SISTEMAS no debe crear otro generador paralelo. Las integraciones **CoreRPG y Star Trek siguen PENDIENTES** hasta pruebas funcionales reales.
+
+El cierre del **alcance SISTEMAS** no certifica que el sistema de nombres esté operativo en el videojuego; la responsabilidad de aceptación técnica de esas integraciones permanece en Control Maestro General.
 
 ## Avisos al Control Maestro absoluto del videojuego
 
