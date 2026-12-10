@@ -1,0 +1,205 @@
+{
+  "schema_version": "0.1.0",
+  "contract_id": "enterprise_d_valhalla_bridge_watch_policy",
+  "status": "DESIGN_APPROVED_NOT_RUNTIME",
+  "approval_date": "2026-12-10",
+  "scope": {
+    "ship_id": "uss_enterprise_ncc_1701_d",
+    "configuration_intent": "galaxy_refit_a2",
+    "project_id": "project_valhalla",
+    "historical_galaxy_template_unchanged": true,
+    "apply_only_to_active_refit": true
+  },
+  "authority": "CoreRPG_ONLY",
+  "design_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+  "watch_policy_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md",
+  "watch_cycle": {
+    "operational_day_start": "08:00",
+    "guard_hours": 8,
+    "watch_labels": [
+      "alpha",
+      "beta",
+      "gamma"
+    ],
+    "stable_team_count": 6,
+    "team_cycle": [
+      "alpha",
+      "beta",
+      "gamma",
+      "saliente",
+      "libre",
+      "libre"
+    ],
+    "one_phase_offset_per_team": true,
+    "nominal_weekly_watch_hours": 28
+  },
+  "stations": [
+    {
+      "station_id": "commanding_officer",
+      "display_es": "MANDO",
+      "station_type": "command",
+      "minimum_continuous_coverage": true,
+      "primary_responsibility_es": "Dirección operativa de la guardia y decisiones",
+      "complementary_training_es": "Dirección y coordinación del puente",
+      "ordinary_staff_per_team": 1
+    },
+    {
+      "station_id": "ops",
+      "display_es": "OPS",
+      "station_type": "operations",
+      "minimum_continuous_coverage": true,
+      "primary_responsibility_es": "Operaciones y coordinación de sistemas; segundo al mando habitual si está habilitado",
+      "complementary_training_es": "Mando temporal",
+      "ordinary_staff_per_team": 1
+    },
+    {
+      "station_id": "conn",
+      "display_es": "CONN",
+      "station_type": "conn",
+      "minimum_continuous_coverage": true,
+      "primary_responsibility_es": "Pilotaje, navegación, rumbos y maniobras",
+      "complementary_training_es": "Procedimientos de operaciones",
+      "ordinary_staff_per_team": 1
+    },
+    {
+      "station_id": "tactical",
+      "display_es": "TÁCTICA",
+      "station_type": "tactical",
+      "minimum_continuous_coverage": true,
+      "primary_responsibility_es": "Armamento, escudos, defensa y coordinación táctica",
+      "complementary_training_es": "Seguridad y respuesta a emergencias",
+      "ordinary_staff_per_team": 1
+    },
+    {
+      "station_id": "communications",
+      "display_es": "COMUNICACIONES",
+      "station_type": "communications",
+      "minimum_continuous_coverage": false,
+      "primary_responsibility_es": "Comunicaciones internas y externas, canales y transmisiones",
+      "complementary_training_es": "CONN",
+      "ordinary_staff_per_team": 1
+    },
+    {
+      "station_id": "sensors",
+      "display_es": "SENSORES",
+      "station_type": "sensors",
+      "minimum_continuous_coverage": false,
+      "primary_responsibility_es": "Detección, vigilancia y seguimiento de contactos",
+      "complementary_training_es": "COMUNICACIONES",
+      "ordinary_staff_per_team": 1
+    },
+    {
+      "station_id": "science",
+      "display_es": "CIENCIA",
+      "station_type": "science",
+      "minimum_continuous_coverage": false,
+      "primary_responsibility_es": "Investigación, análisis e interpretación científica",
+      "complementary_training_es": "OPS y SENSORES",
+      "ordinary_staff_per_team": 1
+    },
+    {
+      "station_id": "engineering_aux",
+      "display_es": "INGENIERÍA",
+      "station_type": "engineering",
+      "minimum_continuous_coverage": false,
+      "primary_responsibility_es": "Supervisión técnica y enlace con Ingeniería principal",
+      "complementary_training_es": "OPS cuando esté habilitado",
+      "ordinary_staff_per_team": 1
+    }
+  ],
+  "staffing": {
+    "ordinary_bridge_posts": 8,
+    "rotating_staff_per_team": 8,
+    "rotating_staff_total": 48,
+    "own_agenda_excluded": [
+      "captain",
+      "executive_officer",
+      "counselor_if_present"
+    ],
+    "general_service_relief_excluded_from_base": true
+  },
+  "functional_ownership": {
+    "flight_and_navigation": "conn",
+    "ordinary_communications": "communications",
+    "habitual_acting_command": "ops",
+    "no_separate_helm_navigation_station": true
+  },
+  "cross_training": {
+    "basis_is_not_automatic_qualification": true,
+    "station_specific_examples": [
+      {
+        "absent": "commanding_officer",
+        "acting": "ops",
+        "cover_acting_station_candidates": [
+          "science",
+          "engineering_aux"
+        ]
+      },
+      {
+        "absent": "conn",
+        "candidate": "communications",
+        "conditional_communications_relief": "sensors"
+      },
+      {
+        "absent": "tactical",
+        "candidate": null,
+        "requires_explicit_tactical_qualification": true,
+        "fallback": "qualified_available_general_service_or_other_real_person"
+      }
+    ],
+    "tactical_internal_relief": "PENDING_STUDY",
+    "universal_donor_priority": "NOT_APPROVED_FOR_NEW_CONFIGURATION"
+  },
+  "criticality": {
+    "minimum_protected_station_ids": [
+      "commanding_officer",
+      "ops",
+      "conn",
+      "tactical"
+    ],
+    "conditionally_releasable_station_ids": [
+      "communications",
+      "sensors",
+      "science",
+      "engineering_aux"
+    ],
+    "authorized_actor": "effective_bridge_command",
+    "may_elevate_contextually": true,
+    "may_lower_minimum": false,
+    "decision_records": [
+      "actor",
+      "station",
+      "reason",
+      "validity_or_review_condition"
+    ],
+    "reassess_on_context_change": true
+  },
+  "relief_rules": [
+    "Only actual qualified available authorized personnel may substitute.",
+    "Do not leave any effectively critical station without effective cover for a planned absence.",
+    "Transfer or authorized automation for temporarily unoccupied station only if safe and actually available.",
+    "No simultaneous incompatible physical assignments; coordinate handoff and travel.",
+    "Temporary relief preserves stable team membership.",
+    "If no valid candidate, request qualified General Service or other available personnel; declare real shortage if unavoidable."
+  ],
+  "integration": {
+    "runtime_implemented": false,
+    "qualification_labels_are_design_not_new_core_ids": true,
+    "core_generic_mechanisms": [
+      "qualifications",
+      "availability",
+      "assignments",
+      "authorized_decisions",
+      "scheduling",
+      "persistence"
+    ],
+    "host_ue": "consume_authorized_state",
+    "pending": [
+      "tactical_cross_training",
+      "actual_qualification_ids_and_capabilities",
+      "runtime_consumer_mapping",
+      "automation_capabilities",
+      "absence_and_reserve_policies"
+    ]
+  }
+}
