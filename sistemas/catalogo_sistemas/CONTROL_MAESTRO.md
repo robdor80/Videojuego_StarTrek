@@ -1,7 +1,7 @@
 # CONTROL MAESTRO — Sistemas S01–S21
 
 **Proyecto:** Star Trek RPG / Star Trek Legends · **Inicio del control:** 10-12-2026  
-**Repositorio:** `robdor80/Videojuego_StarTrek` · **Rama inicial:** `sistemas/control-maestro-s01-s21-20261210` · **PR inicial:** [#268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) (borrador)
+**Repositorio:** `robdor80/Videojuego_StarTrek` · **Rama inicial:** `sistemas/control-maestro-s01-s21-20261210` · **PR inicial:** [#268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) (fusionada)
 
 ## Autoridades y propósito
 
@@ -10,14 +10,14 @@
 - **Conversación de cada Sxx:** elaboración y ejecución de su sistema, con historial en su propio `CONTROL.md`.
 - **CoreRPG:** núcleo genérico reutilizable y autoridad sobre los datos/estado que le correspondan. **Star Trek:** reglas, contenidos y presentación propios. HOST y UE5 no se convierten en fuentes alternativas del estado autorizado.
 
-## Estado de partida del nuevo control
+## Estado del control (actualizado 10-12-2026)
 
 | Indicador | Registro al abrir la estructura |
 |---|---|
 | Sistemas del catálogo conceptual | **21** (S01–S21) |
-| Carpetas independientes con `CONTROL.md` | **21** creadas en esta rama |
+| Carpetas independientes con `CONTROL.md` | **21** creadas en PR #268 y fusionadas |
 | Sistemas terminados **acreditados por este control** | **0** (sin auditoría de cierre; no implica inexistencia de trabajos previos) |
-| Sistemas en creación **asignados a una conversación activa** | **Ninguno aún** |
+| Sistemas en creación **asignados a una conversación activa** | **1: S21** |
 | Integraciones CoreRPG **acreditadas por este control** | **0** (pendiente de conciliación) |
 | Integraciones Star Trek **acreditadas por este control** | **0** (pendiente de conciliación) |
 
@@ -47,7 +47,7 @@
 | [S18](./S18_Identidad_Accesos/CONTROL.md) | Identidad, autenticación y control de accesos | Por verificar | Por acreditar | Por acreditar |
 | [S19](./S19_Audio_Musica/CONTROL.md) | Audio, música y ambientación dinámica | Por verificar | Por acreditar | Por acreditar |
 | [S20](./S20_Voces_NPC/CONTROL.md) | Voz de NPC y gestión dinámica de recursos | Por verificar | Por acreditar | Por acreditar |
-| [S21](./S21_Generacion_Nombres/CONTROL.md) | Generación procedural de nombres de NPC | Por verificar | Por acreditar | Por acreditar |
+| [S21](./S21_Generacion_Nombres/CONTROL.md) | Generación procedural de nombres de NPC | En curso (S21.01 aprobado por propietario) | Por acreditar | Por acreditar |
 
 ## Fuentes históricas obligatorias
 
@@ -75,10 +75,12 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 | Fecha | Actuación | Evidencia | Resultado |
 |---|---|---|---|
 | 09-12-2026 | Registro conceptual S21 previo a esta estructura. | [PR #267](https://github.com/robdor80/Videojuego_StarTrek/pull/267) | Ficha S21 fusionada; no implementación acreditada. |
-| 10-12-2026 | Preparar 21 carpetas operativas y sus controles, sin alterar los diseños previos. | [PR #268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) · rama `sistemas/control-maestro-s01-s21-20261210` | Estructura documental propuesta para revisión y posterior fusión. |
+| 10-12-2026 | Preparar 21 carpetas operativas y sus controles, sin alterar los diseños previos. | [PR #268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) · rama `sistemas/control-maestro-s01-s21-20261210` | Estructura documental fusionada; sin certificación funcional. |
+| 10-12-2026 | Activar S21 y consolidar las distribuciones aprobadas: 42 estilos nominales humanos y dos especies (humanos y vulcanos). | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [datos](./S21_Generacion_Nombres/poblaciones.v1.json) · rama `sistemas/s21-poblaciones-20261210` | S21.01 definido; S21.02 pendiente; integración no acreditada. |
+| 10-12-2026 | Aclaración autoral S21: los perfiles humanos son tradiciones de nombres y apellidos, no nacionalidades políticas; Tierra unificada. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) | Pesos intactos; comunicar criterio a CoreRPG y Lore; sin cambio runtime. |
 
 ## Próxima coordinación
 
-- Revisar esta PR inicial y fusionar **solo con autorización y comprobaciones**.
-- Asignar el primer sistema y su conversación; S21 es candidato, no se declara automáticamente activo.
+- Estructura inicial #268 ya fusionada. Revisar cada entrega nueva por su alcance, evidencias y dependencias con CoreRPG antes de autorizar su fusión.
+- S21 asignado a su conversación de desarrollo; S21.01 contiene datos poblacionales, pero no certifica integración ni cierre definitivo del sistema.
 - Conciliar progresivamente evidencias anteriores sin repetir auditorías generales.

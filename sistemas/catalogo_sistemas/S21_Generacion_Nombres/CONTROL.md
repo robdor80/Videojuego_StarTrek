@@ -1,15 +1,15 @@
 # S21 — Generación procedural de nombres de NPC · CONTROL
 
 **Control operativo iniciado:** 10-12-2026. **Responsable del seguimiento:** conversación SISTEMAS (Control Maestro).  
-**Conversación de desarrollo:** pendiente de asignar/registrar.  
-**Rama/PR del desarrollo:** pendiente; la rama `sistemas/control-maestro-s01-s21-20261210` solo inicializa el control.
+**Conversación de desarrollo:** S21 — Generación procedural de nombres (asignada 10-12-2026).  
+**Rama del desarrollo:** `sistemas/s21-poblaciones-20261210`, basada en la estructura de la PR #268, ya fusionada; entrega S21.01 propuesta en PR #269.
 
 ## Situación verificable
 
 | Dimensión | Estado | Evidencia / condición de actualización |
 |---|---|---|
 | Sistema catalogado y concepto | Aprobado conceptualmente | Ficha original enlazada más abajo. |
-| Creación independiente | **Por verificar** | Reconocer trabajo histórico antes de fijar «en curso» o «terminado». |
+| Creación independiente | **En curso** | S21.01 aprobado por propietario; configuración registrada; S21.02 pendiente. |
 | Creación terminada | **No acreditada por este control** | Entregables, pruebas pertinentes y aceptación documentada. |
 | Integración CoreRPG | **Por acreditar** | Contratos, código consumidor, validación y PR/commit verificables. |
 | Integración Star Trek | **Por acreditar** | Evidencia de uso funcional real en el juego, no solo diseño. |
@@ -33,13 +33,18 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 | Fecha | Responsable | Trabajo realizado / decisión | Evidencia (archivo, PR, commit o prueba) | Resultado / pendientes |
 |---|---|---|---|---|
 | 09-12-2026 (antecedente) | Diseño S21 | Formalización conceptual de reglas por cultura y especie y propuesta de contrato CoreRPG. | [PR #267](https://github.com/robdor80/Videojuego_StarTrek/pull/267) | Diseño incorporado; desarrollo efectivo pendiente. |
-| 10-12-2026 | Control Maestro SISTEMAS | Alta de la ficha operativa de seguimiento. No se modifica la funcionalidad del sistema. | [PR #268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) | Registro abierto; desarrollo e integraciones por verificar. |
+| 10-12-2026 | Control Maestro SISTEMAS | Alta de la ficha operativa de seguimiento. No se modifica la funcionalidad del sistema. | [PR #268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) | Registro abierto y estructura #268 fusionada; desarrollo e integraciones por verificar. |
+| 10-12-2026 | Propietario / conversación S21 | S21.01: aprobación de especies y los seis bloques culturales, con 42 perfiles nominales (referencias geográficas históricas). España reducida a 5%; anglosajones 50% y resto de Europa 20%. | [poblaciones.v1.json](./poblaciones.v1.json) · commit `370341143cda1a5beff35fccdf5a172ee75da1c1` | PASS: sumas de cada nivel y 42 códigos únicos; sin prueba runtime. |
+| 10-12-2026 | Propietario / conversación S21 | Aclaración de Lore: Tierra unificada; no estados nacionales actuales. Los 42 perfiles solo determinan la tradición de nombres y apellidos. | [poblaciones.v1.json](./poblaciones.v1.json) · commit `1118cd7b5f9a02ec24dccaee00ea90239efcdccf` | PASS: pesos originales preservados, 42 estilos únicos; sin cambio funcional. |
 
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S21, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** asignar conversación y registrar inventario acotado de trabajo reutilizable, objetivos concretos y primera entrega.
+- **S21.01:** datos aprobados por propietario: Enterprise y Federación por defecto 95% humanos/5% vulcanos; localizaciones vulcanas 100% vulcanos. Otras especies desactivadas por defecto. Los pesos se aplican a nuevas identidades, no a personajes existentes o predefinidos.
+- **Precedencia autoral 10-12-2026:** los términos «país», «nacionalidad» y «origen» de la ficha histórica #267 se interpretan, para el generador humano S21, exclusivamente como referencias a tradiciones nominales. Tierra unificada y Federación; no modelar estados actuales ni deducir ciudadanía, lugar de nacimiento, apariencia, idioma, personalidad o capacidades del estilo. CoreRPG conserva la autoridad sobre la identidad y demás datos. Todos los porcentajes se mantienen.
+- **Formato técnico provisional:** JSON versionado con pesos relativos al padre y códigos históricos ISO alfa-2 como identificadores editoriales de estilos nominales, no de ciudadanía. No es aún contrato de CoreRPG; los bloques son agrupaciones de diseño, no categorías étnicas ni inferencias de apariencia. Las localizaciones pueden sobrescribir las plantillas.
+- **Próximo paso:** S21.02, acordar tamaño de bibliotecas humanas y revisar datos/código reutilizables antes de crear listas. S21.03 vulcanos; S21.04 generador; S21.05 pruebas y entrega. Aprobación definitiva del sistema reservada a los controles superiores.
 
 ## Avisos al Control Maestro absoluto del videojuego
 
