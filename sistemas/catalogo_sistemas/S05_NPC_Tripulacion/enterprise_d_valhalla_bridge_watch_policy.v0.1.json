@@ -108,7 +108,22 @@
       "minimum_continuous_coverage": true,
       "primary_responsibility_es": "Armamento, escudos, defensa y coordinación táctica",
       "complementary_training_es": "Seguridad y respuesta a emergencias",
-      "ordinary_staff_per_team": 1
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "minimum_rank_id": "lieutenant",
+        "higher_ranks_allowed": true,
+        "mandatory_division_id": "operations",
+        "required_professional_qualifications_es": [
+          "Táctica",
+          "Seguridad"
+        ],
+        "qualification_ids": "PENDING_CATALOG_MAPPING",
+        "specialized_training_and_actual_credential_required": true,
+        "assignment_fitness_and_availability_required": true,
+        "chief_security_officer_can_occupy_if_fully_qualified": true,
+        "holding_chief_security_position_not_required": true,
+        "department_chief_does_not_inherit_bridge_command": true
+      }
     },
     {
       "station_id": "communications",
@@ -125,7 +140,7 @@
       "station_type": "sensors",
       "minimum_continuous_coverage": false,
       "primary_responsibility_es": "Detección, vigilancia y seguimiento de contactos",
-      "complementary_training_es": "COMUNICACIONES",
+      "complementary_training_es": "COMUNICACIONES; TÁCTICA para suplencia técnica breve, solo con habilitación real y permisos autorizados",
       "ordinary_staff_per_team": 1
     },
     {
@@ -182,13 +197,17 @@
       },
       {
         "absent": "tactical",
-        "candidate": null,
+        "candidate": "sensors",
         "requires_explicit_tactical_qualification": true,
-        "fallback": "qualified_available_general_service_or_other_real_person"
+        "fallback": "qualified_available_general_service_or_other_real_person",
+        "candidate_scope": "SHORT_TECHNICAL_RELIEF_ONLY_WITH_ACTUAL_TACTICAL_CONSOLE_QUALIFICATION",
+        "requires_sufficient_capabilities_for_current_critical_operations": true,
+        "no_automatic_firing_or_command_authority": true
       }
     ],
-    "tactical_internal_relief": "PENDING_STUDY",
-    "universal_donor_priority": "NOT_APPROVED_FOR_NEW_CONFIGURATION"
+    "tactical_internal_relief": "SENSORS_FIRST_IF_ACTUALLY_QUALIFIED_AVAILABLE_AND_STATION_RELEASABLE",
+    "universal_donor_priority": "NOT_APPROVED_FOR_NEW_CONFIGURATION",
+    "cross_training_does_not_imply_active_qualification": true
   },
   "criticality": {
     "minimum_protected_station_ids": [
@@ -235,11 +254,11 @@
     ],
     "host_ue": "consume_authorized_state",
     "pending": [
-      "tactical_cross_training",
       "actual_qualification_ids_and_capabilities",
       "runtime_consumer_mapping",
       "automation_capabilities",
-      "absence_and_reserve_policies"
+      "absence_and_reserve_policies",
+      "tactical_cross_training_runtime_qualification_and_coverage_verification"
     ]
   },
   "authority_transfer_policy": {
@@ -357,5 +376,29 @@
     "no_automatic_ordinary_conn_post_title": true,
     "long_absence": "REQUEST_QUALIFIED_REPLACEMENT_FROM_GENERAL_SERVICE_OR_OTHER_AVAILABLE_CREW",
     "flight_console_does_not_grant_bridge_command": true
+  },
+  "tactical_short_relief_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "preferred_internal_console_reliever": "sensors",
+    "requirements": [
+      "actual_tactical_console_technical_qualification",
+      "individual_permission_and_valid_handoff",
+      "availability_and_fitness",
+      "source_sensors_station_releasable_or_really_covered",
+      "capacity_for_tactical_functions_critical_in_current_context",
+      "respect_current_roe_and_weapon_authority"
+    ],
+    "titular_rank_and_operations_division_requirements_do_not_automatically_apply_to_short_console_relief": true,
+    "no_ordinary_tactical_post_or_security_chief_appointment": true,
+    "no_automatic_ability_to_fire_weapons": true,
+    "firing_additionally_requires": [
+      "specific_weapon_operation_qualification",
+      "valid_firing_authority_or_existing_emergency_self_defense_rule",
+      "target_and_technical_validation",
+      "rules_of_engagement"
+    ],
+    "if_insufficient_qualification_or_current_criticality": "DO_NOT_COUNT_AS_EFFECTIVE_COVER; REQUEST_OTHER_QUALIFIED_PERSON",
+    "extended_absence": "CALL_AVAILABLE_FULLY_QUALIFIED_GENERAL_SERVICE_OR_OTHER_PERSONNEL_PER_WATCH",
+    "persistent_illness": "PLAN_REPLACEMENT_EACH_FUTURE_SCHEDULED_WATCH"
   }
 }
