@@ -57,6 +57,10 @@ Esta plaza está concebida como **destino inicial de aprendizaje profesional**: 
 
 **Titular ordinario:** rango mínimo **teniente**, división **Operaciones**, cualificaciones/habilitaciones efectivas de **Táctica y Seguridad**. También puede ocupar la plaza el jefe de Seguridad si cumple requisitos y agenda; cargo departamental y estación son distintos. **Suplencia de minutos:** SENSORES será primera opción interna **solo** con formación/habilitación táctica comprobada y si SENSORES puede dejarse temporalmente sin titular sin crear una carencia crítica. Quien solo cubre la consola técnica no es el titular ordinario ni recibe permisos de fuego o mando por ocuparla. Ver [ficha TÁCTICA](./PUESTO_04_TACTICA.md) y contrato de Valhalla. Para bajas prolongadas, sustituir mediante personal cualificado real de Servicios Generales u otra dotación disponible, guardia por guardia.
 
+### COMUNICACIONES — titular, cualificación y cobertura CONN (10/12/2026)
+
+**Titular ordinario:** rango mínimo **alférez**, división **Operaciones**, cualificación profesional de **Comunicaciones**. La formación complementaria en CONN sigue prevista y es recomendable, **pero no se exige a todos los titulares de COMUNICACIONES la habilitación completa de pilotaje** como requisito de acceso al puesto. **Solo quien efectivamente sustituya a CONN debe acreditar habilitación real y vigente de pilotaje/navegación**, aptitud, disponibilidad y autorización. No se presupone que los seis titulares de COMUNICACIONES sean pilotos ni que el respaldo interno exista siempre en cada turno. En ausencia de candidato interno habilitado se busca otro profesional real o Servicio General; nunca se deja CONN sin cobertura crítica. Cuando COMUNICACIONES sea crítica tampoco se abandona sin cobertura efectiva. SENSORES puede cubrir COMUNICACIONES solo con habilitación, autorización y estación de origen liberable, y **no puede cubrir a la vez TÁCTICA y COMUNICACIONES**. Ver [ficha 05](./PUESTO_05_COMUNICACIONES.md) y contrato Valhalla.
+
 ## 4. Ausencias y relevos encadenados
 
 El oficial al mando autoriza ausencias ordinarias, verifica criticidad efectiva y designa relevos válidos. El titular no abandona un puesto crítico hasta que exista cobertura efectiva. Una estación liberable puede quedar desocupada brevemente si las capacidades y circunstancias lo permiten.
@@ -114,7 +118,7 @@ Una supuesta orden del capitán presentada verbalmente por un visitante **no bas
 
 CoreRPG: cualificaciones, disponibilidad, sustituciones, decisiones autorizadas, agendas y persistencia genéricas. Star Trek: las ocho estaciones, funciones, formación de Flota, criticidad y reglas particulares. HOST/UE: representación autorizada. No se modifica CoreRPG ni código funcional.
 
-**Seguimiento funcional:** [MANDO 01/08](./PUESTO_01_MANDO.md), [OPS 02/08](./PUESTO_02_OPS.md) y [CONN 03/08](./PUESTO_03_CONN.md) **aprobados en diseño**. [TÁCTICA 04/08](./PUESTO_04_TACTICA.md) **aprobada en diseño**, con relevo técnico de SENSORES condicionado; [COMUNICACIONES 05/08](./PUESTO_05_COMUNICACIONES.md) remitida a validación general; tras su visto bueno, SENSORES, CIENCIA e INGENIERÍA, uno a uno. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. Sin certificación runtime ni pruebas funcionales nuevas.
+**Seguimiento funcional:** [MANDO 01/08](./PUESTO_01_MANDO.md), [OPS 02/08](./PUESTO_02_OPS.md) y [CONN 03/08](./PUESTO_03_CONN.md) **aprobados en diseño**. [TÁCTICA 04/08](./PUESTO_04_TACTICA.md) **aprobada en diseño**, con relevo técnico de SENSORES condicionado; [COMUNICACIONES 05/08](./PUESTO_05_COMUNICACIONES.md) **aprobada en diseño**, con formación cruzada CONN recomendada pero **no obligatoria para ser titular**; **SENSORES 06/08** autorizado como siguiente, después CIENCIA e INGENIERÍA, uno a uno. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. Sin certificación runtime ni pruebas funcionales nuevas.
 
 
 
