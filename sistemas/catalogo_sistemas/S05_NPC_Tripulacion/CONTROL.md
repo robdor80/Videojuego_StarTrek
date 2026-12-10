@@ -20,6 +20,9 @@
 - [Organización de turnos, guardias y Servicio General](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md): criterio organizativo aprobado por Control Maestro General según orden transmitida el 10/12/2026.
 - [Dimensionamiento del puente y criticidad dinámica](./DOTACION_PUENTE_Y_CRITICIDAD.md): ocho puestos y 48 profesionales rotatorios aprobados definitivamente por propietario y Control Maestro General; capitán, primer oficial y consejero/a excluidos del conteo.
 - [Contrato específico de Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json): diseño aprobado, no runtime.
+- [Cargo institucional — CONSEJERO/A](./CARGO_ESPECIAL_CONSEJERO.md): **borrador para decisión**, opcional, fuera de 8/48; pendientes rango y adscripción/profesión.
+- [Cargo institucional — PRIMER OFICIAL](./CARGO_ESPECIAL_PRIMER_OFICIAL.md): **borrador para decisión**, fuera de 8/48; pendiente rango mínimo y alcance de funciones delegadas.
+- [Cargo institucional — CAPITÁN](./CARGO_ESPECIAL_CAPITAN.md): **borrador para decisión**, fuera de 8/48; pendiente confirmar rango/cualificación de mando de nave y nombramiento.
 - [Puesto 01 — MANDO](./PUESTO_01_MANDO.md): aprobado en diseño por Control Maestro General.
 - [Puesto 02 — OPS](./PUESTO_02_OPS.md): **APROBADO en diseño**; mínimo teniente, cualificación OPS y mando temporal para titulares; relevo técnico temporal distinto de segundo al mando.
 - [Puesto 03 — CONN](./PUESTO_03_CONN.md): **APROBADO EN DISEÑO**; funciones completas y requisitos aceptados; implementación pendiente.
@@ -98,11 +101,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Control Maestro General | **INGENIERÍA 08/08 APROBADA EN DISEÑO:** rango mínimo teniente de Operaciones, especialidad Ingeniería, cualificación profesional de puente y experiencia operativa acreditada mediante F11 con evaluación competente favorable. Supervisa viabilidad, energía/propulsión, daños y recuperación técnica; OPS conserva prioridades/asignaciones, MANDO decisiones superiores e Ingeniería principal sus reparaciones y organización. Formación cruzada OPS solo con habilitación real, sin convertirse en segundo al mando. | [Ficha INGENIERÍA](./PUESTO_08_INGENIERIA.md) · [contrato Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | **8/8 puestos cerrados documentalmente; autorizado estudio/dimensionamiento de Ingeniería principal**, no runtime. |
 
+| 10-12-2026 | Propietario y Control Maestro General | **Prioridad tras 8/8 estaciones:** crear fichas diferenciadas de **CONSEJERO/A, PRIMER OFICIAL y CAPITÁN**, con agenda propia, separadas de ocho estaciones rotatorias y 48 oficiales. Se publican tres **propuestas** sujetas a aprobación posterior; no fijar sin consentimiento del propietario rangos ni atribuciones nuevos, ni modificar 3×3. Ingeniería principal se estudiará después. | [Consejero/a](./CARGO_ESPECIAL_CONSEJERO.md) · [Primer Oficial](./CARGO_ESPECIAL_PRIMER_OFICIAL.md) · [Capitán](./CARGO_ESPECIAL_CAPITAN.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | **Tres borradores creados, 0/3 validados individualmente.** Ingeniería principal aplazada, no cancelada. Sin runtime. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** [MANDO](./PUESTO_01_MANDO.md), [OPS](./PUESTO_02_OPS.md), [CONN](./PUESTO_03_CONN.md), [TÁCTICA](./PUESTO_04_TACTICA.md), [COMUNICACIONES](./PUESTO_05_COMUNICACIONES.md), [SENSORES](./PUESTO_06_SENSORES.md), [CIENCIA](./PUESTO_07_CIENCIA.md) e [INGENIERÍA](./PUESTO_08_INGENIERIA.md) **8/8 puestos aprobados en diseño**. Se autoriza comenzar estudio y dimensionamiento documental de **Ingeniería principal**, separado del puesto de puente; no iniciar implementación funcional hasta autorización específica y comprobación de dependencias.
+- **Próximo paso reordenado por el propietario (10/12/2026):** **8/8 estaciones del puente aprobadas en diseño**, pero antes de Ingeniería principal deben revisarse y aprobarse individualmente los cargos de [CONSEJERO/A](./CARGO_ESPECIAL_CONSEJERO.md), [PRIMER OFICIAL](./CARGO_ESPECIAL_PRIMER_OFICIAL.md) y [CAPITÁN](./CARGO_ESPECIAL_CAPITAN.md), ya publicados como borradores en PR #274. **No son puestos 09–11 ni se cuentan entre los 48.** El estudio/dimensionamiento documental de Ingeniería principal permanece autorizado pero aplazado por prioridad; no iniciar implementación funcional.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
