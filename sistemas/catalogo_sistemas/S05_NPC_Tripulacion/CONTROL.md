@@ -17,6 +17,7 @@
 ## Referencias oficiales y trabajos previos
 
 - [Informe completo de apertura y propuesta S05](./INFORME_APERTURA_2026-12-10.md).
+- [Organización de turnos, guardias y Servicio General](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md): criterio organizativo acordado con el propietario, pendiente de visto bueno general.
 
 - [Ficha conceptual aprobada](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
 - [Catálogo y precedencia S01–S21](../../../proyecto/docs/sistemas/README.md).
@@ -37,11 +38,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Conversación S05 | Inventario y análisis de SISTEMAS, CoreRPG, HOST, F01–F15, P2 e INV-10; propuesta de seis etapas. Publicación documental solicitada por el propietario. | [Informe completo](./INFORME_APERTURA_2026-12-10.md) · commit `dad39bafc5baa5a9e743d0da16ff7df8579d6a78` | Pendiente de dictamen general; sin implementación, Codex ni nuevas pruebas. |
 
+| 10-12-2026 | Propietario y conversación S05 | Acordar tres guardias de ocho horas, seis turnos transversales estables por nave y Servicio General complementario (Alpha/Beta/Gamma y agenda propia); dimensionamiento por puestos reales. | [Documento consolidado](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Pendiente de visto bueno general. Cuadrante exacto, descansos, refuerzos y dotaciones por dependencia pendientes. Sin implementación ni pruebas nuevas. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General debe aprobar o corregir las seis etapas y autorizar S05.01. No iniciar ninguna etapa funcional hasta aprobación.
+- **Próximo paso:** Control Maestro General debe revisar el informe inicial y el modelo organizativo acordado de turnos y Servicio General. No iniciar implementación hasta aprobación. El cuadrante exacto y los puestos de otras dependencias se debatirán separadamente.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
