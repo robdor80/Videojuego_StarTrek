@@ -1,6 +1,6 @@
 # S05 — Puesto 06/08: SENSORES
 
-**Fecha:** 10/12/2026. **Estado:** propuesta funcional remitida por el propietario para análisis de Control Maestro General. No implementado.  
+**Fecha:** 10/12/2026. **Estado:** **APROBADO EN DISEÑO** por Control Maestro General (10/12/2026), incluidas funciones, DEC-0021 y suplencia técnica breve CIENCIA → SENSORES con habilitación real. No implementado.  
 **Ámbito:** puente principal de la USS Enterprise NCC-1701-D modernizada (Valhalla, Galaxy Refit A2).  
 **Base:** [ocho puestos](./DOTACION_PUENTE_Y_CRITICIDAD.md), [política específica](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) y [cuadrante 3×3](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md). MANDO, OPS, CONN, TÁCTICA y COMUNICACIONES aprobados en diseño.
 
@@ -8,9 +8,9 @@
 
 SENSORES es el puesto encargado de detectar, buscar, localizar, medir, seguir y volver a observar elementos del universo materializado. Constituye un destino profesional inicial para oficiales jóvenes de Ciencias.
 
-| Concepto | Requisito propuesto |
+| Concepto | Requisito definitivo aprobado en diseño |
 |---|---|
-| Rango mínimo del titular ordinario | Alférez (`ensign`), propuesto por el propietario; admite rangos superiores |
+| Rango mínimo del titular ordinario | Alférez (`ensign`); admite rangos superiores |
 | División | Ciencias (`sciences`) |
 | Cualificación profesional | Sensores, real, vigente y adecuada a la nave |
 | Formación complementaria | COMUNICACIONES y TÁCTICA conforme a la matriz aprobada |
@@ -176,7 +176,7 @@ No imponer una nueva obligatoriedad universal de doble habilitación como requis
 
 - **SENSORES → TÁCTICA:** primera opción interna aprobada para suplencia técnica breve, solo con habilitación táctica real suficiente, aptitud, disponibilidad, autorización, relevo efectivo y puesto de origen liberable. Aplicar [ficha TÁCTICA](./PUESTO_04_TACTICA.md), órdenes y reglas de enfrentamiento.
 - **SENSORES → COMUNICACIONES:** relevo técnico si habilitado, disponible y liberable; aplicar [ficha COMUNICACIONES](./PUESTO_05_COMUNICACIONES.md).
-- **CIENCIA → SENSORES:** opción interna conforme a formación cruzada ya prevista, si posee habilitación real y su estación puede liberarse o está cubierta. Propuesta de relevo habitual de SENSORES, pendiente de validación de esta ficha.
+- **CIENCIA → SENSORES:** **primera opción habitual aprobada** de relevo técnico breve, solo si CIENCIA posee habilitación real de consola Sensores, está apta, disponible y autorizada, y su estación puede liberarse sin desatender funciones elevadas a críticas. Es cobertura técnica, no titularidad ordinaria de SENSORES ni traslado de rama. La formación complementaria por sí sola no acredita habilitación. En caso de ausencia prolongada, solicitar reemplazo profesional real desde Servicio General u otra dotación disponible, guardia por guardia.
 - **Ausencia breve propia:** vigilancia automática solo si existe capacidad adecuada, MANDO autoriza y el contexto lo permite; si requiere atención presencial, CIENCIA u otro profesional apto puede cubrir.
 - **Conflicto de relevos:** SENSORES no puede cubrir TÁCTICA y COMUNICACIONES simultáneamente ni abandonar su propia cobertura crítica. MANDO selecciona candidatos compatibles; no imponer una prioridad universal, ni crear un sustituto ficticio. Si SENSORES está elevado a crítico, debe permanecer cubierto.
 - **Ausencia prolongada/baja persistente:** solicitar profesional cualificado real de Servicio General u otra dotación disponible; gestionar cada guardia programada, respetar aptitud y descanso. Relevo interno solo transitorio; sin cambio permanente de turno.
@@ -186,4 +186,4 @@ No imponer una nueva obligatoriedad universal de doble habilitación como requis
 
 Star Trek fija funciones profesionales, requisitos, normas específicas y competencias. CoreRPG conserva estado autoritativo, identidad, cualificaciones, conocimiento, agenda, permisos, decisiones, órdenes, consecuencias y persistencia; F06 y el dominio Sensores aportan sus contratos existentes; HOST y UE presentan resultados autorizados. No crear un segundo motor de Sensores ni modificar F06, S09, S11 u otros sistemas. DEC-0021 conserva precedencia para Valhalla.
 
-**Solicitud a Control Maestro General:** validar la ficha completa, mínimo alférez de Ciencias, cualificación profesional de Sensores, autonomía, fronteras con CIENCIA/TÁCTICA, respeto de DEC-0021 y relevos. Formación cruzada SENSORES → TÁCTICA y COMUNICACIONES se conserva condicionada, sin exigir nuevas habilitaciones universales. Revisar CIENCIA como relevo habitual habilitado de SENSORES. Pendientes: identificadores técnicos de cualificación, permisos y capacidades efectivas, integración F06/CoreRPG/HOST/UE y pruebas. No iniciar CIENCIA 07/08 hasta el visto bueno de SENSORES. Sin Codex, implementación ni pruebas funcionales nuevas.
+**DICTAMEN CONTROL MAESTRO GENERAL — APROBADO EN DISEÑO (10/12/2026):** aceptados requisitos del titular (mínimo alférez, Ciencias, habilitación efectiva de Sensores), funciones, autonomía, interfaces con CIENCIA/TÁCTICA/OPS y prioridad de DEC-0021 para Valhalla. Se aprueba CIENCIA como primera opción de relevo técnico breve de SENSORES solo si está habilitada, disponible y liberable; no imponer doble cualificación universal ni permitir coberturas ficticias. Mantener SENSORES → COMUNICACIONES/TÁCTICA sujeto a las habilitaciones y permisos propios, sin autorizaciones de fuego automáticas. Pendientes técnicos no bloqueantes: mapeo de identificadores, capacidades efectivas, permisos, integración y pruebas F06/CoreRPG/HOST/UE. **S05 autorizado a preparar CIENCIA 07/08**, seguida de INGENIERÍA 08/08, una a una. Sin Codex ni implementación; la PR permanece Draft.
