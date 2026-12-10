@@ -65,6 +65,8 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Control Maestro General | **OPS 02/08 aprobado en diseño:** funciones, recursos/energía, atribuciones y límites, enlace Ingeniería. Todo titular de OPS exige teniente + doble cualificación; el relevo temporal de la consola por profesional técnico habilitado no crea titular de OPS ni segundo al mando. | [Ficha OPS](./PUESTO_02_OPS.md) · [contrato Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | OPS cerrado en diseño; CONN 03/08 autorizado. Pendiente implementación y pruebas. |
 
+| 10-12-2026 | Propietario y Control Maestro General | **Aclaración definitiva de cobertura del puente:** ausencia de minutos = relevo interno entre puestos con formación cruzada; indisposición/resto de guardia = sustituto cualificado de Servicios Generales u otra dotación disponible; si la baja persiste para nuevas guardias del mismo tripulante, gestionar sustitución **guardia por guardia**, con el mismo profesional o uno distinto según disponibilidad y descanso. No suplencias en saliente/libres. | [Dotación y política de ausencias](./DOTACION_PUENTE_Y_CRITICIDAD.md) · [MANDO](./PUESTO_01_MANDO.md) · [OPS](./PUESTO_02_OPS.md) · [Contrato Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Diseño aprobado; MANDO y OPS cerrados; **CONN siguiente**. Implementación en CoreRPG pendiente. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
