@@ -1,7 +1,7 @@
 # S05 — Organización de turnos, guardias y Servicio General
 
 **Fecha:** 10-12-2026  
-**Estado:** criterio organizativo acordado con el propietario; pendiente de visto bueno del Control Maestro General de CoreRPG.  
+**Estado:** criterio organizativo aprobado por Control Maestro General según orden transmitida por el propietario el 10/12/2026; dimensionamiento del puente actualizado, pendiente de visto bueno específico.  
 **Alcance:** organización del servicio a bordo. No constituye una especificación de implementación ni una aprobación definitiva de dotaciones por clase.
 
 ## 1. Principio general
@@ -73,25 +73,9 @@ Si una dependencia necesita P puestos continuos, cada turno aporta P personas cu
 
 No se divide la población total de la nave entre seis: se parte de las necesidades de servicio, diferenciando los civiles, plazas de trabajo ordinario, especialistas y reservas. Se comprobará la cualificación por puesto y se evitará el doble conteo de personas que puedan actuar en varias dependencias. La cifra base no acredita por sí sola cobertura de vacaciones, permisos, bajas o emergencias. Si existe una carencia real se buscarán sustitutos válidos o se comunicará al mando; no se inventará personal.
 
-### Puente de la Enterprise-D modernizada: referencia debatida
+### Puente de la Enterprise-D modernizada: referencia actualizada
 
-Como aplicación inicial, la conversación ha establecido la siguiente base de seis puestos de guardia:
-
-| Puesto | Por turno | Seis turnos |
-|---|---:|---:|
-| Oficial de guardia / Mando | 1 | 6 |
-| CONN (timón y navegación) | 1 | 6 |
-| Operaciones (incluidas comunicaciones ordinarias) | 1 | 6 |
-| Táctica | 1 | 6 |
-| Sensores | 1 | 6 |
-| Ingeniería de puente | 1 | 6 |
-| Total base | 6 | 36 |
-
-El capitán y el primer oficial son dos personas distintas adicionales a esa base, con agenda propia: 38 personas si se cuentan únicamente esas dos jefaturas y los 36 puestos rotatorios. No es la dotación total definitiva del puente ni de la nave. Consejera, otros especialistas, refuerzos y puestos adicionales se contabilizarán donde corresponda, sin duplicidades.
-
-El puente permanece operativo con su oficial de guardia y los cinco especialistas. Si el capitán o el primer oficial acuden y asumen el mando conforme a su autoridad, el oficial de guardia pasa a sus órdenes sin perder su adscripción al turno. La mera presencia física no obliga a transferir el mando si el superior decide supervisar; la asunción y devolución se registran mediante los mecanismos de autoridad existentes. El capitán prevalece sobre el primer oficial, conforme a las reglas de mando aplicables.
-
-Esta referencia de seis puestos queda sometida a revisión general junto al modelo. No fija las dotaciones de otras clases ni el número de puestos de Ingeniería, Ciencias, Seguridad u otros departamentos, que se estudiarán uno a uno más adelante.
+La propuesta inicial de seis puestos fue revisada por el propietario el 10/12/2026. La referencia vigente para revisión de Control Maestro General es el [dimensionamiento del puente y criticidad dinámica](./DOTACION_PUENTE_Y_CRITICIDAD.md): **ocho puestos por turno, 48 profesionales rotatorios**, con CONN y Timón-Navegación separados, Sensores y Ciencias separados y comunicaciones ordinarias a cargo de CONN. Cuatro puestos requieren cobertura continua; los otros cuatro admiten ausencias breves autorizadas y pueden adquirir criticidad temporal. Capitán y primer oficial mantienen agenda propia fuera de los seis turnos. Esta cifra sustituye a la referencia preliminar de 36; no fija otras dotaciones ni certifica cobertura de ausencias.
 
 ## 6. Descanso, relevo y sustituciones
 
@@ -117,6 +101,6 @@ El modelo de seis turnos transversales concreta el diseño de Star Trek para las
 
 ## 8. Solicitud de visto bueno
 
-Se solicita al Control Maestro General validar la organización de tres guardias, seis turnos generales sincronizados, composición transversal por puestos reales y Servicio General complementario con modalidades de mañana, tarde, noche y agenda propia, así como la separación de responsabilidades entre CoreRPG y Star Trek.
+La orden de Control Maestro General de 10/12/2026 confirma el criterio organizativo y los seis servicios críticos: puente, Ingeniería principal, Seguridad, Enfermería, Ciencias y Control de daños/mantenimiento. Transportadores, comunicaciones adicionales y logística/suministros críticos quedan inicialmente localizables. Se solicita ahora el visto bueno específico al dimensionamiento actualizado del puente y su política de sustituciones; los demás departamentos se estudiarán por separado.
 
 Quedan por aprobar el cuadrante exacto de trabajo y descansos, necesidades por dependencia y clase, refuerzos, políticas de sustitución y aplicación detallada. No se han desarrollado mecanismos funcionales, modificado contratos existentes, ejecutado nuevas pruebas ni utilizado Codex. No se solicita aprobar otros departamentos, relaciones ni vida privada en esta entrega.
