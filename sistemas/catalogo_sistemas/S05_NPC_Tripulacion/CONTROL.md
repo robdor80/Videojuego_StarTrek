@@ -26,6 +26,7 @@
 - [Puesto 04 — TÁCTICA](./PUESTO_04_TACTICA.md): **APROBADA EN DISEÑO** por Control General, incluido relevo técnico SENSORES → TÁCTICA condicionado.
 - [Puesto 05 — COMUNICACIONES](./PUESTO_05_COMUNICACIONES.md): **APROBADO EN DISEÑO**; mínimo alférez de Operaciones, cualificación Comunicaciones, CONN complementario no obligatorio para titular.
 - [Puesto 06 — SENSORES](./PUESTO_06_SENSORES.md): **APROBADO EN DISEÑO**; mínimo alférez de Ciencias, cualificación real, DEC-0021 y relevo técnico CIENCIA condicionado.
+- [Puesto 07 — CIENCIA](./PUESTO_07_CIENCIA.md): mínimo teniente y experiencia profesional aprobados por propietario; ficha remitida a dictamen general.
 
 - [Ficha conceptual aprobada](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
 - [Catálogo y precedencia S01–S21](../../../proyecto/docs/sistemas/README.md).
@@ -89,11 +90,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Control Maestro General | **SENSORES 06/08 APROBADO EN DISEÑO:** titular mínimo alférez de Ciencias, cualificación efectiva, autonomía profesional, diez familias F06 sin duplicación, prioridad específica DEC-0021 Valhalla (fiabilidad inmediata ordinaria sin grind ni verdad oculta), transferencias a CIENCIA y solicitudes energéticas a OPS. Formación cruzada a TÁCTICA/COMUNICACIONES sin doble habilitación universal. **CIENCIA primera opción de relevo técnico breve de SENSORES**, solo si habilitada, apta, autorizada y liberable. | [Ficha SENSORES](./PUESTO_06_SENSORES.md) · [dotación](./DOTACION_PUENTE_Y_CRITICIDAD.md) · [política Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | **6/8 aprobados en diseño; CIENCIA 07/08 autorizada**. Pendientes identificadores de cualificación, F06/HOST/CoreRPG y runtime. |
 
+| 10-12-2026 | Propietario y conversación S05 | Definir CIENCIA 07/08: mínimo teniente de Ciencias por madurez y experiencia profesional, no criticidad; cualificación efectiva, análisis, autonomía, coordinación SENSORES/F06 y S11, jefatura científica compatible y relevos condicionados. | [Ficha CIENCIA](./PUESTO_07_CIENCIA.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Remitido para validación general; experiencia y cualificación pendientes de mapeo técnico. INGENIERÍA no iniciada. Sin implementación. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General ha aprobado [SENSORES 06/08](./PUESTO_06_SENSORES.md), incluida CIENCIA como relevo breve habilitado, y quedan **6/8 puestos aprobados en diseño**. Estudiar ahora CIENCIA 07/08 y después INGENIERÍA 08/08. Sin implementación.
+- **Próximo paso:** Control Maestro General debe validar [CIENCIA 07/08](./PUESTO_07_CIENCIA.md). Seis puestos anteriores aprobados en diseño. Tras visto bueno, estudiar INGENIERÍA 08/08. Sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
