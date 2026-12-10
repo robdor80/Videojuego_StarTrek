@@ -29,3 +29,7 @@ La consola de Ciencia completa se diseñará en su fase correspondiente; este co
 Astrometría puede mostrar comparaciones científicas y solicitar un **estudio real a Ciencia** mediante un handoff con objeto, datos disponibles, fuente, observación y permisos; Ciencia sigue teniendo autoridad sobre la interpretación y cualquier resultado se registra con procedencia. El estudio no introduce automáticamente hipótesis como verdad ni inventa información científica ausente. Contrato: sistemas/gameplay/ship_operations/interconsole/s11_astrometrics_to_science_study_v0.1.json. Diseño: sistemas/gameplay/astrometrics/S11_ASTROMETRIA_360_DISENO_v1.md.
 
 **Diseño únicamente; sin ejecución verificada.**
+
+## S05 — puesto profesional CIENCIA 07/08 (Valhalla)
+
+[Propuesta funcional del puesto](../../../../catalogo_sistemas/S05_NPC_Tripulacion/PUESTO_07_CIENCIA.md), remitida a Control Maestro General. Define rango mínimo teniente aprobado por propietario, experiencia, cualificación, agenda, análisis, autonomía y relevos; reutiliza las tareas y handoffs existentes de F06 y S11. No modifica contratos de análisis ni diseña todavía la UX completa. Respeta DEC-0021 para lecturas ordinarias de Sensores; investigación científica genuina no equivale a repetir barridos. No acredita runtime.
