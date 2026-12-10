@@ -78,8 +78,9 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 | 10-12-2026 | Preparar 21 carpetas operativas y sus controles, sin alterar los diseños previos. | [PR #268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) · rama `sistemas/control-maestro-s01-s21-20261210` | Estructura documental fusionada; sin certificación funcional. |
 | 10-12-2026 | Activar S21 y consolidar las distribuciones aprobadas: 42 estilos nominales humanos y dos especies (humanos y vulcanos). | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [datos](./S21_Generacion_Nombres/poblaciones.v1.json) · rama `sistemas/s21-poblaciones-20261210` | S21.01 definido; S21.02 pendiente; integración no acreditada. |
 | 10-12-2026 | Aclaración autoral S21: los perfiles humanos son tradiciones de nombres y apellidos, no nacionalidades políticas; Tierra unificada. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) | Pesos intactos; comunicar criterio a CoreRPG y Lore; sin cambio runtime. |
-
 | 10-12-2026 | S21.02 autorizado; dimensiones aprobadas y primer lote A de seis estilos nominales humanos (1.200 entradas). | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas humanas](./S21_Generacion_Nombres/bibliotecas_humanas.v1.json) | 6/42 estilos; 36 pendientes, sin integración runtime. |
+
+| 10-12-2026 | S21.02: completar lote B (10 estilos y 1.200 entradas base adicionales). | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas humanas](./S21_Generacion_Nombres/bibliotecas_humanas.v1.json) | A+B: 16/42 estilos, 2.400/4.200 entradas; C/D y revisión editorial pendientes. Sin integración runtime. |
 
 ## Próxima coordinación
 
