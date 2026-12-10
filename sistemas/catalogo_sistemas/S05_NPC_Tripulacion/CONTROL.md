@@ -23,7 +23,8 @@
 - [Puesto 01 — MANDO](./PUESTO_01_MANDO.md): aprobado en diseño por Control Maestro General.
 - [Puesto 02 — OPS](./PUESTO_02_OPS.md): **APROBADO en diseño**; mínimo teniente, cualificación OPS y mando temporal para titulares; relevo técnico temporal distinto de segundo al mando.
 - [Puesto 03 — CONN](./PUESTO_03_CONN.md): **APROBADO EN DISEÑO**; funciones completas y requisitos aceptados; implementación pendiente.
-- [Puesto 04 — TÁCTICA](./PUESTO_04_TACTICA.md): ficha funcional y formación cruzada SENSORES → TÁCTICA aprobadas por el propietario; pendientes de visto bueno de Control General.
+- [Puesto 04 — TÁCTICA](./PUESTO_04_TACTICA.md): **APROBADA EN DISEÑO** por Control General, incluido relevo técnico SENSORES → TÁCTICA condicionado.
+- [Puesto 05 — COMUNICACIONES](./PUESTO_05_COMUNICACIONES.md): ficha remitida a revisión general; propuesta de habilitación CONN obligatoria pendiente de dictamen.
 
 - [Ficha conceptual aprobada](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
 - [Catálogo y precedencia S01–S21](../../../proyecto/docs/sistemas/README.md).
@@ -79,11 +80,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Control Maestro General | **TÁCTICA 04/08 APROBADA EN DISEÑO:** titular desde teniente de Operaciones, cualificación Táctica y Seguridad; jefe de Seguridad puede ocupar plaza si está cualificado sin duplicar jefatura/guardia. TÁCTICA conserva S09 combate, S18 identidad y reglas de enfrentamiento. **SENSORES primera opción de suplencia técnica breve**, únicamente con formación/habilitación específica, fuente liberable y capacidades efectivas según criticidad; no crea mando, titularidad ni fuego automático. | [Ficha TÁCTICA](./PUESTO_04_TACTICA.md) · [dotación](./DOTACION_PUENTE_Y_CRITICIDAD.md) · [política Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | **4/8 puestos aprobados en diseño. COMUNICACIONES 05/08 autorizado**, pendientes mapeo cualificaciones, runtime, permisos y pruebas. |
 
+| 10-12-2026 | Propietario y conversación S05 | Definición funcional COMUNICACIONES 05/08: mínimo alférez de Operaciones, cualificación profesional, canales, comunicaciones internas/externas, traducción, cifrado, órdenes, autonomía, emergencias, coordinación y relevos. Se propone habilitación complementaria efectiva CONN obligatoria para titulares ordinarios. | [Ficha COMUNICACIONES](./PUESTO_05_COMUNICACIONES.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Remitido para dictamen general; obligatoriedad CONN y requisitos pendientes de aprobación. SENSORES no iniciado. Sin implementación. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General ha aprobado [TÁCTICA 04/08](./PUESTO_04_TACTICA.md), incluida la formación cruzada SENSORES → TÁCTICA con habilitación real y límites de fuego. MANDO, OPS, CONN y TÁCTICA aprobados en diseño. Estudiar ahora COMUNICACIONES y restantes estaciones una a una. Sin implementación.
+- **Próximo paso:** Control Maestro General debe validar [COMUNICACIONES 05/08](./PUESTO_05_COMUNICACIONES.md), incluida propuesta de habilitación complementaria CONN obligatoria. MANDO, OPS, CONN y TÁCTICA aprobados en diseño. Tras visto bueno, estudiar SENSORES y restantes estaciones una a una. Sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
