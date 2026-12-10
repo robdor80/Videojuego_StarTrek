@@ -1,0 +1,123 @@
+# S05 — Puesto 01/08: MANDO
+
+**Fecha:** 10/12/2026. **Estado:** propuesta funcional acordada para remisión a Control Maestro General; pendiente de su dictamen. No implementado.  
+**Ámbito:** puente principal de la USS Enterprise NCC-1701-D modernizada (Valhalla, Galaxy Refit A2).  
+**Base aprobada:** [ocho puestos, criticidad y formación cruzada](./DOTACION_PUENTE_Y_CRITICIDAD.md), [cuadrante 3×3](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) y [política específica](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json). No se altera ninguna de estas decisiones generales.
+
+## 1. Identidad, responsabilidad y dotación
+
+MANDO pertenece a la división de Mando. Su titular dirige operativamente la guardia del puente, toma decisiones y supervisa el cumplimiento de órdenes y objetivos dentro de su autoridad vigente. Existe una plaza por turno y seis titulares rotatorios de base, ya incluidos en los 48 profesionales del puente. Es un puesto de cobertura efectiva permanente. Los siete oficiales restantes están subordinados operativamente al mando efectivo; OPS es el segundo habitual si está habilitado.
+
+Capitán y primer oficial tienen agenda propia y no se contabilizan como plazas rotatorias. Pueden asumir y devolver expresamente el mando conforme a la cadena de autoridad; su mera presencia no implica relevo. El oficial de guardia conserva su adscripción al turno y queda a sus órdenes mientras el superior ejerce el mando. El mando operativo de guardia no equivale al mando institucional permanente de la nave.
+
+## 2. Rangos y habilitaciones
+
+**Criterio acordado con el propietario en esta conversación y sometido al visto bueno general:**
+
+| Función | Rango mínimo | Requisitos adicionales |
+|---|---|---|
+| Titular ordinario de MANDO | Teniente comandante (`lieutenant_commander`) | Cualificación de mando del puente, nombramiento/asignación, aptitud y habilitación vigentes |
+| Sustituto temporal de MANDO, habitualmente OPS | Teniente (`lieutenant`) | Cualificación de mando, habilitación efectiva para mando temporal, designación válida, disponibilidad y aptitud |
+
+Se reutilizan los rangos existentes de [Flota Estelar](../../../mundo/lore/federation/starfleet/ranks/officer_ranks.json) y la [cualificación de mando](../../../mundo/lore/federation/starfleet/qualifications/command_qualification.json), identificador `command_qualified`, que ya distingue `duty_officer` y `acting_command`. No se crea una nueva cualificación genérica ni se presupone que una cualificación otorgue por sí sola el nombramiento. La formación complementaria en OPS tampoco equivale por sí misma a habilitación de mando.
+
+Un teniente destinado a OPS puede asumir temporalmente MANDO sin ascenso, pero no ser su titular ordinario por debajo del rango mínimo. La sustitución no concede automáticamente competencias reservadas al capitán ni cambia el rango o el destino. Los mínimos corresponden a esta política de guardia de Valhalla; no se modifican las reglas históricas de otras naves ni las sucesiones institucionales excepcionales.
+
+Formación requerida propuesta: mando del puente, dirección de personal, procedimientos generales de navegación y operaciones, emergencias, procedimientos tácticos generales, normativa de la Flota Estelar. No exige ser especialista de todas las consolas. Los mecanismos existentes de formación, evaluación y autorización determinarán las capacidades reales. La distinción rango/destino/puesto/cualificación/autoridad se preserva.
+
+## 3. Responsabilidades profesionales
+
+- Dirigir el funcionamiento del puente y la coordinación operativa de la nave durante la guardia.
+- Cumplir y supervisar la misión y las órdenes permanentes; priorizar tareas dentro de competencias.
+- Recibir, valorar y solicitar informes; ordenar acciones a las estaciones y responsables de departamentos.
+- Autorizar maniobras, medidas de protección y respuestas operativas permitidas.
+- Mantener la cobertura efectiva de los puestos críticos, autorizar ausencias y relevos, solicitar refuerzos y decidir criticidad contextual.
+- Coordinar la respuesta ante incidencias, alertas, averías y emergencias.
+- Escalar al capitán o primer oficial cuando la gravedad, las órdenes permanentes o la autoridad requerida lo determinen.
+- Entregar al siguiente mando el estado conocido, órdenes, incidencias y tareas pendientes.
+
+OPS asiste a MANDO y coordina operaciones; no es un intermediario obligatorio. MANDO puede impartir órdenes directamente a cualquiera de los siete puestos dentro de sus atribuciones. La autoridad profesional de jefes departamentales, médicos y especialistas se respeta.
+
+## 4. Información y sistemas
+
+La familia funcional `command` proporciona información resumida autorizada, no todas las consolas ni la verdad oculta del universo.
+
+| Área | Información disponible / finalidad |
+|---|---|
+| Estado general | Disponibilidad y degradaciones de sistemas |
+| Navegación | Rumbo, velocidad, destino, maniobras previstas |
+| Táctica | Amenazas conocidas, alertas, escudos, armamento y postura defensiva |
+| Sensores y Ciencia | Contactos, anomalías, informes y resultados conocidos |
+| Comunicaciones | Canales relevantes, mensajes e informes autorizados |
+| Ingeniería | Propulsión, energía, sistemas vitales y averías |
+| Tripulación | Cobertura de guardia, responsables, disponibilidad y carencias operativas |
+| Misión | Objetivos, órdenes vigentes, delegaciones y tareas |
+| Alertas e incidencias | Prioridades, respuesta y seguimiento |
+| Registro de guardia | Decisiones, órdenes y novedades transferibles |
+
+Distinguir consulta, decisión/orden y ejecución. Por ejemplo, MANDO ordena aumentar velocidad a Warp 6 y CONN ejecuta si la orden es válida y la capacidad lo permite. MANDO no duplica el control técnico de vuelo, armas, comunicaciones, sensores ni ingeniería. Las operaciones directas propias de mando (decisiones autorizadas, órdenes, alertas según competencia, relevos) deben usar contratos existentes; no se definen todavía árboles LCARS ni permisos técnicos completos.
+
+## 5. Tareas durante una guardia de ocho horas
+
+| Momento | Actividad |
+|---|---|
+| Inicio | Recibir relevo; conocer misión, navegación, alertas, limitaciones, contactos conocidos y asuntos pendientes |
+| Inicio | Comprobar personal, habilitaciones, cobertura y prioridades |
+| Servicio ordinario | Supervisar navegación, misión, recursos y estado general |
+| Servicio ordinario | Recibir informes, solicitar datos adicionales, resolver incidencias y transmitir órdenes |
+| Según necesidad | Autorizar ausencias y relevos, elevar/revisar criticidad y solicitar refuerzos |
+| Incidencias | Evaluar riesgos, organizar respuesta y escalar cuando proceda |
+| Final | Entregar mando e información operativa pendiente al relevo efectivo |
+
+La supervisión puede ser tranquila: no generar órdenes artificiales ni consultas constantes a LLM. El NPC puede esperar eventos y actuar cuando exista una necesidad real, sin depender del jugador. La frecuencia y mecanismos genéricos de evaluación pertenecen a CoreRPG.
+
+## 6. Decisiones y límites de autoridad
+
+| Decisión | Autoridad habitual |
+|---|---|
+| Ordenar escaneo adicional o pedir informes | Oficial al mando de guardia |
+| Autorizar ausencia breve y relevo | Oficial al mando de guardia |
+| Elevar/revisar criticidad de una estación liberable | Oficial al mando de guardia |
+| Corregir rumbo o velocidad | Oficial al mando dentro de órdenes vigentes; ejecución CONN |
+| Medidas defensivas urgentes y alertas | Oficial al mando según protocolos, delegación y restricciones |
+| Solicitar refuerzos o movilizar recursos autorizados | Oficial al mando según necesidad y autoridad |
+| Alterar sustancialmente la misión | Capitán o autoridad expresamente habilitada |
+| Reorganizar permanentemente la nave/cuadrante | Capitán conforme a política y reglas vigentes; no altera el 3×3 aprobado como diseño |
+| Compromisos diplomáticos importantes | Capitán o representante autorizado |
+
+El oficial NPC resuelve asuntos rutinarios sin interrumpir constantemente al capitán. Debe informar cuando una orden permanente, gravedad o límite de autoridad lo requiera. Las órdenes recibidas del capitán, primer oficial u otra autoridad válida condicionan su actuación. No se inventan recursos, conocimiento, habilitaciones o permisos; se respetan salvaguardas técnicas, autoridad médica, normativa y Primera Directriz. Una orden no equivale a ejecución exitosa: F05 y CoreRPG deben validar destinatario, autoridad, capacidad, ejecución y consecuencias. No se redefine la matriz general de autoridad.
+
+## 7. Emergencias y combate
+
+Caso ilustrativo: Sensores detecta una nave desconocida acercándose. MANDO recibe el informe, valora la información conocida, puede ordenar ampliar el análisis, solicitar a COMUNICACIONES establecer contacto y a TÁCTICA adoptar medidas preventivas permitidas. Puede elevar la criticidad de SENSORES y COMUNICACIONES, solicitar informes a Ingeniería y avisar al capitán cuando corresponda. Reevalúa según las novedades.
+
+En una emergencia, combate o avería, prioriza seguridad y continuidad operativa, coordina las estaciones, ordena respuestas autorizadas, controla la cobertura crítica y solicita refuerzos cuando proceda. No se prescribe una reacción idéntica para todos los NPC ni se autoriza automáticamente cualquier uso de la fuerza o cambio de misión. Personalidad, experiencia, conocimiento y competencia pueden influir en las decisiones mediante CoreRPG, dentro de reglas y permisos reales. No se diseña aquí el sistema de combate.
+
+## 8. Coordinación con departamentos
+
+| Dependencia | Ejemplo de orden operativa |
+|---|---|
+| Ingeniería principal | Preparar propulsión para una maniobra |
+| Seguridad | Reforzar vigilancia de una cubierta |
+| Enfermería | Preparar atención de heridos |
+| Ciencias | Investigar una anomalía detectada |
+| Control de daños y mantenimiento | Inspeccionar una avería e informar |
+
+MANDO fija objetivos y prioridades operativas autorizadas; el responsable correspondiente organiza la ejecución profesional sin necesidad de micromanagement. Recibe novedades y resultados. Se mantiene la cadena de mando y el alcance de las órdenes; no se dimensionan departamentos en esta ficha.
+
+## 9. Sustitución y criticidad
+
+MANDO es siempre crítico. Para una ausencia ordinaria, OPS con rango y habilitación suficientes asume temporalmente MANDO una vez garantizada la cobertura efectiva de OPS por CIENCIA habilitada y liberable o, si no procede, INGENIERÍA habilitada y liberable u otro candidato válido. Se coordinan los relevos y desplazamientos, sin duplicar personas ni asignaciones presenciales incompatibles. Al regresar el titular se restablecen los puestos y la autoridad mediante relevo efectivo. No cambia la pertenencia al turno.
+
+El mando efectivo debe evaluar y puede elevar temporalmente la criticidad de COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA. No puede rebajar MANDO, OPS, CONN ni TÁCTICA. Una estación elevada no presta personal si queda desatendida; motivo, autoridad y vigencia/revisión quedan registrados. Si surge criticidad durante una ausencia, se procura recuperar cobertura; si no es posible se declara la carencia real. Si no existe relevo apto, se recurre a Servicio General u otro profesional disponible y habilitado; no se inventan NPC. Una urgencia o incapacidad se gestiona conforme al estado real y reglas de sucesión, sin fingir cobertura.
+
+## 10. Reutilización y revisión
+
+- [F04 — autoridad y nombramientos](../../../proyecto/docs/roadmap/master/fases/F04/MANDO_NOMBRAMIENTOS_P03.md): diferencia mando permanente, mando de guardia y sucesión/delegación.
+- [Protocolo de informes](../../gameplay/chain_of_command/bridge_watch_reporting_protocol_v0.1.md): destinatario es el mando efectivo, no siempre capitán.
+- [Autoridad operativa y delegaciones](../../gameplay/chain_of_command/captain_operational_decision_authority_contract_v0.1.json): respetar dominios y límites.
+- [Contrato de relevo](../../gameplay/duty_system/watch_handoff_model.json), F05 órdenes e iniciativa, F11 carrera/rangos y [familia de consola Mando](../../gameplay/ship_operations/consoles/command/README.md).
+
+Star Trek define puestos, mínimos de rango, formación, protocolos y reglas de Flota. CoreRPG decide y persiste identidades, cualificaciones, habilitaciones, autoridad efectiva, acciones, agendas, sustituciones y consecuencias. HOST y Unreal consumen y representan estado autorizado. No se crea un motor nuevo de mando ni se certifica que las capacidades pendientes existan en runtime.
+
+**Solicitud a Control Maestro General:** revisar la ficha completa y los mínimos de rango (titular teniente comandante, sustituto temporal teniente habilitado). Pendientes: habilitaciones concretas de otros puestos, matriz final de sustitución táctica, permisos técnicos LCARS y ejecución integrada. No se inicia OPS hasta el visto bueno de MANDO; no se estudian otros departamentos. Sin Codex, implementación ni pruebas funcionales nuevas.
