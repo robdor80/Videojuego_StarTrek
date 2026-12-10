@@ -90,9 +90,11 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 
 | 10-12-2026 | Conversación S05: informe de apertura, inventario reutilizable y propuesta de seis etapas; publicación documental solicitada por el propietario. | [S05 CONTROL](./S05_NPC_Tripulacion/CONTROL.md) · [Informe](./S05_NPC_Tripulacion/INFORME_APERTURA_2026-12-10.md) · rama `sistemas/s05-informe-apertura-20261210` | Pendiente de aprobación del Control Maestro General; sin implementación ni nuevas pruebas; integraciones no acreditadas. |
 
+| 10-12-2026 | S05: acuerdo del propietario sobre tres guardias, seis turnos transversales sincronizados y Servicio General de mañana, tarde, noche y agenda propia. | [Organización de turnos](./S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Pendiente de visto bueno general; ciclo exacto y dotaciones por dependencia pendientes. No implementación. |
+
 ## Próxima coordinación
 
 - Estructura inicial #268 ya fusionada. Revisar cada entrega nueva por su alcance, evidencias y dependencias con CoreRPG antes de autorizar su fusión.
 - **S21 CERRADO EN SISTEMAS**: las tres bibliotecas/configuraciones JSON están fusionadas y aceptadas. CoreRPG [#56](https://github.com/robdor80/CoreRPG/issues/56) recibe S21.04–S21.05 como backlog diferido; no certificar integración runtime hasta evidencias reales.
-- **S05 (NPC y tripulación):** análisis de apertura realizado y [propuesta publicada](./S05_NPC_Tripulacion/INFORME_APERTURA_2026-12-10.md). Pendiente de aprobación del Control Maestro General y autorización de S05.01. No comenzar implementación ni duplicar competencias.
+- **S05 (NPC y tripulación):** análisis de apertura realizado y [propuesta publicada](./S05_NPC_Tripulacion/INFORME_APERTURA_2026-12-10.md). [Organización de turnos y Servicio General](./S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) acordada por el propietario; pendiente de visto bueno del Control Maestro General junto al informe de apertura. No comenzar implementación ni duplicar competencias.
 - Conciliar progresivamente evidencias anteriores sin repetir auditorías generales.
