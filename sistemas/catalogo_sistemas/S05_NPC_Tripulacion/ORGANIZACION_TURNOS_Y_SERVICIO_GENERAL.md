@@ -22,15 +22,15 @@ Se adopta un modelo inspirado en la organización laboral de la Policía Naciona
 
 Los grupos se denominan exclusivamente **Turno 1, Turno 2, Turno 3, Turno 4, Turno 5 y Turno 6**. Las tres guardias cubren las 24 horas sin huecos. El reloj lógico de a bordo deriva del tiempo autoritativo de CoreRPG, sin depender de un ciclo astronómico terrestre. La pertenencia a un turno es persistente; la guardia asignada cambia con el cuadrante.
 
-## 3. Seis turnos transversales a toda la nave
+## 3. Seis turnos transversales a la Enterprise-D
 
-Hay seis turnos generales **por nave**, no seis turnos independientes por departamento. Cada uno integra el personal requerido de puente, Ingeniería, Seguridad, Ciencias, Enfermería, Mantenimiento y cualquier otra dependencia con necesidades de cobertura rotatoria.
+En la **única nave plenamente jugable, la Enterprise NCC-1701-D modernizada (Valhalla)**, hay seis turnos generales de servicio, no seis turnos independientes por departamento. Las demás naves del universo podrán tener tripulaciones y esquemas propios, simulados según su relevancia, sin recibir automáticamente esta configuración. Cada uno integra el personal requerido de puente, Ingeniería, Seguridad, Ciencias, Enfermería, Mantenimiento y cualquier otra dependencia con necesidades de cobertura rotatoria.
 
 Cada tripulante tiene un departamento, un destino o puesto habitual, una cualificación y, si está en régimen rotatorio, una asignación a uno de los seis turnos. Por ejemplo: alférez de Sensores, destinado al puente, Turno 3. Los integrantes de ese turno comparten el mismo cuadrante general, aunque trabajen en lugares distintos y con responsabilidades diferentes.
 
 Cuando entra el Turno 3 en Alpha, entran sus dotaciones de todos los servicios rotatorios; cuando lo releva otro turno, se relevan coordinadamente las dotaciones y responsables de guardia de cada dependencia. Cada tripulante se desplaza a su puesto y realiza el relevo de forma efectiva. La sincronización es de horario y organización, no exige teleportación ni un acto único de relevo para todas las estaciones. Las jefaturas permanentes y la autoridad institucional no cambian de titular por cambiar de guardia.
 
-Ejemplo meramente ilustrativo de un día, no cuadrante aprobado:
+Ejemplo de relevo coordinado entre departamentos (la distribución diaria definitiva se establece en el apartado 6):
 
 | Guardia | Turno activo | Cobertura |
 |---|---|---|
@@ -38,7 +38,7 @@ Ejemplo meramente ilustrativo de un día, no cuadrante aprobado:
 | Beta | Turno 4 | Las correspondientes dotaciones del Turno 4 |
 | Gamma | Turno 5 | Las correspondientes dotaciones del Turno 5 |
 
-Los otros tres turnos no están en guardia ordinaria ese día; su situación concreta (descanso, formación, apoyo u otras obligaciones) dependerá del ciclo que se apruebe. No se presupone que todo tripulante de la nave pertenezca a un turno numerado.
+Los otros tres turnos no cubren una guardia ordinaria ese día: se encuentran en saliente o descanso según el ciclo aprobado en el apartado 6. No se presupone que todo tripulante de la nave pertenezca a un turno numerado.
 
 ### Cohesión y continuidad
 
@@ -77,17 +77,49 @@ No se divide la población total de la nave entre seis: se parte de las necesida
 
 La propuesta inicial de seis puestos fue revisada por el propietario el 10/12/2026. La referencia vigente para revisión de Control Maestro General es el [dimensionamiento del puente y criticidad dinámica](./DOTACION_PUENTE_Y_CRITICIDAD.md): **ocho puestos por turno, 48 profesionales rotatorios**, con CONN y Timón-Navegación separados, Sensores y Ciencias separados y comunicaciones ordinarias a cargo de CONN. Cuatro puestos requieren cobertura continua; los otros cuatro admiten ausencias breves autorizadas y pueden adquirir criticidad temporal. Capitán y primer oficial mantienen agenda propia fuera de los seis turnos. Esta cifra sustituye a la referencia preliminar de 36; no fija otras dotaciones ni certifica cobertura de ausencias.
 
-## 6. Descanso, relevo y sustituciones
+## 6. Cuadrante 3×3 APROBADO y reglas de relevo
 
-Se mantienen descansos reales y protección de la disponibilidad individual. Los turnos rotarán por Alpha, Beta y Gamma conjuntamente. El ciclo exacto (número de guardias consecutivas, días libres, jornadas de apoyo y recuperación), tiempos de relevo, políticas de permisos, refuerzos y contingencias quedan pendientes de decisión. No se da por aprobado el ejemplo 2 Alpha + 2 Beta + 2 Gamma + 6 sin guardia ni el modelo alternativo con días de apoyo.
+**Decisión expresa del propietario y Control Maestro General (10/12/2026):** el ciclo ordinario de cada uno de los seis turnos estables de la Enterprise-D es **Mañana → Tarde → Noche → Saliente → Libre → Libre → repetir**. Es el régimen **3×3**: tres guardias consecutivas de ocho horas y tres fases sin guardia, contando el saliente tras la noche. Este patrón sustituye, solo para Valhalla, las propuestas anteriores de 2M+2T+2N+6 libres y otros ejemplos históricos de F04.
 
-Los relevos deben transferir las órdenes, información conocida, incidencias y tareas pendientes. Se reutilizará el contrato F04 de relevos. Las ausencias requieren personal real cualificado y disponible. Las emergencias podrán motivar movilizaciones autorizadas, con las consecuencias temporales correspondientes. No se modifica la vida privada de los NPC en esta entrega.
+| Día operativo relativo del grupo | Estado | Intervalo de servicio |
+|---|---|---|
+| 1 | M — Alpha | 08:00–16:00 |
+| 2 | T — Beta | 16:00–00:00 |
+| 3 | N — Gamma | 00:00–08:00 del **día civil siguiente** |
+| 4 | S — Saliente | Tras la noche; no se le asigna guardia ordinaria |
+| 5 | L — Libre | Sin guardia ordinaria |
+| 6 | L — Libre | Sin guardia ordinaria |
+| 7 | Reinicio | Alpha del siguiente ciclo |
+
+**Regla de calendario inequívoca:** para calcular el cuadrante, un **día operativo de a bordo va de las 08:00 de una fecha civil hasta las 08:00 de la siguiente**. En el día operativo D, Alpha ocurre 08:00–16:00 de D; Beta, 16:00 de D–00:00 de D+1; Gamma, 00:00–08:00 de D+1. Por tanto, la N del tercer día operativo empieza a medianoche de la fecha civil siguiente y finaliza a las 08:00; el día operativo inmediatamente posterior es el saliente. Evitar confundir la N con las 00:00 **anteriores** a la T: eso produciría una falsa guardia consecutiva sin descanso.
+
+### Demostración del ciclo completo de seis equipos
+
+| Día operativo | Alpha (08–16) | Beta (16–00) | Gamma (00–08 siguiente día) |
+|---|---|---|---|
+| D1 | Turno 1 | Turno 2 | Turno 3 |
+| D2 | Turno 6 | Turno 1 | Turno 2 |
+| D3 | Turno 5 | Turno 6 | Turno 1 |
+| D4 | Turno 4 | Turno 5 | Turno 6 |
+| D5 | Turno 3 | Turno 4 | Turno 5 |
+| D6 | Turno 2 | Turno 3 | Turno 4 |
+| D7 | Igual que D1 | Igual que D1 | Igual que D1 |
+
+Cada uno de los seis turnos recorre **M,T,N,S,L,L** una vez cada seis días, desfasado respecto a los otros cinco. Se cubre **exactamente un equipo en cada una de las tres guardias** del día operativo, sin huecos ni solapamientos de equipos ordinarios. Esta cobertura de calendario se aplica simultáneamente al puente y a las dotaciones de todos los servicios críticos que dependan del mismo turno; no significa que todos los tripulantes entren a la vez en una misma sala ni que los relevos sean instantáneos.
+
+**Descanso nominal:** entre el final de M y el inicio de T hay 24 h; entre el final de T y el inicio de N hay 24 h; entre el final de N y la M siguiente hay 72 h. Por cada seis días, un tripulante tiene 3 × 8 = **24 horas de guardia**; media de **28 horas de guardia por semana**. Esto **no fija aún** jornadas de formación, otras obligaciones, vacaciones ni disponibilidad extraordinaria.
+
+### Ausencias y sustituciones
+
+Las guardias están cubiertas por el turno activo y sus personas reales y habilitadas; una baja individual no queda resuelta automáticamente por el cuadro teórico. Ante una vacante se prioriza el refuerzo temporal **desde Servicio General**, siempre que esa persona esté cualificada, disponible y no deje desatendido otro servicio esencial. Sus tareas ordinarias incompatibles se aplazan o reasignan, y se registra cualquier compensación, fatiga o descanso debido por servicio extraordinario. Si no existe sustituto apto, se comunica la carencia al mando y se aplican medidas operativas explícitas; no se inventan NPC ni se duplican asignaciones.
+
+Los relevos deben transferir las órdenes, información conocida, incidencias y tareas pendientes, reutilizando F04. No se presupone que los personajes se teleporten a sus puestos. El programa de turnos, descansos y sustituciones se ejecutará mediante mecanismos **genéricos de CoreRPG**; estas franjas, el 3×3 y el reparto de la Enterprise-D son **reglas de Star Trek**. La aprobación actual es **documental**, no una certificación de runtime.
 
 ## 7. Encaje arquitectónico y reutilización
 
 **CoreRPG genérico:** identidad, equipos persistentes, calendarios, rotaciones, agendas individuales, asignaciones, disponibilidad, descansos, sustituciones, exclusividad temporal, autoridad y persistencia. Los mecanismos deben ser válidos para cualquier videojuego; esta propuesta no certifica que todos estén implementados actualmente.
 
-**Star Trek / S05:** seis turnos generales por nave, nomenclatura, franjas Alpha/Beta/Gamma, Servicio General, necesidades por puesto y dependencia, reglas de servicio de Flota y coordinación operativa. F04 aporta los contratos de dotación, guardia y relevo; F05 aporta las órdenes y delegaciones; F11 aporta rangos, destinos y nombramientos. S05 no genera otro motor de agenda o de mando. HOST integra y Unreal representa el estado autorizado.
+**Star Trek / S05:** seis turnos generales en la Enterprise-D jugable, nomenclatura, franjas Alpha/Beta/Gamma, Servicio General, necesidades por puesto y dependencia, reglas de servicio de Flota y coordinación operativa. F04 aporta los contratos de dotación, guardia y relevo; F05 aporta las órdenes y delegaciones; F11 aporta rangos, destinos y nombramientos. S05 no genera otro motor de agenda o de mando. HOST integra y Unreal representa el estado autorizado.
 
 Fuentes existentes que se conservarán y conciliarán, no se duplicarán:
 - [F04 — guardias, agendas y exclusividad temporal](../../../proyecto/docs/roadmap/master/fases/F04/GUARDIAS_AGENDAS_P02.md).
@@ -97,10 +129,10 @@ Fuentes existentes que se conservarán y conciliarán, no se duplicarán:
 - [Modelo de puestos del puente](../../gameplay/ship_operations/bridge_station_model.json) y [plantillas de puente](../../gameplay/ship_operations/bridge_templates.json).
 - [Informe inicial de S05](./INFORME_APERTURA_2026-12-10.md).
 
-El modelo de seis turnos transversales concreta el diseño de Star Trek para las naves cubiertas por esta política; no impone seis grupos a otros universos ni a cualquier vehículo alienígena. Cualquier incompatibilidad con una plantilla histórica se resolverá mediante su adaptación o decisión expresa, sin certificar cobertura inexistente.
+El modelo de seis turnos transversales es la política aprobada para la Enterprise-D de Valhalla; no se impone automáticamente a otras naves existentes en Star Trek ni a otros universos. Cualquier incompatibilidad con una plantilla histórica se resolverá mediante su adaptación o decisión expresa, sin certificar cobertura inexistente.
 
 ## 8. Solicitud de visto bueno
 
 La orden de Control Maestro General de 10/12/2026 confirma el criterio organizativo y los seis servicios críticos: puente, Ingeniería principal, Seguridad, Enfermería, Ciencias y Control de daños/mantenimiento. Transportadores, comunicaciones adicionales y logística/suministros críticos quedan inicialmente localizables. Se solicita ahora el visto bueno específico al dimensionamiento actualizado del puente y su política de sustituciones; los demás departamentos se estudiarán por separado.
 
-Quedan por aprobar el cuadrante exacto de trabajo y descansos, necesidades por dependencia y clase, refuerzos, políticas de sustitución y aplicación detallada. No se han desarrollado mecanismos funcionales, modificado contratos existentes, ejecutado nuevas pruebas ni utilizado Codex. No se solicita aprobar otros departamentos, relaciones ni vida privada en esta entrega.
+El **cuadrante base 3×3 y su cobertura de seis equipos están aprobados documentalmente**. Quedan por concretar vacaciones, bajas, efectivos de refuerzo, políticas de sustitución en detalle y las dotaciones de los cinco departamentos críticos restantes. No se han desarrollado mecanismos funcionales, modificado contratos existentes, ejecutado nuevas pruebas ni utilizado Codex. No se solicita aprobar otros departamentos, relaciones ni vida privada en esta entrega.
