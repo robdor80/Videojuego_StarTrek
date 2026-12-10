@@ -85,3 +85,6 @@ Una supuesta orden del capitán presentada verbalmente por un visitante **no bas
 CoreRPG: cualificaciones, disponibilidad, sustituciones, decisiones autorizadas, agendas y persistencia genéricas. Star Trek: las ocho estaciones, funciones, formación de Flota, criticidad y reglas particulares. HOST/UE: representación autorizada. No se modifica CoreRPG ni código funcional.
 
 **Funciones de MANDO:** [ficha 01](./PUESTO_01_MANDO.md) aprobada en diseño por Control Maestro General; incluye propuesta de rango mínimo de teniente comandante para el titular y teniente para la sustitución temporal habilitada. No altera la dotación aprobada. **Siguiente trabajo autorizado:** OPS, y posteriormente CONN, TÁCTICA, COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA, una por una, con revisión individual. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. No se certifica integración ni se han ejecutado pruebas funcionales.
+
+
+**Actualización de seguimiento 10/12/2026:** [MANDO 01/08](./PUESTO_01_MANDO.md) aprobado en diseño por Control Maestro General. [OPS 02/08](./PUESTO_02_OPS.md) remitido a dictamen general; requisitos ordinarios de acceso ya aprobados. La ficha OPS no modifica la política aprobada: solicita aclarar los requisitos de sustitución profesional temporal y autoridad efectiva. CONN no se inicia hasta el visto bueno de OPS.
