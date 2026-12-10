@@ -92,9 +92,11 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 
 | 10-12-2026 | S05: acuerdo del propietario sobre tres guardias, seis turnos transversales sincronizados y Servicio General de mañana, tarde, noche y agenda propia. | [Organización de turnos](./S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Pendiente de visto bueno general; ciclo exacto y dotaciones por dependencia pendientes. No implementación. |
 
+| 10-12-2026 | Orden del Control Maestro General: organización de seis departamentos críticos aprobada; propietario revisa el puente a ocho puestos por turno, 48 de base, CONN con comunicaciones y criticidad dinámica bajo mando autorizado. | [S05 — Puente](./S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Pendiente de visto bueno específico del puente; Ingeniería y demás departamentos pendientes. Sin implementación. |
+
 ## Próxima coordinación
 
 - Estructura inicial #268 ya fusionada. Revisar cada entrega nueva por su alcance, evidencias y dependencias con CoreRPG antes de autorizar su fusión.
 - **S21 CERRADO EN SISTEMAS**: las tres bibliotecas/configuraciones JSON están fusionadas y aceptadas. CoreRPG [#56](https://github.com/robdor80/CoreRPG/issues/56) recibe S21.04–S21.05 como backlog diferido; no certificar integración runtime hasta evidencias reales.
-- **S05 (NPC y tripulación):** análisis de apertura realizado y [propuesta publicada](./S05_NPC_Tripulacion/INFORME_APERTURA_2026-12-10.md). [Organización de turnos y Servicio General](./S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) acordada por el propietario; pendiente de visto bueno del Control Maestro General junto al informe de apertura. No comenzar implementación ni duplicar competencias.
+- **S05 (NPC y tripulación):** análisis de apertura realizado y [propuesta publicada](./S05_NPC_Tripulacion/INFORME_APERTURA_2026-12-10.md). [Organización de turnos y Servicio General](./S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) aprobada en su criterio organizativo según orden transmitida el 10/12/2026; [dimensionamiento del puente](./S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md) pendiente de visto bueno específico. El informe de apertura conserva su alcance documental. No comenzar implementación ni duplicar competencias.
 - Conciliar progresivamente evidencias anteriores sin repetir auditorías generales.
