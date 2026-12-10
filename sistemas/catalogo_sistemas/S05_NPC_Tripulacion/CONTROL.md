@@ -58,11 +58,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Propietario y Control Maestro General | **MANDO — rango mínimo, no rango único:** titular ordinario desde teniente comandante; un **comandante** también puede ocupar MANDO con nombramiento y habilitación, **sin ser primer oficial**. Separar rango, cargo institucional y puesto de guardia. | [Ficha MANDO](./PUESTO_01_MANDO.md) · [contrato Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Aprobado en diseño, pendiente de consumo por CoreRPG; sin nuevo cargo ni dotación. |
 
+| 10-12-2026 | Propietario y Control Maestro General | **MANDO cerrado en diseño:** mayor rango o cualificación no desplaza al mando efectivo. Capitán/primer oficial pueden asumir con relevo; comandante de otro departamento no adquiere autoridad por presencia. La orden de cesión debe verificarse (identidad, emisor, alcance, vigencia, habilitaciones); voz del emisor autenticada y contingencia reglamentaria. Aplicación transversal sin duplicar CoreRPG. | [Ficha MANDO](./PUESTO_01_MANDO.md) · [Procedimiento transversal](../../gameplay/chain_of_command/VERIFICACION_Y_RELEVO_DE_AUTORIDAD_2026-12-10.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | MANDO 01/08 **APROBADO**; S05 **autorizado a definir OPS 02/08**. Solo diseño, integración pendiente. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General debe revisar [MANDO](./PUESTO_01_MANDO.md). Tras su visto bueno, estudiar exclusivamente OPS y después las restantes estaciones una a una. Sin implementación.
+- **Próximo paso:** Control Maestro General ha aprobado [MANDO](./PUESTO_01_MANDO.md), incluida verificación del relevo. Estudiar ahora exclusivamente OPS y después las restantes estaciones una a una. Sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
