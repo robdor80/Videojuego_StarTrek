@@ -92,11 +92,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Propietario y conversación S05 | Definir CIENCIA 07/08: mínimo teniente de Ciencias por madurez y experiencia profesional, no criticidad; cualificación efectiva, análisis, autonomía, coordinación SENSORES/F06 y S11, jefatura científica compatible y relevos condicionados. | [Ficha CIENCIA](./PUESTO_07_CIENCIA.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Remitido para validación general; experiencia y cualificación pendientes de mapeo técnico. INGENIERÍA no iniciada. Sin implementación. |
 
+| 10-12-2026 | Propietario y Control Maestro General | **CIENCIA 07/08 APROBADA EN DISEÑO:** rango mínimo teniente de Ciencias por criterio científico y responsabilidad de asesoramiento (no criticidad), cualificación vigente, experiencia operativa científica pertinente demostrada y **evaluación profesional favorable sustentada por evidencias F11** (destinos, informes, misión, hechos y supervisión). Sin mínimos de años/misiones/XP ni paso forzoso por SENSORES; estado apto/no apto/pendiente de evidencias como resultado conceptual, no nuevo motor. Funciones, límites científicos y relevos validados. | [Ficha CIENCIA](./PUESTO_07_CIENCIA.md) · [contrato Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | **7/8 puestos aprobados; INGENIERÍA 08/08 autorizado.** Integración y mapeos F11/CoreRPG pendientes. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General debe validar [CIENCIA 07/08](./PUESTO_07_CIENCIA.md). Seis puestos anteriores aprobados en diseño. Tras visto bueno, estudiar INGENIERÍA 08/08. Sin implementación.
+- **Próximo paso:** Control Maestro General ha aprobado [CIENCIA 07/08](./PUESTO_07_CIENCIA.md), incluido el método de acreditación de experiencia F11. **7/8 puestos aprobados en diseño.** Estudiar ahora **INGENIERÍA 08/08**. Sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
