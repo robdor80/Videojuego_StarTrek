@@ -54,6 +54,8 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Propietario y conversación S05 | Definir MANDO: responsabilidades, información, tareas, autoridad, emergencias, coordinación, formación y sustitución. Titular mínimo teniente comandante; sustituto temporal mínimo teniente habilitado. | [Ficha MANDO](./PUESTO_01_MANDO.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Remitido para análisis general; no iniciar OPS hasta visto bueno. Sin implementación. |
 
+| 10-12-2026 | Propietario y Control Maestro General | **Requisito cerrado de OPS:** todos sus titulares tienen rango mínimo teniente, cualificación OPS y cualificación de mando temporal, obligatorias al asignarlos. OPS es el segundo al mando habitual de la guardia; asumir MANDO sigue requiriendo relevo y designación válidos. | [MANDO](./PUESTO_01_MANDO.md) · [dotación del puente](./DOTACION_PUENTE_Y_CRITICIDAD.md) · [política Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Regla definitiva en diseño; su ejecución queda pendiente de integración. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
