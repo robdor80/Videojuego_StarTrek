@@ -6,6 +6,8 @@
 
 **Conclusión principal:** no partimos de cero. Existe una base considerable de identidades persistentes, dotaciones, guardias, cadena de mando, órdenes e iniciativa profesional de NPC. S05 debe aprovechar esas capacidades y coordinar su aplicación al videojuego, no desarrollar un segundo motor de inteligencia y simulación independiente de CoreRPG. El objetivo es que la nave tenga una tripulación que realmente viva y trabaje incluso sin presencia del jugador.
 
+**Actualización posterior 10/12/2026:** este informe conserva su valor histórico de apertura. La decisión definitiva posterior sobre guardias 3×3 y las ocho estaciones de Valhalla prevalece sobre cualquier ejemplo preliminar: [organización](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) y [puente aprobado](./DOTACION_PUENTE_Y_CRITICIDAD.md).
+
 ## 1. Objetivo oficial de S05
 
 La [ficha oficial de S05](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md) confirma el alcance:
