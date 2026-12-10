@@ -23,6 +23,7 @@
 - [Puesto 01 — MANDO](./PUESTO_01_MANDO.md): aprobado en diseño por Control Maestro General.
 - [Puesto 02 — OPS](./PUESTO_02_OPS.md): **APROBADO en diseño**; mínimo teniente, cualificación OPS y mando temporal para titulares; relevo técnico temporal distinto de segundo al mando.
 - [Puesto 03 — CONN](./PUESTO_03_CONN.md): **APROBADO EN DISEÑO**; funciones completas y requisitos aceptados; implementación pendiente.
+- [Puesto 04 — TÁCTICA](./PUESTO_04_TACTICA.md): ficha funcional y formación cruzada SENSORES → TÁCTICA aprobadas por el propietario; pendientes de visto bueno de Control General.
 
 - [Ficha conceptual aprobada](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
 - [Catálogo y precedencia S01–S21](../../../proyecto/docs/sistemas/README.md).
@@ -74,11 +75,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Control Maestro General | **CONN 03/08 aprobado en diseño** tras revisión de funciones: mínimo alférez de Mando y cualificación vuelo/navegación; pilotaje, rumbo, velocidades, órbitas y atraque; autonomía profesional dentro de órdenes; modalidades conceptual automática/asistida/manual; coordinación con S11/Navegación; suplencia técnica breve por Comunicaciones sin mando ni titularidad. | [Ficha CONN](./PUESTO_03_CONN.md) · [política Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | **CONN cerrado en diseño; TÁCTICA 04/08 autorizado**. Pendientes cualificación técnica y runtime. |
 
+| 10-12-2026 | Propietario y conversación S05 | Definición funcional TÁCTICA 04/08: mínimo teniente de Operaciones, preparación Táctica y Seguridad, compatibilidad con jefe de Seguridad, competencias, órdenes, emergencias, fronteras S09/S18 y sustituciones. El propietario aprueba formación cruzada SENSORES → TÁCTICA como primera opción de relevo técnico breve. | [Ficha TÁCTICA](./PUESTO_04_TACTICA.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Remitido a dictamen general; nueva formación cruzada aún no definitiva. COMUNICACIONES no iniciada; sin implementación. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General ha aprobado [CONN 03/08](./PUESTO_03_CONN.md). MANDO, OPS y CONN aprobados en diseño. Estudiar ahora TÁCTICA y las restantes estaciones una a una. Sin implementación.
+- **Próximo paso:** Control Maestro General debe validar [TÁCTICA 04/08](./PUESTO_04_TACTICA.md), incluida formación cruzada SENSORES → TÁCTICA aprobada por el propietario. MANDO, OPS y CONN aprobados en diseño. Tras visto bueno, estudiar COMUNICACIONES y restantes estaciones una a una. Sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
