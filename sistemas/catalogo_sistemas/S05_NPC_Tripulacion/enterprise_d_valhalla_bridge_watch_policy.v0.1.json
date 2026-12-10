@@ -290,5 +290,49 @@
     "temporary_ops_console_coverage_does_not_create_new_second_in_command": true,
     "any_new_acting_command_requires": "SEPARATE_VALID_NOMINATION_AND_AUTHORITY",
     "note_es": "La suplencia operativa de la consola no crea titular de OPS ni segundo al mando. Todo titular ordinario de OPS cumple rango mínimo teniente, cualificación OPS y mando temporal. La sucesión del mando se verifica por separado."
+  },
+  "absence_coverage_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "no_fixed_universal_minutes_cutoff": true,
+    "mode_selection_factors": [
+      "expected_duration",
+      "expected_return",
+      "medical_fitness",
+      "current_criticality",
+      "available_qualified_staff",
+      "ongoing_mission_risks"
+    ],
+    "brief_absence": {
+      "use": "qualified_intra_bridge_short_cover",
+      "examples": [
+        "commanding_officer_to_bridge_bathroom"
+      ],
+      "example_chain": [
+        "ops_temporarily_assumes_command",
+        "qualified_releasable_science_or_other_staff_temporarily_covers_ops_console"
+      ],
+      "console_cover_inherits_second_in_command": false,
+      "only_one_effective_command_at_a_time": true,
+      "no_simultaneous_uncovered_critical_posts": true
+    },
+    "extended_absence": {
+      "use": "qualified_continuity_replacement",
+      "default": "call_available_qualified_general_service_or_other_authorized_staff_for_absent_specific_post",
+      "alternative_for_missing_command": "ops_temporarily_assumes_command_and_qualified_replacement_covers_ops_for_remaining_watch",
+      "internal_chain_only_transitional_until_real_replacement": true,
+      "plan_until_end_of_current_watch": true,
+      "medical_emergency_overrides_ordinary_departure_delay": true
+    },
+    "continuing_sick_leave": {
+      "persistent_status_across_watches": true,
+      "plan_replacement_for_each_future_scheduled_watch_while_unfit": true,
+      "do_not_create_coverage_need_on_unassigned_rest_days": true,
+      "same_replacement_may_continue_only_if_available_and_rest_compliant": true,
+      "substitute_may_change_between_watches": true,
+      "return_requires_actual_fitness_and_effective_handoff": true,
+      "original_team_membership_persists": true,
+      "no_auto_callup_of_resting_crew": true
+    },
+    "architecture": "Star Trek defines staffing and role requirements; CoreRPG owns generic leave, assignment, availability, scheduling, persistence. No runtime claimed."
   }
 }
