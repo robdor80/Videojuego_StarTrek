@@ -110,7 +110,7 @@ Una supuesta orden del capitán presentada verbalmente por un visitante **no bas
 
 CoreRPG: cualificaciones, disponibilidad, sustituciones, decisiones autorizadas, agendas y persistencia genéricas. Star Trek: las ocho estaciones, funciones, formación de Flota, criticidad y reglas particulares. HOST/UE: representación autorizada. No se modifica CoreRPG ni código funcional.
 
-**Seguimiento funcional:** [MANDO 01/08](./PUESTO_01_MANDO.md) y [OPS 02/08](./PUESTO_02_OPS.md) aprobados en diseño; [CONN 03/08](./PUESTO_03_CONN.md) remitido a validación general. Próximo puesto tras su visto bueno: TÁCTICA, después COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA, uno a uno. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. Sin certificación runtime ni pruebas funcionales nuevas.
+**Seguimiento funcional:** [MANDO 01/08](./PUESTO_01_MANDO.md), [OPS 02/08](./PUESTO_02_OPS.md) y [CONN 03/08](./PUESTO_03_CONN.md) **aprobados en diseño**. Próximo puesto autorizado: TÁCTICA, después COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA, uno a uno. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. Sin certificación runtime ni pruebas funcionales nuevas.
 
 
 
