@@ -82,6 +82,8 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 
 | 10-12-2026 | S21.02: completar lote B (10 estilos y 1.200 entradas base adicionales). | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas humanas](./S21_Generacion_Nombres/bibliotecas_humanas.v1.json) | A+B: 16/42 estilos, 2.400/4.200 entradas; C/D y revisión editorial pendientes. Sin integración runtime. |
 
+| 10-12-2026 | S21.02: completar lote C (12 estilos y 960 entradas base adicionales). | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas humanas](./S21_Generacion_Nombres/bibliotecas_humanas.v1.json) | A+B+C: 28/42 estilos, 3.360/4.200 entradas; D y revisión editorial pendientes. Sin integración runtime. |
+
 ## Próxima coordinación
 
 - Estructura inicial #268 ya fusionada. Revisar cada entrega nueva por su alcance, evidencias y dependencias con CoreRPG antes de autorizar su fusión.
