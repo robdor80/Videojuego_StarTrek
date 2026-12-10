@@ -17,7 +17,8 @@
 ## Referencias oficiales y trabajos previos
 
 - [Informe completo de apertura y propuesta S05](./INFORME_APERTURA_2026-12-10.md).
-- [Organización de turnos, guardias y Servicio General](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md): criterio organizativo acordado con el propietario, pendiente de visto bueno general.
+- [Organización de turnos, guardias y Servicio General](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md): criterio organizativo aprobado por Control Maestro General según orden transmitida el 10/12/2026.
+- [Dimensionamiento del puente y criticidad dinámica](./DOTACION_PUENTE_Y_CRITICIDAD.md): ocho puestos, 48 profesionales rotatorios, pendiente de visto bueno específico.
 
 - [Ficha conceptual aprobada](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
 - [Catálogo y precedencia S01–S21](../../../proyecto/docs/sistemas/README.md).
@@ -40,11 +41,14 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Propietario y conversación S05 | Acordar tres guardias de ocho horas, seis turnos transversales estables por nave y Servicio General complementario (Alpha/Beta/Gamma y agenda propia); dimensionamiento por puestos reales. | [Documento consolidado](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Pendiente de visto bueno general. Cuadrante exacto, descansos, refuerzos y dotaciones por dependencia pendientes. Sin implementación ni pruebas nuevas. |
 
+| 10-12-2026 | Control Maestro General (orden transmitida por el propietario) | Aprobar el criterio organizativo y los seis servicios críticos de Valhalla; distinguir tres servicios inicialmente localizables. | [Organización general](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) | Dimensionar departamentos de uno en uno. |
+| 10-12-2026 | Propietario y conversación S05 | Revisar puente: ocho puestos, comunicaciones a cargo de CONN, cuatro puestos de cobertura obligatoria, secuencia de sustituciones y criticidad contextual decidida por el oficial al mando. | [Dimensionamiento del puente](./DOTACION_PUENTE_Y_CRITICIDAD.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | 48 profesionales base, pendiente de visto bueno; sin implementación. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General debe revisar el informe inicial y el modelo organizativo acordado de turnos y Servicio General. No iniciar implementación hasta aprobación. El cuadrante exacto y los puestos de otras dependencias se debatirán separadamente.
+- **Próximo paso:** Control Maestro General debe revisar el dimensionamiento del puente (8/48), su jerarquía, sustituciones y criticidad dinámica. No iniciar Ingeniería principal hasta visto bueno; cuadrante exacto y refuerzos pendientes. Sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
