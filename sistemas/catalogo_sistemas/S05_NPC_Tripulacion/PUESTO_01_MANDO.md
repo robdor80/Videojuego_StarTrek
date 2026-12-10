@@ -1,6 +1,6 @@
 # S05 — Puesto 01/08: MANDO
 
-**Fecha:** 10/12/2026. **Estado:** propuesta funcional acordada para remisión a Control Maestro General; pendiente de su dictamen. No implementado.  
+**Fecha:** 10/12/2026. **Estado:** aprobado en diseño por Control Maestro General el 10/12/2026, según PR #274 y registro de control. No implementado.  
 **Ámbito:** puente principal de la USS Enterprise NCC-1701-D modernizada (Valhalla, Galaxy Refit A2).  
 **Base aprobada:** [ocho puestos, criticidad y formación cruzada](./DOTACION_PUENTE_Y_CRITICIDAD.md), [cuadrante 3×3](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md) y [política específica](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json). No se altera ninguna de estas decisiones generales.
 
