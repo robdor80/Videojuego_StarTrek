@@ -32,8 +32,8 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | Fecha | Responsable | Trabajo realizado / decisión | Evidencia (archivo, PR, commit o prueba) | Resultado / pendientes |
 |---|---|---|---|---|
-| 10-12-2026 | Control Maestro SISTEMAS | Alta de la ficha operativa de seguimiento. No se modifica la funcionalidad del sistema. | Rama `sistemas/control-maestro-s01-s21-20261210` | Registro abierto; desarrollo e integraciones por verificar. |
 | 09-12-2026 (antecedente) | Diseño S21 | Formalización conceptual de reglas por cultura y especie y propuesta de contrato CoreRPG. | [PR #267](https://github.com/robdor80/Videojuego_StarTrek/pull/267) | Diseño incorporado; desarrollo efectivo pendiente. |
+| 10-12-2026 | Control Maestro SISTEMAS | Alta de la ficha operativa de seguimiento. No se modifica la funcionalidad del sistema. | [PR #268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) | Registro abierto; desarrollo e integraciones por verificar. |
 
 ## Decisiones, bloqueos y próximos pasos
 

@@ -1,7 +1,7 @@
 # CONTROL MAESTRO — Sistemas S01–S21
 
 **Proyecto:** Star Trek RPG / Star Trek Legends · **Inicio del control:** 10-12-2026  
-**Repositorio:** `robdor80/Videojuego_StarTrek` · **Rama inicial:** `sistemas/control-maestro-s01-s21-20261210`
+**Repositorio:** `robdor80/Videojuego_StarTrek` · **Rama inicial:** `sistemas/control-maestro-s01-s21-20261210` · **PR inicial:** [#268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) (borrador)
 
 ## Autoridades y propósito
 
@@ -75,7 +75,7 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 | Fecha | Actuación | Evidencia | Resultado |
 |---|---|---|---|
 | 09-12-2026 | Registro conceptual S21 previo a esta estructura. | [PR #267](https://github.com/robdor80/Videojuego_StarTrek/pull/267) | Ficha S21 fusionada; no implementación acreditada. |
-| 10-12-2026 | Preparar 21 carpetas operativas y sus controles, sin alterar los diseños previos. | Rama `sistemas/control-maestro-s01-s21-20261210` | Estructura documental propuesta para revisión y posterior fusión. |
+| 10-12-2026 | Preparar 21 carpetas operativas y sus controles, sin alterar los diseños previos. | [PR #268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) · rama `sistemas/control-maestro-s01-s21-20261210` | Estructura documental propuesta para revisión y posterior fusión. |
 
 ## Próxima coordinación
 
