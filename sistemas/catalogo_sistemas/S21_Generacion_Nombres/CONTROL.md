@@ -2,14 +2,14 @@
 
 **Control operativo iniciado:** 10-12-2026. **Responsable del seguimiento:** conversación SISTEMAS (Control Maestro).  
 **Conversación de desarrollo:** S21 — Generación procedural de nombres (asignada 10-12-2026).  
-**Rama del desarrollo:** `sistemas/s21-poblaciones-20261210`, basada en la estructura de la PR #268, ya fusionada; entrega S21.01 propuesta en PR #269.
+**Rama del desarrollo:** `sistemas/s21-bibliotecas-humanas-20261210`; S21.01 fusionado en [PR #269](https://github.com/robdor80/Videojuego_StarTrek/pull/269).
 
 ## Situación verificable
 
 | Dimensión | Estado | Evidencia / condición de actualización |
 |---|---|---|
 | Sistema catalogado y concepto | Aprobado conceptualmente | Ficha original enlazada más abajo. |
-| Creación independiente | **En curso** | S21.01 aprobado por propietario; configuración registrada; S21.02 pendiente. |
+| Creación independiente | **En curso** | S21.01 fusionado; S21.02 con 42 bibliotecas A+B+C+D elaboradas y validadas estructuralmente; revisión editorial final y contrato CoreRPG pendientes. |
 | Creación terminada | **No acreditada por este control** | Entregables, pruebas pertinentes y aceptación documentada. |
 | Integración CoreRPG | **Por acreditar** | Contratos, código consumidor, validación y PR/commit verificables. |
 | Integración Star Trek | **Por acreditar** | Evidencia de uso funcional real en el juego, no solo diseño. |
@@ -36,6 +36,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 | 10-12-2026 | Control Maestro SISTEMAS | Alta de la ficha operativa de seguimiento. No se modifica la funcionalidad del sistema. | [PR #268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) | Registro abierto y estructura #268 fusionada; desarrollo e integraciones por verificar. |
 | 10-12-2026 | Propietario / conversación S21 | S21.01: aprobación de especies y los seis bloques culturales, con 42 perfiles nominales (referencias geográficas históricas). España reducida a 5%; anglosajones 50% y resto de Europa 20%. | [poblaciones.v1.json](./poblaciones.v1.json) · commit `370341143cda1a5beff35fccdf5a172ee75da1c1` | PASS: sumas de cada nivel y 42 códigos únicos; sin prueba runtime. |
 | 10-12-2026 | Propietario / conversación S21 | Aclaración de Lore: Tierra unificada; no estados nacionales actuales. Los 42 perfiles solo determinan la tradición de nombres y apellidos. | [poblaciones.v1.json](./poblaciones.v1.json) · commit `1118cd7b5f9a02ec24dccaee00ea90239efcdccf` | PASS: pesos originales preservados, 42 estilos únicos; sin cambio funcional. |
+| 10-12-2026 | Propietario / conversación S21 | S21.02 autorizado y dimensionamiento A/B/C/D aprobado: 50/50/100, 30/30/60, 20/20/40, 15/15/30 respectivamente (masculinos/femeninos/apellidos). Primer lote editorial A: US, GB, CA, AU, IE, NZ. | [bibliotecas_humanas.v1.json](./bibliotecas_humanas.v1.json) · commit `d283ea7be177407d523d8db8055f41b0a50be2d1` | PASS: 42 códigos objetivo coinciden con S21.01; 6×200 entradas sin duplicados internos por lista. Pendientes 36 estilos, revisión editorial y contrato runtime. |
+
+| 10-12-2026 | Conversación S21 | Nivel B: ES, FR, DE, IT, RU, MX, AR, CN, JP, IN; 1.200 entradas editoriales adicionales. RU: formas femeninas explícitas de 60 familias; CN/JP: apellido primero; IN: alcance norte de India. | [bibliotecas_humanas.v1.json](./bibliotecas_humanas.v1.json) · commit `716c26d3d259e500eebbfbfc3f42407562771625` | PASS: cantidades y unicidad por lista comprobadas al escribir y releer JSON; A+B = 16 estilos, 2.400 entradas base. Pendientes C/D, revisión editorial y consumo runtime. |
+
+| 10-12-2026 | Conversación S21 | Nivel C: CO, BR, CL, PT, NL, SE, NO, PL, GR, UA, KR, ZA; 960 entradas editoriales adicionales. PL/GR: formas femeninas explícitas; UA: selección de apellidos invariantes; KR: apellido primero; NL: partículas preservadas; ZA: subperfiles afrikáans y nguni. | [bibliotecas_humanas.v1.json](./bibliotecas_humanas.v1.json) · commit `aded70f24f95f640df086ec283a956691c418625` | PASS: relectura y validación de cobertura exacta A+B+C, cantidades, unicidad por lista, cobertura de mapas femeninos y coherencia de subperfiles CA/ZA. 28 estilos, 3.360 entradas base. Pendientes D, revisión editorial y consumo runtime. |
+
+| 10-12-2026 | Control Maestro SISTEMAS, autorización del propietario | Nivel D: PE, VE, CU, PH, VN, TH, NG, EG, KE, MA, ET, IL, TR, IR; 840 entradas adicionales. NG/KE separados en subperfiles nominales sin pesos; VN apellido primero; ET segundo nombre paterno, no apellido heredado. | [bibliotecas_humanas.v1.json](./bibliotecas_humanas.v1.json) · commit `0af6223468d4dd0cadb0f9b8deb27a59b2608f58` · [PR #270](https://github.com/robdor80/Videojuego_StarTrek/pull/270) | PASS: 14×(15/15/30), 42/42 estilos, 4.200 entradas base, unicidad interna y NFC; pendiente examen editorial integral, variantes, reglas de composición, reservas y aprobación de contrato runtime. |
 
 ## Decisiones, bloqueos y próximos pasos
 
@@ -44,7 +51,10 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 - **S21.01:** datos aprobados por propietario: Enterprise y Federación por defecto 95% humanos/5% vulcanos; localizaciones vulcanas 100% vulcanos. Otras especies desactivadas por defecto. Los pesos se aplican a nuevas identidades, no a personajes existentes o predefinidos.
 - **Precedencia autoral 10-12-2026:** los términos «país», «nacionalidad» y «origen» de la ficha histórica #267 se interpretan, para el generador humano S21, exclusivamente como referencias a tradiciones nominales. Tierra unificada y Federación; no modelar estados actuales ni deducir ciudadanía, lugar de nacimiento, apariencia, idioma, personalidad o capacidades del estilo. CoreRPG conserva la autoridad sobre la identidad y demás datos. Todos los porcentajes se mantienen.
 - **Formato técnico provisional:** JSON versionado con pesos relativos al padre y códigos históricos ISO alfa-2 como identificadores editoriales de estilos nominales, no de ciudadanía. No es aún contrato de CoreRPG; los bloques son agrupaciones de diseño, no categorías étnicas ni inferencias de apariencia. Las localizaciones pueden sobrescribir las plantillas.
-- **Próximo paso:** S21.02, acordar tamaño de bibliotecas humanas y revisar datos/código reutilizables antes de crear listas. S21.03 vulcanos; S21.04 generador; S21.05 pruebas y entrega. Aprobación definitiva del sistema reservada a los controles superiores.
+- **S21.02:** objetivo 4.200 entradas (1.050 masculinas, 1.050 femeninas, 2.100 apellidos) distribuidas entre 42 estilos. Lotes A+B+C+D: 4.200 entradas base para los 42 estilos, selección editorial sin frecuencias estadísticas. El catálogo base está completo en cantidad pero NO ha superado todavía la auditoría editorial/cultural final. Las 60 variantes femeninas rusas no cuentan como nuevas familias. Se documentan órdenes nominales CN/JP y transliteraciones latinas editoriales, e IN se limita a tradición norteña de nombre y apellido; ampliar subtradiciones solo si se acuerda. Combinaciones teóricas brutas 127.800 antes de restricciones, coincidencias y reservas. Canadá tiene subperfiles en/fr y Sudáfrica afrikáans/nguni, pesos internos pendientes (no deducirlos de los tamaños); estilos de AU/NZ cubren tradición anglófona, no todas las tradiciones de esos lugares. Las búsquedas GitHub `surname`, `nombres`, `name_generator` no devolvieron coincidencias; no prueban ausencia de código anterior. README de CoreRPG confirma frontera Core/Content Pack; no se modificó el núcleo.
+- **Próximo paso:** revisar editorialmente y de forma global los 42 estilos, las reservas y los emparejamientos culturales. Resolver los pesos internos pendientes (CA/ZA/NG/KE) y el formato especial de ET (patronímico no hereditario) antes de diseñar el consumidor CoreRPG. No activar generación mientras el contrato esté pendiente. S21.03 vulcanos; S21.04 generador; S21.05 pruebas y entrega. Aprobación definitiva del sistema reservada a los controles superiores.
+
+- **Protecciones nuevas del nivel D:** NG/KE tienen tres subperfiles nominales cada uno y pesos sin aprobar; Vietnam conserva orden apellido-nombre, pero falta definir nombre intermedio; Tailandia distingue apodo y nombre oficial. Etiopía exige nombre del padre, no un apellido hereditario: CoreRPG debe decidir filiación autoritativa. Ningún estilo prueba origen, ciudadanía, religión, etnia, lengua o personalidad del NPC.
 
 ## Avisos al Control Maestro absoluto del videojuego
 
