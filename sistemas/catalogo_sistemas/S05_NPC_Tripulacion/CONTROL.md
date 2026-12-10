@@ -56,6 +56,8 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Propietario y Control Maestro General | **Requisito cerrado de OPS:** todos sus titulares tienen rango mínimo teniente, cualificación OPS y cualificación de mando temporal, obligatorias al asignarlos. OPS es el segundo al mando habitual de la guardia; asumir MANDO sigue requiriendo relevo y designación válidos. | [MANDO](./PUESTO_01_MANDO.md) · [dotación del puente](./DOTACION_PUENTE_Y_CRITICIDAD.md) · [política Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Regla definitiva en diseño; su ejecución queda pendiente de integración. |
 
+| 10-12-2026 | Propietario y Control Maestro General | **MANDO — rango mínimo, no rango único:** titular ordinario desde teniente comandante; un **comandante** también puede ocupar MANDO con nombramiento y habilitación, **sin ser primer oficial**. Separar rango, cargo institucional y puesto de guardia. | [Ficha MANDO](./PUESTO_01_MANDO.md) · [contrato Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Aprobado en diseño, pendiente de consumo por CoreRPG; sin nuevo cargo ni dotación. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
