@@ -72,10 +72,16 @@ Se mantiene íntegramente el [cuadrante 3×3 aprobado](./ORGANIZACION_TURNOS_Y_S
 
 La cifra base no acredita vacaciones, bajas o emergencias simultáneas. Refuerzos y automatismos efectivos pendientes. Los seis servicios críticos y los tres inicialmente localizables mantienen su aprobación previa.
 
-## 6. Contratos y próximos pasos
+## 6. Autoridad de mando verificada y relevo
+
+**El rango más alto por sí solo no desplaza al oficial de guardia que ejerce legítimamente MANDO.** Un comandante no primer oficial —con o sin cualificación— solo asume el puente mediante nombramiento, orden o sucesión autorizados, con verificación y relevo efectivos. Un comandante cualificado también puede ser titular ordinario de MANDO sin ostentar el cargo de primer oficial. Capitán y primer oficial pueden asumir mando y asiento cuando ejercen esa atribución; su mera presencia no transfiere automáticamente la guardia.
+
+Una supuesta orden del capitán presentada verbalmente por un visitante **no basta**: verificar origen e identidad en CoreRPG o por comunicación autenticada, vigencia, condiciones y cualificaciones. Si falla la verificación se conserva el mando efectivo, salvo contingencia/sucesión válida y documentada. [Regla transversal aprobada](../../gameplay/chain_of_command/VERIFICACION_Y_RELEVO_DE_AUTORIDAD_2026-12-10.md). No añadir nuevo motor de autoridad.
+
+## 7. Contratos y próximos pasos
 
 [Política específica Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json), enlazada desde [plantillas de puente](../../gameplay/ship_operations/bridge_templates.json), [modelo de estaciones](../../gameplay/ship_operations/bridge_station_model.json), [contrato de guardias](../../gameplay/duty_system/shipboard_watch_generation_contract_v0.1.json) y [registro de nave individual](../../../mundo/lore/starships/individual_ships/project_valhalla_enterprise_d_v0.1.json). Se preserva la plantilla Galaxy histórica y las referencias F04. El enlace es de diseño, no certifica selección runtime. [F04 autoridad](../../../proyecto/docs/roadmap/master/fases/F04/MANDO_NOMBRAMIENTOS_P03.md), [relevo](../../gameplay/duty_system/watch_handoff_model.json), F05 y F11 se reutilizarán.
 
 CoreRPG: cualificaciones, disponibilidad, sustituciones, decisiones autorizadas, agendas y persistencia genéricas. Star Trek: las ocho estaciones, funciones, formación de Flota, criticidad y reglas particulares. HOST/UE: representación autorizada. No se modifica CoreRPG ni código funcional.
 
-**Funciones de MANDO:** [ficha 01](./PUESTO_01_MANDO.md) remitida a Control Maestro General; incluye propuesta de rango mínimo de teniente comandante para el titular y teniente para la sustitución temporal habilitada. No altera la dotación aprobada. **Siguiente trabajo tras el visto bueno de MANDO:** OPS, y posteriormente CONN, TÁCTICA, COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA, una por una, con revisión individual. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. No se certifica integración ni se han ejecutado pruebas funcionales.
+**Funciones de MANDO:** [ficha 01](./PUESTO_01_MANDO.md) aprobada en diseño por Control Maestro General; incluye propuesta de rango mínimo de teniente comandante para el titular y teniente para la sustitución temporal habilitada. No altera la dotación aprobada. **Siguiente trabajo autorizado:** OPS, y posteriormente CONN, TÁCTICA, COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA, una por una, con revisión individual. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. No se certifica integración ni se han ejecutado pruebas funcionales.
