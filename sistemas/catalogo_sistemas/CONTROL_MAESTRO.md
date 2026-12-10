@@ -47,7 +47,7 @@
 | [S18](./S18_Identidad_Accesos/CONTROL.md) | Identidad, autenticación y control de accesos | Por verificar | Por acreditar | Por acreditar |
 | [S19](./S19_Audio_Musica/CONTROL.md) | Audio, música y ambientación dinámica | Por verificar | Por acreditar | Por acreditar |
 | [S20](./S20_Voces_NPC/CONTROL.md) | Voz de NPC y gestión dinámica de recursos | Por verificar | Por acreditar | Por acreditar |
-| [S21](./S21_Generacion_Nombres/CONTROL.md) | Generación procedural de nombres de NPC | En curso (S21.01 fusionado; S21.02: 42/42 bibliotecas base; revisión final pendiente) | Por acreditar | Por acreditar |
+| [S21](./S21_Generacion_Nombres/CONTROL.md) | Generación procedural de nombres de NPC | En curso (S21.01 fusionado; S21.02: datos humanos aceptados por autor; integración pendiente) | Por acreditar | Por acreditar |
 
 ## Fuentes históricas obligatorias
 
@@ -84,10 +84,12 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 
 | 10-12-2026 | S21.02: completar lote C (12 estilos y 960 entradas base adicionales). | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas humanas](./S21_Generacion_Nombres/bibliotecas_humanas.v1.json) | A+B+C: 28/42 estilos, 3.360/4.200 entradas; D y revisión editorial pendientes. Sin integración runtime. |
 
-| 10-12-2026 | S21.02: completar nivel D (14 estilos, 840 entradas) con subperfiles NG/KE y cautelas de nombre paterno ET. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas humanas](./S21_Generacion_Nombres/bibliotecas_humanas.v1.json) · [PR #270](https://github.com/robdor80/Videojuego_StarTrek/pull/270) | A+B+C+D: **42/42 estilos, 4.200/4.200 entradas base** (validación estructural PASS). Pendiente control editorial global, reservas y contrato CoreRPG; sin integración runtime. |
+| 10-12-2026 | S21.02: completar nivel D (14 estilos, 840 entradas) con subperfiles NG/KE y cautelas de nombre paterno ET. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas humanas](./S21_Generacion_Nombres/bibliotecas_humanas.v1.json) · [PR #270](https://github.com/robdor80/Videojuego_StarTrek/pull/270) | A+B+C+D: **42/42 estilos, 4.200/4.200 entradas base** (validación estructural PASS). Datos fusionados PR #270; revisión editorial declarada opcional por decisión autoral posterior. Contrato CoreRPG pendiente; sin integración runtime. |
+
+| 10-12-2026 | Decisión autoral posterior de S21: retirar los bloqueos editoriales/culturales de la PR #270. Alcance SISTEMAS limitado a suministrar datos JSON utilizables; generador runtime será responsabilidad de CoreRPG. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [PR #270](https://github.com/robdor80/Videojuego_StarTrek/pull/270) (fusionada) | S21.02 aceptado para datos; integración CoreRPG y Star Trek todavía por acreditar. |
 
 ## Próxima coordinación
 
 - Estructura inicial #268 ya fusionada. Revisar cada entrega nueva por su alcance, evidencias y dependencias con CoreRPG antes de autorizar su fusión.
-- S21 en curso: S21.01 fusionado; S21.02 completa sus 42 bibliotecas base en PR #270 todavía abierta, con validación editorial y contrato CoreRPG pendientes. No certificar integración ni cierre definitivo.
+- S21 en curso: S21.01 y S21.02 incorporados; las 42 bibliotecas humanas se aceptan como datos suficientes por decisión autoral. S21 continúa con datos JSON (vulcanos y lo acordado); el generador funcional y su persistencia se desarrollarán posteriormente en CoreRPG. No certificar integración runtime ni cierre funcional antes de comprobarlos.
 - Conciliar progresivamente evidencias anteriores sin repetir auditorías generales.
