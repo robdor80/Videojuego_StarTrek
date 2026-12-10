@@ -1,7 +1,7 @@
 # S05 — Organización de turnos, guardias y Servicio General
 
 **Fecha:** 10-12-2026  
-**Estado:** criterio organizativo aprobado por Control Maestro General según orden transmitida por el propietario el 10/12/2026; dimensionamiento del puente actualizado, pendiente de visto bueno específico.  
+****Estado:** criterio organizativo, cuadrante 3×3 y dotación del puente aprobados en diseño; no implementados.nizativo aprobado por Control Maestro General según orden transmitida por el propietario el 10/12/2026; dimensionamiento del puente actualizado, pendiente de visto bueno específico.  
 **Alcance:** organización del servicio a bordo. No constituye una especificación de implementación ni una aprobación definitiva de dotaciones por clase.
 
 ## 1. Principio general
@@ -65,17 +65,17 @@ El Servicio General no es una reserva ilimitada ni disponibilidad permanente. Cu
 
 ## 5. Dimensionamiento del personal
 
-Primero se identifican, por nave y dependencia, los puestos que realmente deben estar cubiertos de forma simultánea y permanente. A continuación se dimensionan las dotaciones equivalentes de los seis turnos.
+Primero se identifican los puestos ordinarios de guardia por dependencia, distinguiendo los de cobertura efectiva permanente de los temporalmente liberables. A continuación se dimensionan las dotaciones equivalentes de los seis turnos.
 
-**Dotación base rotatoria = suma de puestos permanentes simultáneos de las dependencias × 6 turnos.**
+**Dotación base rotatoria = suma de plazas ordinarias asignadas a cada guardia de las dependencias × 6 turnos.**
 
-Si una dependencia necesita P puestos continuos, cada turno aporta P personas cualificadas y su dotación base es 6 × P. La cifra no incluye automáticamente refuerzos, jefaturas ni personal adicional de Servicio General. Los puestos no permanentes se dimensionan según actividad, no multiplicándolos por seis indiscriminadamente.
+Si una dependencia necesita P plazas ordinarias por guardia, cada turno aporta P personas cualificadas y su dotación base es 6 × P. La cifra no incluye automáticamente refuerzos, jefaturas ni personal adicional de Servicio General. Los puestos no permanentes se dimensionan según actividad, no multiplicándolos por seis indiscriminadamente.
 
 No se divide la población total de la nave entre seis: se parte de las necesidades de servicio, diferenciando los civiles, plazas de trabajo ordinario, especialistas y reservas. Se comprobará la cualificación por puesto y se evitará el doble conteo de personas que puedan actuar en varias dependencias. La cifra base no acredita por sí sola cobertura de vacaciones, permisos, bajas o emergencias. Si existe una carencia real se buscarán sustitutos válidos o se comunicará al mando; no se inventará personal.
 
-### Puente de la Enterprise-D modernizada: referencia actualizada
+### Puente de la Enterprise-D modernizada: organización definitiva
 
-La propuesta inicial de seis puestos fue revisada por el propietario el 10/12/2026. La referencia vigente para revisión de Control Maestro General es el [dimensionamiento del puente y criticidad dinámica](./DOTACION_PUENTE_Y_CRITICIDAD.md): **ocho puestos por turno, 48 profesionales rotatorios**, con CONN y Timón-Navegación separados, Sensores y Ciencias separados y comunicaciones ordinarias a cargo de CONN. Cuatro puestos requieren cobertura continua; los otros cuatro admiten ausencias breves autorizadas y pueden adquirir criticidad temporal. Capitán y primer oficial mantienen agenda propia fuera de los seis turnos. Esta cifra sustituye a la referencia preliminar de 36; no fija otras dotaciones ni certifica cobertura de ausencias.
+El propietario y Control Maestro General aprueban definitivamente el 10/12/2026 [ocho puestos](./DOTACION_PUENTE_Y_CRITICIDAD.md): MANDO, OPS, CONN, TÁCTICA, COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA. OPS es segundo al mando habitual si está habilitado; CONN integra pilotaje y navegación y COMUNICACIONES es independiente. Ocho plazas ordinarias por turno, 48 profesionales rotatorios, de los cuales cuatro puestos requieren cobertura continua y cuatro son temporalmente liberables según criticidad. Capitán, primer oficial y consejero/a tienen agenda propia y quedan excluidos del cómputo. Esta decisión sustituye todas las propuestas previas sin modificar el 3×3.
 
 ## 6. Cuadrante 3×3 APROBADO y reglas de relevo
 
@@ -133,6 +133,6 @@ El modelo de seis turnos transversales es la política aprobada para la Enterpri
 
 ## 8. Solicitud de visto bueno
 
-La orden de Control Maestro General de 10/12/2026 confirma el criterio organizativo y los seis servicios críticos: puente, Ingeniería principal, Seguridad, Enfermería, Ciencias y Control de daños/mantenimiento. Transportadores, comunicaciones adicionales y logística/suministros críticos quedan inicialmente localizables. Se solicita ahora el visto bueno específico al dimensionamiento actualizado del puente y su política de sustituciones; los demás departamentos se estudiarán por separado.
+La orden de Control Maestro General de 10/12/2026 confirma el criterio organizativo y los seis servicios críticos: puente, Ingeniería principal, Seguridad, Enfermería, Ciencias y Control de daños/mantenimiento. Transportadores, comunicaciones adicionales y logística/suministros críticos quedan inicialmente localizables. El dimensionamiento del puente y su política de sustitución quedan aprobados definitivamente según la nueva orden del 10/12/2026; se definirán sus funciones una a una empezando por MANDO antes de estudiar Ingeniería principal.
 
-El **cuadrante base 3×3 y su cobertura de seis equipos están aprobados documentalmente**. Quedan por concretar vacaciones, bajas, efectivos de refuerzo, políticas de sustitución en detalle y las dotaciones de los cinco departamentos críticos restantes. No se han desarrollado mecanismos funcionales, modificado contratos existentes, ejecutado nuevas pruebas ni utilizado Codex. No se solicita aprobar otros departamentos, relaciones ni vida privada en esta entrega.
+El **cuadrante base 3×3 y su cobertura de seis equipos están aprobados documentalmente**. Quedan por concretar vacaciones, bajas, efectivos de refuerzo, políticas de sustitución en detalle y las dotaciones de los cinco departamentos críticos restantes. Se han conciliado los contratos documentales específicos de Star Trek mediante la política de puente y guardias; no se han desarrollado mecanismos funcionales, ejecutado pruebas funcionales nuevas ni utilizado Codex. No se solicita aprobar otros departamentos, relaciones ni vida privada en esta entrega.
