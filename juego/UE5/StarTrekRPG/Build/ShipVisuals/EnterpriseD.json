@@ -1,0 +1,376 @@
+{
+  "source_sha256": "3cd4a8c1d3bdafc1d50d038610a07ed5c48a6a0b518641b36066c713bdcc6e59",
+  "historical_package_root": "/Game/Galaxy_Separacion_Platillo_M09_Prueba",
+  "reference_length_m": 641,
+  "dock_cm": [
+    -11112.489319,
+    -0.0,
+    -694.530582
+  ],
+  "piece_rotation_deg": {
+    "roll": -90.00001931869264,
+    "pitch": 0,
+    "yaw": -90
+  },
+  "piece_scale": [
+    13.89061164855957,
+    19.936555622330843,
+    13.89061164855957
+  ],
+  "pieces": [
+    {
+      "section": "batalla",
+      "mesh": "Decals_mat_25_0_BATALLA_GEOMETRIA",
+      "material": "25",
+      "offset_cm": [
+        -14589.723085,
+        -18.077542,
+        -3517.00195
+      ]
+    },
+    {
+      "section": "batalla",
+      "mesh": "mesh_109_mat_33_0_BATALLA_GEOMETRIA",
+      "material": "33",
+      "offset_cm": [
+        -25484.360873,
+        -13134.54952,
+        -6295.350474
+      ]
+    },
+    {
+      "section": "batalla",
+      "mesh": "mesh_110_mat_34_0_BATALLA_GEOMETRIA",
+      "material": "34",
+      "offset_cm": [
+        -1790.597256,
+        0.116616,
+        -1766.110121
+      ]
+    },
+    {
+      "section": "batalla",
+      "mesh": "mesh_112_mat_33_0_BATALLA_GEOMETRIA",
+      "material": "33",
+      "offset_cm": [
+        1777.854851,
+        0.11659,
+        280.337987
+      ]
+    },
+    {
+      "section": "batalla",
+      "mesh": "mesh_113_mat_34_0_BATALLA_GEOMETRIA",
+      "material": "34",
+      "offset_cm": [
+        -34131.018108,
+        12965.970651,
+        -2853.432867
+      ]
+    },
+    {
+      "section": "batalla",
+      "mesh": "mesh_114_mat_34_0_BATALLA_GEOMETRIA",
+      "material": "34",
+      "offset_cm": [
+        -34131.018108,
+        -12965.691137,
+        -2853.432867
+      ]
+    },
+    {
+      "section": "batalla",
+      "mesh": "mesh_58_mat_10_0_BATALLA_GEOMETRIA",
+      "material": "10_nacelle_58",
+      "offset_cm": [
+        -23077.306259,
+        -12965.72293,
+        -3602.686638
+      ]
+    },
+    {
+      "section": "batalla",
+      "mesh": "mesh_59_mat_10_0_BATALLA_GEOMETRIA",
+      "material": "10",
+      "offset_cm": [
+        -24579.810457,
+        6397.993793,
+        -7744.034275
+      ]
+    },
+    {
+      "section": "batalla",
+      "mesh": "mesh_60_mat_10_0_BATALLA_GEOMETRIA",
+      "material": "10_nacelle_60",
+      "offset_cm": [
+        -23077.287713,
+        12965.90574,
+        -3602.739957
+      ]
+    },
+    {
+      "section": "batalla",
+      "mesh": "mesh_61_mat_10_0_BATALLA_GEOMETRIA",
+      "material": "10",
+      "offset_cm": [
+        -6065.108913,
+        4.731333,
+        -1898.020798
+      ]
+    },
+    {
+      "section": "batalla",
+      "mesh": "mesh_63_mat_10_0_BATALLA_GEOMETRIA",
+      "material": "10",
+      "offset_cm": [
+        -24580.16283,
+        -6343.781281,
+        -7743.948831
+      ]
+    },
+    {
+      "section": "batalla",
+      "mesh": "mesh_64_mat_10_0_BATALLA_GEOMETRIA",
+      "material": "10_deflector",
+      "offset_cm": [
+        -13769.384608,
+        27.026926,
+        -7845.673462
+      ]
+    },
+    {
+      "section": "batalla",
+      "mesh": "winpods_mat_24_0_BATALLA_GEOMETRIA",
+      "material": "24",
+      "offset_cm": [
+        13279.061023,
+        0.587652,
+        631.909461
+      ]
+    },
+    {
+      "section": "platillo",
+      "mesh": "Decals_mat_25_0_PLATILLO_GEOMETRIA",
+      "material": "25",
+      "offset_cm": [
+        -14589.723085,
+        -18.077542,
+        -3517.00195
+      ]
+    },
+    {
+      "section": "platillo",
+      "mesh": "mesh_107_mat_33_0_PLATILLO_GEOMETRIA",
+      "material": "33",
+      "offset_cm": [
+        16530.630107,
+        59.842528,
+        998.241
+      ]
+    },
+    {
+      "section": "platillo",
+      "mesh": "mesh_108_mat_34_0_PLATILLO_GEOMETRIA",
+      "material": "34",
+      "offset_cm": [
+        13917.67154,
+        -49.361138,
+        2405.201011
+      ]
+    },
+    {
+      "section": "platillo",
+      "mesh": "mesh_62_mat_10_0_PLATILLO_GEOMETRIA",
+      "material": "10",
+      "offset_cm": [
+        11112.489319,
+        0.0,
+        694.530582
+      ]
+    },
+    {
+      "section": "platillo",
+      "mesh": "mesh_90_mat_26_0_PLATILLO_GEOMETRIA",
+      "material": "26",
+      "offset_cm": [
+        603.120159,
+        0.118117,
+        2168.200769
+      ]
+    },
+    {
+      "section": "platillo",
+      "mesh": "winpods_mat_24_0_PLATILLO_GEOMETRIA",
+      "material": "24",
+      "offset_cm": [
+        13279.061023,
+        0.587652,
+        631.909461
+      ]
+    }
+  ],
+  "m11_package_sha256": {
+    "StaticMeshes/Decals_mat_25_0_BATALLA_GEOMETRIA.uasset": "1da223b91240650d173d2692f28e66c2c9314421e9d7b645b2898d9e1fc99a88",
+    "StaticMeshes/Decals_mat_25_0_PLATILLO_GEOMETRIA.uasset": "450d29971d1caa197065aa3a0d01ae14bb6b9fae62a1fa2c1bbf778f46380014",
+    "StaticMeshes/mesh_107_mat_33_0_PLATILLO_GEOMETRIA.uasset": "dbbacdf9fb5319d3642792f1964903a405c9a5879af295e32b90855326eb40d3",
+    "StaticMeshes/mesh_108_mat_34_0_PLATILLO_GEOMETRIA.uasset": "10670fed279028e7cfff9329c0053a4c2855d69188dcf0cbb3504bd8afaf43f8",
+    "StaticMeshes/mesh_109_mat_33_0_BATALLA_GEOMETRIA.uasset": "1e695138e56009e3a7b15abbdd6f7241b90d35e85dc498bd49d55e61d708cc53",
+    "StaticMeshes/mesh_110_mat_34_0_BATALLA_GEOMETRIA.uasset": "767d4fb003ac5df71d72440ac444a1d811b879bdf3c26a421ccb936450c1f0f4",
+    "StaticMeshes/mesh_112_mat_33_0_BATALLA_GEOMETRIA.uasset": "9238abdb16ec21bcc2fa7d9b9c6539d34b79ee67f08f3877b69eabe2d710c863",
+    "StaticMeshes/mesh_113_mat_34_0_BATALLA_GEOMETRIA.uasset": "243b7e508bdc97c32ebe0a9644c6bd2a84f540011095fa42b72dd8bce20807a7",
+    "StaticMeshes/mesh_114_mat_34_0_BATALLA_GEOMETRIA.uasset": "984e17561db9456a5e85d8b97d4cc09a0846c86736f5417186033d2700523eb1",
+    "StaticMeshes/mesh_58_mat_10_0_BATALLA_GEOMETRIA.uasset": "a7a9ec6d580efab6112b79df1e3ed90758c6597cd76afe5da67ee05802e8b29c",
+    "StaticMeshes/mesh_59_mat_10_0_BATALLA_GEOMETRIA.uasset": "d569e947ca8c1fc6f96fcf5ca83ecfe36b3b9a60413eb99706e6649c937e356f",
+    "StaticMeshes/mesh_60_mat_10_0_BATALLA_GEOMETRIA.uasset": "387c1e4366ae1363452951cb893fe927df9614d78f8995951da8dde03f819ea3",
+    "StaticMeshes/mesh_61_mat_10_0_BATALLA_GEOMETRIA.uasset": "a367e107540bce41445da8a1f1a9c63036fe05ca2c2ece75d08c546a8ffec65b",
+    "StaticMeshes/mesh_62_mat_10_0_PLATILLO_GEOMETRIA.uasset": "a249f24204b1833bb01e4b74bbf306bfb1c9484b516e08e63c27bdbbe5b0a1b0",
+    "StaticMeshes/mesh_63_mat_10_0_BATALLA_GEOMETRIA.uasset": "adfd34386a07c7208b37a66befae62cc6df4070cfe2d56ead5d377cc81cb169c",
+    "StaticMeshes/mesh_64_mat_10_0_BATALLA_GEOMETRIA.uasset": "1d821ffd01bcbf39465ab9d4d2acb34e4a7e48515459889b1fa5917c06aedc08",
+    "StaticMeshes/mesh_90_mat_26_0_PLATILLO_GEOMETRIA.uasset": "85eb849a864689164137757c9122ea9989da0f720dd40ce065d8b19dd289d9d7",
+    "StaticMeshes/winpods_mat_24_0_BATALLA_GEOMETRIA.uasset": "943f835da2a1f6efabd057281bd00501bef597800656b301c2d8dbe86e816a4f",
+    "StaticMeshes/winpods_mat_24_0_PLATILLO_GEOMETRIA.uasset": "49c91599656cd21ac8337690993fcb9d555d5bde43278c0b07ad654922f19523",
+    "Materials/mat_10.uasset": "ebc24e8a9fc4e982fdaf4f183624b58d7caad4eff21cf6222ab4516a5d5e0b99",
+    "Materials/mat_24.uasset": "60875fc3e544761e651d1986170540b41b687d30475e47cfeb40a93c7d90048e",
+    "Materials/mat_25.uasset": "fa0430611dec7c1fc1e2b09b18e48fb52028d4839cd143c0ac44add8a37ae711",
+    "Materials/mat_26.uasset": "88e105292307fc83cd659b49439bd388ae895a7ab423cfd802bad7a5f6e7eac2",
+    "Materials/mat_33.uasset": "344b86bd7dac6f6838cd0ad067ce733f0ce812490911a76418b25731afc76eab",
+    "Materials/mat_34.uasset": "1265756bfd5cc2a9899a9fc357c194c1f14c637a0bf1159391feccc19088218b",
+    "Textures/Image_0.uasset": "03f241f4475dd8033b636c3a3eed90da4e6c86effda52d9dc7a5a8e536d69276",
+    "Textures/Image_1.uasset": "b2639be2474cba20915248ee0d7c75805d2d82b5be087b5563c8cd15ad62282b",
+    "Textures/Image_10.uasset": "9dc937f01317979f082e966ebc0048311aa987c2f42a48179ac1760400268c8f",
+    "Textures/Image_2.uasset": "8ecf9f8dd779e1e709bd1949fa86b69dbb24629e0f1775d24dcde32ee0182f59",
+    "Textures/Image_3.uasset": "7cc335a8fae5581e4bfe38ef8779e2448f4730ebc262f152919cae09e486180a",
+    "Textures/Image_4.uasset": "1cf903b5161b4abeb8d0885ce72ca50ff7a2d1bedd3fc91520e1a6abeb2db834",
+    "Textures/Image_5.uasset": "c41d57059fb4295ffda37fc11ad44271317e0c4ba67d793f9f884a39b9b8fd85",
+    "Textures/Image_6.uasset": "77a6fdc589865c15220efd762fec448d2331a37706c347e18a8cf23113ee2ca6",
+    "Textures/Image_7.uasset": "fd56bb874ac5633594f94766499eff584ca3d296dffd3dc1fb7c0a173e3d66d1",
+    "Textures/Image_8.uasset": "327da85c9ad07f9902a9f1402bb6ff3e8700f482861f58bf68f2a5d27db29132",
+    "Textures/Image_9.uasset": "58b5e53e998f2e83afcfcfefc8b81957a5df4972267c34e3a215550e9c9e75f0"
+  },
+  "visual_anchors": [
+    {
+      "name": "BussardPort",
+      "section": "batalla",
+      "position_cm": [
+        -20500,
+        -12966,
+        -4367
+      ],
+      "rotation_deg": {}
+    },
+    {
+      "name": "BussardStarboard",
+      "section": "batalla",
+      "position_cm": [
+        -20500,
+        12966,
+        -4367
+      ],
+      "rotation_deg": {}
+    },
+    {
+      "name": "WarpPort",
+      "section": "batalla",
+      "position_cm": [
+        -37350,
+        -15400,
+        -4240
+      ],
+      "rotation_deg": {
+        "yaw": -90
+      }
+    },
+    {
+      "name": "WarpStarboard",
+      "section": "batalla",
+      "position_cm": [
+        -37350,
+        15400,
+        -4240
+      ],
+      "rotation_deg": {
+        "yaw": 90
+      }
+    },
+    {
+      "name": "Deflector",
+      "section": "batalla",
+      "position_cm": [
+        -15388,
+        0,
+        -8783
+      ],
+      "rotation_deg": {}
+    },
+    {
+      "name": "RegistryVentral",
+      "section": "platillo",
+      "position_cm": [
+        9700,
+        0,
+        -2700
+      ],
+      "rotation_deg": {
+        "pitch": -90
+      }
+    },
+    {
+      "name": "SaucerAftBayReference",
+      "section": "platillo",
+      "position_cm": [
+        -14982,
+        0,
+        766
+      ],
+      "rotation_deg": {
+        "yaw": 180
+      }
+    },
+    {
+      "name": "NavigationPortReference",
+      "section": "platillo",
+      "position_cm": [
+        -1461,
+        -22900,
+        -425
+      ],
+      "rotation_deg": {
+        "yaw": -90
+      }
+    },
+    {
+      "name": "NavigationStarboardReference",
+      "section": "platillo",
+      "position_cm": [
+        -1461,
+        22900,
+        -425
+      ],
+      "rotation_deg": {
+        "yaw": 90
+      }
+    },
+    {
+      "name": "NavigationAftReference",
+      "section": "batalla",
+      "position_cm": [
+        -45243,
+        0,
+        -3548
+      ],
+      "rotation_deg": {
+        "yaw": 180
+      }
+    }
+  ],
+  "deflector_inset_uv0": [
+    [
+      0.515,
+      0.25
+    ],
+    [
+      0.552,
+      0.3
+    ]
+  ]
+}
