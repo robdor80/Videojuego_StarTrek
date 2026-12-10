@@ -1,0 +1,84 @@
+# CONTROL MAESTRO — Sistemas S01–S21
+
+**Proyecto:** Star Trek RPG / Star Trek Legends · **Inicio del control:** 10-12-2026  
+**Repositorio:** `robdor80/Videojuego_StarTrek` · **Rama inicial:** `sistemas/control-maestro-s01-s21-20261210`
+
+## Autoridades y propósito
+
+- **Control Maestro absoluto del videojuego (conversación de CoreRPG):** coordinación general del juego, prioridades y decisiones transversales. Este archivo sirve de informe consultable; no sustituye ese control general.
+- **Control Maestro de SISTEMAS (conversación SISTEMAS):** inventario y seguimiento de los 21 sistemas, creación independiente, evidencias, integración y avisos al control general.
+- **Conversación de cada Sxx:** elaboración y ejecución de su sistema, con historial en su propio `CONTROL.md`.
+- **CoreRPG:** núcleo genérico reutilizable y autoridad sobre los datos/estado que le correspondan. **Star Trek:** reglas, contenidos y presentación propios. HOST y UE5 no se convierten en fuentes alternativas del estado autorizado.
+
+## Estado de partida del nuevo control
+
+| Indicador | Registro al abrir la estructura |
+|---|---|
+| Sistemas del catálogo conceptual | **21** (S01–S21) |
+| Carpetas independientes con `CONTROL.md` | **21** creadas en esta rama |
+| Sistemas terminados **acreditados por este control** | **0** (sin auditoría de cierre; no implica inexistencia de trabajos previos) |
+| Sistemas en creación **asignados a una conversación activa** | **Ninguno aún** |
+| Integraciones CoreRPG **acreditadas por este control** | **0** (pendiente de conciliación) |
+| Integraciones Star Trek **acreditadas por este control** | **0** (pendiente de conciliación) |
+
+**Importante:** «Por verificar»/«Por acreditar» no significa «no existe». Hay diseños, contratos, PR e implementaciones parciales anteriores. Se comprobarán antes de afirmar que un sistema está completo o integrado. La fusión de este control documental no certifica ningún sistema funcional.
+
+## Matriz de los 21 sistemas
+
+| Sistema | Nombre aprobado | Creación / cierre | CoreRPG | Star Trek |
+|---|---|---|---|---|
+| [S01](./S01_IA_Central/CONTROL.md) | IA central | Por verificar | Por acreditar | Por acreditar |
+| [S02](./S02_Interaccion_LCARS/CONTROL.md) | Interacción e interfaces LCARS | Por verificar | Por acreditar | Por acreditar |
+| [S03](./S03_Universo_Vivo/CONTROL.md) | Universo Vivo | Por verificar | Por acreditar | Por acreditar |
+| [S04](./S04_Personaje_Carrera/CONTROL.md) | Protagonista y carrera | Por verificar | Por acreditar | Por acreditar |
+| [S05](./S05_NPC_Tripulacion/CONTROL.md) | NPC y tripulación | Por verificar | Por acreditar | Por acreditar |
+| [S06](./S06_Relaciones/CONTROL.md) | Relaciones sociales | Por verificar | Por acreditar | Por acreditar |
+| [S07](./S07_Misiones_Narrativa/CONTROL.md) | Misiones y narrativa | Por verificar | Por acreditar | Por acreditar |
+| [S08](./S08_Vuelo_Navegacion/CONTROL.md) | Vuelo y navegación | Por verificar | Por acreditar | Por acreditar |
+| [S09](./S09_Combate_Espacial/CONTROL.md) | Combate espacial | Por verificar | Por acreditar | Por acreditar |
+| [S10](./S10_Sensores_Exploracion/CONTROL.md) | Sensores y exploración | Por verificar | Por acreditar | Por acreditar |
+| [S11](./S11_Astrometria/CONTROL.md) | Astrometría 360° | Por verificar | Por acreditar | Por acreditar |
+| [S12](./S12_Interiores/CONTROL.md) | Interiores, desplazamiento y geolocalización | Por verificar | Por acreditar | Por acreditar |
+| [S13](./S13_Exploracion_Planetaria/CONTROL.md) | Exploración de escenarios planetarios | Por verificar | Por acreditar | Por acreditar |
+| [S14](./S14_Holocubierta/CONTROL.md) | Holocubierta | Por verificar | Por acreditar | Por acreditar |
+| [S15](./S15_Objetos_Equipamiento/CONTROL.md) | Objetos, equipamiento, capacidades y custodia | Por verificar | Por acreditar | Por acreditar |
+| [S16](./S16_Vida_Bordo/CONTROL.md) | Vida a bordo | Por verificar | Por acreditar | Por acreditar |
+| [S17](./S17_Minijuegos/CONTROL.md) | Minijuegos | Por verificar | Por acreditar | Por acreditar |
+| [S18](./S18_Identidad_Accesos/CONTROL.md) | Identidad, autenticación y control de accesos | Por verificar | Por acreditar | Por acreditar |
+| [S19](./S19_Audio_Musica/CONTROL.md) | Audio, música y ambientación dinámica | Por verificar | Por acreditar | Por acreditar |
+| [S20](./S20_Voces_NPC/CONTROL.md) | Voz de NPC y gestión dinámica de recursos | Por verificar | Por acreditar | Por acreditar |
+| [S21](./S21_Generacion_Nombres/CONTROL.md) | Generación procedural de nombres de NPC | Por verificar | Por acreditar | Por acreditar |
+
+## Fuentes históricas obligatorias
+
+- [Catálogo conceptual oficial S01–S21](../../proyecto/docs/sistemas/README.md).
+- [Fichas S01–S10](../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
+- [Fichas S11–S19](../../proyecto/docs/sistemas/FICHAS_S11_S19_FORMALIZADAS_2026-11-19.md).
+- [Gobierno y dependencias transversales](../../proyecto/docs/sistemas/MATRIZ_TRANSVERSAL_Y_PENDIENTES_S01_S19_2026-11-19.md).
+- [S20](../../proyecto/docs/sistemas/S20_SISTEMA_VOZ_NPC_Y_GESTION_DINAMICA_RECURSOS_2026-11-20.md) y [S21](../../proyecto/docs/sistemas/S21_GENERACION_PROCEDURAL_NOMBRES_NPC_2026-12-09.md).
+
+La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos son el registro operativo de creación, pruebas, decisiones y traspaso.
+
+## Normas de trabajo y actualización
+
+1. **Una conversación por sistema.** Antes de modificarlo, leer su `CONTROL.md` y la ficha oficial; recuperar trabajo previo relevante.
+2. **Cada entrega registra su actividad en la misma PR:** fecha, objetivo, acción efectuada, archivos definitivos, decisiones aprobadas, pruebas (PASS/FAIL/SKIP), commit/PR, pendientes y siguiente paso. No registrar como ejecutadas tareas solo propuestas.
+3. **Actualizar simultáneamente este índice maestro** al cambiar estado, asignar un sistema en trabajo, cerrar entregas o acreditar una integración. Conservar enlaces y evidencia; evitar resúmenes inflados.
+4. **Ramas necesarias, no 21 ramas vacías.** Esta rama inicial crea el catálogo. Cada desarrollo podrá tener rama corta por sistema o entrega y PR propia. No fusionar hasta revisión y comprobaciones aplicables; el propietario puede decidir la fusión.
+5. **Estados separados:** concepto aprobado, creación en curso/terminada, integración en CoreRPG e integración en Star Trek son hitos diferentes. Ninguna PR documental equivale a integración funcional. Una integración solo pasa a «Acreditada» con referencia exacta de código, prueba y aceptación.
+6. **Registro de conflictos y dependencias:** lo que afecte CoreRPG, HOST, Fxx, Lore u otros Sxx se comunica al Control Maestro absoluto; no se modifican autoridades ajenas por inferencia.
+7. **Sin megaburocracia:** mínimo un `CONTROL.md` por sistema; código, datos, contratos y resultados permanentes solo cuando sean necesarios. Laboratorios temporales siempre según `AGENTS.md`.
+8. **GitHub es la fuente compartida:** las conversaciones no se sincronizan entre sí automáticamente. La coordinación debe quedar publicada y enlazada en el repositorio.
+
+## Bitácora del Control Maestro
+
+| Fecha | Actuación | Evidencia | Resultado |
+|---|---|---|---|
+| 09-12-2026 | Registro conceptual S21 previo a esta estructura. | [PR #267](https://github.com/robdor80/Videojuego_StarTrek/pull/267) | Ficha S21 fusionada; no implementación acreditada. |
+| 10-12-2026 | Preparar 21 carpetas operativas y sus controles, sin alterar los diseños previos. | Rama `sistemas/control-maestro-s01-s21-20261210` | Estructura documental propuesta para revisión y posterior fusión. |
+
+## Próxima coordinación
+
+- Revisar esta PR inicial y fusionar **solo con autorización y comprobaciones**.
+- Asignar el primer sistema y su conversación; S21 es candidato, no se declara automáticamente activo.
+- Conciliar progresivamente evidencias anteriores sin repetir auditorías generales.
