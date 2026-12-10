@@ -1,85 +1,81 @@
-# S05 — Departamento crítico 1/6: puente de mando de la Enterprise-D modernizada (Valhalla)
+# S05 — Departamento crítico 1/6: puente principal de la USS Enterprise NCC-1701-D modernizada (Valhalla)
 
-**Fecha:** 10-12-2026. **Estado:** configuración de ocho puestos declarada DEFINITIVA por el propietario para la Enterprise-D modernizada (Valhalla); remitida a Control Maestro General para su evaluación y autorización superior. Solo diseño; sin implementación.  
-**Precedencia:** la decisión expresa del propietario establece **ocho puestos como configuración definitiva del puente de la Enterprise-D modernizada** y asigna las comunicaciones ordinarias a CONN, no a OPS. La plantilla técnica histórica Galaxy de nueve estaciones **no se adopta** para esta nave ni se modifica en este documento. No altera el modelo general de seis turnos. La aceptación superior y la adaptación futura de contratos siguen bajo Control Maestro General.
+**Decisión del propietario y Control Maestro General — 10/12/2026. Estado: APROBADO DEFINITIVAMENTE EN DISEÑO; NO IMPLEMENTADO.** Sustituye íntegramente las propuestas previas de seis puestos y de ocho con CONN/comunicaciones y Timón separado de PR #274. Se aplica exclusivamente al refit activo Galaxy A2 de esta nave; no recupera ni modifica las nueve estaciones de Galaxy histórica. Contrato específico: [política de puente y guardia](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json).
 
-## 1. Dotación y jerarquía
+## 1. Ocho puestos y dotación aprobada
 
-Cada uno de los seis turnos transversales dispone de ocho personas distintas destinadas al puente. En guardia ordinaria se ocupan los ocho puestos; cuatro admiten ausencias breves autorizadas bajo las condiciones de este documento.
+| N.º | Puesto | Responsabilidad principal | Por turno | Seis turnos | Criticidad mínima |
+|---:|---|---|---:|---:|---|
+| 1 | MANDO | Dirección operativa de la guardia y decisiones | 1 | 6 | Permanente |
+| 2 | OPS | Operaciones, coordinación de sistemas y segundo al mando habitual si está habilitado (funciones equivalentes a Data en TNG) | 1 | 6 | Permanente |
+| 3 | CONN | Pilotaje, navegación, rumbos y maniobras | 1 | 6 | Permanente |
+| 4 | TÁCTICA | Armamento, escudos, defensa y coordinación táctica | 1 | 6 | Permanente |
+| 5 | COMUNICACIONES | Comunicaciones internas y externas, canales y transmisiones (función inspirada en Uhura) | 1 | 6 | Temporalmente liberable |
+| 6 | SENSORES | Detección, vigilancia y seguimiento de contactos | 1 | 6 | Temporalmente liberable |
+| 7 | CIENCIA | Investigación, análisis e interpretación científica | 1 | 6 | Temporalmente liberable |
+| 8 | INGENIERÍA | Supervisión técnica desde el puente y enlace con Ingeniería principal | 1 | 6 | Temporalmente liberable |
+| | **TOTAL** | | **8** | **48** | |
 
-| Puesto | División profesional propuesta | Función | Por turno | Seis turnos | Criticidad mínima |
-|---|---|---|---:|---:|---|
-| Oficial al mando | Mando | Dirección operativa, órdenes, decisiones y supervisión | 1 | 6 | Permanente |
-| CONN | Mando | Coordinación del control de vuelo, comunicaciones ordinarias internas y externas; segundo al mando habitual de la guardia | 1 | 6 | Permanente |
-| Timón-Navegación | Mando | Pilotaje efectivo, rumbos, velocidades, maniobras, impulso y warp | 1 | 6 | Permanente |
-| Táctica | Operaciones | Escudos, armamento y vigilancia táctica, coordinación con Seguridad | 1 | 6 | Permanente |
-| Sensores | Ciencias | Vigilancia espacial, contactos, amenazas y adquisición de datos | 1 | 6 | Temporalmente liberable |
-| Ciencias | Ciencias | Interpretación científica, anomalías e investigación; coordinación con el departamento de Ciencias | 1 | 6 | Temporalmente liberable |
-| Ingeniería de puente | Operaciones | Supervisión técnica y enlace con Ingeniería principal | 1 | 6 | Temporalmente liberable |
-| Operaciones (OPS) | Operaciones | Coordinación operativa, recursos, sistemas internos y apoyo a misiones | 1 | 6 | Temporalmente liberable |
-| **Total** | | | **8** | **48** | |
+Las ocho plazas se cubren ordinariamente por guardia; cuatro pueden liberarse durante ausencias breves autorizadas. CONN integra pilotaje y navegación, sin consola separada de Timón-Navegación. COMUNICACIONES es un puesto independiente y responsable del servicio ordinario de comunicaciones; ni CONN ni OPS duplican esa responsabilidad. Sensores adquiere y vigila datos; Ciencia los interpreta. No se cuenta dos veces a los profesionales del puente en otros departamentos.
 
-CONN y Timón-Navegación son dos puestos distintos en esta configuración específica del refit, no una redefinición universal de CONN. Las comunicaciones ordinarias son responsabilidad de CONN, incluidas cuando se transfiera temporalmente ese puesto; los especialistas de comunicaciones adicionales serán localizables según necesidad. OPS no duplica esa responsabilidad. Sensores adquiere y vigila datos; Ciencias los interpreta e investiga. Los puestos del puente no se cuentan de nuevo en sus departamentos de origen.
+Capitán, primer oficial y consejero/a si existe están fuera de las ocho plazas y los 48 rotatorios, con agenda propia. Pueden estar en el puente, y el capitán o primer oficial pueden asumir o devolver el mando conforme a F04/F05, sin crear una novena estación de guardia. La presencia física de un superior no constituye por sí sola transferencia efectiva. OPS es el segundo al mando habitual **si está habilitado**, sin autoridad automática por rango o puesto. El oficial al mando dirige operativamente los otros siete puestos.
 
-El oficial al mando dirige a los otros siete integrantes. Habitualmente CONN será el segundo oficial de mayor rango del turno, con cualificación y habilitación para el mando temporal. El rango por sí solo no confiere autoridad ni competencia. Capitán y primer oficial quedan fuera del cuadrante rotatorio, con agenda propia: podrán asumir o devolver el mando mediante los mecanismos autorizados de F04/F05. La presencia física de un superior no constituye por sí sola una transferencia efectiva. **El capitán, el primer oficial y el consejero o consejera (si existe) NO cuentan entre los ocho puestos ni entre los 48 profesionales rotatorios.** Son cargos/personas con agenda propia, externos a la dotación ordinaria de estaciones de guardia; su presencia o ejercicio temporal del mando no genera un noveno puesto ni duplica el cómputo. La dotación también excluye especialistas adicionales y refuerzos del Servicio General.
+## 2. Criticidad y autorización contextual
 
-## 2. Criticidad mínima y secuencia de sustitución
+Cobertura efectiva obligatoria en funcionamiento ordinario: **MANDO, OPS, CONN y TÁCTICA**. No se puede rebajar esa criticidad mínima.
 
-**Nunca quedan desatendidos en operación ordinaria:** Oficial al mando, CONN, Timón-Navegación y Táctica. Deben contar con relevo efectivo antes de que su titular abandone el puesto. No se permite rebajar su criticidad mínima por conveniencia.
+Temporalmente liberables: **COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA**, siempre con autorización y automatización o transferencia válida cuando proceda. El oficial al mando debe valorar la situación antes de autorizar una ausencia o sustitución y puede elevar temporalmente la criticidad de cualquiera de estas estaciones. Una estación elevada a crítica no presta a su oficial si no queda cubierta. No se mantiene una elevación sin necesidad; se revisa al cambiar el contexto.
 
-**Pueden quedar desatendidos brevemente y bajo autorización:** Ciencias, Operaciones, Ingeniería de puente y Sensores. Sus automatismos y avisos deberán permanecer activos en el grado permitido por la configuración y el estado de la nave. La desocupación temporal no equivale a desactivar un sistema ni a atribuirle capacidades automáticas inexistentes.
+Ejemplos: negociación o llamada de emergencia (COMUNICACIONES), anomalía peligrosa o contactos de riesgo (SENSORES), análisis científico urgente (CIENCIA), avería grave (INGENIERÍA). Se registra actor autorizado, puesto, motivo y vigencia o condición de revisión. Si surge criticidad mientras un puesto está desocupado, se ordena recuperar cobertura con prioridad; si no es posible se declara carencia real y se adapta la actividad. No se finge ocupación ni automatización inexistente.
 
-Orden de búsqueda para cubrir temporalmente un puesto:
+La decisión debe funcionar autónomamente para mando NPC y para el jugador autorizado. CoreRPG resolverá y conservará el estado autoritativo, utilizando conocimientos disponibles, órdenes, capacidades y restricciones reales; F04/F05 aportan el contexto específico. HOST/UE representan el resultado. No se introduce otro motor ni una API nueva.
 
-1. Ciencias.
-2. Operaciones.
-3. Ingeniería de puente.
-4. Sensores.
+## 3. Formación cruzada aprobada
 
-Se elige la primera persona de la secuencia que esté presente, disponible, cualificada y autorizada para el puesto a cubrir, y cuya estación pueda quedar desatendida en ese momento. Se omiten las opciones no válidas. Táctica no se empleará como donante para otros puestos; tampoco se abandonará CONN o Timón para sustituir otro puesto sin cobertura efectiva. La sucesión de mando habitual por CONN es una excepción coordinada, no un permiso para dejar CONN vacío.
-
-## 3. Criticidad dinámica: decisión del oficial al mando
-
-La criticidad de los cuatro puestos temporalmente liberables puede elevarse de manera contextual. **El oficial que ejerza el mando debe evaluar y puede declarar que cualquiera de ellos requiere atención presencial continua durante una situación determinada.** No es una simple etiqueta decorativa ni una decisión que dependa del jugador.
-
-| Situación ilustrativa | Estación que podría elevarse a crítica |
+| Especialidad | Habilitación complementaria de base |
 |---|---|
-| Anomalía peligrosa o contactos de riesgo | Sensores |
-| Investigación que requiere seguimiento activo | Ciencias |
-| Avería grave, inestabilidad de energía o propulsión | Ingeniería de puente |
-| Operación compleja o coordinación de misión intensa | Operaciones |
+| MANDO | Dirección y coordinación del puente |
+| OPS | Mando temporal |
+| CONN | Procedimientos de operaciones |
+| TÁCTICA | Seguridad y respuesta a emergencias |
+| COMUNICACIONES | CONN |
+| SENSORES | COMUNICACIONES |
+| CIENCIA | OPS y SENSORES |
+| INGENIERÍA | OPS, cuando esté habilitado |
 
-El comandante evalúa la situación operativa conocida, las órdenes, alertas, tareas activas y riesgos. Puede elevar una o varias estaciones antes de autorizar una ausencia o durante la evolución de un incidente. La criticidad efectiva será la mínima obligatoria más las elevaciones contextuales válidas. La decisión registra autoridad, puesto, motivo y vigencia o condición de revisión; debe revisarse cuando cambie la situación. No se rebaja la criticidad mínima ni se mantiene una elevación sin necesidad. Si una estación liberada pasa a ser crítica, se ordena recuperar cobertura con prioridad, respetando desplazamientos y disponibilidad reales; si no se consigue se declara carencia operativa y se adapta la actividad.
+Esta tabla define formación, no otorga por sí sola habilitaciones efectivas. Registrar cualificaciones reales por persona, su vigencia, aptitud y autorización. Se conserva la distinción rango, cargo, destino, especialidad y autoridad. La formación complementaria en procedimientos OPS de CONN tampoco autoriza automáticamente a ocupar OPS. La suficiencia de sustitutos internos de TÁCTICA queda pendiente de estudio específico; no se asigna a nadie sin cualificación. La antigua secuencia universal Ciencias→Operaciones→Ingeniería→Sensores no se aplica a la configuración definitiva, pues OPS es ahora crítico: la selección depende del puesto concreto, las habilitaciones, criticidad y disponibilidad.
 
-La decisión debe ser autónoma cuando el mando lo ejerza un NPC y utilizable por el jugador cuando tenga esa autoridad. Los datos/criterios de Flota pertenecen a S05; CoreRPG resolverá la decisión autorizada y el estado persistente con mecanismos genéricos, reutilizando F04/F05 y las capacidades de agenda e iniciativa. No se prescribe un nuevo motor ni una API definitiva. El mecanismo de criticidad contextual debe ser tenido en cuenta por CoreRPG al validar ausencias, cambios de puesto, relevos, órdenes y sustituciones. HOST y Unreal consumen y representan el estado autorizado.
+## 4. Ausencias y relevos encadenados
 
-## 4. Ausencias breves y relevos encadenados
+El oficial al mando autoriza ausencias ordinarias, verifica criticidad efectiva y designa relevos válidos. El titular no abandona un puesto crítico hasta que exista cobertura efectiva. Una estación liberable puede quedar desocupada brevemente si las capacidades y circunstancias lo permiten.
 
-El tripulante solicita permiso para ausentarse (por ejemplo, para ir al servicio). El oficial al mando comprueba criticidad efectiva, situación operativa y candidatos. Si el puesto es liberable en ese momento, podrá autorizar la ausencia sin relevo, con automatización supervisada donde proceda. Si el puesto requiere cobertura, designará un sustituto válido antes de autorizar la salida.
+- **MANDO:** OPS habilitado asume mando después de quedar OPS cubierto por CIENCIA habilitada y liberable; si no, INGENIERÍA habilitada y liberable u otro candidato válido. Mantener cobertura durante ambas transferencias. El regreso restablece los puestos habituales.
+- **CONN:** COMUNICACIONES habilitado puede asumir el pilotaje. Las comunicaciones quedan atendidas mediante automatización o transferencia autorizada; si es necesario, SENSORES habilitado puede cubrirlas si ello no desatiende una estación crítica.
+- **TÁCTICA:** buscar exclusivamente un sustituto con habilitación táctica real; si no existe uno interno, Servicio General u otro profesional cualificado disponible. Estudiar ampliaciones justificadas de formación táctica complementaria más adelante. Táctica no abandona su puesto para sustituir a otro sin cobertura.
+- **Puesto liberable elevado a crítico:** queda fuera de las opciones de cesión sin cobertura; buscar otro candidato válido. Si no hay solución, aplazar una ausencia voluntaria cuando sea razonable; una urgencia o incapacidad obliga a gestionar una carencia real, sin inventar personas.
 
-**Ejemplo A — Timón-Navegación:** Ciencias, primera opción disponible y cualificada, deja temporalmente su consola en modo automático autorizado y ocupa Timón. Si Ciencias es crítica o no está cualificada, se sigue la secuencia.
+El relevo y el desplazamiento consumen tiempo; no hay dos asignaciones presenciales incompatibles ni duplicación de NPC. Se transmite información conocida y tareas pendientes. La sustitución no cambia la pertenencia habitual al turno. El Servicio General proporciona refuerzo cualificado y disponible, sin doble conteo ni garantía ficticia de cobertura.
 
-**Ejemplo B — Oficial al mando:** designa normalmente a CONN para asumir temporalmente el mando. Antes de que CONN abandone su puesto, Ciencias (o el primer candidato válido de la secuencia) lo sustituye, incluidas sus comunicaciones. Se coordinan ambas transferencias sin dejar ninguno de los puestos críticos sin cobertura. Cuando el titular regresa, se devuelve el mando y todos recuperan sus puestos de forma ordenada.
+## 5. Guardias y dotación acumulada
 
-**Ejemplo C — Táctica:** debe obtener relevo cualificado de un puesto liberable o de refuerzo disponible; su titular nunca es utilizado como sustituto de otro puesto.
-
-**Ejemplo D — Ciencias en investigación crítica:** si se ha elevado su criticidad, no entra en rotación; se prueba con Operaciones, Ingeniería o Sensores, siempre que sean válidos. Si todos resultan indisponibles, se recurre a refuerzo cualificado del Servicio General u otro personal disponible. Si no hay solución, se aplaza la ausencia voluntaria cuando sea razonable. Una urgencia personal o incapacidad sobrevenida obliga a gestionar la carencia real, no a fingir que el puesto sigue ocupado.
-
-La cobertura se confirma antes de liberar al titular; no se asigna a una misma persona dos puestos presenciales incompatibles. Al finalizar la sustitución se restablece la asignación habitual mediante relevo efectivo. No cambia la adscripción permanente al turno. El cuadrante y la dotación deberán prever cualificaciones cruzadas suficientes; no se supone que todos los científicos sepan pilotar o ejercer mando por el mero hecho de estar en el puente.
-
-## 5. Dimensionamiento y pendientes
+Se mantiene íntegramente el [cuadrante 3×3 aprobado](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md): Mañana → Tarde → Noche → Saliente → Libre → Libre; seis turnos estables, tres guardias de ocho horas y relevos coordinados de todos los servicios críticos. No se modifica la tabla temporal ni su interpretación de medianoche.
 
 | Departamento crítico | Personas por guardia | Base de seis turnos | Estado |
 |---|---:|---:|---|
-| Puente | 8 | 48 | Remitido para aprobación general |
-| Ingeniería principal | Pendiente | Pendiente | No estudiado en esta entrega |
-| Seguridad | Pendiente | Pendiente | No estudiado |
-| Enfermería | Pendiente | Pendiente | No estudiado |
-| Ciencias | Pendiente | Pendiente | No estudiado |
-| Control de daños y mantenimiento | Pendiente | Pendiente | No estudiado |
+| Puente | 8 | 48 | Diseño aprobado definitivamente |
+| Ingeniería principal | — | — | Pendiente |
+| Seguridad | — | — | Pendiente |
+| Enfermería | — | — | Pendiente |
+| Ciencias | — | — | Pendiente |
+| Control de daños y mantenimiento | — | — | Pendiente |
+| Total parcial | 8 | 48 | No es dotación total de nave |
 
-Los 48 son dotación base rotatoria, no cobertura acreditada de vacaciones, bajas o emergencias simultáneas. Pendientes: matriz de cualificaciones cruzadas, capacidades automáticas reales, duración razonable de ausencias, refuerzos y cuadrante exacto. Los seis departamentos críticos y los tres servicios localizables se reconocen según la orden de Control Maestro General de 10/12/2026; no se dimensionan aquí los restantes.
+La cifra base no acredita vacaciones, bajas o emergencias simultáneas. Refuerzos y automatismos efectivos pendientes. Los seis servicios críticos y los tres inicialmente localizables mantienen su aprobación previa.
 
-Reutilizar [F04 guardias y agendas](../../../proyecto/docs/roadmap/master/fases/F04/GUARDIAS_AGENDAS_P02.md), [modelo de estaciones](../../gameplay/ship_operations/bridge_station_model.json), [plantillas de puente](../../gameplay/ship_operations/bridge_templates.json), [contrato de relevo](../../gameplay/duty_system/watch_handoff_model.json), F05 y F11. La separación CONN/Timón y Ciencias/Sensores y la responsabilidad de comunicaciones de CONN requieren conciliación posterior con las plantillas/contratos existentes; no se modifican ahora ni se afirma soporte runtime de criticidad dinámica.
+## 6. Contratos y próximos pasos
 
-**Solicitud a Control Maestro General:** evaluar y autorizar para integración la configuración definitiva de **ocho puestos elegida por el propietario**, 48 profesionales base y exclusión expresa de capitán, primer oficial y consejero/a del cómputo, más comunicaciones en CONN, cuatro puestos de cobertura obligatoria, sustituciones, sucesión de mando y criticidad contextual decidida por el oficial. La plantilla Galaxy histórica de nueve estaciones no sustituye esta configuración. Las decisiones de ejecución genéricas y su persistencia corresponden a CoreRPG. No iniciar Ingeniería principal hasta el visto bueno correspondiente. Sin Codex, implementación ni pruebas funcionales nuevas.
+[Política específica Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json), enlazada desde [plantillas de puente](../../gameplay/ship_operations/bridge_templates.json), [modelo de estaciones](../../gameplay/ship_operations/bridge_station_model.json), [contrato de guardias](../../gameplay/duty_system/shipboard_watch_generation_contract_v0.1.json) y [registro de nave individual](../../../mundo/lore/starships/individual_ships/project_valhalla_enterprise_d_v0.1.json). Se preserva la plantilla Galaxy histórica y las referencias F04. El enlace es de diseño, no certifica selección runtime. [F04 autoridad](../../../proyecto/docs/roadmap/master/fases/F04/MANDO_NOMBRAMIENTOS_P03.md), [relevo](../../gameplay/duty_system/watch_handoff_model.json), F05 y F11 se reutilizarán.
+
+CoreRPG: cualificaciones, disponibilidad, sustituciones, decisiones autorizadas, agendas y persistencia genéricas. Star Trek: las ocho estaciones, funciones, formación de Flota, criticidad y reglas particulares. HOST/UE: representación autorizada. No se modifica CoreRPG ni código funcional.
+
+**Siguiente trabajo autorizado: funciones concretas de MANDO**, una por una después OPS, CONN, TÁCTICA, COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA, con revisión individual. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. No se certifica integración ni se han ejecutado pruebas funcionales.
