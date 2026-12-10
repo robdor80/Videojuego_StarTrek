@@ -118,10 +118,13 @@ Una supuesta orden del capitán presentada verbalmente por un visitante **no bas
 
 CoreRPG: cualificaciones, disponibilidad, sustituciones, decisiones autorizadas, agendas y persistencia genéricas. Star Trek: las ocho estaciones, funciones, formación de Flota, criticidad y reglas particulares. HOST/UE: representación autorizada. No se modifica CoreRPG ni código funcional.
 
-**Seguimiento funcional:** [MANDO 01/08](./PUESTO_01_MANDO.md), [OPS 02/08](./PUESTO_02_OPS.md) y [CONN 03/08](./PUESTO_03_CONN.md) **aprobados en diseño**. [TÁCTICA 04/08](./PUESTO_04_TACTICA.md) **aprobada en diseño**, con relevo técnico de SENSORES condicionado; [COMUNICACIONES 05/08](./PUESTO_05_COMUNICACIONES.md) **aprobada en diseño**, con formación cruzada CONN recomendada pero **no obligatoria para ser titular**; **SENSORES 06/08** autorizado como siguiente, después CIENCIA e INGENIERÍA, uno a uno. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. Sin certificación runtime ni pruebas funcionales nuevas.
+**Seguimiento funcional:** [MANDO 01/08](./PUESTO_01_MANDO.md), [OPS 02/08](./PUESTO_02_OPS.md) y [CONN 03/08](./PUESTO_03_CONN.md) **aprobados en diseño**. [TÁCTICA 04/08](./PUESTO_04_TACTICA.md) **aprobada en diseño**, con relevo técnico de SENSORES condicionado; [COMUNICACIONES 05/08](./PUESTO_05_COMUNICACIONES.md) **aprobada en diseño**, con formación cruzada CONN recomendada pero **no obligatoria para ser titular**; [SENSORES 06/08](./PUESTO_06_SENSORES.md) remitido a análisis general; tras su visto bueno, CIENCIA e INGENIERÍA, uno a uno. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. Sin certificación runtime ni pruebas funcionales nuevas.
 
 
 
 
 
-**Propuesta en revisión 10/12/2026 — COMUNICACIONES:** titular mínimo alférez de Operaciones con cualificación profesional de comunicaciones; se propone hacer obligatoria la habilitación complementaria efectiva CONN para sus titulares ordinarios. La formación cruzada COMUNICACIONES → CONN ya está aprobada; su obligatoriedad como requisito de acceso queda pendiente de dictamen general. No se altera aún la matriz ni el contrato definitivo. Véase [ficha 05](./PUESTO_05_COMUNICACIONES.md).
+**Dictamen definitivo 10/12/2026 — COMUNICACIONES:** titular mínimo alférez de Operaciones con cualificación profesional; formación cruzada CONN recomendada, no obligatoria para titulares ordinarios. La habilitación CONN efectiva sí es imprescindible para quien realmente releve CONN. Véase [ficha 05](./PUESTO_05_COMUNICACIONES.md).
+
+
+**Propuesta en revisión 10/12/2026 — SENSORES:** titular mínimo alférez de Ciencias con cualificación profesional, criticidad variable, reutilización F06 y DEC-0021; se mantiene formación cruzada COMUNICACIONES y TÁCTICA condicionada a habilitación efectiva, sin obligatoriedad universal nueva. CIENCIA como relevo habitual de SENSORES si habilitada, disponible y liberable, pendiente de dictamen de la [ficha 06](./PUESTO_06_SENSORES.md). No se altera aún la política JSON aprobada.
