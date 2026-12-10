@@ -43,7 +43,7 @@ La decisión debe funcionar autónomamente para mando NPC y para el jugador auto
 | CIENCIA | OPS y SENSORES |
 | INGENIERÍA | OPS, cuando esté habilitado |
 
-Esta tabla define formación, no otorga por sí sola habilitaciones efectivas. Registrar cualificaciones reales por persona, su vigencia, aptitud y autorización. Se conserva la distinción rango, cargo, destino, especialidad y autoridad. La formación complementaria en procedimientos OPS de CONN tampoco autoriza automáticamente a ocupar OPS. La suficiencia de sustitutos internos de TÁCTICA queda pendiente de estudio específico; no se asigna a nadie sin cualificación. La antigua secuencia universal Ciencias→Operaciones→Ingeniería→Sensores no se aplica a la configuración definitiva, pues OPS es ahora crítico: la selección depende del puesto concreto, las habilitaciones, criticidad y disponibilidad.
+Esta tabla define formación, no otorga por sí sola habilitaciones efectivas. Registrar cualificaciones reales por persona, su vigencia, aptitud y autorización. Se conserva la distinción rango, cargo, destino, especialidad y autoridad. La formación complementaria en procedimientos OPS de CONN tampoco autoriza automáticamente a ocupar OPS. La [ficha TÁCTICA 04/08](./PUESTO_04_TACTICA.md) propone SENSORES como primera opción de relevo técnico breve con habilitación táctica específica; el propietario la aprueba y queda pendiente del visto bueno de Control General antes de alterar la matriz definitiva. No se asigna a nadie sin cualificación. La antigua secuencia universal Ciencias→Operaciones→Ingeniería→Sensores no se aplica a la configuración definitiva, pues OPS es ahora crítico: la selección depende del puesto concreto, las habilitaciones, criticidad y disponibilidad.
 
 ### CONN — Requisitos de acceso al puesto titular (decisión del propietario, 10/12/2026)
 
@@ -59,7 +59,7 @@ El oficial al mando autoriza ausencias ordinarias, verifica criticidad efectiva 
 
 - **MANDO:** el titular de OPS, ya cualificado por obligación del puesto, asume mando tras comprobar designación y aptitud, y después de quedar OPS cubierto por CIENCIA habilitada y liberable; si no, INGENIERÍA habilitada y liberable u otro candidato válido. Mantener cobertura durante ambas transferencias. El regreso restablece los puestos habituales.
 - **CONN:** COMUNICACIONES habilitado puede asumir el pilotaje. Las comunicaciones quedan atendidas mediante automatización o transferencia autorizada; si es necesario, SENSORES habilitado puede cubrirlas si ello no desatiende una estación crítica.
-- **TÁCTICA:** buscar exclusivamente un sustituto con habilitación táctica real; si no existe uno interno, Servicio General u otro profesional cualificado disponible. Estudiar ampliaciones justificadas de formación táctica complementaria más adelante. Táctica no abandona su puesto para sustituir a otro sin cobertura.
+- **TÁCTICA:** buscar exclusivamente un sustituto con habilitación táctica real; si no existe uno interno, Servicio General u otro profesional cualificado disponible. La ampliación de formación cruzada SENSORES → TÁCTICA está aprobada por el propietario, pendiente de dictamen general; no se activa todavía como regla definitiva. Táctica no abandona su puesto para sustituir a otro sin cobertura.
 - **Puesto liberable elevado a crítico:** queda fuera de las opciones de cesión sin cobertura; buscar otro candidato válido. Si no hay solución, aplazar una ausencia voluntaria cuando sea razonable; una urgencia o incapacidad obliga a gestionar una carencia real, sin inventar personas.
 
 El relevo y el desplazamiento consumen tiempo; no hay dos asignaciones presenciales incompatibles ni duplicación de NPC. Se transmite información conocida y tareas pendientes. La sustitución no cambia la pertenencia habitual al turno. El Servicio General proporciona refuerzo cualificado y disponible, sin doble conteo ni garantía ficticia de cobertura.
@@ -110,7 +110,7 @@ Una supuesta orden del capitán presentada verbalmente por un visitante **no bas
 
 CoreRPG: cualificaciones, disponibilidad, sustituciones, decisiones autorizadas, agendas y persistencia genéricas. Star Trek: las ocho estaciones, funciones, formación de Flota, criticidad y reglas particulares. HOST/UE: representación autorizada. No se modifica CoreRPG ni código funcional.
 
-**Seguimiento funcional:** [MANDO 01/08](./PUESTO_01_MANDO.md), [OPS 02/08](./PUESTO_02_OPS.md) y [CONN 03/08](./PUESTO_03_CONN.md) **aprobados en diseño**. Próximo puesto autorizado: TÁCTICA, después COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA, uno a uno. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. Sin certificación runtime ni pruebas funcionales nuevas.
+**Seguimiento funcional:** [MANDO 01/08](./PUESTO_01_MANDO.md), [OPS 02/08](./PUESTO_02_OPS.md) y [CONN 03/08](./PUESTO_03_CONN.md) **aprobados en diseño**. [TÁCTICA 04/08](./PUESTO_04_TACTICA.md) remitida a Control General; tras su visto bueno, COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA, uno a uno. No iniciar dimensionamiento de Ingeniería principal hasta completar el puente. Sin certificación runtime ni pruebas funcionales nuevas.
 
 
 
