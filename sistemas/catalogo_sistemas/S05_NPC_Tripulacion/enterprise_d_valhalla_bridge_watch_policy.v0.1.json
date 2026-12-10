@@ -228,5 +228,44 @@
       "automation_capabilities",
       "absence_and_reserve_policies"
     ]
+  },
+  "authority_transfer_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "protocol_ref": "sistemas/gameplay/chain_of_command/VERIFICACION_Y_RELEVO_DE_AUTORIDAD_2026-12-10.md",
+    "higher_rank_alone_does_not_transfer_command": true,
+    "professional_qualification_alone_does_not_transfer_command": true,
+    "captain_or_xo_may_assume_command_with_authorized_effective_handoff": true,
+    "mere_presence_does_not_transfer_command": true,
+    "claimant_self_assertion_not_proof": true,
+    "authenticated_verbal_order_may_authorize_with_record": true,
+    "requires_authoritative_validation": [
+      "requesting_actor_identity",
+      "authorizing_actor_identity_and_power",
+      "appointment_or_delegation_or_valid_succession",
+      "scope",
+      "validity_and_revocation",
+      "rank_and_professional_qualification",
+      "fitness_and_availability",
+      "precedence_and_order_constraints"
+    ],
+    "authorization_distinct_from_effective_handoff": true,
+    "effective_bridge_command_holder_count": 1,
+    "critical_console_cover_required_before_handoff": true,
+    "denied_or_unverifiable_claim": "PRESERVE_CURRENT_EFFECTIVE_COMMAND_AND_SEEK_CONFIRMATION",
+    "emergency_exception": "ONLY_PREEXISTING_VALID_CONTINGENCY_OR_SUCCESSION; RECORD_AND_RECONCILE",
+    "recorded_fields": [
+      "grantor",
+      "grantee",
+      "source_order_or_succession",
+      "scope",
+      "valid_from",
+      "expires_or_condition",
+      "decision_and_reason",
+      "handoff_from",
+      "handoff_to",
+      "effective_at",
+      "revocation_or_end"
+    ],
+    "architecture": "StarTrek assigns command and limits; CoreRPG validates authority and persists; HOST/UE present; NO_NEW_ENGINE"
   }
 }
