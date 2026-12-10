@@ -1,20 +1,22 @@
 # S05 — NPC y tripulación · CONTROL
 
 **Control operativo iniciado:** 10-12-2026. **Responsable del seguimiento:** conversación SISTEMAS (Control Maestro).  
-**Conversación de desarrollo:** pendiente de asignar/registrar.  
-**Rama/PR del desarrollo:** pendiente; la rama `sistemas/control-maestro-s01-s21-20261210` solo inicializa el control.
+**Conversación de desarrollo:** S05 — NPC y tripulación (apertura documental 10-12-2026).  
+**Rama/PR del desarrollo:** `sistemas/s05-informe-apertura-20261210` (PR documental; pendiente de aprobación general).
 
 ## Situación verificable
 
 | Dimensión | Estado | Evidencia / condición de actualización |
 |---|---|---|
 | Sistema catalogado y concepto | Aprobado conceptualmente | Ficha original enlazada más abajo. |
-| Creación independiente | **Por verificar** | Reconocer trabajo histórico antes de fijar «en curso» o «terminado». |
+| Creación independiente | **Análisis inicial realizado; pendiente de aprobación** | No iniciado desarrollo funcional. |
 | Creación terminada | **No acreditada por este control** | Entregables, pruebas pertinentes y aceptación documentada. |
 | Integración CoreRPG | **Por acreditar** | Contratos, código consumidor, validación y PR/commit verificables. |
 | Integración Star Trek | **Por acreditar** | Evidencia de uso funcional real en el juego, no solo diseño. |
 
 ## Referencias oficiales y trabajos previos
+
+- [Informe completo de apertura y propuesta S05](./INFORME_APERTURA_2026-12-10.md).
 
 - [Ficha conceptual aprobada](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
 - [Catálogo y precedencia S01–S21](../../../proyecto/docs/sistemas/README.md).
@@ -33,11 +35,14 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 |---|---|---|---|---|
 | 10-12-2026 | Control Maestro SISTEMAS | Alta de la ficha operativa de seguimiento. No se modifica la funcionalidad del sistema. | Rama `sistemas/control-maestro-s01-s21-20261210` | Registro abierto; desarrollo e integraciones por verificar. |
 
+| 10-12-2026 | Conversación S05 | Inventario y análisis de SISTEMAS, CoreRPG, HOST, F01–F15, P2 e INV-10; propuesta de seis etapas. Publicación documental solicitada por el propietario. | [Informe completo](./INFORME_APERTURA_2026-12-10.md) · commit `dad39bafc5baa5a9e743d0da16ff7df8579d6a78` | Pendiente de dictamen general; sin implementación, Codex ni nuevas pruebas. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** asignar conversación y registrar inventario acotado de trabajo reutilizable, objetivos concretos y primera entrega.
+- **Próximo paso:** Control Maestro General debe aprobar o corregir las seis etapas y autorizar S05.01. No iniciar ninguna etapa funcional hasta aprobación.
+- **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
 
