@@ -77,11 +77,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Propietario y conversación S05 | Definición funcional TÁCTICA 04/08: mínimo teniente de Operaciones, preparación Táctica y Seguridad, compatibilidad con jefe de Seguridad, competencias, órdenes, emergencias, fronteras S09/S18 y sustituciones. El propietario aprueba formación cruzada SENSORES → TÁCTICA como primera opción de relevo técnico breve. | [Ficha TÁCTICA](./PUESTO_04_TACTICA.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Remitido a dictamen general; nueva formación cruzada aún no definitiva. COMUNICACIONES no iniciada; sin implementación. |
 
+| 10-12-2026 | Control Maestro General | **TÁCTICA 04/08 APROBADA EN DISEÑO:** titular desde teniente de Operaciones, cualificación Táctica y Seguridad; jefe de Seguridad puede ocupar plaza si está cualificado sin duplicar jefatura/guardia. TÁCTICA conserva S09 combate, S18 identidad y reglas de enfrentamiento. **SENSORES primera opción de suplencia técnica breve**, únicamente con formación/habilitación específica, fuente liberable y capacidades efectivas según criticidad; no crea mando, titularidad ni fuego automático. | [Ficha TÁCTICA](./PUESTO_04_TACTICA.md) · [dotación](./DOTACION_PUENTE_Y_CRITICIDAD.md) · [política Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | **4/8 puestos aprobados en diseño. COMUNICACIONES 05/08 autorizado**, pendientes mapeo cualificaciones, runtime, permisos y pruebas. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General debe validar [TÁCTICA 04/08](./PUESTO_04_TACTICA.md), incluida formación cruzada SENSORES → TÁCTICA aprobada por el propietario. MANDO, OPS y CONN aprobados en diseño. Tras visto bueno, estudiar COMUNICACIONES y restantes estaciones una a una. Sin implementación.
+- **Próximo paso:** Control Maestro General ha aprobado [TÁCTICA 04/08](./PUESTO_04_TACTICA.md), incluida la formación cruzada SENSORES → TÁCTICA con habilitación real y límites de fuego. MANDO, OPS, CONN y TÁCTICA aprobados en diseño. Estudiar ahora COMUNICACIONES y restantes estaciones una a una. Sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
