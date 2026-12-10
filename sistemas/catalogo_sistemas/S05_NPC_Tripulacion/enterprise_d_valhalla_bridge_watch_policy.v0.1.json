@@ -201,7 +201,25 @@
       "minimum_continuous_coverage": false,
       "primary_responsibility_es": "Supervisión técnica y enlace con Ingeniería principal",
       "complementary_training_es": "OPS cuando esté habilitado",
-      "ordinary_staff_per_team": 1
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "status": "PROPOSED_PENDING_GENERAL_APPROVAL",
+        "minimum_rank_id": "lieutenant",
+        "higher_ranks_allowed": true,
+        "mandatory_division_id": "operations",
+        "professional_department_id": "engineering",
+        "required_professional_qualification_es": "Ingeniería de puente",
+        "exact_qualification_id": "PENDING_CATALOG_MAPPING",
+        "qualification_required_before_assignment": true,
+        "relevant_prior_operational_engineering_experience_required": true,
+        "favorable_competent_professional_assessment_required": true,
+        "actual_assignment_fitness_and_availability_required": true,
+        "experience_not_proven_by_rank_degree_tenure_or_iq_alone": true,
+        "bridge_temporary_command_qualification_required": false,
+        "ops_cross_qualification_not_universal_assignment_requirement": true,
+        "engineering_chief_position_not_required": true,
+        "note_es": "Propuesta de titular mínimo teniente con experiencia operativa acreditada según F11; la criticidad sigue siendo contextual. Pendiente aprobación general; no es autorización runtime."
+      }
     }
   ],
   "staffing": {
@@ -535,6 +553,56 @@
     "fixed_minimum_mission_count": null,
     "xp_point_threshold_required": false,
     "every_science_curriculum_course_required": false,
+    "conceptual_assessment_outcomes_es": [
+      "apto",
+      "no apto",
+      "pendiente de evidencias"
+    ],
+    "favorable_outcome_required_for_ordinary_post": true,
+    "unverified_or_pending_evidence_blocks_ordinary_assignment": true,
+    "evaluation_records_professional_reason_and_evidence_refs": true,
+    "evaluation_does_not_confer_post_rank_command_or_unrelated_permissions": true,
+    "procedural_npc_prior_service_requires_persistent_coherent_authorized_history": true,
+    "ai_may_summarize_records_but_never_invent_service_events": true,
+    "no_favoritism_as_substitute_for_evidence": true,
+    "technical_outcome_ids_not_created": true,
+    "runtime_qualification_evaluation_implementation_pending": true
+  },
+  "engineering_experience_accreditation_policy": {
+    "status": "PROPOSED_PENDING_GENERAL_APPROVAL",
+    "authoritative_evidence_model_ref": "sistemas/gameplay/careers/starfleet_service/professional_evidence_model.json",
+    "career_rules_ref": "sistemas/gameplay/careers/starfleet_service/career_progression_rules.json",
+    "dossier_evidence_types": [
+      "operational_event_log",
+      "service_record",
+      "qualification_history",
+      "mission_debrief",
+      "formal_report",
+      "supervisor_observation"
+    ],
+    "all_evidence_types_required": false,
+    "evaluation_by_competent_supervisor_or_authorized_evaluator": true,
+    "professional_dimensions": [
+      "technical_execution",
+      "procedure",
+      "judgment",
+      "communication",
+      "teamwork",
+      "pressure_management",
+      "readiness_for_responsibility"
+    ],
+    "relevant_experience_examples": [
+      "documented_diagnosis_and_repair",
+      "supervised_engineering_watch",
+      "damage_control_or_equivalent_professional_work",
+      "propulsion_power_or_critical_systems_work"
+    ],
+    "required_specific_previous_post": "NONE",
+    "fixed_minimum_service_years": null,
+    "fixed_minimum_mission_count": null,
+    "xp_point_threshold_required": false,
+    "every_engineering_curriculum_course_required": false,
+    "actual_emergency_experience_required": false,
     "conceptual_assessment_outcomes_es": [
       "apto",
       "no apto",
