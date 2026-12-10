@@ -1,6 +1,6 @@
 # S05 — Puesto 07/08: CIENCIA
 
-**Fecha:** 10/12/2026. **Estado:** rango mínimo y criterio profesional aprobados por el propietario; ficha funcional remitida a Control Maestro General para su visto bueno. No implementado.  
+**Fecha:** 10/12/2026. **Estado:** **APROBADO EN DISEÑO** por el propietario y Control Maestro General (10/12/2026), incluidos el mínimo teniente y la acreditación de experiencia mediante F11; **no implementado**.  
 **Ámbito:** puente principal de la USS Enterprise NCC-1701-D modernizada (Valhalla, Galaxy Refit A2).  
 **Base:** [dotación y criticidad](./DOTACION_PUENTE_Y_CRITICIDAD.md), [política específica](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) y [cuadrante 3×3](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md). Los seis puestos precedentes están aprobados en diseño.
 
@@ -13,7 +13,7 @@ CIENCIA es el puesto de investigación, análisis e interpretación científica 
 | Rango mínimo del titular ordinario | **Teniente (`lieutenant`)**, aprobado por el propietario; admite rangos superiores |
 | División | Ciencias (`sciences`) |
 | Cualificación profesional | Oficial científico, efectiva y vigente |
-| Experiencia profesional | Previa y acreditada en trabajo científico a bordo, operaciones estelares o experiencia operativa equivalente pertinente; no basta el rango |
+| Experiencia profesional | **Previa, pertinente y acreditada por evidencias F11 y evaluación profesional favorable**; no basta el rango, la titulación o el tiempo transcurrido |
 | Formación complementaria | SENSORES y OPS conforme a matriz aprobada |
 | Asignación | Destino válido, disponibilidad, aptitud y permisos vigentes |
 | Mando temporal | No requerido para titularidad CIENCIA |
@@ -38,6 +38,32 @@ Distinguir inteligencia, conocimientos/formación, experiencia vivida e historia
 | Teniente comandante y superiores | Posibilidad de jefatura científica mediante nombramiento válido |
 
 La tabla no fija rango mínimo de la jefatura departamental, que se estudiará cuando corresponda. No prohíbe que oficiales jóvenes aporten análisis, ni presupone que todo científico deba pasar por SENSORES. El rango mínimo es una regla de titularidad ordinaria de esta nave, no una regla general para todo investigador.
+
+## 2 bis. Acreditación de experiencia científica — DECISIÓN APROBADA (10/12/2026)
+
+Para asignar a alguien como **titular ordinario de CIENCIA del puente de Valhalla**, comprobar **todos** estos requisitos, sin sustituir unos por otros:
+
+1. **Rango mínimo teniente y división Ciencias**, más destino/asignación, aptitud y disponibilidad válidos.
+2. **Cualificación científica profesional vigente**, adecuada a su especialización y a las tareas del puesto. No es necesario dominar todas las ciencias; puede apoyarse en especialistas.
+3. **Experiencia operativa científica pertinente demostrable**, contrastada con su expediente de servicio, y **evaluación profesional favorable** emitida por autoridad competente sobre evidencias reales. Ser inteligente, brillante académicamente, tener antigüedad o haber ascendido **no acredita por sí solo** esa experiencia ni la aptitud para asesorar al mando.
+
+### Cómo se acredita sin un sistema nuevo
+
+Reutilizar exclusivamente [modelo de evidencias profesionales F11](../../gameplay/careers/starfleet_service/professional_evidence_model.json) y [reglas de carrera F11](../../gameplay/careers/starfleet_service/career_progression_rules.json). Son fuentes válidas cuando **realmente existan y puedan verificarse**: `operational_event_log` (acciones/hechos operativos), `service_record` (destinos, responsabilidades), `mission_debrief`, `formal_report` o trabajo científico registrado, `supervisor_observation` (observación profesional) y `qualification_history`. **No exigir todos los tipos de documento ni un número fijo de registros.** Deben ser suficientes, relevantes, coherentes y trazables para sustentar el juicio.
+
+La evaluación competente comprobará, a partir de trabajos/misiones reales o actividad profesional equivalente acreditada, capacidad para:
+
+- **Interpretar evidencia:** distinguir observaciones, inferencias, hipótesis e incertidumbres; revisar conclusiones ante nuevos datos.
+- **Evaluar consecuencias:** identificar riesgos y límites de conocimiento, y formular recomendaciones científicas proporcionadas.
+- **Actuar en servicio:** comunicar resultados útiles a MANDO y colaborar con SENSORES, especialistas y los servicios implicados.
+
+Son pruebas posibles la investigación de una anomalía, el análisis de un fenómeno durante una exploración, un trabajo científico relevante en nave o laboratorio con responsabilidad acreditada, una guardia científica supervisada o un informe operativo fundamentado. **No se obliga a pasar antes por SENSORES**, completar todos los cursos SCI, cumplir X años, X misiones ni superar un umbral de XP. Tampoco se confunde formación académica con experiencia operativa: puede valorarse un trabajo equivalente **solo si está acreditado y demuestra el criterio profesional necesario**.
+
+**Decisión administrativa sencilla:** tras revisar los hechos y la cualificación, el superior/evaluador competente deja constancia de **apto, no apto o pendiente de evidencias** para la titularidad científica de guardia, con referencia al expediente y motivo profesional. Estos son **estados conceptuales de valoración**, no nuevos identificadores técnicos ni un motor de evaluaciones. Un apto habilita para considerar un destino, **no concede automáticamente plaza, rango, acceso a archivos o mando**. Una situación pendiente o no apta impide el nombramiento ordinario hasta nueva evaluación favorable.
+
+La personalidad, afinidad, amistad o favoritismo no sustituyen evidencias; la IA puede **resumir** antecedentes accesibles, pero jamás fabricar investigaciones, guardias, evaluaciones o ascensos ausentes del registro. Para un NPC generado proceduralmente, su experiencia anterior solo podrá utilizarse si existe un **historial persistente, consistente y autorizado** con los antecedentes necesarios, creado conforme a los mecanismos genéricos de generación/historial y no inventado al solicitar el puesto. No revelar al evaluador información que no le competa.
+
+La aprobación **es de diseño**. F11/CoreRPG deberá validar posteriormente los registros, el actor evaluador, vigencias y equivalencias profesionales; no afirmar que hoy exista un verificador runtime de este requisito.
 
 ## 3. Relación con el jefe científico
 
@@ -143,7 +169,7 @@ CIENCIA coordina con laboratorios, especialistas y Enfermería cuando correspond
 
 Propuesta de competencias: ciencias espaciales, física y astrofísica, metodología científica, análisis de anomalías, interpretación de datos, evaluación de riesgos, protocolos de exploración y emergencia, comunicación de incertidumbre y coordinación multidisciplinar. No exigir dominio avanzado de todas las especialidades: permitir perfiles y consultas a especialistas. Reutilizar [currículo existente Ciencias/Sensores](../../gameplay/careers/academy_path/curriculum/branches/science_sensors/branch_curriculum_v1_0.json) como antecedente de formación y evaluación, sin imponer todos sus cursos ni rediseñar Academia.
 
-Cualificación profesional y experiencia efectiva obligatorias para titularidad junto al mínimo teniente. Formación cruzada OPS y SENSORES ya prevista; no se propone doble habilitación universal obligatoria. Quien efectivamente cubra cualquiera de dichas consolas debe poseer habilitación real y autorización suficiente.
+Cualificación profesional vigente, experiencia pertinente acreditada y evaluación favorable conforme a **§2 bis** son requisitos obligatorios para titularidad ordinaria junto al mínimo teniente. Formación cruzada OPS y SENSORES ya prevista; no se propone doble habilitación universal obligatoria. Quien efectivamente cubra cualquiera de dichas consolas debe poseer habilitación real y autorización suficiente.
 
 ## 12. Sustituciones y continuidad
 
@@ -159,4 +185,4 @@ Preservar identidad, agenda, tareas pendientes, desplazamiento y transferencia e
 
 Star Trek fija funciones profesionales, rango, rama, cualificación, experiencia necesaria y competencias específicas. CoreRPG conserva identidad, historial profesional, conocimientos, capacidades, agenda, autoridad, decisiones y consecuencias persistentes; F06, Ciencia, S11, F11, S18 y contratos existentes se reutilizan. HOST y Unreal representan estado autorizado. No crear un motor científico, de experiencia, agenda, permisos o mando paralelo.
 
-**Solicitud a Control Maestro General:** validar ficha completa CIENCIA, en particular mínimo teniente de Ciencias aprobado por el propietario por madurez y experiencia (no por criticidad), cualificación y experiencia acreditadas, compatibilidad del jefe científico, funciones, autonomía, fronteras con SENSORES/otros dominios y relevos. Se propone no fijar años mínimos ni habilitaciones cruzadas universales, ni un sustituto habitual de CIENCIA sin evidencia. Pendientes: mapeo de cualificaciones y criterio técnico de experiencia, permisos, integración y pruebas runtime. No iniciar INGENIERÍA 08/08 hasta el visto bueno. Sin Codex, implementación ni pruebas funcionales nuevas.
+**DICTAMEN DEFINITIVO DE CONTROL MAESTRO GENERAL — APROBADO EN DISEÑO (10/12/2026):** validada la ficha profesional completa; titular ordinario mínimo **teniente de Ciencias**, con cualificación científica vigente, **experiencia científica operativa pertinente acreditada** y **evaluación favorable sustentada en evidencias profesionales F11** (véase §2 bis). El rango se justifica por madurez de criterio y asesoramiento, **no por criticidad**; CIENCIA sigue siendo normalmente liberable. Se mantienen los límites SENSORES/OPS/S11/Medicina/TÁCTICA, autonomía científica y suplencias breves condicionadas, sin doble habilitación universal. **S05 autorizado a preparar INGENIERÍA 08/08** para revisión individual. Pendientes implementación/verificación técnica de evaluaciones F11, identificadores de cualificaciones, permisos, integración CoreRPG/HOST/UE y pruebas; no se certifica runtime ni se altera F11. PR #274 permanece en borrador, sin fusionar.
