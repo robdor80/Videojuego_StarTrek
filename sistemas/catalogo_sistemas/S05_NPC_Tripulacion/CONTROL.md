@@ -20,7 +20,8 @@
 - [Organización de turnos, guardias y Servicio General](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md): criterio organizativo aprobado por Control Maestro General según orden transmitida el 10/12/2026.
 - [Dimensionamiento del puente y criticidad dinámica](./DOTACION_PUENTE_Y_CRITICIDAD.md): ocho puestos y 48 profesionales rotatorios aprobados definitivamente por propietario y Control Maestro General; capitán, primer oficial y consejero/a excluidos del conteo.
 - [Contrato específico de Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json): diseño aprobado, no runtime.
-- [Puesto 01 — MANDO](./PUESTO_01_MANDO.md): ficha funcional y rangos mínimos acordados con el propietario, pendientes de dictamen general.
+- [Puesto 01 — MANDO](./PUESTO_01_MANDO.md): aprobado en diseño por Control Maestro General.
+- [Puesto 02 — OPS](./PUESTO_02_OPS.md): requisitos de acceso ya aprobados; ficha funcional pendiente de dictamen general.
 
 - [Ficha conceptual aprobada](../../../proyecto/docs/sistemas/FICHAS_S01_S10_FORMALIZADAS_2026-11-19.md).
 - [Catálogo y precedencia S01–S21](../../../proyecto/docs/sistemas/README.md).
@@ -60,11 +61,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 10-12-2026 | Propietario y Control Maestro General | **MANDO cerrado en diseño:** mayor rango o cualificación no desplaza al mando efectivo. Capitán/primer oficial pueden asumir con relevo; comandante de otro departamento no adquiere autoridad por presencia. La orden de cesión debe verificarse (identidad, emisor, alcance, vigencia, habilitaciones); voz del emisor autenticada y contingencia reglamentaria. Aplicación transversal sin duplicar CoreRPG. | [Ficha MANDO](./PUESTO_01_MANDO.md) · [Procedimiento transversal](../../gameplay/chain_of_command/VERIFICACION_Y_RELEVO_DE_AUTORIDAD_2026-12-10.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | MANDO 01/08 **APROBADO**; S05 **autorizado a definir OPS 02/08**. Solo diseño, integración pendiente. |
 
+| 10-12-2026 | Propietario y conversación S05 | Definir OPS 02/08: coordinación operativa, recursos/energía, sistemas, tareas, autonomía, órdenes, emergencias, formación y sustituciones; frontera con Ingeniería y demás estaciones. Requisitos de acceso ordinario ya aprobados: teniente y doble cualificación OPS/mando temporal. | [Ficha OPS](./PUESTO_02_OPS.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Remitido para dictamen general. Pendiente precisar requisitos de cobertura temporal de OPS y segunda autoridad durante el relevo. CONN no iniciado; sin implementación. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General ha aprobado [MANDO](./PUESTO_01_MANDO.md), incluida verificación del relevo. Estudiar ahora exclusivamente OPS y después las restantes estaciones una a una. Sin implementación.
+- **Próximo paso:** Control Maestro General debe revisar [OPS](./PUESTO_02_OPS.md), incluidos los requisitos de cobertura temporal. MANDO aprobado en diseño. Tras visto bueno, estudiar CONN y las restantes estaciones una a una. Sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
