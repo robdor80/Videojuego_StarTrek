@@ -1,4 +1,4 @@
-import {mountStaff} from './staff-explorer.mjs?v=1';
+import {mountStaff} from './staff-explorer.mjs?v=2';
 import {roster,atCivil} from './roster.mjs';
 const main=document.querySelector('#main');
 const nav=document.querySelector('#primary-nav'), menu=document.querySelector('.menu-toggle');

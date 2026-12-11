@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=30'));
+assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=31'));
 // Verify navigation isolation and the pulse without requiring WebGL.
 const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
 const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
@@ -338,7 +338,7 @@ assert.equal(refs.length,48);assert.equal(new Set(refs.map(n=>n.target)).size,48
 for(const s of staff.slots.values()){assert.equal(staff.nodes.get('person-'+s.slotId).label,'Nombre por asignar');assert(staff.nodes.has(s.departmentId));assert(staff.nodes.has(s.serviceId));}
 for(const id of ['ING-SALA-01-T1','ING02-G-E07-6','GDO-TR04-T3','RC-B-03']){
  const node=staff.nodes.get('slot-'+id),person=staff.nodes.get('person-'+id);
- assert(staff.path(person.id).some(n=>n.id===node.id));assert(staff.search(id).some(n=>n.id===node.id));assert(staffDetail(staff,person).includes(id));assert(staffRow(node,node.id).includes('is-selected'));
+ assert(staff.path(person.id).some(n=>n.id===node.id));assert(staff.search(id).some(n=>n.id===node.id));assert(staffDetail(staff,person).includes('<dt>Puesto</dt>'));assert.equal(person.slotId,id);assert(staffRow(node,node.id).includes('is-selected'));
 }
 assert.equal(staff.nodes.get('ped').count,0);assert.equal(staff.nodes.get('dep-seg').status,'Por crear en S05');
 assert.equal(staff.search('',true).length,553);
@@ -354,7 +354,7 @@ const staffCss=read('assets/css/staff.css'),staffUi=read('assets/js/staff-explor
 assert(staffCss.includes('grid-template-columns:minmax(0,25%) minmax(0,45%) minmax(0,30%)'));
 assert(staffCss.includes('flex:0 0 clamp(150px,48%,190px)'));
 assert(staffUi.includes('columns.scrollTo(')&&staffUi.includes('dialog.showModal()'));
-assert(html.includes('assets/css/staff.css?v=3'));
+assert(html.includes('assets/css/staff.css?v=4'));
 console.log('Dotación: 553 unique slots, 48 aliases, exact routes, assignment and responsive markup passed');
 
 assert.equal(staff.nodes.get('bridge').referenceCount,48);
@@ -372,3 +372,15 @@ console.log('Dossier portrait text flow passed');
 
 assert(staffCss.includes('.staff-person dl>div{padding:.5rem 0}'));
 assert(!staffCss.includes('.staff-person dl>div{border-bottom:'));
+
+const cleanDossier=staffDetail(staff,staff.nodes.get('cargo-primer-oficial-person'));
+assert(cleanDossier.includes('<dt>Nombre</dt><dd>Data</dd>'));
+assert(!cleanDossier.includes('<h3>Data</h3>'));
+assert(cleanDossier.includes('<dt>Rango</dt>'));
+assert(cleanDossier.includes('<dt>Rango mínimo para su puesto</dt>'));
+for(const label of ['Rango real','Estado','ID web','Fuente documental S05'])assert(!cleanDossier.includes(label));
+assert(cleanDossier.includes('<h3>Historial</h3><div class="staff-history-body"></div>'));
+assert(staffCss.includes('.staff-history{clear:both;'));
+const historical=buildStaffModel(branchView.branchDepartments,[{...person,history:'Historial de prueba'}],{'BR-ING-T1':'test-person'});
+assert(staffDetail(historical,historical.nodes.get('person-BR-ING-T1')).includes('Historial de prueba'));
+console.log('Captain-facing dossier fields and personal history passed');

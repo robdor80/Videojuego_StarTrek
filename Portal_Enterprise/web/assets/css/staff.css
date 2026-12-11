@@ -96,3 +96,7 @@ body:has(.staff-dialog[open]){overflow:hidden}
 .staff-path>[data-back]{flex:none}
 .staff-row[role=treeitem] .staff-toggle{width:44px}
 .staff-row[role=treeitem] .staff-row-select{min-height:44px}
+
+/* Historial personal, independiente del retrato y de los metadatos de diseño. */
+.staff-history{clear:both;padding-top:.5rem}
+.staff-history-body{min-height:3rem;white-space:pre-wrap}
