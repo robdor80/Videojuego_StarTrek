@@ -59,3 +59,5 @@ Por autorización del propietario, aplicar [hoja de ruta ING-01–ING-08](./HOJA
 
 
 **Actualización:** propietario da luz verde a ING-01 y autoriza ING-02. [Ficha ING-02](./ING-02_CONTROL_DANOS_EMERGENCIAS.md) remitida a análisis de Control General: 114 plazas propuestas SG en tres franjas fijas; cobertura mínima programada 25 por franja antes de ausencias. Dictamen independiente ING-01 pendiente de registrar. No iniciar ING-03 sin dictamen de ING-02.
+
+**Actualización ING-03:** [ficha](./ING-03_MANTENIMIENTO_PREVENTIVO_CORRECTIVO.md) remitida para dictamen de 35 plazas SG y organización de mantenimiento programado. ING-01/02 cerrados en diseño; ING-04 pendiente de revisión favorable. No alterar condiciones de la orden.
