@@ -19,7 +19,7 @@
 | ING-03 | Mantenimiento preventivo y correctivo: programación, prioridades, carga, trabajos pendientes | [Ficha ING-03](./ING-03_MANTENIMIENTO_PREVENTIVO_CORRECTIVO.md) CERRADO EN DISEÑO; 35 plazas SG ratificadas por Control General delegado (32 intervención + 3 dirección/planificación); subtotal identificado 258 |
 | ING-04 | Especialistas técnicos por sistemas e I+D aplicada | CERRADO EN DISEÑO: +0 servicio, +6 I+D dedicada, subtotal 264; política de astillero vigente; posible excepción menor reservada |
 | ING-05 | Talleres, instalaciones, herramientas y repuestos | CERRADO EN DISEÑO: +0 plazas; programa funcional y contraste S05 ratificados; capacidad y geometría pendientes |
-| ING-06 | Servicio General, refuerzos, descansos, relevos, bajas y contingencias: dimensionamiento por demanda y cualificación real | SIGUIENTE AUTORIZADO; aplicar orden específica de Control Maestro al final |
+| ING-06 | Servicio General, refuerzos, descansos, relevos, bajas y contingencias | [Ficha ING-06](./ING-06_SERVICIO_GENERAL_REFUERZOS_CONTINGENCIAS.md) remitida para dictamen delegado: reserva SG +24 propuesta (8 por franja, 5–6 programados antes de ausencias); 264 aprobados, 288 condicionados; matriz y escenarios documentales, suficiencia pendiente |
 | ING-07 | Ayudantes y organización de jefatura: justificar necesidad y evitar duplicación de mando | Pendiente |
 | ING-08 | Conciliar plantilla única, organigrama, coberturas y tareas; cierre documental de Ingeniería | Pendiente |
 
