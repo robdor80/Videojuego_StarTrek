@@ -57,3 +57,8 @@ Iniciar este expediente inmediatamente tras cerrar Operaciones y antes de Cienci
 ### Secuencia de desarrollo ratificada — Proyecto Especial Defiant
 
 **Orden expresa del propietario — secuencia obligatoria (11/12/2026):** terminar y cerrar en diseño los cinco departamentos de Operaciones (Ingeniería, Gestión de Operaciones, Seguridad, Táctica y Comunicaciones); inmediatamente después desarrollar y cerrar el Proyecto Especial Defiant (incluidos sus dos comandantes, tripulación naval, Sala de Control de Misiones, Marines, autoridad exclusiva de despliegue, misiones conjuntas/separadas y requisitos de instalaciones). **No iniciar Ciencias hasta el cierre en diseño del Proyecto Especial Defiant.** Mantenerlo como expediente independiente, fuera de las tres divisiones y de la plantilla ordinaria, sin adscribirlo a Mando ni al megahangar. La secuencia queda fijada: Operaciones → Proyecto Especial Defiant → Ciencias; Mando ordinario conserva su desarrollo posterior según encargo. No iniciar trabajo paralelo ahora ni alterar el estado de ING-06. Cierre documental y revisión por Control Maestro; geometría, implementación y QA posteriores, sin Codex/MSI ni fusión por esta anotación.
+
+
+### Política de vestuario ratificada — 11/12/2026
+
+[Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Defiant y Marines: dos recursos UE5 específicos ya disponibles según propietario, separados; activos exactos/colores, compatibilidad e insignias pendientes. No adscribir a divisiones ordinarias. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
