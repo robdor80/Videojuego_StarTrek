@@ -208,3 +208,31 @@ main:has(.branches-page){width:min(100%,1800px);padding:clamp(.8rem,2vw,2rem) cl
 .branch-pending{display:block;color:#a9bdd0;font-size:.75em}
 @media(min-width:600px) and (max-width:900px){.branch-card{min-height:460px}}
 @media(max-width:599px){.branch-grid{grid-template-columns:1fr;gap:1rem}.branch-card{min-height:0}.branch-heading{min-height:70px;font-size:1.4rem}.branch-departments{font-size:1rem;gap:1rem}}
+
+/* Interactive departments and accessible native dialog. */
+.branch-chief{padding:1.15rem clamp(.8rem,2vw,2rem);border-bottom:1px solid #29313a;display:grid;gap:.2rem;color:#fff}
+.branch-chief span{font-size:.77rem;letter-spacing:.045em;text-transform:uppercase;color:#b8c5d3}
+.branch-chief strong{font-size:clamp(.95rem,1.5vw,1.25rem);overflow-wrap:anywhere}
+.branch-departments{gap:clamp(.35rem,1vw,.85rem);padding-top:1rem}
+.department-trigger{width:100%;display:flex;align-items:center;justify-content:space-between;gap:.4rem;min-height:44px;background:transparent;color:#fff;border:1px solid transparent;border-radius:.5rem;padding:.6rem .5rem;font:inherit;text-align:left;cursor:pointer;transition:background .16s,border-color .16s,color .16s;overflow-wrap:anywhere}
+.department-trigger span:first-child{min-width:0}
+.department-chevron{font-size:1.5em;color:var(--branch-color);line-height:1;flex:none}
+@media(hover:hover) and (pointer:fine){.department-trigger:hover{background:#151b23;border-color:var(--branch-color)}}
+.department-trigger:active{background:#222a34;border-color:var(--branch-color)}
+.department-trigger:focus-visible{outline:2px solid var(--branch-color);outline-offset:2px}
+.department-dialog{--branch-color:#a34a5f;width:min(680px,calc(100% - 2rem));max-width:calc(100% - 2rem);max-height:calc(100dvh - 2rem);padding:0;border:1px solid var(--branch-color);border-radius:1rem;background:#090d13;color:#fff;box-shadow:0 20px 70px #000b;overflow:auto;overscroll-behavior:contain}
+.department-dialog.branch-operaciones{--branch-color:#BF952F}
+.department-dialog.branch-ciencias{--branch-color:#297C9A}
+.department-dialog::backdrop{background:#000b;backdrop-filter:blur(3px)}
+body:has(.department-dialog[open]){overflow:hidden}
+.department-modal-header{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 1.4rem;background:var(--branch-color);color:#000}
+.department-modal-header p{margin:0 0 .25rem;font-size:.8rem;font-weight:650;text-transform:uppercase}
+.department-modal-header h2{margin:0;font-size:clamp(1.05rem,3vw,1.55rem);line-height:1.25;overflow-wrap:anywhere}
+.department-modal-header>div{min-width:0}
+.department-close{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:.5rem;border:1px solid #0008;background:#000;color:#fff;font-size:1.65rem;line-height:1;cursor:pointer}
+.department-modal-body{padding:clamp(1rem,3vw,1.7rem);font-size:1rem;line-height:1.55}
+.department-modal-body h3{margin:0 0 .9rem;font-size:.95rem;color:var(--accent)}
+.department-modal-body ul{margin:0;padding-left:1.3rem;display:grid;gap:.65rem}
+.department-modal-body li::marker{color:var(--branch-color)}
+.department-note{margin:1.2rem 0 0;padding-top:.85rem;border-top:1px solid #34485c;color:var(--muted);font-size:.85rem}
+@media(max-width:599px){.department-dialog{width:calc(100% - 1rem);max-width:calc(100% - 1rem);max-height:calc(100dvh - 1rem)}.department-modal-header{padding:.75rem 1rem}.department-modal-body{font-size:.95rem}.department-trigger{padding:.55rem .4rem}.branch-chief{padding:.85rem 1rem}}
