@@ -61,6 +61,67 @@ function normalizeModel(model,length){
 function anchor(model,xyz){return new THREE.Vector3(...xyz).sub(model.center).multiplyScalar(model.factor);}
 function face(obj,direction){if(direction.lengthSq()>1e-10)obj.quaternion.setFromUnitVectors(forward,direction.clone().normalize());}
 function nearFront(yaw){return Math.cos(yaw)>Math.cos(32*DEG);}
+// Rear navigation lamps: actual mat_10 emissive atlas and mesh-local bounds
+// inspected from the original GLB. The red/green strips occupy U .285-.302,
+// V .181-.198; the large engine/deflector regions and white lights are excluded.
+const NAV_LIGHTS=[
+ {mesh:'mesh_59_mat_10_0',color:0x36ff50,anchor:[3.6313,4.647,-0.2193]},
+ {mesh:'mesh_63_mat_10_0',color:0xff3024,anchor:[-3.6311,4.647,-0.2194]}
+];
+const NAV_PERIOD=3;
+function navigationPulse(seconds){
+ return 0.5-0.5*Math.cos(2*Math.PI*seconds/NAV_PERIOD);
+}
+function makeNavigationMaterial(source,pulse){
+ const material=source.clone();
+ material.onBeforeCompile=shader=>{
+  shader.uniforms.navPulse=pulse;
+  shader.fragmentShader=shader.fragmentShader
+   .replace('#include <common>','#include <common>\nuniform float navPulse;')
+   .replace('#include <emissivemap_fragment>',`#include <emissivemap_fragment>
+#ifdef USE_EMISSIVEMAP
+ vec2 navUV=fract(vEmissiveMapUv);
+ float navRegion=step(0.285,navUV.x)*step(navUV.x,0.302)*step(0.181,navUV.y)*step(navUV.y,0.198);
+ vec3 navRGB=totalEmissiveRadiance;
+ float navChroma=max(navRGB.r-max(navRGB.g,navRGB.b),navRGB.g-max(navRGB.r,navRGB.b));
+ float navMask=navRegion*smoothstep(0.02,0.12,navChroma);
+ totalEmissiveRadiance*=mix(1.0,mix(0.20,3.0,navPulse),navMask);
+#endif`);
+ };
+ material.customProgramCacheKey=()=> 'rear-navigation-lamps-v1';
+ return material;
+}
+function makeNavigationHaloTexture(){
+ const size=32,data=new Uint8Array(size*size*4);
+ for(let y=0;y<size;y++)for(let x=0;x<size;x++){
+  const r=Math.hypot((x+0.5-size/2)/(size/2),(y+0.5-size/2)/(size/2));
+  const i=4*(y*size+x);
+  data[i]=data[i+1]=data[i+2]=255;data[i+3]=Math.round(255*Math.max(0,1-r)**3);
+ }
+ const texture=new THREE.DataTexture(data,size,size);
+ texture.magFilter=THREE.LinearFilter;texture.minFilter=THREE.LinearFilter;texture.needsUpdate=true;
+ return texture;
+}
+function attachNavigationLights(root,pivot){
+ const pulse={value:0},materials=[],halos=[];
+ let texture;
+ root.updateWorldMatrix(true,true);
+ for(const lamp of NAV_LIGHTS){
+  const mesh=root.getObjectByName(lamp.mesh);
+  if(!mesh?.isMesh||Array.isArray(mesh.material)||mesh.material.name!=='mat_10'||!mesh.material.emissiveMap)continue;
+  const material=makeNavigationMaterial(mesh.material,pulse);
+  mesh.material=material;materials.push(material);
+  texture??=makeNavigationHaloTexture();
+  const halo=new THREE.Sprite(new THREE.SpriteMaterial({map:texture,color:lamp.color,transparent:true,opacity:0,depthTest:true,depthWrite:false,blending:THREE.AdditiveBlending,toneMapped:false}));
+  // Anchor on aft-facing lamp surface, not a screen overlay. Keep depth occlusion.
+  halo.position.copy(pivot.worldToLocal(mesh.localToWorld(new THREE.Vector3(...lamp.anchor))));
+  halo.scale.set(7,7,1);pivot.add(halo);halos.push(halo);
+ }
+ return {
+  update(seconds){pulse.value=navigationPulse(seconds);for(const halo of halos)halo.material.opacity=0.28*pulse.value**2;},
+  dispose(){for(const halo of halos){halo.removeFromParent();halo.material.dispose();}for(const material of materials)material.dispose();texture?.dispose();}
+ };
+}
 function tuneEarthMaterials(root){
  // Clone only the Earth's materials: cached GLTF materials must remain unchanged.
  const tuned=new Map();
@@ -97,7 +158,7 @@ export function mountScene(host){
  const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,1,150000);
  camera.up.copy(up);
  const shipPivot=new THREE.Group();scene.add(shipPivot);
- let ship,earth,moon,moonTexture,shuttle,bee,earthPivot,earthRadius=0,earthPosition=new THREE.Vector3(),shuttleStart=null,beeStart=null;
+ let ship,navigationLights,earth,moon,moonTexture,shuttle,bee,earthPivot,earthRadius=0,earthPosition=new THREE.Vector3(),shuttleStart=null,beeStart=null;
  let yaw=-20*DEG,shuttleNext=7,beeNext=25;
  const shuttleDuration=SHUTTLE_LAUNCH_SECONDS+SHUTTLE_FLIGHT_SECONDS,beeDuration=95;
  const fail=(e)=>{if(!disposed){message.hidden=false;message.textContent='No se ha podido cargar la escena 3D.';console.error(e);}};
@@ -137,7 +198,7 @@ export function mountScene(host){
  }
  observer=new ResizeObserver(layout);observer.observe(host);layout();
  const promises=[
-  load('ship').then(root=>{if(disposed)return;ship=normalizeModel(root,LENGTH.ship);shipPivot.add(ship.group);shipPivot.rotation.y=yaw;}),
+  load('ship').then(root=>{if(disposed)return;ship=normalizeModel(root,LENGTH.ship);shipPivot.add(ship.group);shipPivot.rotation.y=yaw;navigationLights=attachNavigationLights(root,shipPivot);navigationLights.update(reduce.matches?1.5:elapsed);}),
   load('earth').then(root=>{if(disposed)return;earth=normalizeModel(tuneEarthMaterials(root),1);earthPivot=new THREE.Group();earthPivot.add(earth.group);scene.add(earthPivot);layout();}).catch(e=>console.warn('Tierra:',e))
  ];
  // Small, locally hosted NASA LROC color map; no GLB or external runtime request needed.
@@ -232,6 +293,7 @@ export function mountScene(host){
   if(!document.hidden&&!reduce.matches){
    elapsed+=dt;yaw=(yaw+dt*1.35*DEG)%(2*Math.PI);
    shipPivot.rotation.y=yaw;if(earth)earth.group.rotation.y=elapsed*EARTH_ROTATION_DEG_PER_SEC*DEG;
+   navigationLights?.update(elapsed);
    shipPivot.updateMatrixWorld(true);
    const front=nearFront(yaw);
    if(front&&ship&&shuttle&&earth&&!shuttleStart&&elapsed>=shuttleNext)startShuttle();
@@ -243,7 +305,7 @@ export function mountScene(host){
  frame=requestAnimationFrame(tick);
  return ()=>{
   disposed=true;cancelAnimationFrame(frame);observer?.disconnect();
-  moon?.geometry.dispose();moon?.material.dispose();moonTexture?.dispose();
+  navigationLights?.dispose();moon?.geometry.dispose();moon?.material.dispose();moonTexture?.dispose();
   environment?.dispose();pmrem?.dispose();room?.dispose();renderer?.dispose();renderer?.domElement.remove();
  };
 }
