@@ -4,7 +4,7 @@ import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {DRACOLoader} from 'three/addons/loaders/DRACOLoader.js';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 
-const FILES={ship:'star_trek_online__uss_enterprise_d.glb',earth:'realistic_earth_8k.glb',shuttle:'Lanzadera.glb',bee:'Workbee_Comprimido.glb'};
+const FILES={ship:'star_trek_online__uss_enterprise_d.glb',earth:'earth.glb',shuttle:'Lanzadera.glb',bee:'Workbee_Comprimido.glb'};
 const LENGTH={ship:641,shuttle:23.1,bee:8.5}; // Workbee length provisional.
 const DEG=Math.PI/180;
 const eye=new THREE.Vector3(0,-Math.sin(7*DEG),Math.cos(7*DEG));
