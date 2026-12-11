@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=27'));
+assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=28'));
 // Verify navigation isolation and the pulse without requiring WebGL.
 const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
 const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
@@ -259,7 +259,7 @@ console.log('Command cards layout and rank insignia passed');
 const branchesSource=app.slice(app.indexOf('function viewBranches('),app.indexOf('function viewPositions('));
 const branchHost={innerHTML:''};
 const branchView=new Function('escape','main',branchesSource+'\nreturn {branchDepartments,viewBranches,branchPageMarkup,departmentMarkup};')(String,branchHost);
-assert.deepEqual(branchView.branchDepartments.map(b=>b.label),['Mando','Operaciones','Ciencias','Proyecto Defiant','Marines']);
+assert.deepEqual(branchView.branchDepartments.map(b=>b.label),['Mando','Operaciones','Ciencias','Defiant','Marines']);
 assert.deepEqual(branchView.branchDepartments.map(b=>b.departments.map(d=>d.label)),[['Mando','Control de vuelo / Timón / Navegación'],['Ingeniería','Gestión de Operaciones','Seguridad','Táctica','Comunicaciones'],['Ciencias','Medicina','Consejería'],['Mando','Control de vuelo y navegación (CONN)','Planificación y Control de Misiones','Ingeniería','Táctica','Comunicaciones'],['Mando','Planificación de Operaciones','Combate e Intervención','Reconocimiento e Inteligencia','Armamento y Equipamiento Táctico','Formación y Entrenamiento']]);
 assert.equal(branchView.branchDepartments[2].departments[2].pending,true);
 branchHost.innerHTML=branchView.branchPageMarkup();
@@ -277,7 +277,7 @@ assert.deepEqual(branchView.branchDepartments.map(b=>b.chief),['Comandante Data'
 assert.deepEqual(branchView.branchDepartments.map(b=>b.chiefTitle),['Primer Oficial','Jefe de Ingeniería','Jefe de Medicina','Mando directo del capitán','Mando directo del capitán']);
 for(const b of branchView.branchDepartments)assert(branchHost.innerHTML.includes('<span>'+b.chiefTitle+'</span><strong>'+b.chief+'</strong>'));
 assert(!branchHost.innerHTML.includes('Jefe de rama'));
-assert.deepEqual(branchView.branchDepartments.flatMap(b=>b.departments.map(d=>d.items.length)),[6,7,12,10,9,7,7,10,10,0,9,9,12,14,12,12,0,0,0,0,0,0]);
+assert.deepEqual(branchView.branchDepartments.flatMap(b=>b.departments.map(d=>d.items.length)),[6,7,12,10,9,7,7,10,10,0,9,9,12,14,12,12,9,10,10,10,10,12]);
 assert.equal((branchHost.innerHTML.match(/aria-haspopup="dialog"/g)||[]).length,22);
 assert(branchHost.innerHTML.includes('<dialog id="department-dialog"'));
 for(const b of branchView.branchDepartments)for(const d of b.departments){
@@ -313,3 +313,11 @@ assert(css.includes('.branch-marines{--branch-color:#69733d}'));
 assert(css.includes('.branch-marines .branch-heading,.department-dialog.branch-marines .department-modal-header{color:#000}'));
 assert(css.includes('grid-template-columns:repeat(5,minmax(0,1fr))'));
 console.log('Marines independent unit and department modals passed');
+
+assert.equal(branchView.branchDepartments[3].label,'Defiant');
+assert.deepEqual(branchView.branchDepartments[4].departments.map(d=>d.items),[["Comandante de los Marines.","Segundo al mando de los Marines.","Dirección y coordinación de unidades.","Gestión y supervisión del personal.","Organización de equipos y escuadras.","Evaluación del desempeño profesional.","Disciplina y preparación operativa.","Coordinación con el comandante de la Defiant.","Cumplimiento de las órdenes del Capitán de la Enterprise."],["Oficiales de planificación de operaciones.","Diseño y preparación de misiones.","Análisis de objetivos y riesgos.","Coordinación con la Sala de Control de Misiones.","Planificación de despliegues planetarios.","Coordinación de operaciones conjuntas con la Defiant.","Seguimiento de operaciones en curso.","Planificación de evacuaciones y rescates.","Coordinación del apoyo logístico y sanitario.","Evaluación de resultados e informes de misión."],["Escuadras de combate.","Equipos de intervención especial.","Operaciones de desembarco planetario.","Operaciones de abordaje.","Defensa de la Enterprise frente a abordajes.","Protección de personal en misiones.","Rescate y evacuación en entornos hostiles.","Protección de instalaciones estratégicas.","Apoyo a operaciones de Seguridad.","Operaciones de respuesta rápida."],["Equipos de reconocimiento.","Exploración de zonas de operaciones.","Recopilación de inteligencia.","Análisis de amenazas.","Vigilancia y observación.","Evaluación del terreno.","Análisis de capacidades hostiles.","Interpretación de información táctica.","Coordinación con los sensores de la Defiant y la Enterprise.","Elaboración de informes de inteligencia."],["Armería de los Marines.","Gestión del armamento individual y colectivo.","Equipamiento de protección personal.","Uniformes y equipamiento táctico.","Equipamiento de comunicaciones.","Equipamiento de reconocimiento.","Inspección y mantenimiento del material.","Control de inventario y suministros.","Preparación del equipamiento para misiones.","Coordinación técnica con Ingeniería de la Enterprise."],["Formación militar.","Preparación física.","Entrenamiento de combate.","Formación en defensa personal.","Entrenamiento con armamento.","Simulaciones tácticas en holocubiertas.","Entrenamiento de abordaje y desembarco.","Formación en supervivencia.","Primeros auxilios en operaciones.","Ejercicios de coordinación de escuadras.","Entrenamiento conjunto con la Defiant.","Evaluación de competencias y preparación operativa."]]);
+for(const d of branchView.branchDepartments[4].departments){
+ assert(!d.detailPending);
+ assert(!branchView.departmentMarkup(branchView.branchDepartments[4],d).includes('pendientes de desarrollo en S05'));
+}
+console.log('Marines department details and Defiant title passed');
