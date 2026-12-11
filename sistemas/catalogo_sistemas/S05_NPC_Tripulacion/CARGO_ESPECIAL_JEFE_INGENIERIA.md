@@ -1,6 +1,6 @@
 # S05 — Jefe de Ingeniería y responsable de la división de Operaciones
 
-**Fecha:** 11/12/2026. **Estado:** propuesta funcional remitida por el propietario para análisis de Control Maestro General. Decisiones expresas del propietario: rango obligatorio comandante y responsabilidad sobre toda Operaciones. Desarrollo, fronteras de autoridad e interinidad pendientes de dictamen. No implementado.
+**Fecha:** 11/12/2026. **Estado:** propuesta funcional remitida por el propietario para análisis de Control Maestro General. Decisiones expresas del propietario: rango obligatorio comandante y responsabilidad sobre toda Operaciones. Ficha con dictamen favorable de Control Maestro General; encaje orgánico y dependencia directa del capitán ratificados por el propietario el 11/12/2026. Interinidad con dictamen favorable; implementación pendiente. No implementado.
 **Ámbito:** USS Enterprise NCC-1701-D modernizada (Valhalla, Galaxy Refit A2).
 **Base:** [dotación](./INGENIERIA_PRINCIPAL_COBERTURA_PRESENCIAL.md), [once puestos de guardia](./INGENIERIA_PRINCIPAL_PUESTOS_DE_GUARDIA.md), [Primer Oficial](./CARGO_ESPECIAL_PRIMER_OFICIAL.md), [Capitán](./CARGO_ESPECIAL_CAPITAN.md), [OPS](./PUESTO_02_OPS.md), [Ingeniería de puente](./PUESTO_08_INGENIERIA.md) y [política Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json). El puente permanece cerrado en diseño; los once destinos tienen dictamen favorable y el puesto 09 Reacción y Contención tiene mínimo teniente ratificado.
 
@@ -18,7 +18,7 @@
 | Nombramiento | Destino institucional legítimo, aptitud y disponibilidad, por autoridad competente |
 | Agenda | Individual, despacho propio, fuera del ciclo rotatorio 3×3 |
 | Dotación | Una persona, ya incluida en 67 de Ingeniería Principal; no se crea otra jefatura de división ni plaza rotatoria |
-| Dependencia | Capitán y Primer Oficial, conforme a dirección institucional y ejecutiva aprobadas |
+| Dependencia | Responde directamente ante el capitán como jefe de división; el Primer Oficial conserva dirección ejecutiva y coordinación general, sin ser intermediario obligatorio |
 
 Reutilizar [rangos](../../../mundo/lore/federation/starfleet/ranks/officer_ranks.json), [divisiones y departamentos](../../../mundo/lore/federation/starfleet/departments/divisions_and_departments.json), [catálogo de cargos](../../../mundo/lore/federation/starfleet/positions/positions.json), [evidencias F11](../../gameplay/careers/starfleet_service/professional_evidence_model.json) y formación existente. No inventar identificadores de cualificación, fechas de servicio, años mínimos, XP ni nombramientos. La jefatura no exige por sí sola habilitación de mando de nave/puente ni concede competencia profesional universal. No se designa todavía un NPC concreto: La Forge es referencia funcional, no nombramiento.
 
@@ -26,7 +26,7 @@ Reutilizar [rangos](../../../mundo/lore/federation/starfleet/ranks/officer_ranks
 
 Decisión autoral: el Jefe de Ingeniería será también responsable de toda Operaciones en Valhalla. El catálogo vigente distingue la división `operations` de cinco departamentos integrantes; no confundir con el departamento de Gestión de Operaciones (`operations_management`) ni con el puesto rotatorio OPS.
 
-**Propuesta de encaje:** Capitán → Primer Oficial → Jefe de Ingeniería / responsable de Operaciones → responsables de los cinco departamentos, dentro de competencias organizativas y delegaciones verificables.
+**Encaje orgánico aprobado por el propietario (11/12/2026):** Capitán → Jefe de Ingeniería / jefe de la división de Operaciones → responsables de sus cinco departamentos. Cada departamento tendrá un responsable que dirige su servicio, informa y responde ante el jefe de Operaciones, quien responde directamente ante el capitán. El jefe de Ingeniería conserva su propia jefatura técnica; no se añade una plaza por la doble responsabilidad. El Primer Oficial coordina la nave en ejercicio de su cargo ejecutivo, no como escalón orgánico obligatorio entre el capitán y Operaciones.
 
 | Departamento del catálogo | Alcance de dirección |
 |---|---|
@@ -36,7 +36,7 @@ Decisión autoral: el Jefe de Ingeniería será también responsable de toda Ope
 | Táctica (`tactical`) | Supervisión orgánica, preparación y coordinación; operadores y responsables conservan funciones tácticas |
 | Comunicaciones (`communications`) | Supervisión orgánica, formación, disponibilidad y coordinación; operadores conservan funciones específicas |
 
-Esta propuesta concreta la responsabilidad de toda la división sin sustituir jefaturas especializadas ni crear otras nuevas. El detalle de sus responsables, rangos, dotaciones, relación de Control de daños/mantenimiento y servicios transversales se resolverá al estudiar cada departamento, sin prejuzgar plazas adicionales. No modificar catálogo global de Flota: regla específica de Valhalla.
+Esta decisión establece superioridad jerárquica orgánica real, no mera supervisión: puede impartir órdenes de servicio, fijar objetivos y exigir informes y resultados dentro de sus atribuciones, respetando las competencias propias de cada responsable. Las identidades, rangos, dotaciones y posibles acumulaciones de cargos subordinados se concretarán al desarrollar cada departamento. El detalle de sus responsables, rangos, dotaciones, relación de Control de daños/mantenimiento y servicios transversales se resolverá al estudiar cada departamento, sin prejuzgar plazas adicionales. No modificar catálogo global de Flota: regla específica de Valhalla.
 
 **Autoridad orgánica ≠ autoridad operativa ≠ sucesión institucional.** La supervisión de personal, formación, preparación e inspecciones no otorga por sí sola dirección efectiva del puente, permiso para disparar armas, pilotar, operar consolas ajenas o anular órdenes legítimas. El Jefe de Seguridad seguirá siendo Segundo Oficial institucional y tercero en la cadena de mando si está habilitado, apto y disponible. Si ejerce legítimamente el mando de nave, el Jefe de Ingeniería respeta esa autoridad efectiva aunque sea su superior orgánico dentro de la división. OPS conserva condición de segundo de guardia, no segundo institucional. No modificar sucesión, ocho puestos, criticidad, relevos o reglas ceremoniales cerradas.
 
@@ -171,4 +171,4 @@ Reutilizar dominio Ingeniería, modelo energético, F04/F05/S18, evidencias F11,
 
 ## 13. Solicitud de análisis a Control Maestro General
 
-Validar la ficha y las decisiones expresas del propietario: **titular comandante obligatorio, jefe técnico y responsable de toda la división Operaciones**. Ratificar el encaje orgánico propuesto de los cinco departamentos, sin alterar sucesión del Jefe de Seguridad ni atribuciones operativas de MANDO/OPS y especialistas; validar autonomía, coordinación 01, responsabilidades técnicas, agenda, innovación e interinidad propuesta desde teniente comandante. Pendientes: habilitaciones concretas, relación con Control de daños y mantenimiento, jefaturas subordinadas y personal adicional, geometría real de sala y reactor, integración y pruebas. No cerrar Ingeniería Principal completa ni avanzar a otro departamento sin dictamen. Sin Codex, MSI, implementación funcional, pruebas runtime ni fusión de PR.
+Validar la ficha y las decisiones expresas del propietario: **titular comandante obligatorio, jefe técnico y responsable de toda la división Operaciones**. Encaje orgánico de los cinco departamentos ratificado por el propietario; Control General emite dictamen favorable sobre autonomía, coordinación 01, responsabilidades técnicas, agenda, innovación e interinidad desde teniente comandante. Mantener sucesión del Jefe de Seguridad y atribuciones operativas de MANDO/OPS y especialistas. Pendientes: habilitaciones concretas, relación con Control de daños y mantenimiento, jefaturas subordinadas y personal adicional, geometría real de sala y reactor, integración y pruebas. No cerrar Ingeniería Principal completa ni avanzar a otro departamento sin dictamen. Sin Codex, MSI, implementación funcional, pruebas runtime ni fusión de PR.
