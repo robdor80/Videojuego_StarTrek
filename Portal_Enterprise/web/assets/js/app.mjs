@@ -31,7 +31,7 @@ function commandCard(o){
  const portrait=o.portrait?'<img src="'+escape(o.portrait)+'" alt="'+escape(o.rank+' '+o.name)+'" width="360" height="640">':'<div class="portrait-placeholder"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="21" r="11"/><path d="M10 58v-5c0-12 10-19 22-19s22 7 22 19v5z"/></svg><span>Retrato pendiente</span></div>';
  return '<article class="command-card command-'+escape(o.id)+'"><div class="command-card-top"><div class="command-identity"><p class="command-role">'+escape(o.role)+'</p><h3><span class="command-rank">'+escape(o.rank)+'</span><span class="command-name">'+escape(o.name)+'</span></h3><div class="rank-pips'+(o.framed?' framed':'')+'" role="img" aria-label="'+escape(pipLabel)+'">'+pips+'</div></div><div class="command-portrait">'+portrait+'</div></div><div class="command-functions"><h4>Funciones</h4><ul>'+o.duties.map(x=>'<li>'+escape(x)+'</li>').join('')+'</ul></div></article>';
 }
-function viewCommand(){main.innerHTML='<section class="command-page" aria-label="Mando superior"><div class="command-grid">'+commandCards.map(commandCard).join('')+'</div><p class="command-note">Organigrama institucional. El mando operativo de guardia se consulta en <a href="#puestos">Puestos</a>.</p></section>';}
+function viewCommand(){main.innerHTML='<section class="command-page" aria-label="Mando superior"><div class="command-grid">'+commandCards.map(commandCard).join('')+'</div><p class="command-note">Organigrama institucional. El mando operativo de guardia se consulta en <a href="#turnos">Guardias</a>.</p></section>';}
 function viewBranches(){
  main.innerHTML=branchPageMarkup();
  const dialog=main.querySelector('.department-dialog');

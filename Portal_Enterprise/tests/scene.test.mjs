@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=28'));
+assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=29'));
 // Verify navigation isolation and the pulse without requiring WebGL.
 const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
 const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
@@ -321,3 +321,8 @@ for(const d of branchView.branchDepartments[4].departments){
  assert(!branchView.departmentMarkup(branchView.branchDepartments[4],d).includes('pendientes de desarrollo en S05'));
 }
 console.log('Marines department details and Defiant title passed');
+
+const primaryNavMarkup=html.match(/<nav id="primary-nav"[\s\S]*?<\/nav>/)[0];
+assert.deepEqual([...primaryNavMarkup.matchAll(/<a href="#([^"]+)">([^<]+)<\/a>/g)].map(m=>[m[1],m[2]]),[['mando','Mando superior'],['ramas','Ramas'],['dotacion','Dotación'],['turnos','Guardias'],['tripulacion','Tripulación']]);
+assert(app.includes('dotacion:viewStaff'));
+console.log('Main menu Dotación passed');
