@@ -1,0 +1,174 @@
+# S05 — Jefe de Ingeniería y responsable de la división de Operaciones
+
+**Fecha:** 11/12/2026. **Estado:** propuesta funcional remitida por el propietario para análisis de Control Maestro General. Decisiones expresas del propietario: rango obligatorio comandante y responsabilidad sobre toda Operaciones. Desarrollo, fronteras de autoridad e interinidad pendientes de dictamen. No implementado.
+**Ámbito:** USS Enterprise NCC-1701-D modernizada (Valhalla, Galaxy Refit A2).
+**Base:** [dotación](./INGENIERIA_PRINCIPAL_COBERTURA_PRESENCIAL.md), [once puestos de guardia](./INGENIERIA_PRINCIPAL_PUESTOS_DE_GUARDIA.md), [Primer Oficial](./CARGO_ESPECIAL_PRIMER_OFICIAL.md), [Capitán](./CARGO_ESPECIAL_CAPITAN.md), [OPS](./PUESTO_02_OPS.md), [Ingeniería de puente](./PUESTO_08_INGENIERIA.md) y [política Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json). El puente permanece cerrado en diseño; los once destinos tienen dictamen favorable y el puesto 09 Reacción y Contención tiene mínimo teniente ratificado.
+
+## 1. Identidad, requisitos y dotación
+
+| Concepto | Requisito |
+|---|---|
+| Cargo | Jefe de Ingeniería, `chief_engineering_officer` existente |
+| Rango del titular ordinario | **Comandante (`commander`), obligatorio; no mero mínimo**, conforme a la decisión del propietario |
+| División / especialidad | Operaciones (`operations`) / Ingeniería (`engineering`) |
+| Uniforme | Mostaza de Operaciones, tres pips dorados de comandante |
+| Función dual | Jefatura técnica de Ingeniería y responsabilidad orgánica de toda la división Operaciones |
+| Experiencia | Amplia, pertinente, acreditada por evidencias F11 y evaluación profesional favorable |
+| Cualificaciones | Ingeniería avanzada, dirección técnica, liderazgo y organización; habilitaciones efectivas según tareas |
+| Nombramiento | Destino institucional legítimo, aptitud y disponibilidad, por autoridad competente |
+| Agenda | Individual, despacho propio, fuera del ciclo rotatorio 3×3 |
+| Dotación | Una persona, ya incluida en 67 de Ingeniería Principal; no se crea otra jefatura de división ni plaza rotatoria |
+| Dependencia | Capitán y Primer Oficial, conforme a dirección institucional y ejecutiva aprobadas |
+
+Reutilizar [rangos](../../../mundo/lore/federation/starfleet/ranks/officer_ranks.json), [divisiones y departamentos](../../../mundo/lore/federation/starfleet/departments/divisions_and_departments.json), [catálogo de cargos](../../../mundo/lore/federation/starfleet/positions/positions.json), [evidencias F11](../../gameplay/careers/starfleet_service/professional_evidence_model.json) y formación existente. No inventar identificadores de cualificación, fechas de servicio, años mínimos, XP ni nombramientos. La jefatura no exige por sí sola habilitación de mando de nave/puente ni concede competencia profesional universal. No se designa todavía un NPC concreto: La Forge es referencia funcional, no nombramiento.
+
+## 2. Dirección orgánica de la división de Operaciones
+
+Decisión autoral: el Jefe de Ingeniería será también responsable de toda Operaciones en Valhalla. El catálogo vigente distingue la división `operations` de cinco departamentos integrantes; no confundir con el departamento de Gestión de Operaciones (`operations_management`) ni con el puesto rotatorio OPS.
+
+**Propuesta de encaje:** Capitán → Primer Oficial → Jefe de Ingeniería / responsable de Operaciones → responsables de los cinco departamentos, dentro de competencias organizativas y delegaciones verificables.
+
+| Departamento del catálogo | Alcance de dirección |
+|---|---|
+| Ingeniería (`engineering`) | Dirección técnica directa y jefatura de personal, sala, reactor, equipos e intervenciones |
+| Gestión de Operaciones (`operations_management`) | Supervisión orgánica de preparación, personal, necesidades y coordinación; OPS conserva sus atribuciones operativas |
+| Seguridad (`security`) | Supervisión orgánica y coordinación de recursos; Jefe de Seguridad conserva competencias propias |
+| Táctica (`tactical`) | Supervisión orgánica, preparación y coordinación; operadores y responsables conservan funciones tácticas |
+| Comunicaciones (`communications`) | Supervisión orgánica, formación, disponibilidad y coordinación; operadores conservan funciones específicas |
+
+Esta propuesta concreta la responsabilidad de toda la división sin sustituir jefaturas especializadas ni crear otras nuevas. El detalle de sus responsables, rangos, dotaciones, relación de Control de daños/mantenimiento y servicios transversales se resolverá al estudiar cada departamento, sin prejuzgar plazas adicionales. No modificar catálogo global de Flota: regla específica de Valhalla.
+
+**Autoridad orgánica ≠ autoridad operativa ≠ sucesión institucional.** La supervisión de personal, formación, preparación e inspecciones no otorga por sí sola dirección efectiva del puente, permiso para disparar armas, pilotar, operar consolas ajenas o anular órdenes legítimas. El Jefe de Seguridad seguirá siendo Segundo Oficial institucional y tercero en la cadena de mando si está habilitado, apto y disponible. Si ejerce legítimamente el mando de nave, el Jefe de Ingeniería respeta esa autoridad efectiva aunque sea su superior orgánico dentro de la división. OPS conserva condición de segundo de guardia, no segundo institucional. No modificar sucesión, ocho puestos, criticidad, relevos o reglas ceremoniales cerradas.
+
+## 3. Responsabilidad técnica integral de la nave
+
+| Área | Funciones concretas |
+|---|---|
+| Propulsión Warp | Supervisar núcleo/reactor, dilitio, barquillas, bobinas, estabilidad, rendimiento, márgenes y capacidad técnica segura; coordinar especialistas 06 y 08–11 |
+| Propulsión de impulso | Supervisar motores, sistemas técnicos de maniobra, reactores de fusión cuando estén instalados, potencia, rendimiento y mantenimiento |
+| Energía | Generación, reservas, auxiliares, red EPS y capacidad de transferencia, diagnóstico, recuperación y ejecución física de asignaciones autorizadas |
+| Reparaciones | Dirigir diagnóstico, priorizar intervenciones dentro de directrices, asignar equipos competentes, estimar necesidades/tiempos y comprobar restauración |
+| Mantenimiento | Planificar prevención, inspecciones, revisiones correctivas, disponibilidad de componentes y trabajos pendientes |
+| Control técnico de daños | Coordinar evaluación de integridad, aislamiento autorizado, estabilización y recuperación de sistemas, junto a responsables y equipos correspondientes |
+| Sistemas vitales | Soporte vital, atmósfera, presión, temperatura, gravedad, amortiguadores de inercia e integridad estructural |
+| Computadora | Infraestructura, redes, redundancia, mantenimiento y recuperación técnica; no acceso universal a datos ni funciones de CoreRPG |
+| Sistemas generales | Estado técnico y reparación de transportadores, replicadores, holocubiertas, turboascensores, sensores, comunicaciones, armamento y defensas instalados |
+| Innovación | Estudiar mejoras, adaptaciones, configuraciones alternativas y soluciones técnicamente viables; solicitar permisos pertinentes |
+
+El jefe responde del estado técnico de la nave independientemente de quién utiliza un sistema. No sustituye a su operador, ni a Medicina, Ciencia, Seguridad, Táctica, CONN, COMUNICACIONES ni OPS. El servicio de Control de daños/mantenimiento ya definido como crítico deberá concretarse después, sin duplicar plazas o competencias. Solo se atribuyen sistemas realmente instalados y disponibles: no inferir nuevas capacidades por lore o rango.
+
+## 4. Responsabilidades como responsable de Operaciones
+
+| Materia | Responsabilidad |
+|---|---|
+| Personal | Supervisar necesidades, destinos, cualificaciones, aptitud, disponibilidad y rendimiento; coordinar responsables |
+| Guardias | Supervisar cobertura de seis turnos comunes, relevos y Servicio General, sin alterar unilateralmente 3×3 |
+| Formación | Establecer prioridades de preparación y especialización, promover entrenamiento y verificar competencia |
+| Disciplina | Evaluar y tramitar incidencias según normas y atribuciones; no sancionar arbitrariamente |
+| Coordinación | Organizar colaboración entre departamentos, resolver dependencias y elevar conflictos |
+| Inspecciones | Verificar preparación, funcionamiento, seguridad y cumplimiento profesional |
+| Recursos | Evaluar necesidades de personal, herramientas, repuestos y mantenimiento, solicitar refuerzos legítimos |
+| Evaluaciones | Informar de méritos, desempeño y evidencias F11; tramitar propuestas de carrera sin ascensos automáticos |
+| Planificación | Preparar mantenimiento, proyectos, mejoras y necesidades futuras |
+| Informes | Mantener informado al Primer Oficial y capitán, comunicar limitaciones y alternativas |
+
+No asume todo el trabajo de los responsables subordinados. La autoridad profesional de estos y la del Primer Oficial siguen vigentes. No accede por rango a expedientes médicos, privados o clasificados sin permiso; recibe información autorizada pertinente al servicio.
+
+## 5. Autonomía, decisiones y límites
+
+| Decisión | Tratamiento propuesto |
+|---|---|
+| Organizar reparaciones ordinarias y asignar equipos técnicos | Autónoma, dentro de autoridad y recursos reales |
+| Convocar responsables, inspeccionar y supervisar | Autónoma en ámbito orgánico |
+| Planificar mantenimiento preventivo | Autónoma dentro de directrices y ventanas operativas autorizadas |
+| Solicitar personal, herramientas, repuestos y energía | Puede solicitar y coordinar; decisión reservada según autoridad |
+| Proponer mejoras y modificaciones | Puede formular propuestas justificadas |
+| Limitar un sistema técnicamente inseguro | Según protecciones, procedimientos y autoridad efectiva; informar de consecuencias |
+| Alterar asignaciones energéticas operativas | Coordinación con OPS; ejecución física por Ingeniería, respetando prioridades y salvaguardas |
+| Cambiar misión, rumbo, política general o prioridades mayores | Capitán/MANDO/autoridad competente según alcance; jefe propone |
+| Autorizar modificaciones importantes | Autoridad competente y requisitos técnicos/normativos |
+| Ordenar ataques o maniobras de vuelo | No por el cargo de jefe de Ingeniería |
+
+Se conserva el contrato de autoridad del capitán: manual, propuesta sujeta a aprobación y delegación autónoma por ámbitos. No exigir confirmación para cada intervención rutinaria ya autorizada. El jefe debe advertir de órdenes técnicamente inviables, ofrecer alternativas, expresar riesgo y comunicar restricciones sin inventar recursos ni resultados. Las protecciones de seguridad y procedimientos de emergencia se respetan; no atribuir un derecho de veto general ni anulación indiscriminada de órdenes.
+
+## 6. Guardia de Ingeniería y relación con la jefatura
+
+La dirección departamental permanente no obliga a asumir cada guardia. El **oficial al mando de Ingeniería 01**, teniente comandante como mínimo conforme a la ficha de guardia vigente, coordina a los otros diez profesionales en servicio. El jefe puede trabajar en despacho, inspeccionar sala/reactor, dirigir planificación o dar órdenes legítimas dentro de su autoridad sin asumir la coordinación cotidiana de la guardia.
+
+| Situación | Responsable |
+|---|---|
+| Guardia ordinaria | Oficial al mando de Ingeniería |
+| Reparación habitual | Profesionales cualificados y autorizados, coordinados por 01 |
+| Supervisión global y planificación | Jefe de Ingeniería |
+| Incidencia que requiere intervención del jefe | Dirección técnica según alcance de la intervención y autoridad vigente |
+| Descanso o ausencia breve del jefe | Servicio continúa bajo 01; escalar asuntos reservados si procede |
+| Crisis técnica extraordinaria | Dirección técnica claramente atribuida y comunicación con mando efectivo |
+
+Si el jefe asume la dirección técnica de una incidencia o de la guardia, explicitar qué coordina y qué autoridad conserva 01; registrar transferencia cuando cambie la dirección efectiva, sin órdenes incompatibles, duplicación de personal o abandono de cobertura. Al devolverla, comunicar estado, pendientes y riesgos. Esto es una propuesta de coordinación técnica departamental, **no** copia automática del ceremonial del puente, no obliga a anunciar entrada del jefe ni modifica su protocolo aprobado. El jefe no ocupa una de las once plazas por estar presente.
+
+## 7. Coordinación con el puente y mandos
+
+| Interlocutor | Coordinación |
+|---|---|
+| Capitán | Estado técnico, límites, riesgos, alternativas y decisiones reservadas |
+| Primer Oficial | Dirección ejecutiva, personal, planificación y preparación |
+| MANDO de guardia | Informes urgentes, limitaciones y repercusión en misión |
+| OPS | Prioridades, recursos y asignaciones energéticas |
+| CONN | Viabilidad, márgenes y restricciones de propulsión |
+| TÁCTICA | Estado técnico de defensas, armas y sistemas afectados |
+| COMUNICACIONES | Disponibilidad y recuperación técnica de comunicaciones |
+| SENSORES | Diagnóstico y recuperación de instrumental |
+| CIENCIA | Apoyo técnico a investigaciones y propuestas autorizadas |
+| INGENIERÍA del puente | Enlace y supervisión técnica continua; no reemplazar sus seis titulares rotatorios |
+
+Mantener protocolo existente de informes y autoridad; no crear un intermediario obligatorio que retrase alertas urgentes. La jefatura orgánica no modifica el mando efectivo de puente ni sustituye los responsables operativos. En conflicto de órdenes aplicar verificación, alcance, prioridad y escalado conforme a F04/F05/S18.
+
+## 8. Emergencias y recuperación
+
+| Incidencia | Función del jefe |
+|---|---|
+| Fallo reactor Warp | Coordinar diagnóstico, estabilización y respuesta técnica; valorar alternativas |
+| Pérdida de propulsión | Organizar recuperación, comunicar restricciones a puente |
+| Daños de combate | Coordinar equipos, recursos y reparación técnica según prioridades |
+| Soporte vital comprometido | Priorizar medidas técnicas de recuperación y colaborar con Medicina/Seguridad |
+| Pérdida de energía | Evaluar capacidad, reservas y recuperación con OPS |
+| Fallo informático | Coordinar restauración de infraestructura autorizada |
+| Daños múltiples | Evaluar fallos encadenados, personal, prioridades, tiempos y riesgos |
+| Riesgo grave de reactor | Aplicar protocolos y salvaguardas vigentes, escalar decisiones reservadas |
+
+Ejemplo: el equipo de reactor detecta una degradación, informa a 06 y 01, 03 apoya diagnóstico. El jefe, si la gravedad lo requiere, coordina la respuesta técnica y comunica al puente márgenes y alternativas. OPS distribuye recursos autorizados, MANDO decide prioridades operativas; especialistas ejecutan trabajos reales. Verificar resultado antes de declarar recuperación. No esperar al jefe cuando la respuesta urgente esté ya autorizada. No fijar aquí procedimientos técnicos detallados, acciones irreversibles o excepciones de seguridad no existentes.
+
+## 9. Despacho, agenda y autonomía del NPC
+
+Agenda individual, no seis turnos ni presencia 24/7. Actividades orientativas: revisar informes y prioridades en despacho; reuniones e entrevistas; inspeccionar sala, reactor y departamentos; supervisar reparaciones relevantes en talleres y zonas de trabajo; evaluar y formar personal; asistir a reuniones de mando; investigar soluciones; comidas, descanso, aficiones, relaciones y vida privada.
+
+Puede iniciar tareas y decisiones pertinentes sin jugador presente a partir de estado conocido, órdenes, personalidad, experiencia y necesidades reales. No generar reuniones de relleno, averías artificiales ni llamadas continuas a LLM; no fijar horarios rígidos todavía. El jefe puede permanecer en despacho mientras 01 dirige la guardia. El despacho y reactor son modelos documentados, no geometría nueva validada. La agenda y posición se mantienen al pasar de simulación lógica a representación física; no duplicar identidad, no teletransportar ni certificar ejecución de animaciones.
+
+## 10. Improvisación e innovación
+
+Inspiración funcional en La Forge: capacidad de proponer soluciones creativas ante problemas técnicos, configuraciones alternativas, modificaciones temporales, recuperación de componentes y mejoras de rendimiento. La calidad depende de conocimientos, inteligencia, experiencia, creatividad y personalidad en la medida en que existan en CoreRPG/INV-10, sin inventar atributos obligatorios.
+
+Reutilizar [bucle de Ingeniería](../../gameplay/engineering/engineering_loop.json): una propuesta requiere componentes, energía, herramientas, personal, tiempo, conocimientos, límites, seguridad y autorización reales. CoreRPG valida acciones y consecuencias; puede fracasar, degradar sistemas o exigir reparación posterior. No generar soluciones milagrosas por diálogo o IA, ni instalar automáticamente capacidades inexistentes.
+
+## 11. Ausencias e interinidad
+
+**Propuesta para dictamen:** ante ausencia prolongada, nombramiento interino legítimo de teniente comandante cualificado, con experiencia, aptitud, disponibilidad y competencia suficientes para el alcance delegado. El rango de comandante sigue siendo obligatorio para titular ordinario. La interinidad no es promoción, nueva plaza ni nombramiento permanente. No designar automáticamente a 01 por su rango: garantizar cobertura de su puesto de guardia si fuera elegido. Separar sustitución de dirección técnica de guardia y jefatura orgánica completa; alcance, duración y permisos explícitos. Descanso, comidas y ocio no requieren interinidad automática. Si no hay candidato válido, elevar a Primer Oficial/capitán para solución autorizada.
+
+## 12. Dotación e integración
+
+| Adscripción | Profesionales |
+|---|---:|
+| Sala Ingeniería Principal | 42 |
+| Reactor Warp | 24 |
+| Jefe de Ingeniería | 1 |
+| **Subtotal fuera del puente** | **67** |
+| Ingeniería del puente (ya dentro de 48) | 6 |
+| **Subtotal de especialidad identificado** | **73** |
+
+No constituye plantilla completa de Ingeniería ni de Operaciones. No se crea un segundo jefe para la responsabilidad divisional, ayudantes, reservas ni especialistas nuevos. Mantener 11 por guardia + jefe, 66 rotatorios, 8/48 puente y seis turnos 3×3.
+
+Reutilizar dominio Ingeniería, modelo energético, F04/F05/S18, evidencias F11, contratos de agenda/órdenes/autoridad y reglas de CoreRPG; S06/INV-10 para relaciones y conducta. Star Trek define responsabilidades específicas, CoreRPG conserva estado, identidad, permisos, decisiones, efectos y persistencia; HOST/UE representan. La ejecución física detallada de recorridos, interacción con consolas, tareas y conversaciones se desarrollará en UD-03.06 I2 conforme a planificación vigente. No se diseña aquí un motor nuevo ni se acredita implementación.
+
+## 13. Solicitud de análisis a Control Maestro General
+
+Validar la ficha y las decisiones expresas del propietario: **titular comandante obligatorio, jefe técnico y responsable de toda la división Operaciones**. Ratificar el encaje orgánico propuesto de los cinco departamentos, sin alterar sucesión del Jefe de Seguridad ni atribuciones operativas de MANDO/OPS y especialistas; validar autonomía, coordinación 01, responsabilidades técnicas, agenda, innovación e interinidad propuesta desde teniente comandante. Pendientes: habilitaciones concretas, relación con Control de daños y mantenimiento, jefaturas subordinadas y personal adicional, geometría real de sala y reactor, integración y pruebas. No cerrar Ingeniería Principal completa ni avanzar a otro departamento sin dictamen. Sin Codex, MSI, implementación funcional, pruebas runtime ni fusión de PR.
