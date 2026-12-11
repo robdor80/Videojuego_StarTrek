@@ -18,3 +18,8 @@ Los bloques describen trabajo, no ocho unidades ni nuevas plazas automáticas. P
 GDO-02/03 obligatorios antes de cierre; megahangar pertenece a Gestión de Operaciones, vuelo y pilotos a Mando, Ingeniería mantiene, Seguridad protege, Comunicaciones canales. Centro de control por competencia, sin atribuir a jefe local permiso de vuelo. Recuperar orden megahangar, PR #265 y medidas de activos; diferenciar J/A/L, compatibilidad, atraques externos y recinto Defiant excluido. Conservar Defiant independiente y secuencia Operaciones → Proyecto Especial Defiant → Ciencias; Mando ordinario posterior.
 
 Reutilizar contratos de logística, inventario, transferencia, atraque, transportadores, guardias, autoridad, F11, UD-03.06 I2/I3, CoreRPG y HOST/UE. S05 propone y remite cada bloque **en PR #274** para dictamen delegado; no autoaprobar ni avanzar sin ratificación. No abrir Seguridad antes de cierre GDO-08. Sin Codex, MSI, implementación, contratos runtime, QA ni fusión.
+
+
+### Política de vestuario ratificada — 11/12/2026
+
+[Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Aplicar reglamentario mostaza a jefatura/control/administración/transportadores; mono mostaza y negro, variante del mono naranja, a logística física, almacenes, carga/descarga y transporte interno. Desarrollar por puesto sin alterar adscripciones. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
