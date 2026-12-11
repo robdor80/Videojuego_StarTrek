@@ -2,6 +2,12 @@
 
 **Decisión del propietario y Control Maestro General — 10/12/2026. Estado: APROBADO DEFINITIVAMENTE EN DISEÑO; NO IMPLEMENTADO.** Sustituye íntegramente las propuestas previas de seis puestos y de ocho con CONN/comunicaciones y Timón separado de PR #274. Se aplica exclusivamente al refit activo Galaxy A2 de esta nave; no recupera ni modifica las nueve estaciones de Galaxy histórica. Contrato específico: [política de puente y guardia](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json).
 
+## Acta de cierre posterior — 11/12/2026
+
+**PUENTE DE VALHALLA CERRADO EN DISEÑO POR ORDEN EXPRESA DEL PROPIETARIO.** Quedan consolidadas las **ocho fichas funcionales** de MANDO, OPS, CONN, TÁCTICA, COMUNICACIONES, SENSORES, CIENCIA e INGENIERÍA (puente); **48 profesionales rotatorios, 3×3**, criticidad y cobertura de ausencias, distribución de mando institucional y operativo, anuncios ceremoniales y toma/devolución expresa del puente. Las fórmulas definitivas son **«¡Capitán en el puente!»** y **«¡Primer oficial en el puente!»** solo cuando llegan desde el exterior. El **despacho privado anexo forma parte del área ceremonial**: no hay anuncios al salir/entrar del despacho. El capitán puede trabajar allí **sin tomar la guardia**; si la había tomado, la devuelve al oficial del puente con orden y relevo reales antes de retirarse. Sin salida automática ni mando duplicado.
+
+**Evidencia principal y alcance:** [Acta de cierre del puente](./CIERRE_DISENO_PUENTE_VALHALLA_2026-12-11.md) · [Protocolo de entrada y relevo](./PROTOCOLO_ENTRADA_Y_RELEVO_PUENTE.md) · [Política JSON](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json). **El cierre no implica implementación CoreRPG/Unreal ni aprobación integral de la ficha CAPITÁN ni cierre global de S05**. Continuar con otros departamentos y tareas autorizadas; no reabrir el diseño del puente sin orden expresa.
+
 ## 1. Ocho puestos y dotación aprobada
 
 | N.º | Puesto | Responsabilidad principal | Por turno | Seis turnos | Criticidad mínima |
