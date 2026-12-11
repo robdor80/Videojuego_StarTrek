@@ -18,7 +18,7 @@ const blend=(a,b,t)=>a.clone().lerp(b,t);
 const assets=new Map();
 const loader=new GLTFLoader();
 const draco=new DRACOLoader().setDecoderPath('https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/libs/draco/gltf/');
-draco.setDecoderConfig({type:'wasm'});
+draco.setDecoderConfig({type:'wasm'});draco.setWorkerLimit(2);
 loader.setDRACOLoader(draco);
 function load(key){
  if(!assets.has(key)){
@@ -40,7 +40,7 @@ function anchor(model,xyz){return new THREE.Vector3(...xyz).sub(model.center).mu
 function face(obj,direction){if(direction.lengthSq()>1e-10)obj.quaternion.setFromUnitVectors(forward,direction.clone().normalize());}
 function nearFront(yaw){return Math.cos(yaw)>Math.cos(32*DEG);}
 export function mountScene(host){
- let disposed=false,frame=0,last=0,elapsed=0,renderer,pmrem,environment,room,observer;
+ let disposed=false,frame=0,last=0,renderedAt=0,elapsed=0,renderer,pmrem,environment,room,observer;
  const message=host.querySelector('.space-message');
  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
  const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,1,150000);
@@ -68,7 +68,7 @@ export function mountScene(host){
   renderer.setPixelRatio(Math.min(devicePixelRatio||1,mobile?1.5:2));
   renderer.setSize(w,h,false);camera.aspect=aspect;
   // Ensure the entire rotating hull stays visible, even in portrait.
-  const halfH=Math.max(mobile?620:450,430/aspect);
+  const halfH=Math.max(mobile?620:450,500/aspect);
   const distance=halfH/Math.tan(camera.fov*DEG/2);
   const halfW=halfH*aspect;
   camera.position.copy(eye).multiplyScalar(distance);camera.lookAt(0,0,0);camera.updateProjectionMatrix();
@@ -141,7 +141,7 @@ export function mountScene(host){
    if(front&&ship&&bee&&beeStart===null&&elapsed>=beeNext){beeStart=elapsed;bee.visible=true;}
    updateShuttle();updateBee();
   }
-  renderer.render(scene,camera);frame=requestAnimationFrame(tick);
+  if(now-renderedAt>=1000/30){renderer.render(scene,camera);renderedAt=now;}frame=requestAnimationFrame(tick);
  }
  frame=requestAnimationFrame(tick);
  return ()=>{
