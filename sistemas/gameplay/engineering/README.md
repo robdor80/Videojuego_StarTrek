@@ -121,3 +121,10 @@ ING-08 autorizado según hoja de ruta.
 
 
 [ING-08 — consolidación de Ingeniería Valhalla](../../catalogo_sistemas/S05_NPC_Tripulacion/ING-08_CONSOLIDACION_CIERRE_INGENIERIA.md): 291 plazas aprobadas en ING-01–07, +0 propuestas, organigrama, cobertura nominal/efectiva condicionada, tareas, medios y dependencias futuras. Pendiente cierre final delegado, no contrato runtime ni suficiencia certificada.
+
+
+### Resolución Control Maestro — cierre ING-08 e Ingeniería (11/12/2026)
+
+**Resolución vigente (11/12/2026): ING-08 APROBADO Y CERRADO EN DISEÑO por Control Maestro General delegado. DEPARTAMENTO DE INGENIERÍA: 8/8 CERRADOS EN DISEÑO.** Recuento independiente por servicios, rangos mínimos y franjas conciliado: 291 efectivos (285 fuera del puente, seis ya dentro de los 48), 108 rotatorios y 183 SG/agenda; 1 comandante exacto, 20 tenientes comandantes, 69 tenientes, 65 tenientes júnior y 136 alféreces como mínimos de plazas, no rangos reales de NPC. +0 plazas ING-08. Verificadas sumas de calendario, mínimos nominales A60/B56/G48 antes de ausencias y agendas, organigrama, competencias, mapa de tareas, medios, autoridad, interfaces y trazabilidad. No suficiencia certificada ni planos definitivos; quedan pendientes habilitaciones, carga, geometría, accesibilidad, inventario/medios, capacidad efectiva, contratos, ejecución UD-03.06 I2/I3, F04/F11, HOST/UE y QA. Mantener política de astillero y doble autorización; excepción menor reservada. Se cierra diseño de Ingeniería, no Operaciones ni S05 completo ni integración. Preservar todas las resoluciones anteriores y contabilizar jefe/ayudantes y puente sin duplicidad.
+
+Gestión de Operaciones siguiente autorizada según orden de desarrollo.
