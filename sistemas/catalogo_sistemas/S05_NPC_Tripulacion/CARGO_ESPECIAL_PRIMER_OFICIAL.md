@@ -55,6 +55,16 @@ Una propuesta del Primer Oficial **no equivale a una orden irrevocable ni al hec
 
 La agenda de Primer Oficial **no se encadena a turnos 1–6**; necesita descanso, horarios y disponibilidad real. La falta de XO no anula el mando de guardia y activa el procedimiento de mando superior cuando corresponda.
 
+## 5 bis. Segundo Oficial institucional vinculado a Jefe de Seguridad — APROBADO (11/12/2026)
+
+**Decisión expresa del propietario para Valhalla:** el **Jefe de Seguridad** (cargo único `chief_security_officer`) será, **por razón de su puesto**, el **Segundo Oficial institucional de la nave** (`second_officer`), es decir, **tercero en la cadena de mando**. No habrá que escoger otra persona arbitrariamente cuando se ausenten los dos superiores. La estructura aprobada es **oficial al mando → Primer Oficial → Segundo Oficial (Jefe de Seguridad) → sucesor designado y cualificado**.
+
+- La vinculación es **por cargo, no por identidad ni rango individual**. Cuando cambia legítimamente el Jefe de Seguridad, se evalúa automáticamente al nuevo titular para la función de Segundo Oficial. **Solo puede ejercerla si tiene cualificación de mando vigente**, aptitud, disponibilidad y autoridad/sucesión válidas; ocupar la jefatura no fabrica esas competencias. Mientras no reúna las condiciones, la función ejecutiva de Segundo Oficial **queda sin titular efectivo** y se utiliza el sucesor designado **realmente cualificado** de F04 si llega a ser necesario. No se asigna automáticamente a OPS, a TÁCTICA o al oficial de mayor graduación.
+- El nombramiento válido como Jefe de Seguridad y la comprobación de requisitos bastan para **vincular el cargo**, sin repetir selecciones discrecionales del Segundo Oficial en cada relevo o contingencia. El acceso a mando temporal o institucional exige comprobar en cada ocasión las condiciones efectivas, órdenes, facultades y **relevo real** antes de ocupar el puente.
+- No confundir **Jefe de Seguridad** con **titular rotatorio de TÁCTICA**. El jefe puede cubrir TÁCTICA si está habilitado y disponible, sin sumar una plaza ficticia ni asumir que los seis titulares de TÁCTICA ostentan el cargo institucional. La cobertura de Seguridad debe mantenerse cuando su jefe asume el mando.
+- El Jefe de Seguridad mantiene sus responsabilidades profesionales habituales. El Segundo Oficial no constituye una novena consola, una nueva plaza rotatoria ni otro NPC; es una **responsabilidad institucional adicional** vinculada a un empleo existente. El Consejero opcional no forma parte de esta sucesión.
+- Esta es una **política propia de la Enterprise-D modernizada**, no una modificación universal de la cadena de mando de Flota. El catálogo global `second_officer` y la secuencia ya existentes se mantienen intactos; el vínculo concreto se refleja en la política Valhalla. Ejecución CoreRPG/F04/F11/S18, verificaciones y pruebas pendientes.
+
 ## 6. Agenda, tareas y vida de personaje
 
 Agenda mixta de reuniones con jefes, despacho, supervisión de entrenamiento, inspecciones, puente, comidas, ocio, relaciones sociales y descanso. Es un NPC persistente con personalidad y relaciones, no una figura fija junto al capitán. Puede convocar al jugador, entrevistarlo, felicitar, corregir, mediar profesionalmente y asignar misiones dentro de competencias, con consecuencias y memoria de las acciones reales.
