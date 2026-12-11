@@ -1,0 +1,2 @@
+# Raíz de publicación estática
+Esta carpeta alojará exclusivamente el producto A (manual orgánico). Actualmente contiene el catálogo vacío; todavía no hay interfaz funcional. A01 creará index.html, assets/css/base.css y assets/js/app.js. A02 incorporará validación. No publicar la raíz de todo el repositorio. Datos de partida y credenciales prohibidos. Para ejecutar tras A01: desde esta carpeta, python -m http.server 8000 y abrir http://localhost:8000.
