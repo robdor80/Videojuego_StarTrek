@@ -233,3 +233,10 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 ### ING-05 — contraste independiente remitido a Control Maestro (11/12/2026)
 
 S05 revisa favorablemente con condiciones el programa existente y completa los tres aspectos solicitados en [ING-05, §§4.1, 6.1, 7.1 y resultado §11.1](./S05_NPC_Tripulacion/ING-05_TALLERES_INSTALACIONES_HERRAMIENTAS_REPUESTOS.md). Concurrencia y colas por franja, preparación/banco sin doble cómputo; acceso y custodia por puestos existentes, incluido Gamma sin administrativo, suplencia y registro autoritativo; depósitos según riesgo/accesibilidad, kits y reposición, demanda concurrente ING-02. Identificadas carencias del inventario sobre reserva por trabajo/préstamo/custodia temporal, sin alterar esquemas. **+0 provisional; 264 (258 fuera del puente)**, no suficiencia acreditada. Mantener geometría, capacidades, stocks, carga y reservas pendientes de ING-06/08 y arquitectura. Remitido para ratificación/cierre delegado; no autoaprobar ni abrir ING-06. Sin MSI, Codex, runtime ni fusión.
+
+
+### Resolución Control Maestro — ING-05 (11/12/2026)
+
+**Resolución vigente (11/12/2026): ING-05 APROBADO Y CERRADO EN DISEÑO por Control Maestro General delegado**, tras contraste independiente S05 de §§4.1, 6.1 y 7.1. Ratificados programa funcional, cuatro posiciones de taller como hipótesis inicial (sin contar preparación/banco como plazas adicionales), custodia y acceso controlado 24/7 por puestos existentes, depósitos distribuidos por riesgo y rutas alternativas, protección de reservas y logística trazable; +0 plazas, subtotal 264 (258 fuera del puente). No implica capacidad certificada ni planos definitivos. Pendientes geometría/ubicaciones/stock, capacidades, carga, concurrencia, cualificaciones, reservas y conciliación futura de préstamo/custodia y reserva por trabajo en contratos existentes. Mantener doble autorización y astillero. No reabrir ING-01–04 ni crear almacenero permanente por defecto.
+
+ING-06 siguiente autorizado según hoja de ruta.
