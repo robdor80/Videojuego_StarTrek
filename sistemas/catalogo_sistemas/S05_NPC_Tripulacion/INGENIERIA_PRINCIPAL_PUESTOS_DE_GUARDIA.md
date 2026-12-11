@@ -83,7 +83,7 @@ Mínimo propuesto alférez. Cualificación específica de transferencia energét
 
 | Interlocutor | Responsabilidad |
 |---|---|
-| Jefe de Ingeniería | Dirección departamental, directrices y supervisión; ficha posterior |
+| Jefe de Ingeniería | Dirección departamental, directrices y supervisión; [ficha remitida](./CARGO_ESPECIAL_JEFE_INGENIERIA.md) |
 | Oficial al mando de Ingeniería | Dirección efectiva del servicio técnico de guardia |
 | Ingeniería del puente | Supervisión/enlace, recibe estado y limitaciones; no sustituye al personal de sala |
 | OPS | Prioridades y asignación de recursos dentro de autoridad; Ingeniería verifica capacidad y ejecuta físicamente |
@@ -138,4 +138,4 @@ No equivale a plantilla completa de Ingeniería. No duplicar ingenieros del puen
 
 Dictamen favorable de Control Maestro General para las once funciones, requisitos profesionales, fronteras 01/06/09, relevos, autonomía y coordinación. El propietario aprueba el ajuste del puesto 09 de teniente júnior a teniente; se mantienen los demás mínimos. La dotación 7+4 y jefe ya está decidida por el propietario; no reabrirla sin causa y decisión expresa. El reparto funcional, los restantes rangos y la asignación de los once como oficiales reciben dictamen favorable de diseño. En implementación se comprobarán cualificaciones, experiencia, cobertura efectiva y relevos; no se presume capacidad de sustitución por el mero destino. No se ha inspeccionado geometría, accesibilidad ni consolas reales; la altura histórica del reactor no acredita cuatro cubiertas. No fijar niveles definitivos, recorridos, animaciones ni mapeos técnicos sin evidencia. La ejecución concreta de tareas, desplazamientos, interacción con consolas y comportamiento físico se desarrollará en la fase correspondiente (UD-03.06 I2), reutilizando CoreRPG, HOST y Unreal; no se certifica aquí.
 
-**Siguiente apartado: JEFE DE INGENIERÍA**, rango, autoridad, responsabilidades, despacho y agenda. Después estudiar ayudantes, equipos móviles, especialistas y Servicio General, con límites frente a Control de daños/mantenimiento. Sin Codex, MSI, implementación, pruebas runtime ni fusión de PR.
+**Jefatura:** [JEFE DE INGENIERÍA](./CARGO_ESPECIAL_JEFE_INGENIERIA.md), ficha desarrollada y remitida a análisis general; rango obligatorio comandante y responsabilidad orgánica de Operaciones por decisión del propietario. Después estudiar ayudantes, equipos móviles, especialistas y Servicio General, con límites frente a Control de daños/mantenimiento. Sin Codex, MSI, implementación, pruebas runtime ni fusión de PR.
