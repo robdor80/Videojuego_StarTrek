@@ -29,6 +29,9 @@ jobs:
         run: |
           node Portal_Enterprise/tests/roster.test.mjs
           node Portal_Enterprise/tests/catalogue.test.mjs
+          node --check Portal_Enterprise/web/assets/js/scene.mjs
+          node --check Portal_Enterprise/web/assets/js/app.mjs
+          node Portal_Enterprise/tests/scene.test.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
