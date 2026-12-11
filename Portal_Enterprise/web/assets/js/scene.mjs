@@ -68,7 +68,7 @@ export function mountScene(host){
   renderer.setPixelRatio(Math.min(devicePixelRatio||1,mobile?1.5:2));
   renderer.setSize(w,h,false);camera.aspect=aspect;
   // Ensure the entire rotating hull stays visible, even in portrait.
-  const halfH=Math.max(mobile?620:450,500/aspect);
+  const halfH=Math.max(mobile?690:590,(mobile?540:630)/aspect);
   const distance=halfH/Math.tan(camera.fov*DEG/2);
   const halfW=halfH*aspect;
   camera.position.copy(eye).multiplyScalar(distance);camera.lookAt(0,0,0);camera.updateProjectionMatrix();
