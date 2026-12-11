@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=13')&&html.includes('assets/js/app.mjs?v=13'));
+assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=14'));
 // Verify navigation isolation and the pulse without requiring WebGL.
 const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
 const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
@@ -178,3 +178,35 @@ assert.equal(defiantGLB.toString('ascii',0,4),'glTF');
 assert.equal(defiantGLB.readUInt32LE(8),defiantGLB.length);
 assert(JSON.parse(defiantGLB.toString('utf8',20,20+defiantGLB.readUInt32LE(12))).meshes.length>0);
 console.log('Defiant timing, shader hooks and asset passed; visual WebGL acceptance pending');
+
+// Ventral registry light: confined to one original hull mesh, no shared material mutation.
+const registrySource=scene.slice(scene.indexOf('const REGISTRY_WASH='),scene.indexOf('function tuneEarthMaterials(root)'));
+const registry=new Function(registrySource+'\nreturn {REGISTRY_WASH,registryWashMask,makeRegistryWashMaterial,attachRegistryWash};')();
+const mask=registry.registryWashMask;
+assert.equal(mask(0,-6.8,-1,-1),1);
+assert.equal(mask(0,-6.8,1,1),0);
+assert.equal(mask(0,-6.8,-1,1),0);
+assert.equal(mask(0,6.8,-1,-1),0);
+assert.equal(mask(7,-6.8,-1,-1),0);
+assert.equal(mask(0,-12,-1,-1),0);
+assert(mask(3,-6.8,-1,-1)>0&&mask(3,-6.8,-1,-1)<1);
+for(let x=-17;x<=17;x+=.5)for(let y=-14;y<=14;y+=.5){
+ const m=mask(x,y,-1,-1);assert(m>=0&&m<=1);
+ assert.equal(m,mask(-x,y,-1,-1));
+}
+const saucer=shipJSON.meshes.find(m=>m.name===registry.REGISTRY_WASH.mesh);
+assert(saucer);
+assert.equal(shipJSON.materials[saucer.primitives[0].material].name,'mat_10');
+const sourceWash={clone(){return {...this,dispose(){}};}};
+const saucerMesh={isMesh:true,material:sourceWash};
+const wash=registry.attachRegistryWash({getObjectByName(name){assert.equal(name,registry.REGISTRY_WASH.mesh);return saucerMesh;}});
+assert.notEqual(saucerMesh.material,sourceWash);
+assert.equal(sourceWash.onBeforeCompile,undefined);
+const washShader={vertexShader:'#include <common>\n#include <begin_vertex>',fragmentShader:'#include <common>\n#include <opaque_fragment>'};
+saucerMesh.material.onBeforeCompile(washShader);
+assert(washShader.vertexShader.includes('vRegistryLocal=position'));
+assert(washShader.fragmentShader.includes('outgoingLight+=diffuseColor.rgb'));
+assert(washShader.fragmentShader.includes('smoothstep(0.12,0.65,-vRegistryNormal)'));
+wash.dispose();
+assert(scene.includes('registryWash?.dispose()'));
+console.log('Ventral registry wash isolation and falloff passed; visual WebGL acceptance pending');

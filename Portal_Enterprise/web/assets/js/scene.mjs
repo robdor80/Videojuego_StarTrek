@@ -122,6 +122,36 @@ function attachNavigationLights(root,pivot){
   dispose(){for(const halo of halos){halo.removeFromParent();halo.material.dispose();}for(const material of materials)material.dispose();texture?.dispose();}
  };
 }
+// Soft white-blue registry wash in the original saucer mesh coordinates.
+ // mesh_62 has its forward axis at negative local Y and underside at negative Z.
+const REGISTRY_WASH={mesh:'mesh_62_mat_10_0',centerY:-6.8,width:5.7,length:4.2,strength:0.72};
+function registryWashMask(x,y,z,nz){
+ const smooth=(a,b,v)=>{const t=Math.max(0,Math.min(1,(v-a)/(b-a)));return t*t*(3-2*t);};
+ const r=Math.hypot(x/REGISTRY_WASH.width,(y-REGISTRY_WASH.centerY)/REGISTRY_WASH.length);
+ return (1-smooth(.20,1,r))*smooth(.05,.35,-z)*smooth(.12,.65,-nz);
+}
+function makeRegistryWashMaterial(source){
+ const material=source.clone();
+ material.onBeforeCompile=shader=>{
+  shader.vertexShader=shader.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vRegistryLocal; varying float vRegistryNormal;')
+   .replace('#include <begin_vertex>','#include <begin_vertex>\nvRegistryLocal=position; vRegistryNormal=normal.z;');
+  shader.fragmentShader=shader.fragmentShader.replace('#include <common>','#include <common>\nvarying vec3 vRegistryLocal; varying float vRegistryNormal;')
+   .replace('#include <opaque_fragment>',`
+    float registryR=length(vec2(vRegistryLocal.x/${REGISTRY_WASH.width},(vRegistryLocal.y-(${REGISTRY_WASH.centerY}))/${REGISTRY_WASH.length}));
+    float registryMask=(1.0-smoothstep(0.20,1.0,registryR))*smoothstep(0.05,0.35,-vRegistryLocal.z)*smoothstep(0.12,0.65,-vRegistryNormal);
+    // Reflected light follows the hull albedo; dark markings remain dark.
+    outgoingLight+=diffuseColor.rgb*vec3(0.90,0.96,1.0)*(${REGISTRY_WASH.strength}*registryMask);
+    #include <opaque_fragment>`);
+ };
+ material.customProgramCacheKey=()=> 'ventral-registry-wash-v14';
+ return material;
+}
+function attachRegistryWash(root){
+ const mesh=root.getObjectByName(REGISTRY_WASH.mesh);
+ if(!mesh?.isMesh||!mesh.material||Array.isArray(mesh.material))return null;
+ const material=makeRegistryWashMaterial(mesh.material);mesh.material=material;
+ return {dispose(){material.dispose();}};
+}
 function tuneEarthMaterials(root){
  // Clone only the Earth's materials: cached GLTF materials must remain unchanged.
  const tuned=new Map();
@@ -199,7 +229,7 @@ export function mountScene(host){
  const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,1,150000);
  camera.up.copy(up);
  const shipPivot=new THREE.Group();scene.add(shipPivot);
- let ship,navigationLights,earth,moon,moonTexture,shuttle,bee,earthPivot,earthRadius=0,earthPosition=new THREE.Vector3(),shuttleStart=null,beeStart=null,defiant,defiantCloak,defiantStart=null;
+ let ship,navigationLights,registryWash,earth,moon,moonTexture,shuttle,bee,earthPivot,earthRadius=0,earthPosition=new THREE.Vector3(),shuttleStart=null,beeStart=null,defiant,defiantCloak,defiantStart=null;
  let yaw=-20*DEG,shuttleNext=7,beeNext=25,defiantNext=12,defiantVisits=0;
  const shuttleDuration=SHUTTLE_LAUNCH_SECONDS+SHUTTLE_FLIGHT_SECONDS,beeDuration=95;
  const fail=(e)=>{if(!disposed){message.hidden=false;message.textContent='No se ha podido cargar la escena 3D.';console.error(e);}};
@@ -239,7 +269,7 @@ export function mountScene(host){
  }
  observer=new ResizeObserver(layout);observer.observe(host);layout();
  const promises=[
-  load('ship').then(root=>{if(disposed)return;ship=normalizeModel(root,LENGTH.ship);shipPivot.add(ship.group);shipPivot.rotation.y=yaw;navigationLights=attachNavigationLights(root,shipPivot);navigationLights.update(reduce.matches?1.5:elapsed);}),
+  load('ship').then(root=>{if(disposed)return;ship=normalizeModel(root,LENGTH.ship);shipPivot.add(ship.group);shipPivot.rotation.y=yaw;registryWash=attachRegistryWash(root);navigationLights=attachNavigationLights(root,shipPivot);navigationLights.update(reduce.matches?1.5:elapsed);}),
   load('earth').then(root=>{if(disposed)return;earth=normalizeModel(tuneEarthMaterials(root),1);earthPivot=new THREE.Group();earthPivot.add(earth.group);scene.add(earthPivot);layout();}).catch(e=>console.warn('Tierra:',e))
  ];
  // Small, locally hosted NASA LROC color map; no GLB or external runtime request needed.
@@ -370,7 +400,7 @@ export function mountScene(host){
  frame=requestAnimationFrame(tick);
  return ()=>{
   disposed=true;cancelAnimationFrame(frame);observer?.disconnect();
-  defiantCloak?.dispose();navigationLights?.dispose();moon?.geometry.dispose();moon?.material.dispose();moonTexture?.dispose();
+  defiantCloak?.dispose();registryWash?.dispose();navigationLights?.dispose();moon?.geometry.dispose();moon?.material.dispose();moonTexture?.dispose();
   environment?.dispose();pmrem?.dispose();room?.dispose();renderer?.dispose();renderer?.domElement.remove();
  };
 }
