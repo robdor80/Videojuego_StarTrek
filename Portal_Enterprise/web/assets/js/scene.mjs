@@ -7,6 +7,7 @@ import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 const FILES={ship:'star_trek_online__uss_enterprise_d.glb',earth:'earth.glb',shuttle:'Lanzadera.glb',bee:'Workbee_Comprimido.glb'};
 const LENGTH={ship:641,shuttle:23.1,bee:8.5}; // Workbee length provisional.
 const DEG=Math.PI/180;
+const EARTH_ROTATION_DEG_PER_SEC=0.11;
 const MOON_EARTH_RATIO=0.2727; // Mean diameter ratio; separation is scenic, not astronomical.
 const eye=new THREE.Vector3(0,-Math.sin(7*DEG),Math.cos(7*DEG));
 const up=new THREE.Vector3(0,Math.cos(7*DEG),Math.sin(7*DEG));
@@ -58,6 +59,16 @@ function tuneEarthMaterials(root){
   if(obj.isMesh)obj.material=Array.isArray(obj.material)?obj.material.map(tune):tune(obj.material);
  });
  return root;
+}
+function makeMoonMaterial(texture){
+ // View-space illumination of the Moon alone, independent of the ship lighting.
+ const material=new THREE.MeshBasicMaterial({map:texture,color:0xbcbcbc});
+ material.onBeforeCompile=shader=>{
+  shader.vertexShader=shader.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vLunarNormal;').replace('#include <begin_vertex>','#include <begin_vertex>\nvLunarNormal=normalize(normalMatrix*normal);');
+  shader.fragmentShader=shader.fragmentShader.replace('#include <common>','#include <common>\nvarying vec3 vLunarNormal;').replace('#include <map_fragment>','#include <map_fragment>\nfloat lunarLight=dot(normalize(vLunarNormal),normalize(vec3(-0.65,0.55,0.65)));\ndiffuseColor.rgb*=0.20+0.78*smoothstep(-0.15,0.85,lunarLight);');
+ };
+ material.customProgramCacheKey=()=> 'lunar-directional-shade-v1';
+ return material;
 }
 export function mountScene(host){
  let disposed=false,frame=0,last=0,renderedAt=0,elapsed=0,renderer,pmrem,environment,room,observer;
@@ -113,7 +124,7 @@ export function mountScene(host){
  fetch(new URL('assets/textures/moon_2048.b64',document.baseURI)).then(r=>{if(!r.ok)throw Error('Textura lunar no disponible');return r.text();}).then(data=>new THREE.TextureLoader().loadAsync('data:image/jpeg;base64,'+data.trim())).then(texture=>{
   if(disposed){texture.dispose();return;}
   moonTexture=texture;texture.colorSpace=THREE.SRGBColorSpace;
-  moon=new THREE.Mesh(new THREE.SphereGeometry(1,48,32),new THREE.MeshStandardMaterial({map:texture,color:0xbcbcbc,roughness:1,metalness:0,envMapIntensity:0.25}));
+  moon=new THREE.Mesh(new THREE.SphereGeometry(1,48,32),makeMoonMaterial(texture));
   moon.rotation.y=-Math.PI/2;scene.add(moon);layout();
  }).catch(e=>console.warn('Luna:',e));
  // Start the large auxiliary download after the flagship has loaded.
@@ -166,7 +177,7 @@ export function mountScene(host){
   const dt=last?Math.min((now-last)/1000,.1):0;last=now;
   if(!document.hidden&&!reduce.matches){
    elapsed+=dt;yaw=(yaw+dt*1.35*DEG)%(2*Math.PI);
-   shipPivot.rotation.y=yaw;if(earth)earth.group.rotation.y=elapsed*0.55*DEG;
+   shipPivot.rotation.y=yaw;if(earth)earth.group.rotation.y=elapsed*EARTH_ROTATION_DEG_PER_SEC*DEG;
    shipPivot.updateMatrixWorld(true);
    const front=nearFront(yaw);
    if(front&&ship&&shuttle&&earth&&!shuttleStart&&elapsed>=shuttleNext)startShuttle();
