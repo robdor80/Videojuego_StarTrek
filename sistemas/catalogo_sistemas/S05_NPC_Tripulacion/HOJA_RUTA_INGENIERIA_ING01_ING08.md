@@ -14,8 +14,8 @@
 
 | Bloque | Objetivo | Entrega / estado |
 |---|---|---|
-| ING-01 | Equipos móviles de reparación e intervención: composición, dotación, rangos, tareas, movilidad, cobertura y mando técnico | [Ficha ING-01](./ING-01_EQUIPOS_MOVILES_REPARACION.md) remitida a análisis; dotación adicional propuesta, no ratificada |
-| ING-02 | Control de daños y emergencias técnicas: necesidades de respuesta, medios y refuerzo, compartir equipos cuando sea viable | Pendiente; no contar de nuevo los equipos ING-01 |
+| ING-01 | Equipos móviles de reparación e intervención: composición, dotación, rangos, tareas, movilidad, cobertura y mando técnico | [Ficha ING-01](./ING-01_EQUIPOS_MOVILES_REPARACION.md) remitida a análisis; dotación 6 por guardia / 36 aprobada por propietario; dictamen general pendiente |
+| ING-02 | Control de daños y emergencias técnicas: fuerza principal adicional propia, medios y refuerzos; colaboración de ING-01 sin doble recuento | Pendiente de desarrollo y dimensionamiento; no contar de nuevo los equipos ING-01 |
 | ING-03 | Mantenimiento preventivo y correctivo: programación, prioridades, carga, trabajos pendientes | Pendiente; aprovechar ING-01/02 y contratos existentes |
 | ING-04 | Especialistas técnicos por sistemas: cobertura profunda, conocimientos y cualificaciones; determinar cuáles ya están cubiertos | Pendiente |
 | ING-05 | Talleres, instalaciones, herramientas y repuestos: instalaciones existentes/compartidas, jugables/lógicas, acceso y capacidad | Pendiente; geometría condicionada |
