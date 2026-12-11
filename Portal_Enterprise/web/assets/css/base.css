@@ -135,3 +135,19 @@ details{margin:.5rem 0}summary{cursor:pointer;min-height:44px;padding:.5rem 0}.s
 @media(max-width:599px){.site-header{padding:1.2rem 1rem 1rem 3.65rem;min-height:76px}h1{font-size:clamp(.88rem,3.8vw,1.15rem);letter-spacing:.015em}.header-rule{margin:0 1rem}.menu-toggle{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;left:.6rem;top:.7rem;width:44px;height:44px;padding:8px;color:var(--accent);border:0;background:transparent;cursor:pointer}.menu-toggle span{height:2px;width:23px;background:currentColor;border-radius:1px}
 #primary-nav{display:none;align-items:stretch;flex-direction:column;gap:0;padding:.3rem 1.5rem .7rem}#primary-nav.is-open{display:flex}#primary-nav a{font-size:1rem;min-height:44px}main{padding:1rem}main.home{padding:0}.space,.space model-viewer{min-height:300px;height:65svh}.controls label{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Full viewport stage; header/menu stay above the canvas. */
+.site-top{position:relative;flex:none;z-index:10;background:#000}
+body:has(main.home){height:100vh;height:100dvh;min-height:0;overflow:hidden}
+main.home{width:100%;max-width:none;min-height:0;flex:1 1 0;overflow:hidden}
+main.home .space{position:relative;flex:1 1 0;width:100%;min-height:0;height:auto}
+.space-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;touch-action:auto}
+main.home .space model-viewer{position:absolute;inset:0;width:100%;max-width:none;height:100%;min-height:0;pointer-events:none}
+.scene-credits{position:absolute;bottom:.4rem;right:.7rem;z-index:2;color:#8da3b8;font-size:.72rem;text-align:right;max-width:min(90%,420px)}
+.scene-credits summary{min-height:0;padding:.3rem;list-style:none;opacity:.65}
+.scene-credits[open]{background:#090f18f5;padding:.5rem .7rem;border-radius:.35rem;text-align:left}
+.scene-credits p{margin:.25rem 0}
+@media(max-width:599px){
+ #primary-nav{position:absolute;top:100%;left:0;right:0;z-index:20;background:#000;border-bottom:1px solid var(--accent);box-shadow:0 12px 24px #000b;max-height:calc(100dvh - 85px);overflow-y:auto}
+ #primary-nav.is-open{display:flex}
+}
