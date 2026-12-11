@@ -723,11 +723,32 @@
       "uniform_colour_es": "granate",
       "uniform_division_id": "command",
       "rank_insignia_design": "three_gold_pips",
-      "transfer_and_uniform_decision_status": "AUTHOR_APPROVED_PENDING_GENERAL_RATIFICATION_NOT_RUNTIME",
+      "transfer_and_uniform_decision_status": "OWNER_DECISION_RATIFIED_BY_CONTROL_GENERAL_DESIGN_NOT_RUNTIME",
       "historical_experience_preserved": true
     },
     "technical_qualification_ids": "PENDING_MAPPING_NO_NEW_CORE_IDS",
-    "runtime_implemented": false
+    "runtime_implemented": false,
+    "functional_extension_ratifed": {
+      "status": "DESIGN_APPROVED_NOT_RUNTIME",
+      "date": "2026-12-11",
+      "scope": [
+        "executive_authority",
+        "mission_execution_coordination",
+        "department_management",
+        "personnel_management_and_F11_evidence",
+        "lawful_discipline",
+        "watch_and_relief_coordination",
+        "away_team_planning",
+        "briefings_and_reporting",
+        "personal_schedule_and_life",
+        "emergency_and_institutional_succession"
+      ],
+      "does_not_override_captains_reserved_decisions": true,
+      "does_not_grant_unrelated_clinical_or_technical_authority": true,
+      "does_not_replace_rotating_command_watch_without_real_handoff": true,
+      "no_mandatory_away_team_accompaniment": true,
+      "core_authoritative_state_unchanged": true
+    }
   },
   "initial_valhalla_command_design_intent": {
     "status": "AUTHOR_CHOICE_DOCUMENTARY_NOT_LIVE_ASSIGNMENT",
@@ -753,7 +774,7 @@
       "formal_transfer_from_operations_required": true,
       "uniform_colour_es": "granate",
       "actual_division_eligibility_validation_pending": true,
-      "decision_status": "AUTHOR_APPROVED_PENDING_GENERAL_RATIFICATION_NOT_RUNTIME"
+      "decision_status": "OWNER_DECISION_RATIFIED_BY_CONTROL_GENERAL_DESIGN_NOT_RUNTIME"
     },
     "later_player_captaincy_requires_separate_legitimate_transfer_and_no_two_concurrent_commanding_officers": true
   }
