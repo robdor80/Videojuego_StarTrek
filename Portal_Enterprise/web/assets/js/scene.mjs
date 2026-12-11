@@ -7,8 +7,8 @@ import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 const FILES={ship:'star_trek_online__uss_enterprise_d.glb',earth:'earth.glb',shuttle:'Lanzadera.glb',bee:'Workbee_Comprimido.glb'};
 const LENGTH={ship:641,shuttle:23.1,bee:8.5}; // Workbee length provisional.
 const DEG=Math.PI/180;
-const eye=new THREE.Vector3(0,-Math.sin(19*DEG),Math.cos(19*DEG));
-const up=new THREE.Vector3(0,Math.cos(19*DEG),Math.sin(19*DEG));
+const eye=new THREE.Vector3(0,-Math.sin(7*DEG),Math.cos(7*DEG));
+const up=new THREE.Vector3(0,Math.cos(7*DEG),Math.sin(7*DEG));
 const right=new THREE.Vector3(1,0,0);
 const screen=(x,y,z=0)=>right.clone().multiplyScalar(x).addScaledVector(up,y).addScaledVector(eye,z);
 const clamp=t=>Math.max(0,Math.min(1,t));
@@ -68,11 +68,11 @@ export function mountScene(host){
   renderer.setPixelRatio(Math.min(devicePixelRatio||1,mobile?1.5:2));
   renderer.setSize(w,h,false);camera.aspect=aspect;
   // Ensure the entire rotating hull stays visible, even in portrait.
-  const halfH=Math.max(mobile?690:590,(mobile?540:630)/aspect);
+  const halfH=Math.max(mobile?690:320,(mobile?540:600)/aspect);
   const distance=halfH/Math.tan(camera.fov*DEG/2);
   const halfW=halfH*aspect;
   camera.position.copy(eye).multiplyScalar(distance);camera.lookAt(0,0,0);camera.updateProjectionMatrix();
-  shipPivot.position.copy(screen(halfW*(mobile?0.10:0.23),halfH*(mobile?0.27:0.23)));
+  shipPivot.position.copy(screen(halfW*(mobile?0.10:0.18),halfH*(mobile?0.27:0.15)));
   // Decorative distant Earth: apparent diameter is controlled separately from near craft.
   const depth=distance*5.8,projection=depth/distance;
   earthRadius=Math.min(halfW*(mobile?0.86:0.78),halfH*(mobile?0.78:1.04))*projection;
