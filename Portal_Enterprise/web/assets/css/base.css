@@ -149,5 +149,6 @@ main.home .space model-viewer{position:absolute;inset:0;width:100%;max-width:non
 .scene-credits p{margin:.25rem 0}
 @media(max-width:599px){
  #primary-nav{position:absolute;top:100%;left:0;right:0;z-index:20;background:#000;border-bottom:1px solid var(--accent);box-shadow:0 12px 24px #000b;max-height:calc(100dvh - 85px);overflow-y:auto}
- #primary-nav.is-open{display:flex}
+ #primary-nav.is-open{display:flex;position:absolute;top:100%;left:0;right:0;z-index:20}
+ #primary-nav a{flex-shrink:0}
 }

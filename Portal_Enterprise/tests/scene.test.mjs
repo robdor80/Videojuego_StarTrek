@@ -120,6 +120,8 @@ for(const mobile of [false,true]){
 assert(html.includes('type="importmap"'));
 assert(css.includes('height:100dvh')&&css.includes('pointer-events:none'));
 assert(css.includes('#primary-nav{position:absolute;top:100%'));
+assert(css.includes('#primary-nav.is-open{display:flex;position:absolute;top:100%'));
+assert(html.includes('assets/css/base.css?v=5'));
 assert(app.includes('sceneCleanup?.()'));
 assert(scene.includes('Math.max(mobile?690:320,(mobile?540:600)/aspect)'));
 for(const [name,size] of [['star_trek_online__uss_enterprise_d.glb',13928924],['Lanzadera.glb',2531976],['Workbee_Comprimido.glb',8324700],['earth.glb',20361636],['realistic_earth_8k.glb',1691460]])assert.equal(statSync(new URL('../web/'+name,import.meta.url)).size,size);
