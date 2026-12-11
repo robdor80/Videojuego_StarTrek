@@ -212,3 +212,7 @@ Solicitar Control Maestro ratificar GDO-08 con **+0 plazas**, consolidación 148
 
 ## Dictamen final posterior (11/12/2026)
 [Control Maestro ratifica GDO-08](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7630693916): +0, cierre en diseño 8/8, 148 GDO y unión parcial 475 ratificados, no suficiencia efectiva. La [auditoría complementaria puente](./PUENTE_AUDITORIA_COMPLEMENTARIA_COBERTURA.md) propone posteriormente +3 RO como parte de A3 (+21 total), sin modificar censo aprobado ni funciones GDO hasta nuevo dictamen. No reabre el diseño funcional ni cuenta de nuevo los seis RO y seis RL existentes.
+
+
+### Conciliación posterior: dictamen de auditoría del puente (11/12/2026)
+[Control Maestro ratifica A3 +21](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7631260153), de los cuales +3 RO T SG corresponden a GDO. **GDO 151 ratificados: 60 R, 72 SG equipos, 4 agendas, 15 reservas (9 RO y 6 RL), 145 fuera del puente, 1 TC/36 T/33 TJ/81 A.** Los 9 RO se planifican tres por franja, 2–3 programados; RL intactos. El fixture GDO-07/08 de 148 conserva su valor histórico; no sumar los seis RO originales dos veces. Unión parcial 496 incluye 18 Mando adicionales. No reapertura de GDO ni garantía de suficiencia; sin cambio funcional. 

@@ -62,3 +62,7 @@ A3: **+9 RM tenientes comandantes mínimo de Mando**, habilitación plena MANDO;
 ## 7. Aceptación y secuencia
 
 Criterios futuros: verificar ciclo, no duplicación; pausas normales y alerta; baja instantánea y persistente por guardia; descanso y relevo nocturno; doble ausencia MANDO/OPS y pérdida RO; sucesión con superiores indisponibles; permiso de suplente técnico vs titular; bloqueo de origen crítico; capacidad compartida con Ingeniería y GDO; persistencia, retorno y actor visible coherentes; ausencia de medios y notificación de déficit. Anexo B aporta oráculos documentales, no pruebas runtime. Solicito dictamen de A3 (+21) o modificación expresa; cifras aprobadas 475 se conservan hasta entonces. Ingeniería complementaria solo tras dictamen; Seguridad después de ambos. No fusión, #274 intacta, sin workflows, CoreRPG, runtime, Codex/MSI.
+
+
+## Dictamen posterior de Control Maestro (11/12/2026)
+[Resolución](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7631260153): A3 +21 ratificada, 8 estaciones/48 titulares, 27 reservas específicas, 151 GDO (145 fuera), 18 Mando reserva, 291 ING, unión parcial 496. No suficiencia efectiva/N-2. Anexo B D civil jueves G1/G3 correcto; H comparación de baja del candidato realmente programado, no identidad ficticia. El intervalo de llegada supuesto no es SLA; QA debe priorizar continuidad ante incapacidad súbita. Ingeniería complementaria autorizada; rango jefe Seguridad no resuelto. [Expediente Ingeniería](./ING_AUDITORIA_COMPLEMENTARIA_COBERTURA.md) posterior propone +57, no ratificados.

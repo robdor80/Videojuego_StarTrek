@@ -227,3 +227,7 @@ Gestión de Operaciones siguiente autorizada según orden de desarrollo.
 ### Política de vestuario ratificada — 11/12/2026
 
 [Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Mostaza es uniforme reglamentario; conservar mono naranja para trabajos físicos de mantenimiento y reparación, protección según actividad; 291 plazas y cierre 8/8 intactos. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
+
+
+### Auditoría complementaria posterior a cierre funcional (11/12/2026)
+[Orden oficial](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7631260153), [auditoría](./ING_AUDITORIA_COMPLEMENTARIA_COBERTURA.md) y anexos. Censo vigente 291 y 24 reservas ratificados; A3 propone +57 netos (39 reserva y 18 daños), 348 condicionado; no modifica funciones ni censo aprobado hasta dictamen. La unión parcial vigente es 496 tras ratificación puente; propuesta 553. El calendario histórico de este documento conserva trazabilidad. 
