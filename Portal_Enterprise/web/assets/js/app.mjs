@@ -55,14 +55,14 @@ function viewBranches(){
  dialog.addEventListener('close',()=>{if(opener?.isConnected)opener.focus({preventScroll:true});opener=null;});
 }
 function branchPageMarkup(){
- return '<section class="branches-page" aria-label="Ramas y Proyecto Defiant"><div class="branch-grid">'+branchDepartments.map((b,bi)=>'<article class="branch-card branch-'+escape(b.id)+'"><h2 class="branch-heading">'+escape(b.label)+'</h2><div class="branch-chief"><span>'+escape(b.chiefTitle)+'</span><strong>'+escape(b.chief)+'</strong></div><ul class="branch-departments">'+b.departments.map((d,di)=>'<li><button type="button" class="department-trigger" data-department="'+bi+':'+di+'" aria-haspopup="dialog" aria-controls="department-dialog"><span>'+escape(d.label)+'</span><span class="department-chevron" aria-hidden="true">›</span></button></li>').join('')+'</ul></article>').join('')+'</div><dialog id="department-dialog" class="department-dialog" aria-labelledby="department-title"></dialog></section>';
+ return '<section class="branches-page" aria-label="Ramas y unidades especiales"><div class="branch-grid">'+branchDepartments.map((b,bi)=>'<article class="branch-card branch-'+escape(b.id)+'"><h2 class="branch-heading">'+escape(b.label)+'</h2><div class="branch-chief"><span>'+escape(b.chiefTitle)+'</span><strong>'+escape(b.chief)+'</strong></div><ul class="branch-departments">'+b.departments.map((d,di)=>'<li><button type="button" class="department-trigger" data-department="'+bi+':'+di+'" aria-haspopup="dialog" aria-controls="department-dialog"><span>'+escape(d.label)+'</span><span class="department-chevron" aria-hidden="true">›</span></button></li>').join('')+'</ul></article>').join('')+'</div><dialog id="department-dialog" class="department-dialog" aria-labelledby="department-title"></dialog></section>';
 }
 function departmentMarkup(b,d){
- return '<div class="department-modal-content"><header class="department-modal-header"><div><p>'+escape(b.label)+'</p><h2 id="department-title">Departamento de '+escape(d.label)+'</h2></div><button type="button" class="department-close" aria-label="Cerrar departamento">×</button></header><div class="department-modal-body">'+(d.detailPending?'<p>Servicios, especialidades y funciones pendientes de desarrollo en S05.</p>':d.pending?'<p>Pendiente de confirmar su existencia y funciones específicas.</p>':'<h3>Servicios, especialidades y funciones</h3><ul>'+d.items.map(item=>'<li>'+escape(item)+'</li>').join('')+'</ul>'+(d.orientative?'<p class="department-note">Funciones orientativas, sujetas a revisión posterior en S05.</p>':''))+'</div></div>';
+ return '<div class="department-modal-content"><header class="department-modal-header"><div><p>'+escape(b.label)+'</p><h2 id="department-title">Departamento de '+escape(d.label)+'</h2></div><button type="button" class="department-close" aria-label="Cerrar departamento">×</button></header><div class="department-modal-body">'+(d.detailPending?((d.unitChief&&b.unitChief?'<p><strong>Jefe de la unidad:</strong> '+escape(b.unitChief)+', bajo dependencia directa del Capitán de la Enterprise.</p>':'')+'<p>Servicios, especialidades y funciones pendientes de desarrollo en S05.</p>'):d.pending?'<p>Pendiente de confirmar su existencia y funciones específicas.</p>':'<h3>Servicios, especialidades y funciones</h3><ul>'+d.items.map(item=>'<li>'+escape(item)+'</li>').join('')+'</ul>'+(d.orientative?'<p class="department-note">Funciones orientativas, sujetas a revisión posterior en S05.</p>':''))+'</div></div>';
 }
 // Presentation scope: owner-provided department/function lists, 11/12/2026.
 // References: S05 PR #274 and #288; catalogue divisions_and_departments.json.
-// Three ordinary branches plus a separate special Defiant project; Marines remain independent.
+// Three ordinary branches plus the Defiant and Marines, separate special units under the captain.
 // Provisional names X/Y and orientative services do not ratify S05 design.
 const branchDepartments=[
   {
@@ -328,6 +328,47 @@ const branchDepartments=[
           "Traducción e interpretación.",
           "Gestión de transmisiones y señales de socorro."
         ]
+      }
+    ]
+  },
+  {
+    "id": "marines",
+    "label": "Marines",
+    "kind": "special-project",
+    "chiefTitle": "Mando directo del capitán",
+    "chief": "Vicealmirante William Riker",
+    "unitChief": "Comandante de los Marines",
+    "departments": [
+      {
+        "label": "Mando",
+        "detailPending": true,
+        "items": [],
+        "unitChief": true
+      },
+      {
+        "label": "Planificación de Operaciones",
+        "detailPending": true,
+        "items": []
+      },
+      {
+        "label": "Combate e Intervención",
+        "detailPending": true,
+        "items": []
+      },
+      {
+        "label": "Reconocimiento e Inteligencia",
+        "detailPending": true,
+        "items": []
+      },
+      {
+        "label": "Armamento y Equipamiento Táctico",
+        "detailPending": true,
+        "items": []
+      },
+      {
+        "label": "Formación y Entrenamiento",
+        "detailPending": true,
+        "items": []
       }
     ]
   }
