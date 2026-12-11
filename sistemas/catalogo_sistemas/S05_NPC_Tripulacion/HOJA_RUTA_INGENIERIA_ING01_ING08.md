@@ -20,7 +20,7 @@
 | ING-04 | Especialistas técnicos por sistemas e I+D aplicada | CERRADO EN DISEÑO: +0 servicio, +6 I+D dedicada, subtotal 264; política de astillero vigente; posible excepción menor reservada |
 | ING-05 | Talleres, instalaciones, herramientas y repuestos | CERRADO EN DISEÑO: +0 plazas; programa funcional y contraste S05 ratificados; capacidad y geometría pendientes |
 | ING-06 | Servicio General, refuerzos, descansos, relevos, bajas y contingencias | CERRADO EN DISEÑO: +24 reserva SG, 288 subtotal; capacidad efectiva pendiente |
-| ING-07 | Ayudantes y organización de jefatura | SIGUIENTE AUTORIZADO; aplicar orden específica al final |
+| ING-07 | Ayudantes y organización de jefatura | [Ficha ING-07](./ING-07_AYUDANTES_ORGANIZACION_JEFATURA.md) remitida para dictamen delegado: +3 ayudantes SG/agenda propuestos, 288 aprobados y 291 condicionado; apoyo sin mando paralelo; no iniciar ING-08 |
 | ING-08 | Conciliar plantilla única, organigrama, coberturas y tareas; cierre documental de Ingeniería | Pendiente |
 
 ## Método y control de alcance
