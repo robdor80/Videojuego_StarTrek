@@ -1,24 +1,606 @@
 {
   "schemaVersion": "0.1",
-  "catalogueVersion": "0.0.0",
-  "status": "empty",
+  "catalogueVersion": "0.1.0",
+  "status": "partial",
   "ship": {
     "id": "enterprise-d-valhalla",
     "label": "USS Enterprise NCC-1701-D"
   },
   "source": {
     "pr": 274,
-    "revision": null,
-    "reviewedAt": null
+    "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+    "reviewedAt": "2026-12-11"
   },
-  "branches": [],
-  "units": [],
-  "positions": [],
-  "staffingPools": [],
+  "branches": [
+    {
+      "id": "mando",
+      "label": "Mando",
+      "description": null,
+      "sources": [
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        }
+      ]
+    },
+    {
+      "id": "operaciones",
+      "label": "Operaciones",
+      "description": null,
+      "sources": [
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        }
+      ]
+    },
+    {
+      "id": "ciencias",
+      "label": "Ciencias",
+      "description": null,
+      "sources": [
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "puente",
+      "label": "Puente principal",
+      "kind": "department",
+      "branchId": null,
+      "parentUnitId": null,
+      "headPositionId": null,
+      "description": "Dependencia transversal. El oficial de MANDO ejerce autoridad operativa de guardia; no es una jefatura institucional permanente.",
+      "location": null,
+      "sources": [
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        }
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "id": "bridge-mando",
+      "label": "MANDO",
+      "unitId": "puente",
+      "branchId": "mando",
+      "reportsToPositionId": null,
+      "relations": [],
+      "minimumRank": "Teniente comandante",
+      "temporaryMinimumRank": "Teniente",
+      "qualifications": [
+        {
+          "id": "mando-q0",
+          "label": "Cualificación de mando del puente",
+          "requirement": "required",
+          "source": {
+            "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/PUESTO_01_MANDO.md",
+            "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+            "section": "§1–2"
+          }
+        }
+      ],
+      "temporaryQualifications": [
+        {
+          "id": "mando-temp",
+          "label": "Mando temporal; designación, aptitud y disponibilidad",
+          "requirement": "required",
+          "source": {
+            "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/PUESTO_01_MANDO.md",
+            "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+            "section": "§1–2"
+          }
+        }
+      ],
+      "duties": [
+        "Dirección operativa de la guardia"
+      ],
+      "schedule": {
+        "kind": "rotating",
+        "pattern": "3×3",
+        "source": {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§2–6"
+        }
+      },
+      "location": "Puente principal",
+      "sources": [
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/PUESTO_01_MANDO.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1–2"
+        },
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        }
+      ]
+    },
+    {
+      "id": "bridge-ops",
+      "label": "OPS",
+      "unitId": "puente",
+      "branchId": "operaciones",
+      "reportsToPositionId": null,
+      "relations": [
+        {
+          "type": "operational-watch",
+          "targetId": "bridge-mando"
+        }
+      ],
+      "minimumRank": "Teniente",
+      "temporaryMinimumRank": null,
+      "qualifications": [
+        {
+          "id": "ops-q0",
+          "label": "OPS",
+          "requirement": "required",
+          "source": {
+            "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/PUESTO_02_OPS.md",
+            "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+            "section": "§1–2"
+          }
+        },
+        {
+          "id": "ops-q1",
+          "label": "Habilitación de mando temporal",
+          "requirement": "required",
+          "source": {
+            "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/PUESTO_02_OPS.md",
+            "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+            "section": "§1–2"
+          }
+        }
+      ],
+      "temporaryQualifications": [],
+      "duties": [
+        "Coordinación operativa; segundo al mando habitual de la guardia"
+      ],
+      "schedule": {
+        "kind": "rotating",
+        "pattern": "3×3",
+        "source": {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§2–6"
+        }
+      },
+      "location": "Puente principal",
+      "sources": [
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/PUESTO_02_OPS.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1–2"
+        },
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        }
+      ]
+    },
+    {
+      "id": "bridge-conn",
+      "label": "CONN",
+      "unitId": "puente",
+      "branchId": "mando",
+      "reportsToPositionId": null,
+      "relations": [
+        {
+          "type": "operational-watch",
+          "targetId": "bridge-mando"
+        }
+      ],
+      "minimumRank": "Alférez",
+      "temporaryMinimumRank": null,
+      "qualifications": [
+        {
+          "id": "conn-q0",
+          "label": "Pilotaje y navegación; habilitación efectiva",
+          "requirement": "required",
+          "source": {
+            "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+            "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+            "section": "§1, 3 y acta de cierre"
+          }
+        }
+      ],
+      "temporaryQualifications": [],
+      "duties": [
+        "Pilotaje, navegación y maniobras"
+      ],
+      "schedule": {
+        "kind": "rotating",
+        "pattern": "3×3",
+        "source": {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§2–6"
+        }
+      },
+      "location": "Puente principal",
+      "sources": [
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        },
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        }
+      ]
+    },
+    {
+      "id": "bridge-tactica",
+      "label": "TÁCTICA",
+      "unitId": "puente",
+      "branchId": "operaciones",
+      "reportsToPositionId": null,
+      "relations": [
+        {
+          "type": "operational-watch",
+          "targetId": "bridge-mando"
+        }
+      ],
+      "minimumRank": "Teniente",
+      "temporaryMinimumRank": null,
+      "qualifications": [
+        {
+          "id": "tactica-q0",
+          "label": "Táctica",
+          "requirement": "required",
+          "source": {
+            "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+            "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+            "section": "§1, 3 y acta de cierre"
+          }
+        },
+        {
+          "id": "tactica-q1",
+          "label": "Seguridad",
+          "requirement": "required",
+          "source": {
+            "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+            "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+            "section": "§1, 3 y acta de cierre"
+          }
+        }
+      ],
+      "temporaryQualifications": [],
+      "duties": [
+        "Defensa, escudos y armamento"
+      ],
+      "schedule": {
+        "kind": "rotating",
+        "pattern": "3×3",
+        "source": {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§2–6"
+        }
+      },
+      "location": "Puente principal",
+      "sources": [
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        },
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        }
+      ]
+    },
+    {
+      "id": "bridge-comunicaciones",
+      "label": "COMUNICACIONES",
+      "unitId": "puente",
+      "branchId": "operaciones",
+      "reportsToPositionId": null,
+      "relations": [
+        {
+          "type": "operational-watch",
+          "targetId": "bridge-mando"
+        }
+      ],
+      "minimumRank": "Alférez",
+      "temporaryMinimumRank": null,
+      "qualifications": [
+        {
+          "id": "comunicaciones-q0",
+          "label": "Comunicaciones",
+          "requirement": "required",
+          "source": {
+            "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+            "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+            "section": "§1, 3 y acta de cierre"
+          }
+        }
+      ],
+      "temporaryQualifications": [],
+      "duties": [
+        "Comunicaciones internas y externas"
+      ],
+      "schedule": {
+        "kind": "rotating",
+        "pattern": "3×3",
+        "source": {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§2–6"
+        }
+      },
+      "location": "Puente principal",
+      "sources": [
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        },
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        }
+      ]
+    },
+    {
+      "id": "bridge-sensores",
+      "label": "SENSORES",
+      "unitId": "puente",
+      "branchId": "ciencias",
+      "reportsToPositionId": null,
+      "relations": [
+        {
+          "type": "operational-watch",
+          "targetId": "bridge-mando"
+        }
+      ],
+      "minimumRank": "Alférez",
+      "temporaryMinimumRank": null,
+      "qualifications": [
+        {
+          "id": "sensores-q0",
+          "label": "Sensores",
+          "requirement": "required",
+          "source": {
+            "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+            "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+            "section": "§1, 3 y acta de cierre"
+          }
+        }
+      ],
+      "temporaryQualifications": [],
+      "duties": [
+        "Detección, vigilancia y seguimiento"
+      ],
+      "schedule": {
+        "kind": "rotating",
+        "pattern": "3×3",
+        "source": {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§2–6"
+        }
+      },
+      "location": "Puente principal",
+      "sources": [
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        },
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        }
+      ]
+    },
+    {
+      "id": "bridge-ciencia",
+      "label": "CIENCIA",
+      "unitId": "puente",
+      "branchId": "ciencias",
+      "reportsToPositionId": null,
+      "relations": [
+        {
+          "type": "operational-watch",
+          "targetId": "bridge-mando"
+        }
+      ],
+      "minimumRank": "Teniente",
+      "temporaryMinimumRank": null,
+      "qualifications": [
+        {
+          "id": "ciencia-q0",
+          "label": "Cualificación científica vigente",
+          "requirement": "required",
+          "source": {
+            "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+            "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+            "section": "§1, 3 y acta de cierre"
+          }
+        },
+        {
+          "id": "ciencia-q1",
+          "label": "Experiencia pertinente acreditada y evaluación favorable",
+          "requirement": "required",
+          "source": {
+            "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+            "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+            "section": "§1, 3 y acta de cierre"
+          }
+        }
+      ],
+      "temporaryQualifications": [],
+      "duties": [
+        "Análisis e interpretación científica"
+      ],
+      "schedule": {
+        "kind": "rotating",
+        "pattern": "3×3",
+        "source": {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§2–6"
+        }
+      },
+      "location": "Puente principal",
+      "sources": [
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        },
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        }
+      ]
+    },
+    {
+      "id": "bridge-ingenieria",
+      "label": "INGENIERÍA",
+      "unitId": "puente",
+      "branchId": "operaciones",
+      "reportsToPositionId": null,
+      "relations": [
+        {
+          "type": "operational-watch",
+          "targetId": "bridge-mando"
+        }
+      ],
+      "minimumRank": "Teniente",
+      "temporaryMinimumRank": null,
+      "qualifications": [
+        {
+          "id": "ingenieria-q0",
+          "label": "Ingeniería profesional vigente",
+          "requirement": "required",
+          "source": {
+            "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/PUESTO_08_INGENIERIA.md",
+            "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+            "section": "§1–3"
+          }
+        },
+        {
+          "id": "ingenieria-q1",
+          "label": "Experiencia pertinente acreditada y evaluación favorable",
+          "requirement": "required",
+          "source": {
+            "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/PUESTO_08_INGENIERIA.md",
+            "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+            "section": "§1–3"
+          }
+        }
+      ],
+      "temporaryQualifications": [],
+      "duties": [
+        "Supervisión técnica y enlace con Ingeniería principal"
+      ],
+      "schedule": {
+        "kind": "rotating",
+        "pattern": "3×3",
+        "source": {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§2–6"
+        }
+      },
+      "location": "Puente principal",
+      "sources": [
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/PUESTO_08_INGENIERIA.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1–3"
+        },
+        {
+          "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+          "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+          "section": "§1, 3 y acta de cierre"
+        }
+      ]
+    }
+  ],
+  "staffingPools": [
+    {
+      "id": "puente-rotatorio",
+      "label": "Puente — dotación ordinaria",
+      "ownerUnitId": "puente",
+      "positionIds": [
+        "bridge-mando",
+        "bridge-ops",
+        "bridge-conn",
+        "bridge-tactica",
+        "bridge-comunicaciones",
+        "bridge-sensores",
+        "bridge-ciencia",
+        "bridge-ingenieria"
+      ],
+      "teamCount": 6,
+      "personsPerTeam": 8,
+      "simultaneousCount": 8,
+      "rosterCount": 48,
+      "formula": "8 × 6 = 48",
+      "source": {
+        "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+        "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+        "section": "§1, 3 y acta de cierre"
+      },
+      "notes": "No incluye capitán, primer oficial, consejero ni segundo oficial institucional; no certifica cobertura de ausencias."
+    }
+  ],
   "issues": [
     {
-      "id": "pending-ingest",
-      "message": "Pendiente de importar y cotejar S05 ratificado. Ninguna dotación registrada."
+      "id": "partial",
+      "message": "Importación inicial: ocho puestos rotatorios del puente. Otros departamentos y cargos institucionales aún no importados. No representa la dotación total de la nave."
+    }
+  ],
+  "commandSummary": [
+    {
+      "label": "Capitán",
+      "description": "Agenda propia. Ficha funcional general en revisión.",
+      "source": {
+        "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+        "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+        "section": "§1, 3 y acta de cierre"
+      }
+    },
+    {
+      "label": "Primer oficial",
+      "description": "Mínimo comandante de Mando. Agenda propia.",
+      "source": {
+        "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+        "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+        "section": "§1, 3 y acta de cierre"
+      }
+    },
+    {
+      "label": "Segundo oficial",
+      "description": "Jefe de Seguridad, condicionado a habilitación de mando, aptitud y disponibilidad. No equivale a OPS.",
+      "source": {
+        "path": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+        "revision": "a307dc752e57b3c75b1f2c0275da09e0563dc9e9",
+        "section": "§6"
+      }
     }
   ]
 }
