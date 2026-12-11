@@ -713,13 +713,18 @@
       "reports_to_initial_ship_commanding_officer": "william_t_riker",
       "historic_division_id": "operations",
       "ordinary_requirement_division_id": "command",
-      "division_change_or_explicit_owner_authorized_exception_required": true,
       "transfer_not_automatically_inferred": true,
-      "individual_division_exception_not_yet_approved": true,
-      "uniform_colour_and_insignia_decision_pending": true,
       "must_not_duplicate_ordinary_ops_station_holder": true,
       "appointment_requires_ship_in_service_personnel_order_current_qualifications_and_fitness": true,
-      "not_automatically_retained_as_player_first_officer_without_valid_appointment": true
+      "not_automatically_retained_as_player_first_officer_without_valid_appointment": true,
+      "intended_division_id": "command",
+      "formal_division_transfer_required": true,
+      "division_exception_required": false,
+      "uniform_colour_es": "granate",
+      "uniform_division_id": "command",
+      "rank_insignia_design": "three_gold_pips",
+      "transfer_and_uniform_decision_status": "AUTHOR_APPROVED_PENDING_GENERAL_RATIFICATION_NOT_RUNTIME",
+      "historical_experience_preserved": true
     },
     "technical_qualification_ids": "PENDING_MAPPING_NO_NEW_CORE_IDS",
     "runtime_implemented": false
@@ -744,7 +749,11 @@
       "character_name": "Data",
       "rank_id": "commander",
       "position_id": "first_officer",
-      "command_division_eligibility_pending": true
+      "intended_division_id": "command",
+      "formal_transfer_from_operations_required": true,
+      "uniform_colour_es": "granate",
+      "actual_division_eligibility_validation_pending": true,
+      "decision_status": "AUTHOR_APPROVED_PENDING_GENERAL_RATIFICATION_NOT_RUNTIME"
     },
     "later_player_captaincy_requires_separate_legitimate_transfer_and_no_two_concurrent_commanding_officers": true
   }
