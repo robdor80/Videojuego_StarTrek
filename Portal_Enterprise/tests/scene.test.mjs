@@ -3,6 +3,9 @@ import {readFileSync,statSync} from 'node:fs';
 const read=p=>readFileSync(new URL('../web/'+p,import.meta.url),'utf8');
 const scene=read('assets/js/scene.mjs'),app=read('assets/js/app.mjs'),html=read('index.html'),css=read('assets/css/base.css');
 assert(scene.includes('setDRACOLoader(draco)'));
+assert(scene.includes("earth:'realistic_earth_8k.glb'"));
+assert(app.includes('Shady Tex')&&app.includes('899b7a8202ed48f0a0903c33cb5501b6'));
+assert(app.includes('./scene.mjs?v=5')&&html.includes('assets/js/app.mjs?v=5'));
 assert(scene.includes('shipPivot.add(bee)'));
 assert(scene.includes('camera.position.clone().sub(p).dot(eye)'));
 assert(html.includes('type="importmap"'));
@@ -10,7 +13,7 @@ assert(css.includes('height:100dvh')&&css.includes('pointer-events:none'));
 assert(css.includes('#primary-nav{position:absolute;top:100%'));
 assert(app.includes('sceneCleanup?.()'));
 assert(scene.includes('Math.max(mobile?690:320,(mobile?540:600)/aspect)'));
-for(const [name,size] of [['star_trek_online__uss_enterprise_d.glb',13928924],['Lanzadera.glb',2531976],['Workbee_Comprimido.glb',8324700],['earth.glb',1155604]])assert.equal(statSync(new URL('../web/'+name,import.meta.url)).size,size);
+for(const [name,size] of [['star_trek_online__uss_enterprise_d.glb',13928924],['Lanzadera.glb',2531976],['Workbee_Comprimido.glb',8324700],['earth.glb',1155604],['realistic_earth_8k.glb',1691460]])assert.equal(statSync(new URL('../web/'+name,import.meta.url)).size,size);
 // Conservative yaw-independent hull bounds: horizontal disk and vertical interval.
 const angle=7*Math.PI/180,r=Math.hypot(641/2,641*33.538/46.146/2),y=641*10.226/46.146/2;
 assert(scene.includes('Math.sin(7*DEG)')&&scene.includes('Math.cos(7*DEG)'));
