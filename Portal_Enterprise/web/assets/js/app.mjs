@@ -13,15 +13,12 @@ function position(p){
 }
 function table(headers,rows){return '<div class="table-wrap" tabindex="0" role="region" aria-label="Tabla de consulta"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+escape(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+escape(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';}
 const sum=()=>data.staffingPools.reduce((n,p)=>n+(p.rosterCount??0),0);
-let viewerModule;
+let sceneCleanup,sceneGeneration=0;
 function viewHome(){
- main.innerHTML='<section class="space" aria-label="Vista exterior de la Enterprise"><model-viewer id="enterprise-model" src="star_trek_online__uss_enterprise_d.glb" alt="Modelo tridimensional de la USS Enterprise NCC-1701-D" camera-controls interaction-prompt="none" environment-image="neutral" exposure="1.1" camera-orbit="30deg 70deg auto" field-of-view="30deg" loading="eager" touch-action="pan-y"></model-viewer><p class="space-message" hidden role="status"></p></section>';
- const viewer=main.querySelector('model-viewer'), message=main.querySelector('.space-message');
- const showError=()=>{message.textContent='No se ha podido cargar el modelo 3D.';message.hidden=false;};
- viewer.addEventListener('error',showError);
- if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){viewer.setAttribute('auto-rotate','');viewer.setAttribute('rotation-per-second','5deg');}
- viewerModule??=import('https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js').catch(e=>{viewerModule=undefined;throw e;});
- viewerModule.catch(showError);
+ const generation=++sceneGeneration;
+ main.innerHTML='<section class="space" aria-label="Vista exterior de la Enterprise y la Tierra"><p class="space-message" hidden role="status"></p><details class="scene-credits"><summary>Créditos 3D</summary><p>Enterprise-D: <a href="https://sketchfab.com/3d-models/star-trek-online-uss-enterprise-d-595123c3348646a4a7e6871ebf0e9fae" target="_blank" rel="noopener">LoganRolphh</a> · CC BY 4.0.</p><p>Tierra: <a href="https://sketchfab.com/3d-models/earth-c2e4294c32ea4d8b850e152fc26aeeb4" target="_blank" rel="noopener">ABOD.ANIMATION</a> · CC BY 4.0.</p><p>Danube: <a href="https://sketchfab.com/3d-models/star-trek-danube-class-efc194b3d5f14a2e8718fe5bb7baee7a" target="_blank" rel="noopener">Wholock</a> · CC BY 4.0.</p><p><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Licencia CC BY 4.0</a>. Escala, iluminación y animación adaptadas a la escena.</p><p>Workbee: procedencia y licencia pendientes de documentar; geometría y texturas optimizadas.</p></details></section>';
+ const host=main.querySelector('.space');
+ import('./scene.mjs?v=4').then(({mountScene})=>{if(generation===sceneGeneration&&host.isConnected)sceneCleanup=mountScene(host);}).catch(e=>{if(generation!==sceneGeneration||!host.isConnected)return;const msg=host.querySelector('.space-message');msg.hidden=false;msg.textContent='No se ha podido cargar el motor 3D.';console.error(e);});
 }
 function viewCommand(){main.innerHTML='<h2>Mando superior</h2><p>Jerarquía institucional. No confundir con el mando de guardia.</p><div class="stack">'+data.commandSummary.map(x=>card(x.label,'<p>'+escape(x.description)+'</p>','mando')).join('')+'</div><h2 style="margin-top:1.5rem">Mando operativo del puente</h2>'+position(data.positions.find(p=>p.id==='bridge-mando'))+'<p>Los otros siete puestos están subordinados operativamente a MANDO cuando ejerce la guardia.</p>';}
 function viewBranches(){main.innerHTML='<h2>Ramas y dependencias</h2><p class="notice">El puente es transversal. Sus puestos pertenecen a distintas ramas; no se triplica su plantilla.</p><div class="grid">'+data.branches.map(b=>card(b.label,'<ul>'+data.positions.filter(p=>p.branchId===b.id).map(p=>'<li>'+escape(p.label)+'</li>').join('')+'</ul><a href="#puestos/'+b.id+'">Ver requisitos</a>',b.id)).join('')+'</div><h2 style="margin-top:1.5rem">Dependencias importadas</h2>'+data.units.map(u=>card(u.label,'<p>'+escape(u.description)+'</p>')).join('');}
@@ -44,6 +41,6 @@ menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='
 nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false);});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){setMenu(false);menu.focus();}});
 document.querySelector('.skip').addEventListener('click',e=>{e.preventDefault();main.focus();});
-function route(){const [name,arg]=location.hash.slice(1).split('/');const key=Object.hasOwn(views,name)?name:'inicio';document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+key)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});setMenu(false);main.classList.toggle('home',key==='inicio');if(key!=='inicio'&&!data){main.textContent='No se ha podido cargar el registro de la nave.';return;}views[key](arg);if(key!=='inicio')main.focus({preventScroll:true});}
+function route(){sceneGeneration++;sceneCleanup?.();sceneCleanup=undefined;const [name,arg]=location.hash.slice(1).split('/');const key=Object.hasOwn(views,name)?name:'inicio';document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+key)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});setMenu(false);main.classList.toggle('home',key==='inicio');if(key!=='inicio'&&!data){main.textContent='No se ha podido cargar el registro de la nave.';return;}views[key](arg);if(key!=='inicio')main.focus({preventScroll:true});}
 try{const response=await fetch('data/catalogue.json');if(!response.ok)throw new Error('HTTP '+response.status);data=await response.json();}catch(e){console.error(e);}
 window.addEventListener('hashchange',route);route();
