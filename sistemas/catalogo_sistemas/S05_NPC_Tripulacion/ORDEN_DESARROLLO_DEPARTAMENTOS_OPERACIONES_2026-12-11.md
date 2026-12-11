@@ -116,3 +116,8 @@ Por autorización del propietario, aplicar [hoja de ruta ING-01–ING-08](./HOJA
 ### GDO-01 — apertura remitida (11/12/2026)
 
 Autorización expresa del propietario. [Ficha jefe/organización](./GDO-01_ORGANIZACION_JEFE_DEPARTAMENTAL.md) y [hoja de ruta GDO-01–08](./HOJA_RUTA_GESTION_OPERACIONES_GDO01_GDO08.md) entregadas a Control Maestro. +1 jefe propuesto y seis OPS existentes de adscripción profesional propuesta, no modificar 291 ni 48. Megahangar obligatorio GDO-02/03 profundidad ALTA, preservar reparto de competencias y Defiant excluida. Siguiente GDO-02 solo tras dictamen; Seguridad después de cierre departamental. Sin implementación ni fusión.
+
+
+### Política de vestuario ratificada — 11/12/2026
+
+[Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Obligatorio en cada ficha de departamento y puesto: uniforme reglamentario y de trabajo/protección, por actividad; aplicar política vigente de vestuario. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
