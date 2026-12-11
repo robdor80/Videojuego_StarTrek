@@ -1,6 +1,6 @@
 # S05 — ING-06: Servicio General, reserva operativa, relevos y contingencias
 
-**Fecha:** 11/12/2026. **Estado:** propuesta de diseño remitida a Control Maestro General para dictamen delegado. ING-01–05 cerrados en diseño, 264 plazas aprobadas. Incremento neto **+24** propuesto; no ratificado ni implementado. No iniciar ING-07 hasta dictamen.
+**Fecha:** 11/12/2026. **Estado:** APROBADO Y CERRADO EN DISEÑO por Control Maestro General delegado. ING-01–06 cerrados en diseño; incremento neto **+24 ratificado**, subtotal 288. No implementado. ING-07 autorizado.
 **Ámbito:** USS Enterprise NCC-1701-D modernizada (Valhalla).
 **Base:** [orden ING-06 y hoja de ruta](./HOJA_RUTA_INGENIERIA_ING01_ING08.md), [turnos](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md), [puestos](./INGENIERIA_PRINCIPAL_PUESTOS_DE_GUARDIA.md), [ING-01](./ING-01_EQUIPOS_MOVILES_REPARACION.md), [ING-02](./ING-02_CONTROL_DANOS_EMERGENCIAS.md), [ING-03](./ING-03_MANTENIMIENTO_PREVENTIVO_CORRECTIVO.md), [ING-04A](./ING-04A_ESPECIALISTAS_MATRIZ_COBERTURA.md), [ING-04B](./ING-04B_ID_TECNOLOGICA_A_BORDO.md), [ING-05](./ING-05_TALLERES_INSTALACIONES_HERRAMIENTAS_REPUESTOS.md). Conservar [pendiente megahangar](./PENDIENTE_GESTION_OPERACIONES_MEGAHANGAR.md) para Gestión de Operaciones tras ING-08; no abrirlo aquí.
 
@@ -58,7 +58,7 @@ Opciones evaluadas:
 
 Se propone **+24 plazas netas** como reserva de Ingeniería SG fijo, para proteger la operación crítica y emergencias sin utilizar descansos sistemáticamente. La cifra se justifica por cuatro familias de sustitución, redundancia de calendario y demanda mínima de diseño; no por porcentaje canónico de plantilla. ING-08 reevalúa necesidad y suficiencia con inventario de cualificaciones/carga y medios, sin reducir automáticamente ni aprobar más por defecto. Control Maestro puede ratificar/corregir. No se crea octavo turno, nuevos equipos 3×3 ni jefatura de reserva.
 
-## 4. Reserva operativa propuesta (24 personas)
+## 4. Reserva operativa ratificada (24 personas)
 
 | Perfil por franja fija | Plazas por franja | Total 3 franjas | Rango mínimo propuesto | Cualificación/funciones |
 |---|---:|---:|---|---|
@@ -134,7 +134,7 @@ Hipótesis explícitas, no tasas de bajas, tiempos de tránsito, probabilidad ni
 | Falta de técnico de binomio y segundo de equipo de daños | 2 personas, ejemplo 4 h cada una solapadas | Dos R4 aptos o R4 más candidato compatible; si uno, no completar ambos. Priorizar emergencia, restringir trabajo a una persona solo si seguro/autorizado. No declarar equipo completo de 6 si falta perfil |
 | Baja de equipo ING-02 completo una semana | 5 jornadas-equipo perdidas en franja, 25 frente a 28 necesarias | Déficit 3 jornadas-equipo aun tras redistribuir; reserva de 5–6 personas no es equipo de 6 con los perfiles requeridos, y puede estar comprometida. Buscar sustitutos individualmente, reorganizar equipos, movilización extraordinaria justificada o cobertura degradada. No garantía de cuatro equipos diarios |
 | Baja simultánea de ambos R1 en una franja | Dos indisponibles, ejemplo 8 h | Reserva de dirección no efectiva; buscar habilitados de servicios sin desguarnecer, jefatura/interinidad válida según alcance; si no, comunicar limitación, no crear mando |
-| Mantenimiento Beta pierde equipo auxiliar por descanso | Trabajo diferible de 4 h, competencia avanzada necesaria | Reprogramar ventana, solicitar apoyo compatible; no convocar I+D o noche por defecto. Beta no garantiza especialidad auxiliar, Gamma no fija ING-03 |
+| Mantenimiento requiere especialidad auxiliar fuera de su disponibilidad programada | Trabajo diferible de 4 h, competencia avanzada necesaria | Reprogramar ventana, solicitar apoyo compatible; no convocar I+D o noche por defecto. El equipo auxiliar está adscrito a Alpha; Beta no dispone de equipo auxiliar propio, Gamma no fija ING-03 |
 | Tres averías ordinarias y cuatro frentes graves | Tres binomios ING-01 y cuatro equipos ING-02 comprometidos durante ventana hipotética de 4 h | Reserva solo si disponible, perfil y medios; no multiplicar equipos ni convertir cinco reservistas en equipo completo sin requisitos. Si nuevos frentes, repriorizar, escalar o aplazar |
 | Relevo con incidencia abierta y herramienta prestada | Trabajo atraviesa final de franja; duración restante desconocida | Transferir autoridad, progreso, custodia y riesgos sin reinicio; llegada efectiva, descanso y herramienta real; no doble reserva/consumo |
 | Saturación de taller/banco, Gamma sin administrativo | Cuatro posiciones comprometidas, una prueba bloquea recurso compartido; una reparación urgente adicional de 2 h hipotéticas | 01/03 coordinan retirada autorizada, preparación no es quinta posición ni banco libre equivale a plaza. Liberar seguro, usar alternativa compatible o aplazar/escalar; no asignar reserva si falta banco/medio/ruta. Si permiso especial no disponible, bloquear |
@@ -157,11 +157,18 @@ A contrastar en ING-08 y futura integración/arquitectura: distribución real de
 | Rotatorios Ingeniería (sala 42 + reactor 24 + puente 6 + ING-01 36) | 108 |
 | SG y agendas existentes (ING-02 114 + ING-03 35 + I+D 6 + jefe 1) | 156 |
 | **Subtotal aprobado ING-01–05** | **264** |
-| Reserva ING-06 propuesta, 8 por franja fija | **+24** |
-| **Subtotal condicionado** | **288** |
-| **Subtotal condicionado fuera del puente** | **282** |
-| SG/agenda condicionado | 180 |
+| Reserva ING-06 ratificada, 8 por franja fija | **+24** |
+| **Subtotal identificado** | **288** |
+| **Subtotal identificado fuera del puente** | **282** |
+| SG/agenda ratificado | 180 |
 
-Seis de puente siguen dentro de 48; no multiplicar reserva por seis ni contar sustitutos como nuevos titulares. Si se aprueba +24, mínimos nominales programados por franja antes de ausencias y agendas individuales: Alpha 55+5=60, Beta 51+5=56, Gamma 43+5=48. Incluyen personal de reserva programado, no libre; si sustituye una baja, el total efectivo disminuye por la ausencia, no sumar sustituto otra vez. No plantilla final ni suficiencia certificada.
+Seis de puente siguen dentro de 48; no multiplicar reserva por seis ni contar sustitutos como nuevos titulares. Con +24 ratificados, mínimos nominales programados por franja antes de ausencias y agendas individuales: Alpha 55+5=60, Beta 51+5=56, Gamma 43+5=48. Incluyen personal de reserva programado, no libre; si sustituye una baja, el total efectivo disminuye por la ausencia, no sumar sustituto otra vez. No plantilla final ni suficiencia certificada.
 
-**Petición a Control Maestro General:** ratificar o corregir +24, perfiles/rangos/horarios, agenda y cobertura de reserva, procedimiento de relevos, vacaciones/bajas, formación y movilización, escenarios y límites. 264 continúa base aprobada hasta dictamen; 288 condicionado. Pendientes habilitaciones individuales, capacidad de medios, geometría, carga y suficiencia; no decidir ayudantes ING-07 ni abrir Gestión de Operaciones/megahangar. Mantener 3×3, SG fijo ING-02, ING-03 A/B, I+D agenda, política de astillero, jerarquía y precedentes cerrados. No Codex/MSI, runtime, implementación, pruebas ni fusión; no autoaprobar ni iniciar ING-07.
+**Petición a Control Maestro General:** ratificar o corregir +24, perfiles/rangos/horarios, agenda y cobertura de reserva, procedimiento de relevos, vacaciones/bajas, formación y movilización, escenarios y límites. 288 es subtotal aprobado en diseño tras dictamen; 282 fuera del puente. Pendientes habilitaciones individuales, capacidad de medios, geometría, carga y suficiencia; no decidir ayudantes ING-07 ni abrir Gestión de Operaciones/megahangar. Mantener 3×3, SG fijo ING-02, ING-03 A/B, I+D agenda, política de astillero, jerarquía y precedentes cerrados. No Codex/MSI, runtime, implementación, pruebas ni fusión; ING-07 autorizado tras dictamen.
+
+
+### Resolución Control Maestro — ING-06 (11/12/2026)
+
+**Resolución vigente (11/12/2026): ING-06 APROBADO Y CERRADO EN DISEÑO por Control Maestro General delegado.** Ratificada reserva funcional +24 plazas SG fijo (8 por franja Alpha/Beta/Gamma, cinco jornadas de 8 h y descansos escalonados; 5–6 programados por franja antes de ausencias), 6 tenientes comandantes dirección/coordinación, 6 tenientes propulsión/reactor, 6 tenientes energía/general/vitales y 6 tenientes júnior intervención móvil/daños. Rango mínimo y habilitación individual, no licencia universal. Bajo Jefe de Ingeniería, asignación temporal bajo autoridad de servicio de destino, sin nueva jefatura ni cuarta rama operativa. Ratificados matriz, relevos, permisos, bajas, formación, descanso, movilización extraordinaria, restricciones y escenarios. Verificados calendario, 40 personas-jornada/franja, 960 horas-persona/semana nominales y márgenes aritméticos ING-02/03. 264 +24 = **288 efectivos identificados (282 fuera del puente); 108 rotatorios +180 SG/agenda**. Mínimos nominales Alpha 60, Beta 56, Gamma 48, sin agendas individuales ni ausencias, no reserva libre ni capacidad certificada. No contar sustitutos dos veces ni sacrificar descanso por rutina. Pendientes habilitaciones, carga, geometría, medios y suficiencia ING-08 y futura QA. Mantener 3×3, jerarquía, astillero y doble autorización; sin runtime ni fusión.
+
+ING-07 autorizado según hoja de ruta.
