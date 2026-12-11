@@ -110,3 +110,8 @@ No plantilla final ni garantía de suficiencia. ING-03 no se multiplica por seis
 ## 11. Resolución de Control Maestro
 
 **Resolución vigente (11/12/2026): ING-03 APROBADO Y CERRADO EN DISEÑO** por Control Maestro General en virtud de delegación expresa del propietario. Se ratifican 35 plazas de Servicio General: 32 en ocho equipos de cuatro (5 Alpha, 3 Beta, sin Gamma permanente) y tres de dirección/planificación; mínimos de 3 equipos Alpha y 2 Beta antes de ausencias, 1.280 horas-persona nominales semanales de intervención. Responsable mínimo teniente comandante, planificador teniente, seguimiento teniente júnior; responsable ING-03 par de 01 y coordinador ING-02, todos bajo Jefe de Ingeniería. Se ratifican composición, rangos, funciones, autonomía, horarios y cobertura programada sin cambios. Subtotal de Ingeniería 258 (252 fuera del puente), no plantilla definitiva; capacidad, especialidades, ventanas, geometría, medios, reservas y pruebas pendientes. ING-04 siguiente autorizado.
+
+
+### Política de vestuario ratificada — 11/12/2026
+
+[Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Mono naranja para mantenimiento y reparación física; personal de dirección/planificación reglamentario mostaza en actividad ordinaria; proteger según tarea. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
