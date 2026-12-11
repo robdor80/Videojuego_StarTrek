@@ -168,7 +168,8 @@
       "division_exception_required": false,
       "uniform_colour_es": "granate",
       "rank_insignia_design": "three_gold_pips",
-      "decision_status": "AUTHOR_APPROVED_PENDING_GENERAL_RATIFICATION_NOT_RUNTIME"
+      "decision_status": "OWNER_DECISION_RATIFIED_BY_CONTROL_GENERAL_DESIGN_NOT_RUNTIME",
+      "transfer_and_uniform_not_yet_realized_runtime": true
     },
     "actual_start_requires": [
       "valhalla_ship_operational_readiness",
