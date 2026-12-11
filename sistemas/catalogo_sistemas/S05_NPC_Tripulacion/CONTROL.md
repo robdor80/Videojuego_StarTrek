@@ -20,7 +20,7 @@
 - [Organización de turnos, guardias y Servicio General](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md): criterio organizativo aprobado por Control Maestro General según orden transmitida el 10/12/2026.
 - [Dimensionamiento del puente y criticidad dinámica](./DOTACION_PUENTE_Y_CRITICIDAD.md): ocho puestos y 48 profesionales rotatorios aprobados definitivamente por propietario y Control Maestro General; capitán, primer oficial y consejero/a excluidos del conteo.
 - [Contrato específico de Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json): diseño aprobado, no runtime.
-- [Cargo institucional — CONSEJERO DEL CAPITÁN](./CARGO_ESPECIAL_CONSEJERO.md): **redefinición acordada con el propietario y remitida a Control General**; opcional, mínimo comandante, cualquier división, libre designación y cese, asesor personal independiente; fuera de 8/48.
+- [Cargo institucional — CONSEJERO DEL CAPITÁN](./CARGO_ESPECIAL_CONSEJERO.md): **APROBADO EN DISEÑO por Control General**; opcional, mínimo comandante, cualquier división, libre designación y cese, asesor personal crítico e independiente; fuera de 8/48. Pendiente mapeo técnico del identificador clínico histórico.
 - [Cargo institucional — PRIMER OFICIAL](./CARGO_ESPECIAL_PRIMER_OFICIAL.md): **borrador para decisión**, fuera de 8/48; pendiente rango mínimo y alcance de funciones delegadas.
 - [Cargo institucional — CAPITÁN](./CARGO_ESPECIAL_CAPITAN.md): **borrador para decisión**, fuera de 8/48; pendiente confirmar rango/cualificación de mando de nave y nombramiento.
 - [Puesto 01 — MANDO](./PUESTO_01_MANDO.md): aprobado en diseño por Control Maestro General.
@@ -105,11 +105,13 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 
 | 11-12-2026 | Propietario y conversación S05 | Redefinir CONSEJERO DEL CAPITÁN como asesor personal opcional, mínimo comandante de cualquier división, libre designación/cese, facultades consultivas y delegadas, discrepancia sincera, confianza persistente y agenda propia. Sustituye el borrador psicológico sin eliminar atención sanitaria. | [Consejero](./CARGO_ESPECIAL_CONSEJERO.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Remitido para dictamen general; pendiente conciliación de identificador `counselor`, plaza única y transición entre capitanes. Primer Oficial y Capitán siguen borradores; sin runtime. |
 
+| 11-12-2026 | Control Maestro General | **CONSEJERO DEL CAPITÁN APROBADO EN DISEÑO**: asesor personal y opcional, un titular máximo por capitán/nave, mínimo comandante de cualquier división, nombramiento/cese por capitán competente; confianza y discrepancia honesta sin complacencia, consejo sobre materias conocidas con autoridad consultiva y delegaciones verificables. No suplanta al Primer Oficial, no entra en sucesión ni recibe autoridad médica/psicológica o accesos restringidos. Con cambio de capitán se requiere ratificación/renovación expresa por el sucesor si desea conservarlo. Identificador histórico `counselor` **pendiente conciliación técnica**, sin cambiar semántica global. | [Ficha Consejero](./CARGO_ESPECIAL_CONSEJERO.md) · [Política Valhalla](./enterprise_d_valhalla_bridge_watch_policy.v0.1.json) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | **1/3 cargos institucionales aprobados; PRIMER OFICIAL siguiente.** Ingeniería principal pospuesta; sin runtime. |
+
 ## Decisiones, bloqueos y próximos pasos
 
 - **Aprobado:** existencia y propósito conceptual S05, según su ficha oficial.
 - **Por comprobar:** componentes previos, pruebas, dependencias e integraciones reales; no asumir vacío ni finalización.
-- **Próximo paso:** Control Maestro General debe validar [CONSEJERO DEL CAPITÁN](./CARGO_ESPECIAL_CONSEJERO.md). Los ocho puestos rotatorios están aprobados en diseño. Tras visto bueno, revisar PRIMER OFICIAL y CAPITÁN por separado; después Ingeniería principal. Ninguno de los tres cargos cuenta entre las ocho estaciones/48 oficiales. Sin implementación.
+- **Próximo paso:** [CONSEJERO DEL CAPITÁN](./CARGO_ESPECIAL_CONSEJERO.md) **APROBADO EN DISEÑO**; revisar ahora [PRIMER OFICIAL](./CARGO_ESPECIAL_PRIMER_OFICIAL.md) y después [CAPITÁN](./CARGO_ESPECIAL_CAPITAN.md), ambos pendientes. **1/3 cargos institucionales aprobados**, además de 8/8 estaciones de puente. No cuentan entre las 48 plazas rotatorias. Ingeniería principal continúa pospuesta; sin implementación.
 - **Bloqueos:** UD-03.04–.06 y generador S21 pendientes; F05 con aceptación pendiente según registro consultado, adaptación de dotación Enterprise-D y representación física UE5 por integrar.
 
 ## Avisos al Control Maestro absoluto del videojuego
