@@ -1,6 +1,6 @@
 # S05 — ING-04B: investigación, desarrollo e innovación tecnológica a bordo
 
-**Fecha:** 11/12/2026. **Estado:** propuesta de diseño para dictamen de Control Maestro General conforme a delegación del propietario. Concepto I+D y doble autorización de mejora operativa aprobados expresamente; dotación, organización y solución de integración por ratificar. No implementado.
+**Fecha:** 11/12/2026. **Estado:** APROBADO Y CERRADO EN DISEÑO por Control Maestro General delegado (11/12/2026). Concepto I+D, doble autorización, dotación y organización ratificados bajo política vigente de astillero; posible excepción menor reservada al propietario. No implementado.
 **Ámbito:** Enterprise-D modernizada (Valhalla). Complementa [ING-04A matriz](./ING-04A_ESPECIALISTAS_MATRIZ_COBERTURA.md) y [orden I+D](./ING-04_ORDEN_AMPLIACION_ID_TECNOLOGICA.md).
 
 ## 1. Recuperación obligatoria del trabajo ya realizado
@@ -14,7 +14,7 @@ Se ha encontrado un antecedente directamente equivalente; **no crear otro sistem
 
 ING-04B aporta **consumidor profesional de B06 a bordo**, tareas, equipo, iniciativa, colaboración y decisiones del capitán. B06/LORE conservan reglas de evidencia y reforma. Reutilizar, no sustituir la historia previa.
 
-## 2. Organización: célula dedicada de seis personas (propuesta +6)
+## 2. Organización: célula dedicada de seis personas (ratificada +6)
 
 | Cargo | Rango mínimo propuesto | Personas | Función y cualificación |
 |---|---|---:|---|
@@ -30,7 +30,7 @@ Todos Operaciones/Ingeniería, Servicio General diurno o agenda propia, sin 3×3
 
 **Justificación de +6:** los 258 existentes tienen tareas de operación, emergencias, mantenimiento y dirección ya dimensionadas; reservarlos permanentemente a investigación reduciría capacidad aprobada. Célula pequeña con cinco perfiles complementarios y un responsable aporta continuidad, análisis multidisciplinar y verificación de propuestas; no constituye un laboratorio universal. Alternativa +0 mediante proyectos ocasionales compartidos es válida para ideas puntuales, pero competiría con trabajos esenciales y carecería de continuidad. No se requiere un equipo por tecnología, ni noches fijas, ni un segundo mando institucional; si no hay recursos/proyecto, no inventar descubrimientos para justificar efectivos. El incremento es una hipótesis razonada por la nueva función aprobada, no carga medida. Control General puede optar por menos, más o compartidos justificadamente.
 
-**Encaje propuesto:** célula de apoyo directo al Jefe de Ingeniería, con responsable de proyectos y dirección de sus seis plazas, no cuarta rama de mando operativo ni autoridad sobre 01/ING-02/ING-03. Las tres ramas ya aprobadas conservan sus competencias. El jefe prioriza trabajos dentro de delegación; Ciencias conserva su jefe y autoridad científica. Colaboración de especialistas de 258 mediante asignación explícita, agenda compatible y cobertura real; no cuentan como plaza nueva. No presupone que los seis puedan ejecutar simultáneamente proyecto, mantenimiento y guardia. No añadir responsable adicional en ING-07 por esta célula sin justificación.
+**Encaje aprobado en diseño:** célula de apoyo directo al Jefe de Ingeniería, con responsable de proyectos y dirección de sus seis plazas, no cuarta rama de mando operativo ni autoridad sobre 01/ING-02/ING-03. Las tres ramas ya aprobadas conservan sus competencias. El jefe prioriza trabajos dentro de delegación; Ciencias conserva su jefe y autoridad científica. Colaboración de especialistas de 258 mediante asignación explícita, agenda compatible y cobertura real; no cuentan como plaza nueva. No presupone que los seis puedan ejecutar simultáneamente proyecto, mantenimiento y guardia. No añadir responsable adicional en ING-07 por esta célula sin justificación.
 
 ## 3. Origen de proyectos y autonomía
 
@@ -135,11 +135,16 @@ Propuesta de fases futuras para evaluar (sin crear IDs ni modificar roadmap): 1 
 | Concepto | Personas únicas |
 |---|---:|
 | Base ratificada ING-01–03 y sala/reactor/puente/jefe | 258 |
-| Especialización de servicio ING-04A | +0 propuesto |
-| I+D dedicada ING-04B | +6 propuesto |
-| **Subtotal condicionado de Ingeniería** | **264** |
-| **Subtotal condicionado fuera del puente** | **258** |
+| Especialización de servicio ING-04A | +0 ratificado |
+| I+D dedicada ING-04B | +6 ratificado |
+| **Subtotal identificado de Ingeniería** | **264** |
+| **Subtotal identificado fuera del puente** | **258** |
 
-Seis ingenieros de puente siguen dentro de 48; no duplicarlos. No plantilla definitiva, no se multiplican seis de I+D por seis turnos. 258 permanece subtotal aprobado hasta dictamen. No contar colaboradores de Ciencias ni técnicos prestados como nuevas plazas. Dependencias ING-05 medios e instalaciones, ING-06 reserva/carga, ING-07 ayudantes, ING-08 conciliación; expediente Ciencias, B06/LORE-02 D, F11, INV-10, UD, CoreRPG, HOST/UE. Casos no ejecutados ni pruebas runtime, no uso Codex/MSI.
+Seis ingenieros de puente siguen dentro de 48; no duplicarlos. No plantilla definitiva, no se multiplican seis de I+D por seis turnos. 264 es subtotal aprobado en diseño tras dictamen (258 fuera del puente). No contar colaboradores de Ciencias ni técnicos prestados como nuevas plazas. Dependencias ING-05 medios e instalaciones, ING-06 reserva/carga, ING-07 ayudantes, ING-08 conciliación; expediente Ciencias, B06/LORE-02 D, F11, INV-10, UD, CoreRPG, HOST/UE. Casos no ejecutados ni pruebas runtime, no uso Codex/MSI.
 
-**Petición a Control General:** ratificar o corregir +0 de matriz y +6 célula, rangos, dirección, colaboración, autonomía, ciclo y doble autorización; resolver/elevar la cuestión reservada de adaptación menor a bordo versus ruta de astillero. Proponer transferencia genérica a CoreRPG únicamente tras dictamen e instrucción específica, sin abrir PR ni fase. No avanzar a ING-05 hasta cierre de ING-04. Mantener puente 8/48, turnos y tres ramas operativas; sin fusión ni implementación.
+**Petición a Control General:** ratificar o corregir +0 de matriz y +6 célula, rangos, dirección, colaboración, autonomía, ciclo y doble autorización; resolver/elevar la cuestión reservada de adaptación menor a bordo versus ruta de astillero. Proponer transferencia genérica a CoreRPG únicamente tras dictamen e instrucción específica, sin abrir PR ni fase. ING-04 cerrado en diseño bajo política vigente; ING-05 autorizado. Mantener puente 8/48, turnos y tres ramas operativas; sin fusión ni implementación.
+
+
+### Resolución de Control Maestro — ING-04 (11/12/2026)
+
+**Resolución vigente (11/12/2026): ING-04A/B APROBADOS Y CERRADOS EN DISEÑO por Control Maestro General delegado.** Matriz de 13 familias y +0 especialistas de servicio ratificados provisionalmente, sin certificar suficiencia individual ni cobertura efectiva; comprobaciones ING-06/08. Célula I+D +6 plazas SG/agenda propia ratificada (1 responsable mínimo teniente comandante, 4 tenientes, 1 teniente júnior), apoyo directo al Jefe de Ingeniería sin mando sobre las tres ramas operativas. Subtotal identificado 264 (258 fuera del puente). Investigación autónoma de NPC/jugador, colaboración Ciencias, ciclo de evidencia/prototipo/pruebas, doble autorización Capitán Y Flota, persistencia, autoría y reversión aprobados en diseño. Reutilizar LORE-02 D/B06 (18/18 COMPLETE_REFERENCE, no runtime). **Conservar instalación de reformas tecnológicas en astillero conforme a decisión autoral de 22/10/2026.** La eventual excepción para mejoras menores instalables a bordo queda reservada al propietario, no se presume aprobada y no bloquea ING-05 bajo política vigente. Recomendación favorable de transferencia portable a CoreRPG, condicionada a encargo específico y contraste de arquitectura; no nueva fase ni PR CoreRPG ahora. ING-05 autorizado: concretar medios/talleres, acceso, laboratorios y bancos de pruebas compartidos, capacidades de prototipo y verificación, distinguir instalación en astillero y trabajo a bordo; no inventar activos o certificar geometría. Mantener plantilla y jerarquía, sin runtime, Codex/MSI, pruebas ni fusión.
