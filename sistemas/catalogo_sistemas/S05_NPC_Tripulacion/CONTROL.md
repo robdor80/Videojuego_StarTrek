@@ -271,3 +271,8 @@ Gestión de Operaciones siguiente autorizada según orden de desarrollo.
 ### GDO-01 — apertura Gestión de Operaciones (11/12/2026)
 
 Propietario autoriza inicio. Ingeniería 8/8 cerrada, 291 plazas intactas. [GDO-01](./GDO-01_ORGANIZACION_JEFE_DEPARTAMENTAL.md) y [hoja de ruta GDO-01–08](./HOJA_RUTA_GESTION_OPERACIONES_GDO01_GDO08.md) remitidos a dictamen delegado, profundidad ALTA. +1 jefe departamental mínimo teniente comandante, SG/agenda propia, bajo Jefe de Ingeniería/Operaciones; interinidad propuesta teniente cualificado, sin segundo jefe permanente. Adscripción profesional propuesta de seis OPS existentes, ya incluidos en 48, sin cambiar puente ni autoridad de MANDO; subtotal identificado GDO 7 condicionado, incremento neto +1. Megahangar obligatorio GDO-02 dirección/control/plazas/tráfico y GDO-03 tierra/carga/pasajeros, Control de vuelo/Mando conserva vuelo/pilotos; Ingeniería técnica, Seguridad acceso, Comunicaciones canales. GDO-04 transportadores, GDO-05 aprovisionamiento/almacenes, GDO-06 apoyo a misiones, GDO-07 cobertura/refuerzos, GDO-08 cierre. Contratos y antecedentes recuperados, sin cotas/capacidad certificadas. No iniciar GDO-02 hasta dictamen, no Seguridad hasta cierre; Defiant independiente y fuera de megahangar, Operaciones → Defiant → Ciencias. Sin runtime, Codex/MSI, pruebas ni fusión.
+
+
+### Política de vestuario ratificada — 11/12/2026
+
+[Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Decisión autoral vigente de vestuario aplicable a todo S05; conservar mono naranja de mantenimiento y variante mostaza/negro para logística física. No reabrir Ingeniería ni ratificar GDO-01 por esta anotación. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
