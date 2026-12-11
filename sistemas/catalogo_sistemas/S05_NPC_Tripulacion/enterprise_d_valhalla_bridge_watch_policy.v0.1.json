@@ -685,7 +685,37 @@
       "CoreRPG"
     ],
     "runtime_implemented": false,
-    "no_second_medical_counselor_role_created_by_this_policy": true
+    "no_second_medical_counselor_role_created_by_this_policy": true,
+    "riker_may_personally_decide_whether_to_appoint_or_leave_vacant": true,
+    "riker_appointment_independent_of_xo_or_player_before_player_captaincy": true,
+    "npc_autonomous_appointment_motivation_proposal": {
+      "status": "PROPOSED_DESIGN_NOT_APPROVED_AS_ALGORITHM_NOT_RUNTIME",
+      "principle": "DELIBERATIVE_CHARACTER_DECISION_NOT_RANDOM_SLOT_FILLING",
+      "uses_existing_context": [
+        "personality",
+        "memory",
+        "trust_relationships",
+        "experience",
+        "current_mission_context",
+        "qualified_real_candidates",
+        "actual_availability"
+      ],
+      "allows": [
+        "keep_vacant_indefinitely",
+        "postpone",
+        "consult_existing_officers",
+        "propose_appointment",
+        "appoint_eligible_officer",
+        "dismiss_existing_advisor_when_valid"
+      ],
+      "only_actual_knowledge_and_authorized_actions": true,
+      "no_fixed_probability_or_magic_need_threshold": true,
+      "no_forced_appointment": true,
+      "no_invented_candidate_or_relation": true,
+      "player_captain_retains_manual_choice": true,
+      "authority_checked_by": "CoreRPG_F04_F11_S18",
+      "implementation_ref": "CARGO_ESPECIAL_CONSEJERO.md §11 bis"
+    }
   },
   "first_officer_institutional_policy": {
     "status": "DESIGN_APPROVED_NOT_RUNTIME",
@@ -763,8 +793,27 @@
       "captain_as_function_not_rank": true,
       "vice_admiral_insignia_recommended": true,
       "temporary_or_special_flag_officer_ship_assignment_requires_legitimate_starfleet_order": true,
-      "flag_command_narrative_justification": "PROJECT_VALHALLA_SPECIAL_ASSIGNMENT",
-      "final_captain_role_review_pending": true
+      "flag_command_narrative_justification": "EXPLICIT_REQUEST_BY_FLEET_ADMIRAL_JEAN_LUC_PICARD_FOR_PROJECT_VALHALLA",
+      "final_captain_role_review_pending": true,
+      "explicit_fleet_admiral_request_by": "Jean-Luc Picard",
+      "picard_rank_id": "fleet_admiral",
+      "picard_request_status": "OWNER_APPROVED_AUTHORIAL_LORE",
+      "captain_assignment_by_fleet_appointment_not_rank_reduction": true,
+      "command_role_title_es": "Capitán de la USS Enterprise NCC-1701-D",
+      "rank_remains": "vice_admiral",
+      "allowed_verbal_addresses_es": [
+        "Vicealmirante",
+        "Capitán"
+      ],
+      "allowed_verbal_addresses_do_not_change_rank_or_authority": true,
+      "vice_admiral_insignia_owner_approved": true,
+      "pip_count": 3,
+      "pip_color": "gold",
+      "common_pip_frame_color": "gold",
+      "frame_applies_to_three_pips_as_group": true,
+      "flag_officer_uniform_rank_preserved": true,
+      "pips_3d_asset_created": false,
+      "pips_3d_asset_spec_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/INSIGNIA_VICEALMIRANTE_RIKER.md"
     },
     "designated_initial_first_officer": {
       "character_name": "Data",
@@ -776,7 +825,9 @@
       "actual_division_eligibility_validation_pending": true,
       "decision_status": "OWNER_DECISION_RATIFIED_BY_CONTROL_GENERAL_DESIGN_NOT_RUNTIME"
     },
-    "later_player_captaincy_requires_separate_legitimate_transfer_and_no_two_concurrent_commanding_officers": true
+    "later_player_captaincy_requires_separate_legitimate_transfer_and_no_two_concurrent_commanding_officers": true,
+    "named_initial_command_is_valid_until_player_succeeds_via_legitimate_handoff": true,
+    "counselor_selection_decision_by_initial_npc_captain": "RIKER_AUTONOMOUS_OPTIONAL_WITH_VALID_APPOINTMENT"
   },
   "institutional_second_officer_policy": {
     "status": "DESIGN_APPROVED_NOT_RUNTIME",
@@ -810,6 +861,33 @@
     "bridge_command_assumption_requires_valid_orders_authority_verification_and_effective_handoff": true,
     "personnel_change_rechecks_second_officer_eligibility": true,
     "implementation_ref": "mundo/lore/federation/starfleet/command_structure/succession_rules.json",
+    "runtime_implemented": false
+  },
+  "captain_role_special_assignment_policy": {
+    "status": "OWNER_DECISIONS_APPROVED_DESIGN_NOT_FULL_CAPTAIN_ROLE_APPROVAL_NOT_RUNTIME",
+    "ship_id": "uss_enterprise_ncc_1701_d",
+    "initial_commanding_officer": "william_t_riker",
+    "current_rank_id": "vice_admiral",
+    "appointment_request_by": "Jean-Luc Picard",
+    "requesting_rank_id": "fleet_admiral",
+    "appointment_reason": "PROJECT_VALHALLA_SPECIAL_CAPTAINCY",
+    "captain_job_and_rank_are_separate": true,
+    "allowed_forms_of_address_es": [
+      "Vicealmirante",
+      "Capitán"
+    ],
+    "retains_flag_rank_and_uniform": true,
+    "vice_admiral_pips": {
+      "count": 3,
+      "material": "gold",
+      "common_frame": "gold",
+      "status": "REQUIRED_ASSET_NOT_CREATED",
+      "spec": "INSIGNIA_VICEALMIRANTE_RIKER.md"
+    },
+    "may_independently_appoint_personal_counselor_per_approved_rules": true,
+    "player_takes_over_only_after_valid_command_transfer": true,
+    "ship_not_active_in_2383_by_default": true,
+    "general_captain_professional_role_still_under_review": true,
     "runtime_implemented": false
   }
 }
