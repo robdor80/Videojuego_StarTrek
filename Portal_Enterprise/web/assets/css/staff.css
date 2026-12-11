@@ -51,11 +51,11 @@ main:has(.staff-page){width:min(100%,2100px);padding:clamp(.65rem,1.8vw,1.6rem);
 .staff-result-count{margin:.7rem 1rem;color:var(--muted)}
 .staff-result-path{margin:.15rem 1rem .5rem;font-size:.75rem;color:var(--muted);overflow-wrap:anywhere}
 .staff-more{display:block;min-height:44px;border:1px solid var(--staff-border);background:#172330;border-radius:.4rem;padding:.55rem .85rem;margin:.75rem}
-.staff-person{padding:1rem;overflow-wrap:anywhere}
-.staff-portrait{width:min(100%,142px);aspect-ratio:9/16;margin:0 auto .8rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;overflow:hidden;background:#101b28;border:1px solid var(--staff-border);border-radius:.6rem;color:var(--muted);text-align:center;font-size:.8rem}
+.staff-person{display:flow-root;padding:1rem;overflow-wrap:anywhere}
+.staff-portrait{float:right;width:min(42%,142px);aspect-ratio:9/16;margin:0 0 .8rem .85rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;overflow:hidden;background:#101b28;border:1px solid var(--staff-border);border-radius:.6rem;color:var(--muted);text-align:center;font-size:.8rem}
 .staff-portrait img{width:100%;height:100%;object-fit:cover}
 .staff-portrait svg{width:52px;fill:none;stroke:#71869b;stroke-width:2}
-.staff-person h3{text-align:center;margin:0 0 1rem;color:#fff}
+.staff-person h3{text-align:left;margin:0 0 .75rem;color:#fff}
 .staff-person dl{margin:0 0 1rem}
 .staff-person dl>div{border-bottom:1px solid #34485c77;padding:.5rem 0}
 .staff-person dt{font-size:.75rem;color:var(--muted)}

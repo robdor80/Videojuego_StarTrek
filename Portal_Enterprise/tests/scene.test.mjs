@@ -354,9 +354,18 @@ const staffCss=read('assets/css/staff.css'),staffUi=read('assets/js/staff-explor
 assert(staffCss.includes('grid-template-columns:minmax(0,25%) minmax(0,45%) minmax(0,30%)'));
 assert(staffCss.includes('flex:0 0 clamp(150px,48%,190px)'));
 assert(staffUi.includes('columns.scrollTo(')&&staffUi.includes('dialog.showModal()'));
-assert(html.includes('assets/css/staff.css?v=1'));
+assert(html.includes('assets/css/staff.css?v=2'));
 console.log('Dotación: 553 unique slots, 48 aliases, exact routes, assignment and responsive markup passed');
 
 assert.equal(staff.nodes.get('bridge').referenceCount,48);
 assert.equal(staff.nodes.get('bridge-reserves').children.length,4);
 assert(staffRow(staff.nodes.get('slot-ING-SALA-01-T1'),'slot-ING-SALA-01-T1').includes('Teniente comandante'));
+
+// Wikipedia-style dossier: natural text flow around the right-aligned portrait.
+assert(staffCss.includes('.staff-person{display:flow-root;'));
+assert(staffCss.includes('.staff-portrait{float:right;width:min(42%,142px);aspect-ratio:9/16;'));
+assert(staffCss.includes('.staff-person h3{text-align:left;'));
+assert(!staffCss.includes('.staff-person dl>div{display:flow-root'));
+const dossier=staffDetail(staff,staff.nodes.get('cargo-primer-oficial-person'));
+assert(dossier.indexOf('class="staff-portrait"')<dossier.indexOf('<dl>'));
+console.log('Dossier portrait text flow passed');
