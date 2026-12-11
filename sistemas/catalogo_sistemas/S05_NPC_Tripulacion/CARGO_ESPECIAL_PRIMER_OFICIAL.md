@@ -65,6 +65,10 @@ La agenda de Primer Oficial **no se encadena a turnos 1–6**; necesita descanso
 - El Jefe de Seguridad mantiene sus responsabilidades profesionales habituales. El Segundo Oficial no constituye una novena consola, una nueva plaza rotatoria ni otro NPC; es una **responsabilidad institucional adicional** vinculada a un empleo existente. El Consejero opcional no forma parte de esta sucesión.
 - Esta es una **política propia de la Enterprise-D modernizada**, no una modificación universal de la cadena de mando de Flota. El catálogo global `second_officer` y la secuencia ya existentes se mantienen intactos; el vínculo concreto se refleja en la política Valhalla. Ejecución CoreRPG/F04/F11/S18, verificaciones y pruebas pendientes.
 
+## 5 ter. Propuesta del propietario: presencia y toma verbal del puente por el Primer Oficial
+
+**PENDIENTE DE CONTROL GENERAL.** Cuando el Primer Oficial entre físicamente en el puente, se anuncia **«¡Oficial en el puente!»**. Esto **no** le otorga MANDO automáticamente. Si decide tomarlo, debe **declararlo expresamente al oficial de guardia**, autenticar su autoridad y culminar el relevo: el titular se aparta y permanece disponible para órdenes. La devolución se comunica también expresamente y se valida (ejemplo: «El puente es suyo, señor Rodríguez»). Si el capitán ya ejerce el mando, el Primer Oficial no lo desplaza por presencia ni por anuncio. Protocolo completo, ejemplos y límites en [entrada y relevo del puente](./PROTOCOLO_ENTRADA_Y_RELEVO_PUENTE.md); no altera la ficha XO ya ratificada ni su cargo institucional.
+
 ## 6. Agenda, tareas y vida de personaje
 
 Agenda mixta de reuniones con jefes, despacho, supervisión de entrenamiento, inspecciones, puente, comidas, ocio, relaciones sociales y descanso. Es un NPC persistente con personalidad y relaciones, no una figura fija junto al capitán. Puede convocar al jugador, entrevistarlo, felicitar, corregir, mediar profesionalmente y asignar misiones dentro de competencias, con consecuencias y memoria de las acciones reales.
