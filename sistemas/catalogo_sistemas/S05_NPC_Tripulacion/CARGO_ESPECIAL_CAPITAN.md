@@ -78,6 +78,14 @@ Se conserva literalmente el principio de [autoridad operativa de capitán](../..
 - Una ausencia de minutos del capitán **no deja el puente sin mando**, porque los ocho puestos y el oficial de guardia continúan activos. Si el capitán está indispuesto durante horas/días, se tramita continuidad institucional con el XO u otro sucesor válido; no es una baja de una de las 48 plazas.
 - La incapacidad médica acreditada puede apartar del servicio incluso al capitán según [autoridad médica específica](../../../mundo/lore/federation/starfleet/regulations/medical_command_authority.md); no confundirla con una recomendación del Consejero del Capitán ni permitir arbitrariedad de IA.
 
+## 5 bis. Propuesta del propietario: «Capitán en el puente» y relevo verbal (11/12/2026)
+
+**PROPUESTA A CONTROL GENERAL, NO RATIFICADA NI IMPLEMENTADA.** El usuario solicita una escena naval clásica: al entrar el capitán en el puente, una voz anuncia **«¡Capitán en el puente!»**. **El mero anuncio no transfiere MANDO**, que continúa en el oficial de guardia. Cuando el capitán desea ejercer temporalmente el mando operativo, expresa **«Tomo el mando de la nave, señor Rodríguez»** (apellido ilustrativo y dinámico). Tras verificación y relevo real, el oficial se aparta y **permanece disponible para órdenes**, sin abandonar su guardia o liberar una de las ocho plazas. Para devolverlo, el capitán dice **«El puente es suyo, señor Rodríguez»**, con devolución validada. Se aplica el mismo procedimiento al Primer Oficial, cambiando el anuncio de presencia por **«¡Oficial en el puente!»**, sujeto a revisión de la fórmula por posible ambigüedad.
+
+La expresión «tomo el mando de la nave» **no modifica la capitanía institucional**, sino la autoridad efectiva del puente. Una salida física del capitán **no debe dejar el puente sin mando**; la devolución se verifica explícitamente, incluso ante ausencia, relevo de turno o contingencia. El diálogo y la presentación se apoyan en F04/F05/S18/CoreRPG y el relevo verificado ya aprobado; **sin permisos nuevos inferidos de palabras**.
+
+[**Protocolo completo remitido para debate con Control General**](./PROTOCOLO_ENTRADA_Y_RELEVO_PUENTE.md).
+
 ## 6. Autonomía del capitán NPC y del jugador
 
 **Cuando sea NPC**, el capitán conserva sus obligaciones, puede establecer órdenes y delegaciones reales, reunirse, descansar, actuar en crisis y cumplir su agenda con continuidad aun sin el jugador presente; no actúa como un guion inmóvil esperando al jugador. Sus decisiones aplican contratos y límites reales.
