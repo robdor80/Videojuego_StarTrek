@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=11')&&html.includes('assets/js/app.mjs?v=11'));
+assert(app.includes('./scene.mjs?v=12')&&html.includes('assets/js/app.mjs?v=12'));
 // Verify navigation isolation and the pulse without requiring WebGL.
 const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
 const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
@@ -136,3 +136,31 @@ for(const [w,h] of [[2560,1440],[1280,720],[800,1100],[1100,800],[360,640],[1536
  assert(top<halfH&&bottom<halfH,'vertical '+w+'x'+h);
 }
 console.log('Scene assets, static contract and conservative framing passed; no WebGL test');
+
+// Defiant: isolated materials, timing, physical scale, shader hooks and responsive flight.
+const cloakSource=scene.slice(scene.indexOf('const DEFIANT_TRANSITION='),scene.indexOf('export function mountScene'));
+const cloak=new Function(cloakSource+'\nreturn {defiantReveal,defiantScreen,makeCloakMaterial,DEFIANT_CYCLE};')();
+assert.equal(cloak.DEFIANT_CYCLE,48);
+for(const [sec,expected] of [[-1,0],[0,0],[2,.5],[4,1],[24,1],[44,1],[46,.5],[48,0],[50,0]])assert.equal(cloak.defiantReveal(sec),expected);
+for(const mobile of [false,true])for(let i=0;i<=480;i++){
+ const sec=i/10,r=cloak.defiantReveal(sec),p=cloak.defiantScreen(sec,mobile);
+ assert(r>=0&&r<=1);
+ assert(p.x>0&&p.x<.75&&p.y<0&&p.y>-.8);
+}
+const originalCloak={clone(){return {...this};}};
+const cloakR={value:.5},cloakT={value:2},cloaked=cloak.makeCloakMaterial(originalCloak,cloakR,cloakT);
+assert.notEqual(cloaked,originalCloak);
+assert.equal(originalCloak.onBeforeCompile,undefined);
+const cloakShader={uniforms:{},vertexShader:'#include <common>\n#include <project_vertex>',fragmentShader:'#include <common>\n#include <opaque_fragment>'};
+cloaked.onBeforeCompile(cloakShader);
+assert.equal(cloakShader.uniforms.cloakReveal,cloakR);
+assert.equal(cloakShader.uniforms.cloakClock,cloakT);
+assert(cloakShader.vertexShader.includes('gl_Position.x+='));
+assert(cloakShader.fragmentShader.includes('mask>cloakReveal) discard'));
+assert(scene.includes('defiant:100')&&scene.includes('scene.add(defiant)'));
+assert(scene.includes('defiantCloak?.dispose()'));
+const defiantGLB=readFileSync(new URL('../web/star_trek_defiant_class.glb',import.meta.url));
+assert.equal(defiantGLB.toString('ascii',0,4),'glTF');
+assert.equal(defiantGLB.readUInt32LE(8),defiantGLB.length);
+assert(JSON.parse(defiantGLB.toString('utf8',20,20+defiantGLB.readUInt32LE(12))).meshes.length>0);
+console.log('Defiant timing, shader hooks and asset passed; visual WebGL acceptance pending');
