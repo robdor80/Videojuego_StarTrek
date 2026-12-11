@@ -158,3 +158,9 @@ main.home .space model-viewer{position:absolute;inset:0;width:100%;max-width:non
  .site-header h1{font-size:clamp(.65rem,3.25vw,1.1rem);letter-spacing:.015em}
  .site-header .title-name,.site-header .title-registry{display:block;white-space:nowrap}
 }
+
+/* Compact opaque menu on interior pages; home remains transparent. */
+@media(max-width:599px){
+ body:not(:has(main.home)) #primary-nav.is-open{left:.6rem;right:auto;width:max-content;max-width:calc(100% - 1.2rem);margin-top:.35rem;padding:.3rem 1rem .5rem;background:#000;border-radius:.75rem;box-shadow:0 6px 18px #0008}
+ body:not(:has(main.home)) #primary-nav a{text-shadow:none;white-space:normal}
+}
