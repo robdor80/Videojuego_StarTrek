@@ -1,3 +1,4 @@
+import {mountStaff} from './staff-explorer.mjs?v=1';
 import {roster,atCivil} from './roster.mjs';
 const main=document.querySelector('#main');
 const nav=document.querySelector('#primary-nav'), menu=document.querySelector('.menu-toggle');
@@ -444,7 +445,8 @@ function viewTurns(){main.innerHTML='<h2>Guardias y turnos</h2><p class="notice"
  function render(){if(!hour.value){document.querySelector('#guard-result').textContent='Selecciona una hora.';return;}const [h,m]=hour.value.split(':').map(Number);const a=atCivil(Number(day.value),h*60+m);const people=roster(a.day);document.querySelector('#guard-result').innerHTML=card('Guardia teórica en ese momento','<span class="metric">'+a.guard+' · Turno '+a.team+'</span><p>Día operativo D'+(a.day===0?'0 (anterior a D1)':a.day)+'. Guardia programada.</p>')+'<div class="grid" style="margin-top:.8rem">'+people.map(t=>card('Turno '+t.team,'<p>'+t.state+(t.team===a.team?' · De guardia ahora':'')+'</p>')).join('')+'</div>';}
  day.addEventListener('change',render);hour.addEventListener('input',render);render();
 }
-function viewStaff(){main.innerHTML='<h2>Dotación orgánica</h2><p class="notice">Subtotal parcial: '+sum()+' efectivos documentados. </p>'+table(['Unidad','Equipos','Por equipo','Simultáneos nominales','Plantilla'],data.staffingPools.map(p=>[p.label,p.teamCount,p.personsPerTeam,p.simultaneousCount,p.rosterCount]))+data.staffingPools.map(p=>card(p.label,'<p>'+escape(p.formula)+'</p><p>'+escape(p.notes)+'</p>')).join('');}
+let staffCleanup;
+function viewStaff(initial){staffCleanup=mountStaff(main,branchDepartments,initial?decodeURIComponent(initial):undefined);}
 function viewDepartments(){main.innerHTML='<h2>Departamentos</h2><div class="grid">'+data.units.map(u=>card(u.label,'<p>'+escape(u.description)+'</p><p><a href="#puestos">Consultar puestos</a></p>')).join('')+'</div><p><a href="#dotacion">Consultar dotación</a></p>';}
 function viewCrew(){main.innerHTML='<h2>Tripulación</h2><p class="muted">Próximamente.</p>';}
 const views={inicio:viewHome,mando:viewCommand,ramas:viewBranches,departamentos:viewDepartments,puestos:viewPositions,turnos:viewTurns,dotacion:viewStaff,tripulacion:viewCrew};
@@ -453,6 +455,6 @@ menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='
 nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false);});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){setMenu(false);menu.focus();}});
 document.querySelector('.skip').addEventListener('click',e=>{e.preventDefault();main.focus();});
-function route(){sceneGeneration++;sceneCleanup?.();sceneCleanup=undefined;const [name,arg]=location.hash.slice(1).split('/');const key=Object.hasOwn(views,name)?name:'inicio';document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+key)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});setMenu(false);main.classList.toggle('home',key==='inicio');if(key!=='inicio'&&!data){main.textContent='No se ha podido cargar el registro de la nave.';return;}views[key](arg);if(key!=='inicio')main.focus({preventScroll:true});}
+function route(){staffCleanup?.();staffCleanup=undefined;sceneGeneration++;sceneCleanup?.();sceneCleanup=undefined;const [name,arg]=location.hash.slice(1).split('/');const key=Object.hasOwn(views,name)?name:'inicio';document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+key)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});setMenu(false);main.classList.toggle('home',key==='inicio');if(key!=='inicio'&&!data){main.textContent='No se ha podido cargar el registro de la nave.';return;}views[key](arg);if(key!=='inicio')main.focus({preventScroll:true});}
 try{const response=await fetch('data/catalogue.json');if(!response.ok)throw new Error('HTTP '+response.status);data=await response.json();}catch(e){console.error(e);}
 window.addEventListener('hashchange',route);route();
