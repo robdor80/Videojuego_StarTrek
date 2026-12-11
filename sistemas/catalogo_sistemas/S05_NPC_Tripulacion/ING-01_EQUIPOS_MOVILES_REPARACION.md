@@ -53,7 +53,7 @@ Todas las funciones dependen de sistemas instalados y de estado real. Compartir 
 - Especialistas 02/04/05/06/07/09: apoyo técnico según sistema, sin doble asignación. Ingeniería del puente informa de capacidad/riesgo, OPS coordina recursos y prioridades operativas, MANDO decide prioridades superiores y CONN conserva navegación.
 - Seguridad/Medicina: control de zona, permisos, protección y asistencia según competencias; otros departamentos notifican anomalías, solicitan intervención y verifican funcionalidad cuando proceda. Gestión de Operaciones/logística conserva aprovisionamiento y coordinación según definición posterior; Ingeniería define necesidad técnica y utiliza material autorizado.
 
-El 01 pasaría de coordinar diez profesionales de sala/reactor a coordinar también tres responsables móviles y sus tres técnicos: 16 profesionales adicionales al propio 01 bajo su responsabilidad de guardia (10+6), con interlocución habitual por tres responsables de binomio y especialistas ya existentes. No alterar autoridad institucional o puestos aprobados. Este encaje es propuesta a validar, incluida capacidad de supervisión.
+El 01 pasaría de coordinar diez profesionales de sala/reactor a coordinar también tres responsables móviles y sus tres técnicos: 16 profesionales bajo su responsabilidad de guardia, además del propio 01 (10+6), con interlocución habitual por tres responsables de binomio y especialistas ya existentes. No alterar autoridad institucional o puestos aprobados. Este encaje es propuesta a validar, incluida capacidad de supervisión.
 
 ## 6. Flujo de trabajo y autonomía
 
@@ -75,7 +75,7 @@ Cada uno de los seis turnos comunes incluye tres binomios (6 efectivos), rota en
 
 Cobertura del servicio móvil 24/7, no presencia obligatoria en un puesto fijo. Inicio de guardia: novedades, trabajos, material y distribución; durante: intervenir, rondas justificadas, inspecciones, mantenimiento permitido, preparación y pausa cuando proceda; final: entrega de trabajos abiertos, verificación y comunicación de pendientes. Sin tareas ficticias, rondas repetidas por relleno ni disponibilidad permanente sin descanso. Pueden permanecer en zona técnica, taller o desplazarse según agenda y trabajo. El servicio no desaparece fuera de la escena del jugador.
 
-El 01 puede reordenar tareas dentro de directrices, interrumpir trabajo no urgente con parada segura y reasignación registrada. Mantener cobertura real: un equipo en reparación no está libre simultáneamente; tareas a dos requieren dos disponibles. Si falta un integrante, suplencia por profesional realmente cualificado y disponible, no duplicar turnos/puestos; si no hay, limitar alcance a tareas individuales seguras y elevar solicitud. No desvestir sala/reactor ni puente para cubrir por defecto. Las reservas de ING-06 se dimensionarán después y no se dan por disponibles ahora.
+El 01 puede reordenar tareas dentro de directrices, interrumpir trabajo no urgente con parada segura y reasignación registrada. Mantener cobertura real: un equipo en reparación no está libre simultáneamente; tareas a dos requieren dos disponibles. Si falta un integrante, suplencia por profesional realmente cualificado y disponible, no duplicar turnos/puestos; si no hay, limitar alcance a tareas individuales seguras y elevar solicitud. No desguarnecer sala/reactor ni puente para cubrir por defecto. Las reservas de ING-06 se dimensionarán después y no se dan por disponibles ahora.
 
 ## 8. Instalaciones, equipo y representación
 
