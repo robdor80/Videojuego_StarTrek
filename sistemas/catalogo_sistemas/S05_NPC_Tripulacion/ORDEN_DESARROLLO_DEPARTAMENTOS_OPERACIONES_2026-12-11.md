@@ -99,3 +99,8 @@ Por autorización del propietario, aplicar [hoja de ruta ING-01–ING-08](./HOJA
 ### Secuencia de desarrollo ratificada — Proyecto Especial Defiant
 
 **Orden expresa del propietario — secuencia obligatoria (11/12/2026):** terminar y cerrar en diseño los cinco departamentos de Operaciones (Ingeniería, Gestión de Operaciones, Seguridad, Táctica y Comunicaciones); inmediatamente después desarrollar y cerrar el Proyecto Especial Defiant (incluidos sus dos comandantes, tripulación naval, Sala de Control de Misiones, Marines, autoridad exclusiva de despliegue, misiones conjuntas/separadas y requisitos de instalaciones). **No iniciar Ciencias hasta el cierre en diseño del Proyecto Especial Defiant.** Mantenerlo como expediente independiente, fuera de las tres divisiones y de la plantilla ordinaria, sin adscribirlo a Mando ni al megahangar. La secuencia queda fijada: Operaciones → Proyecto Especial Defiant → Ciencias; Mando ordinario conserva su desarrollo posterior según encargo. No iniciar trabajo paralelo ahora ni alterar el estado de ING-06. Cierre documental y revisión por Control Maestro; geometría, implementación y QA posteriores, sin Codex/MSI ni fusión por esta anotación.
+
+
+### ING-08 — propuesta de cierre de Ingeniería (11/12/2026)
+
+[Expediente consolidado](./ING-08_CONSOLIDACION_CIERRE_INGENIERIA.md) entregado para resolución final delegada. 291 plazas ratificadas, +0 propuestas; mantener fronteras, dependencias y secuencia. Gestión de Operaciones, incluido megahangar con profundidad ALTA, solo podrá abrirse tras dictamen final de Ingeniería. No se inicia aquí. Defiant independiente después de Operaciones y antes de Ciencias; no fusionar ni implementar.
