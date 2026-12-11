@@ -67,7 +67,8 @@ Ejemplo: falta un oficial titular en la guardia Beta por enfermedad. El mando de
 - **MANDO de guardia:** relación institucional y posibilidad de asumir mando tras relevo; no desplazamiento automático.
 - **OPS:** recursos y sucesión temporal del puente, no identidad de segundo oficial institucional.
 - **Jefes de departamento:** supervisión organizativa sin apropiación técnica, médica, científica ni de seguridad.
-- **Consejero/a y Medicina:** apoyo profesional, protección de datos, aptitud real; sin confundir asesoramiento y licencia médica.
+- **Consejero del Capitán:** asesor personal opcional, no segundo Primer Oficial ni autoridad ejecutiva automática; colaboración dentro de competencias y delegaciones verificadas. Véase [ficha redefinida](./CARGO_ESPECIAL_CONSEJERO.md), pendiente de dictamen general.
+- **Medicina:** apoyo clínico, protección de datos y aptitud real; la atención psicológica no corresponde por defecto al Consejero del Capitán.
 - **F04/F05/F11 y CoreRPG:** cargos, delegaciones, órdenes, evaluación, agenda, persistencia. HOST/UE: representación autorizada.
 
 ## 8. Materias pendientes de aprobación
