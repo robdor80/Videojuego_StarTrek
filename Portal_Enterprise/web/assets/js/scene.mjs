@@ -4,8 +4,8 @@ import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {DRACOLoader} from 'three/addons/loaders/DRACOLoader.js';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 
-const FILES={ship:'star_trek_online__uss_enterprise_d.glb',earth:'earth.glb',shuttle:'Lanzadera.glb',bee:'Workbee_Comprimido.glb'};
-const LENGTH={ship:641,shuttle:23.1,bee:8.5}; // Workbee length provisional.
+const FILES={ship:'star_trek_online__uss_enterprise_d.glb',earth:'earth.glb',shuttle:'Lanzadera.glb',bee:'Workbee_Comprimido.glb',defiant:'star_trek_defiant_class.glb'};
+const LENGTH={ship:641,shuttle:23.1,bee:8.5,defiant:100}; // Workbee length provisional.
 const DEG=Math.PI/180;
 const EARTH_ROTATION_DEG_PER_SEC=0.11;
 const MOON_EARTH_RATIO=0.2727; // Mean diameter ratio; separation is scenic, not astronomical.
@@ -151,6 +151,47 @@ function makeMoonMaterial(texture){
  material.customProgramCacheKey=()=> 'lunar-directional-shade-v1';
  return material;
 }
+// Defiant: a fixed physical scale, independent of the flagship's rotating pivot.
+const DEFIANT_TRANSITION=4,DEFIANT_VISIBLE=40,DEFIANT_CYCLE=2*DEFIANT_TRANSITION+DEFIANT_VISIBLE;
+function defiantReveal(seconds){
+ const t=Math.max(0,Math.min(DEFIANT_CYCLE,seconds));
+ const p=Math.min(1,t/DEFIANT_TRANSITION,(DEFIANT_CYCLE-t)/DEFIANT_TRANSITION);
+ return p*p*(3-2*p);
+}
+function defiantScreen(seconds,mobile){
+ const p=Math.max(0,Math.min(1,seconds/DEFIANT_CYCLE));
+ return {x:(mobile?0.48:0.54)+(mobile?0.12:0.15)*p,y:(mobile?-0.48:-0.68)-0.055*p};
+}
+function makeCloakMaterial(source,reveal,clock){
+ const material=source.clone();
+ material.onBeforeCompile=shader=>{
+  shader.uniforms.cloakReveal=reveal;shader.uniforms.cloakClock=clock;
+  shader.vertexShader=shader.vertexShader.replace('#include <common>','#include <common>\nuniform float cloakReveal; uniform float cloakClock;')
+   .replace('#include <project_vertex>',`#include <project_vertex>
+    float warp=sin(clamp(cloakReveal,0.0,1.0)*3.14159265);
+    gl_Position.x+=gl_Position.w*0.009*warp*sin(mvPosition.y*0.22+cloakClock*7.0);
+    gl_Position.y+=gl_Position.w*0.003*warp*sin(mvPosition.x*0.18-cloakClock*5.0);`);
+  shader.fragmentShader=shader.fragmentShader.replace('#include <common>','#include <common>\nuniform float cloakReveal; uniform float cloakClock;')
+   .replace('#include <opaque_fragment>',`#include <opaque_fragment>
+    float warp=sin(clamp(cloakReveal,0.0,1.0)*3.14159265);
+    float bands=0.5+0.5*sin(gl_FragCoord.y*0.22+sin(gl_FragCoord.x*0.047+cloakClock*3.0)*2.1-cloakClock*8.0);
+    float grain=fract(52.9829189*fract(dot(floor(gl_FragCoord.xy),vec2(0.06711056,0.00583715))));
+    float mask=mix(grain,bands,0.38);
+    if(cloakReveal<0.99999 && mask>cloakReveal) discard;
+    gl_FragColor.rgb=mix(gl_FragColor.rgb,vec3(0.12,0.48,0.68),warp*pow(bands,5.0)*0.46);`);
+ };
+ material.customProgramCacheKey=()=> 'defiant-cloak-v12';
+ return material;
+}
+function attachDefiantCloak(root){
+ const reveal={value:0},clock={value:0},materials=new Map();
+ function clone(source){
+  if(!materials.has(source))materials.set(source,makeCloakMaterial(source,reveal,clock));
+  return materials.get(source);
+ }
+ root.traverse(obj=>{if(obj.isMesh&&obj.material)obj.material=Array.isArray(obj.material)?obj.material.map(clone):clone(obj.material);});
+ return {update(r,t){reveal.value=r;clock.value=t;},dispose(){for(const material of materials.values())material.dispose();}};
+}
 export function mountScene(host){
  let disposed=false,frame=0,last=0,renderedAt=0,elapsed=0,renderer,pmrem,environment,room,observer;
  const message=host.querySelector('.space-message');
@@ -158,8 +199,8 @@ export function mountScene(host){
  const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,1,150000);
  camera.up.copy(up);
  const shipPivot=new THREE.Group();scene.add(shipPivot);
- let ship,navigationLights,earth,moon,moonTexture,shuttle,bee,earthPivot,earthRadius=0,earthPosition=new THREE.Vector3(),shuttleStart=null,beeStart=null;
- let yaw=-20*DEG,shuttleNext=7,beeNext=25;
+ let ship,navigationLights,earth,moon,moonTexture,shuttle,bee,earthPivot,earthRadius=0,earthPosition=new THREE.Vector3(),shuttleStart=null,beeStart=null,defiant,defiantCloak,defiantStart=null;
+ let yaw=-20*DEG,shuttleNext=7,beeNext=25,defiantNext=12,defiantVisits=0;
  const shuttleDuration=SHUTTLE_LAUNCH_SECONDS+SHUTTLE_FLIGHT_SECONDS,beeDuration=95;
  const fail=(e)=>{if(!disposed){message.hidden=false;message.textContent='No se ha podido cargar la escena 3D.';console.error(e);}};
  try{
@@ -210,6 +251,30 @@ export function mountScene(host){
  }).catch(e=>console.warn('Luna:',e));
  // Start the large auxiliary download after the flagship has loaded.
  promises[0].then(()=>{if(disposed)return;load('shuttle').then(root=>{if(disposed)return;shuttle=normalizeModel(root,LENGTH.shuttle).group;shuttle.visible=false;scene.add(shuttle);}).catch(e=>console.warn('Lanzadera:',e));load('bee').then(root=>{if(disposed)return;bee=normalizeModel(root,LENGTH.bee).group;bee.visible=false;shipPivot.add(bee);}).catch(e=>console.warn('Workbee:',e));}).catch(fail);
+ // The model is loaded lazily, without blocking or changing the other craft.
+ promises[0].then(()=>{if(disposed)return;return load('defiant').then(root=>{
+  if(disposed)return;
+  defiant=normalizeModel(root,LENGTH.defiant).group;
+  defiantCloak=attachDefiantCloak(root);defiant.visible=false;scene.add(defiant);
+ }).catch(e=>console.warn('Defiant:',e));}).catch(()=>{});
+ function updateDefiant(){
+  if(!defiant)return;
+  if(defiantStart===null){
+   if(elapsed<defiantNext)return;
+   defiantStart=elapsed;defiantVisits++;
+  }
+  const seconds=elapsed-defiantStart;
+  if(seconds>=DEFIANT_CYCLE){
+   defiant.visible=false;defiantStart=null;defiantNext=elapsed+70+(defiantVisits%3)*15;return;
+  }
+  const q=defiantScreen(seconds,host.clientWidth<600);
+  const halfH=camera.position.dot(eye)*Math.tan(camera.fov*DEG/2);
+  defiant.position.copy(screen(q.x*halfH*camera.aspect,q.y*halfH));
+  defiant.rotation.y=(-32+seconds*0.55)*DEG;
+  defiant.rotation.x=-4*DEG;
+  const r=defiantReveal(seconds);
+  defiant.visible=r>0;defiantCloak.update(r,elapsed);
+ }
  function local(x,y,z){return anchor(ship,[x,y,z]);}
  function world(p){return shipPivot.localToWorld(p.clone());}
  function startShuttle(){
@@ -298,14 +363,15 @@ export function mountScene(host){
    const front=nearFront(yaw);
    if(front&&ship&&shuttle&&earth&&!shuttleStart&&elapsed>=shuttleNext)startShuttle();
    if(front&&ship&&bee&&beeStart===null&&elapsed>=beeNext){beeStart=elapsed;bee.visible=true;}
-   updateShuttle(dt);updateBee();
+   updateShuttle(dt);updateBee();updateDefiant();
   }
+  if(reduce.matches&&defiant)defiant.visible=false;
   if(now-renderedAt>=1000/30){renderer.render(scene,camera);renderedAt=now;}frame=requestAnimationFrame(tick);
  }
  frame=requestAnimationFrame(tick);
  return ()=>{
   disposed=true;cancelAnimationFrame(frame);observer?.disconnect();
-  navigationLights?.dispose();moon?.geometry.dispose();moon?.material.dispose();moonTexture?.dispose();
+  defiantCloak?.dispose();navigationLights?.dispose();moon?.geometry.dispose();moon?.material.dispose();moonTexture?.dispose();
   environment?.dispose();pmrem?.dispose();room?.dispose();renderer?.dispose();renderer?.domElement.remove();
  };
 }
