@@ -1,6 +1,6 @@
 # S05 — ING-05: talleres, instalaciones, herramientas y repuestos
 
-**Fecha:** 11/12/2026. **Estado:** dictamen preliminar favorable de Control Maestro; contraste independiente S05 favorable al programa funcional con ampliaciones acotadas §§4.1, 6.1 y 7.1 remitidas para cierre delegado. Propuesta de capacidades e instalaciones, no plano aprobado, no implementación ni aceptación visual. **Incremento de plantilla propuesto: +0.**
+**Fecha:** 11/12/2026. **Estado:** APROBADO Y CERRADO EN DISEÑO por Control Maestro General delegado, tras contraste independiente S05 de §§4.1, 6.1 y 7.1. Propuesta de capacidades e instalaciones, no plano aprobado, no implementación ni aceptación visual. **Incremento de plantilla ratificado: +0.**
 **Ámbito:** USS Enterprise NCC-1701-D modernizada (Valhalla), Galaxy Refit A2. PR #274.
 **Base:** [hoja de ruta](./HOJA_RUTA_INGENIERIA_ING01_ING08.md), [ING-01](./ING-01_EQUIPOS_MOVILES_REPARACION.md), [ING-02](./ING-02_CONTROL_DANOS_EMERGENCIAS.md), [ING-03](./ING-03_MANTENIMIENTO_PREVENTIVO_CORRECTIVO.md), [ING-04A](./ING-04A_ESPECIALISTAS_MATRIZ_COBERTURA.md), [ING-04B](./ING-04B_ID_TECNOLOGICA_A_BORDO.md).
 
@@ -117,7 +117,7 @@ La custodia física (quién vigila, prepara, entrega, recibe y verifica) no es p
 | Material / función | Responsable y actuación ordinaria | Ausencia, Gamma o contingencia |
 |---|---|---|
 | Política técnica, compatibilidad, restricciones y resolución de conflictos | Jefe de Ingeniería; responsables de las ramas aplican directrices en su ámbito | Titular legítimo/interino cuando proceda; asuntos reservados escalar a autoridad competente, no acceso por rango |
-| Herramientas, repuestos ordinarios y puntos de servicio de ING-01 | 01 autoriza dentro de su ámbito y de delegaciones vigentes; 03 comprueba necesidad/compatibilidad, disponibilidad y seguimiento; jefe de binomio retira/devuelve o designa miembro habilitado | 01/03 ya tienen cobertura de guardia 24 h. Acceso autorizado por identidad, orden, necesidad y condiciones, mediante punto técnico/almacén accesible; no exigir presencia física de 01/03 en mostrador. Si ausencia, relevo válido según fichas 01↔02, 03↔02 u otro habilitado, con cobertura de origen, nunca sustitución automática |
+| Herramientas, repuestos ordinarios y puntos de servicio de ING-01 | 01 autoriza dentro de su ámbito y de delegaciones vigentes; 03 comprueba necesidad/compatibilidad, disponibilidad y seguimiento; jefe de binomio retira/devuelve o designa miembro habilitado | 01/03 ya tienen cobertura de guardia 24 h. Acceso autorizado por identidad, orden, necesidad y condiciones, mediante punto técnico/almacén accesible; no exigir presencia física de 01/03 en mostrador. Si ausencia, relevo válido según fichas (01 por 02; 02↔03 cuando proceda) u otro habilitado, con cobertura de origen, nunca sustitución automática |
 | Material y herramientas para trabajo programado ING-03 | Responsable ING-03 planifica; oficial de planificación prepara necesidades/reservas; seguimiento verifica pendientes; responsable de equipo custodia material entregado | Fuera de horario, 01/03 coordinan necesidad técnica urgente dentro de su autoridad; no asumen por defecto dirección de ING-03, no liberan reservas ajenas sin autorización y no despiertan al planificador de rutina. Trabajo diferible espera; relevo excepcional autorizado y disponible |
 | Kits, depósitos y reserva de emergencia ING-02 | Coordinador efectivo ING-02 dirige disponibilidad y autoriza uso de su ámbito; cada jefe de equipo comprueba, retira y entrega material, registra condición y solicita reposición | Coordinador efectivo de cada franja, incluido Gamma; segundo coordinador programado/otro sustituto habilitado si existe y designado. Segundo del equipo puede asumir custodia por relevo válido. Si carencia real, aplicar contingencia y escalar sin doble mando ni crear custodio ficticio |
 | Prototipos, banco y recursos restringidos I+D | Responsable I+D controla asignación a proyectos y acceso autorizado; especialista de prototipos verifica medios y condición | Sin SG nocturno fijo: no acceso automático ni ensayo por estar libre el banco. Diferir o convocar excepcionalmente especialista autorizado; riesgo urgente se aísla según protocolo y se escala, no autoriza uso de prototipo |
@@ -200,7 +200,7 @@ Pruebas no ejecutadas. Comprobar inventario y capacidades de activos en MSI/Blen
 | Concepto | Profesionales únicos |
 |---|---:|
 | Base Ingeniería ratificada ING-01–04, sala/reactor, puente y jefe | 264 |
-| Incremento ING-05 propuesto | 0 |
+| Incremento ING-05 ratificado | 0 |
 | Subtotal de Ingeniería | 264 |
 | Subtotal fuera del puente | 258 |
 
@@ -214,3 +214,10 @@ Sin nuevo jefe de taller, almacenero, operario permanente de banco o personal de
 Revisada ficha íntegra contra ING-01–04, puestos 01/03, turnos y modelos de inventario/objeto/daño/mantenimiento. Dictamen independiente favorable **condicionado a comprobaciones futuras**: programa funcional y +0 provisional coherentes, sin justificación documental actual para añadir plazas ni rehacer instalaciones. Carencias detectadas en detalle (concurrencia real, custodia Gamma y reservas/préstamos, distribución y acceso alternativo) se completan exclusivamente en §§4.1, 6.1 y 7.1; no se modifican decisiones precedentes. Casos adicionales de aceptación futura, no ejecutados: saturación con banco que bloquea posición; preempción no segura; retirada Gamma sin administrativo; acceso restringido sin habilitado; préstamo abierto durante relevo/cancelación; depósito inaccesible y alternativa compartiendo bloqueo; cuatro/cinco equipos en demanda simultánea con un medio único; reposición después de consumo y guardado/carga. No duplicar disponibilidad ni certificar capacidad.
 
 **Remisión a Maestro para cierre definitivo:** ratificar o corregir las tres ampliaciones y +0, subtotal 264 (258 fuera del puente); geometría/ubicaciones/cotas/stocks, capacidad de medios, carga, reserva y cualificaciones quedan explícitamente pendientes de comprobación según ING-06/08 y arquitectura. Mantener astillero y doble autorización, ING-01–04 intactos. S05 no autoaprueba ING-05 ni inicia ING-06.
+
+
+### Resolución Control Maestro — ING-05 (11/12/2026)
+
+**Resolución vigente (11/12/2026): ING-05 APROBADO Y CERRADO EN DISEÑO por Control Maestro General delegado**, tras contraste independiente S05 de §§4.1, 6.1 y 7.1. Ratificados programa funcional, cuatro posiciones de taller como hipótesis inicial (sin contar preparación/banco como plazas adicionales), custodia y acceso controlado 24/7 por puestos existentes, depósitos distribuidos por riesgo y rutas alternativas, protección de reservas y logística trazable; +0 plazas, subtotal 264 (258 fuera del puente). No implica capacidad certificada ni planos definitivos. Pendientes geometría/ubicaciones/stock, capacidades, carga, concurrencia, cualificaciones, reservas y conciliación futura de préstamo/custodia y reserva por trabajo en contratos existentes. Mantener doble autorización y astillero. No reabrir ING-01–04 ni crear almacenero permanente por defecto.
+
+ING-06 siguiente autorizado según hoja de ruta.
