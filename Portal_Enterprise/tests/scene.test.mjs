@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=15'));
+assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=16'));
 // Verify navigation isolation and the pulse without requiring WebGL.
 const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
 const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
@@ -227,11 +227,12 @@ const command=new Function('escape','main',commandSource+'\nreturn {commandCards
 const commandHost={innerHTML:''};
 const commandView=command(s=>String(s),commandHost);
 assert.deepEqual(commandView.commandCards.map(o=>o.id),['first-officer','captain','second-officer']);
-assert.deepEqual(commandView.commandCards.map(o=>[o.gold,o.hollow]),[[3,0],[4,0],[2,1]]);
+assert.deepEqual(commandView.commandCards.map(o=>[o.gold,o.hollow]),[[3,0],[4,0],[3,0]]);
 commandView.viewCommand();
 assert.equal((commandHost.innerHTML.match(/<article class="command-card /g)||[]).length,3);
-assert.equal((commandHost.innerHTML.match(/class="rank-pip gold"/g)||[]).length,9);
-assert.equal((commandHost.innerHTML.match(/class="rank-pip hollow"/g)||[]).length,1);
+assert.equal((commandHost.innerHTML.match(/class="rank-pip gold"/g)||[]).length,10);
+assert.equal((commandHost.innerHTML.match(/class="rank-pip hollow"/g)||[]).length,0);
+assert.equal(commandView.commandCards.find(o=>o.id==='second-officer').rank,'Comandante');
 assert.equal((commandHost.innerHTML.match(/Retrato pendiente/g)||[]).length,3);
 assert(css.includes('grid-template-columns:repeat(3,minmax(0,1fr))'));
 assert(css.includes('.command-portrait{aspect-ratio:9/16'));
