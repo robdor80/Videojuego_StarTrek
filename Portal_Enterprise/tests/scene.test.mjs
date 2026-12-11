@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=14'));
+assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=15'));
 // Verify navigation isolation and the pulse without requiring WebGL.
 const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
 const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
@@ -121,7 +121,7 @@ assert(html.includes('type="importmap"'));
 assert(css.includes('height:100dvh')&&css.includes('pointer-events:none'));
 assert(css.includes('#primary-nav{position:absolute;top:100%'));
 assert(css.includes('#primary-nav.is-open{display:flex;position:absolute;top:100%'));
-assert(html.includes('assets/css/base.css?v=8'));
+assert(html.includes('assets/css/base.css?v=9'));
 assert(css.includes('body:not(:has(main.home)) #primary-nav.is-open{left:.6rem;right:auto;width:max-content;max-width:calc(100% - 1.2rem);margin-top:.35rem;padding:.3rem 1rem .5rem;background:#000;border-radius:.75rem;box-shadow:0 6px 18px #0008}'));
 assert(css.includes('body:not(:has(main.home)) #primary-nav a{text-shadow:none;white-space:normal}'));
 assert(html.includes('<span class="title-name">ORGANIGRAMA USS ENTERPRISE</span> <span class="title-registry">NCC-1701-D</span>'));
@@ -219,3 +219,21 @@ assert(washShader.fragmentShader.includes('smoothstep(0.12,0.65,-vRegistryNormal
 wash.dispose();
 assert(scene.includes('registryWash?.dispose()'));
 console.log('Ventral registry wash isolation and falloff passed; visual WebGL acceptance pending');
+
+
+// Command card order, insignia and rendering contract without WebGL.
+const commandSource=app.slice(app.indexOf('const commandCards='),app.indexOf('function viewBranches('));
+const command=new Function('escape','main',commandSource+'\nreturn {commandCards,commandCard,viewCommand};');
+const commandHost={innerHTML:''};
+const commandView=command(s=>String(s),commandHost);
+assert.deepEqual(commandView.commandCards.map(o=>o.id),['first-officer','captain','second-officer']);
+assert.deepEqual(commandView.commandCards.map(o=>[o.gold,o.hollow]),[[3,0],[4,0],[2,1]]);
+commandView.viewCommand();
+assert.equal((commandHost.innerHTML.match(/<article class="command-card /g)||[]).length,3);
+assert.equal((commandHost.innerHTML.match(/class="rank-pip gold"/g)||[]).length,9);
+assert.equal((commandHost.innerHTML.match(/class="rank-pip hollow"/g)||[]).length,1);
+assert.equal((commandHost.innerHTML.match(/Retrato pendiente/g)||[]).length,3);
+assert(css.includes('grid-template-columns:repeat(3,minmax(0,1fr))'));
+assert(css.includes('.command-portrait{aspect-ratio:9/16'));
+assert(css.includes('@media(max-width:599px){.command-grid{grid-template-columns:1fr'));
+console.log('Command cards layout and rank insignia passed');
