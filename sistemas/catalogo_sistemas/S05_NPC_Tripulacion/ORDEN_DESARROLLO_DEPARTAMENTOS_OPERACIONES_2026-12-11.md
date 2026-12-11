@@ -13,7 +13,7 @@ Referencias: [Jefe de Ingeniería](./CARGO_ESPECIAL_JEFE_INGENIERIA.md), [Primer
 | Orden | Departamento | Profundidad orientativa | Alcance de partida |
 |---|---|---|---|
 | 1 | Ingeniería | Muy alta | Completar lo ya iniciado: mantenimiento preventivo/correctivo, equipos móviles, daños, especialistas, talleres, cobertura adicional, ayudantes solo si se justifican y plantilla completa. |
-| 2 | Gestión de Operaciones | Media-alta | Coordinación de recursos, logística, suministros, servicios, necesidades y disponibilidad. Delimitar gestión orgánica frente a OPS del puente, Ingeniería y otros servicios. |
+| 2 | Gestión de Operaciones | Alta | Coordinación de recursos, logística, suministros, servicios, necesidades y disponibilidad. Delimitar gestión orgánica frente a OPS del puente, Ingeniería y otros servicios. |
 | 3 | Seguridad | Muy alta | Protección, vigilancia, patrullas, accesos, incidentes, detenciones, equipos de intervención e instalaciones útiles. Conservar al Jefe de Seguridad como Segundo Oficial institucional habilitado. |
 | 4 | Táctica | Alta | Preparación táctica, disponibilidad de armamento/defensas, formación y apoyo al combate; delimitar Seguridad, Ingeniería y mando del puente. |
 | 5 | Comunicaciones | Media | Comunicaciones internas y externas, subespacio, disponibilidad, incidencias y emergencias; determinar si necesita dependencias auxiliares o si bastan capacidades existentes. |
@@ -79,3 +79,8 @@ Por autorización del propietario, aplicar [hoja de ruta ING-01–ING-08](./HOJA
 ### Resolución vigente de Control Maestro — ING-04 (11/12/2026)
 
 **ING-04A/B cerrados en diseño por ratificación delegada.** +0 especialistas de servicio (condicionado a ING-06/08); +6 I+D dedicada (SG/agenda propia), célula de apoyo directo al Jefe de Ingeniería sin autoridad sobre las tres ramas operativas. Subtotal identificado 264 (258 fuera del puente). Investigación, pruebas, doble autorización Capitán y Flota, persistencia y reconocimiento ratificados en diseño. Mantener instalación de reformas tecnológicas en astillero conforme a LORE-02 D/B06; excepción de adaptación menor a bordo reservada al propietario, no aprobada. Recomendación favorable de estudiar transferencia portable a CoreRPG bajo encargo específico, sin crear fase ni PR en ese repositorio. ING-05 autorizado: medios de I+D, talleres, laboratorios, bancos de pruebas compartidos y capacidades reales; distinguir trabajo a bordo de instalación en astillero. No ejecución ni certificación funcional.
+
+
+### Pendiente aprobado para Gestión de Operaciones — megahangar (11/12/2026)
+
+[Orden de desarrollo futuro](./PENDIENTE_GESTION_OPERACIONES_MEGAHANGAR.md). El propietario acepta conservar la propuesta de megahangar bajo Gestión de Operaciones, con responsable propio y colaboración de Control de vuelo (Mando), Ingeniería, Seguridad y Comunicaciones; tráfico, despegues/aterrizajes, atraques compatibles, carga/descarga, mercancías, suministros y pasajeros, mantenimiento y actividad autónoma. Profundidad ALTA; desarrollar después de ING-08, no iniciar ahora ni fijar plantilla o geometría. **Propietario confirma autorización de ING-06**, conforme a orden vigente en hoja de ruta. Mantener secuencia y ratificación delegada.
