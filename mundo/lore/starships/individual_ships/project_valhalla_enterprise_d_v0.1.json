@@ -163,7 +163,12 @@
       "position_id": "first_officer",
       "historic_division_id": "operations",
       "ordinary_valhalla_xo_division_requirement": "command",
-      "division_change_or_express_exception_pending": true
+      "intended_division_id": "command",
+      "formal_transfer_from_operations_required": true,
+      "division_exception_required": false,
+      "uniform_colour_es": "granate",
+      "rank_insignia_design": "three_gold_pips",
+      "decision_status": "AUTHOR_APPROVED_PENDING_GENERAL_RATIFICATION_NOT_RUNTIME"
     },
     "actual_start_requires": [
       "valhalla_ship_operational_readiness",
