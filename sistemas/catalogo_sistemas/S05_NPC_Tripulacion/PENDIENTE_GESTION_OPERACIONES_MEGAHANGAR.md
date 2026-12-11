@@ -34,3 +34,8 @@ Recuperar distribución interior PR #265, inventario histórico de modelos y cen
 ### Incorporación a hoja de ruta activa (11/12/2026)
 
 Ingeniería cerrada 8/8 y Gestión de Operaciones autorizada por propietario. Esta orden se incorpora íntegramente a [GDO-01](./GDO-01_ORGANIZACION_JEFE_DEPARTAMENTAL.md) y [hoja de ruta GDO-01–08](./HOJA_RUTA_GESTION_OPERACIONES_GDO01_GDO08.md): GDO-02 dirección/centro/plazas/tráfico y GDO-03 tierra/carga/pasajeros, ambos profundidad ALTA. El detalle de puestos, efectivos, horarios, geometría, capacidades y protocolos sigue pendiente de sus bloques; no iniciar GDO-02 hasta dictamen favorable de GDO-01. No alterar Defiant ni reparto de competencias.
+
+
+### Política de vestuario ratificada — 11/12/2026
+
+[Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Controladores GO: reglamentario mostaza; logística física/carga/descarga: mono mostaza y negro. Control de vuelo adscrito a Mando conserva granate; colaboradores mantienen vestuario propio. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
