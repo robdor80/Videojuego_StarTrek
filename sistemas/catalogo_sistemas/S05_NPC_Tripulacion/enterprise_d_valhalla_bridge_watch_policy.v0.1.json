@@ -777,5 +777,39 @@
       "decision_status": "OWNER_DECISION_RATIFIED_BY_CONTROL_GENERAL_DESIGN_NOT_RUNTIME"
     },
     "later_player_captaincy_requires_separate_legitimate_transfer_and_no_two_concurrent_commanding_officers": true
+  },
+  "institutional_second_officer_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "scope": "VALHALLA_SPECIFIC",
+    "institutional_position_id": "second_officer",
+    "institutional_command_priority": 3,
+    "post_based_assignment": true,
+    "linked_unique_department_head_position_id": "chief_security_officer",
+    "position_holder_source": "CURRENT_VALID_INCUMBENT_OF_CHIEF_SECURITY_OFFICER",
+    "automatic_eligibility_when_valid_chief_security_appointment_and_requirements_met": true,
+    "no_individual_selection_at_each_absence": true,
+    "required_actual_command_qualification": "command_qualified_AND_APPLICABLE_SHIP_COMMAND_AUTHORIZATION",
+    "professional_experience_and_fitness_required": true,
+    "real_assignment_validity_required": true,
+    "qualified_chief_has_second_officer_duties_and_responsibilities": true,
+    "unqualified_or_unavailable_chief_does_not_inherit_effective_command": true,
+    "no_instant_promotion_rank_change_or_unrelated_permission": true,
+    "no_separate_second_officer_npc_or_new_console_created": true,
+    "security_head_remains_department_lead": true,
+    "security_head_on_bridge_tactical_console_only_if_qualified_available_and_appointed": true,
+    "security_coverage_required_if_department_head_assumes_command": true,
+    "institutional_succession_order": [
+      "commanding_officer",
+      "first_officer",
+      "second_officer",
+      "designated_qualified_successor"
+    ],
+    "fallback_if_unqualified_absent_incapacitated_or_conflict": "EXISTING_DESIGNATED_QUALIFIED_SUCCESSOR_PER_F04",
+    "no_ops_watch_holder_automatic_third_in_command": true,
+    "no_console_technical_relief_authority_change": true,
+    "bridge_command_assumption_requires_valid_orders_authority_verification_and_effective_handoff": true,
+    "personnel_change_rechecks_second_officer_eligibility": true,
+    "implementation_ref": "mundo/lore/federation/starfleet/command_structure/succession_rules.json",
+    "runtime_implemented": false
   }
 }
