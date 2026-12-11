@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=17'));
+assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=18'));
 // Verify navigation isolation and the pulse without requiring WebGL.
 const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
 const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
@@ -233,7 +233,11 @@ assert.equal((commandHost.innerHTML.match(/<article class="command-card /g)||[])
 assert.equal((commandHost.innerHTML.match(/class="rank-pip gold"/g)||[]).length,9);
 assert.equal((commandHost.innerHTML.match(/class="rank-pip hollow"/g)||[]).length,0);
 assert.equal(commandView.commandCards.find(o=>o.id==='second-officer').rank,'Comandante');
-assert.equal((commandHost.innerHTML.match(/Retrato pendiente/g)||[]).length,2);
+assert.equal((commandHost.innerHTML.match(/Retrato pendiente/g)||[]).length,1);
+assert.equal(commandView.commandCards[0].rank,'Comandante');
+assert.equal(commandView.commandCards[0].name,'Data');
+assert(commandHost.innerHTML.includes('src="assets/portraits/data.webp"'));
+assert.equal(readFileSync(new URL('../web/assets/portraits/data.webp',import.meta.url)).toString('ascii',0,4),'RIFF');
 assert.equal(commandView.commandCards[1].rank,'Vicealmirante');
 assert.equal(commandView.commandCards[1].name,'William Riker');
 assert.equal(commandView.commandCards[1].framed,true);
