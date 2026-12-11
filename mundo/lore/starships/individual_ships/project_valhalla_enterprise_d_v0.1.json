@@ -155,7 +155,22 @@
       "position_id": "commanding_officer",
       "rank_preserved_not_demoted_to_captain": true,
       "vice_admiral_insignia_and_uniform_recommended": true,
-      "flag_officer_ship_command_requires_specific_starfleet_appointment": true
+      "flag_officer_ship_command_requires_specific_starfleet_appointment": true,
+      "appointment_origin": "EXPRESS_REQUEST_BY_FLEET_ADMIRAL_JEAN_LUC_PICARD",
+      "appointment_origin_status": "OWNER_APPROVED_AUTHORIAL_LORE",
+      "captaincy_special_assignment": "USS Enterprise NCC-1701-D Project Valhalla",
+      "retains_vice_admiral_rank": true,
+      "forms_of_address_es": [
+        "Vicealmirante",
+        "Capitán"
+      ],
+      "uniform_and_insignia_owner_approved": true,
+      "insignia_description_es": "Tres pips dorados dentro de un marco dorado común",
+      "insignia_spec_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/INSIGNIA_VICEALMIRANTE_RIKER.md",
+      "insignia_3d_created": false,
+      "may_choose_to_appoint_optional_captains_personal_advisor": true,
+      "captaincy_ends_when_player_validly_assumes_institutional_command": true,
+      "active_appointment_still_pending_until_ship_service": true
     },
     "first_officer": {
       "name": "Data",
@@ -178,6 +193,15 @@
       "command_effective_handoff"
     ],
     "later_player_captaincy_requires_explicit_succession_and_riker_reassignment": true,
-    "reference": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/enterprise_d_valhalla_bridge_watch_policy.v0.1.json"
+    "reference": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/enterprise_d_valhalla_bridge_watch_policy.v0.1.json",
+    "counselor_appointment_by_riker": {
+      "status": "OWNER_APPROVED_PERMISSION_DESIGN_NOT_AUTOMATED",
+      "optional": true,
+      "may_keep_vacant_indefinitely": true,
+      "max_current_personal_advisors": 1,
+      "personality_memory_and_relationship_based_npc_decision": "PROPOSED_NOT_FINALIZED",
+      "not_preassigned_in_lore": true,
+      "nomination_requires_real_qualified_available_character_and_authority": true
+    }
   }
 }
