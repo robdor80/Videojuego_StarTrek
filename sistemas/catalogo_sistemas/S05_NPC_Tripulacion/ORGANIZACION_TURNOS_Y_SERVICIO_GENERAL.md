@@ -61,7 +61,7 @@ El Servicio General se suma al turno activo: si el Turno 3 está de mañana, coi
 
 Capitán, primer oficial y consejera son ejemplos de agenda propia, sin turno rotatorio fijo. Los especialistas pueden ser rotatorios o de Servicio General según su destino y necesidades. Un especialista destinado a un laboratorio, Ingeniería o comunicaciones puede acudir al puente por orden o necesidad y regresar a su puesto. No se crea una identidad adicional para cada consola auxiliar.
 
-El Servicio General no es una reserva ilimitada ni disponibilidad permanente. Cualquier refuerzo o sustitución requiere cualificación, disponibilidad real y compatibilidad temporal; no se contabiliza dos veces a la misma persona. La cobertura ordinaria esencial corresponde a los seis turnos, sin depender sistemáticamente de que el Servicio General interrumpa sus descansos.
+El Servicio General no es una reserva ilimitada ni disponibilidad permanente. Cualquier refuerzo o sustitución requiere cualificación, disponibilidad real y compatibilidad temporal; no se contabiliza dos veces a la misma persona. Como regla general, la cobertura ordinaria esencial corresponde a los seis turnos, sin depender sistemáticamente de que el Servicio General interrumpa sus descansos. **Excepción expresa aprobada para Valhalla (11/12/2026): ING-02 Control de Daños y Emergencias Técnicas presta cobertura ordinaria crítica 24/7 mediante Servicio General de franjas fijas Alpha/Beta/Gamma y descansos escalonados (114 plazas, mínimo planificado 25 por franja antes de ausencias).** No altera el 3×3 del puente, Ingeniería Principal ni ING-01. Consultar [ING-02](./ING-02_CONTROL_DANOS_EMERGENCIAS.md); reservas y bajas pendientes de ING-06.
 
 ## 5. Dimensionamiento del personal
 
