@@ -124,3 +124,8 @@ La idoneidad cuantitativa deberá contrastarse con concurrencia real de incidenc
 Incremento de dotación +36 aprobado por el propietario (18 responsables de binomio mínimo teniente júnior y 18 técnicos mínimo alférez, sin imponer rango superior máximo). No se duplica 01, 03, jefe, personal de reactor ni puente. No computar los mismos binomios de nuevo en ING-02/03/04 por realizar otra función. No es plantilla definitiva ni cobertura de ausencias acreditada.
 
 **Petición a Control Maestro General:** analizar y ratificar la dotación y alcance ordinario ya aprobados por el propietario (tres binomios de dos, 36 plazas adicionales), composición y rangos, familias de referencia, mando 01 y apoyo 03, capacidad/limitaciones, trabajo móvil 24/7, coordinación, autonomía y suplencias; cualquier modificación de la dotación deberá justificarse y someterse a decisión del propietario. ING-02 dimensionará separadamente la fuerza principal de respuesta a daños graves. Pendientes: evaluación carga/tránsito y geometría, equipos de emergencia ING-02, mantenimiento, especialistas, talleres, medios, reservas y ayudantes; integración y pruebas runtime. Sin Codex, MSI, modificación de CoreRPG, implementación ni fusión. Tras dictamen de ING-01, desarrollar ING-02.
+
+
+## Luz verde del propietario — 11/12/2026
+
+El propietario autoriza expresamente continuar con ING-02, manteniendo las 36 plazas de ING-01 y su ámbito ordinario. La última PR consultada aún no recoge dictamen independiente de Control General de ING-01; queda pendiente de registrar, sin certificarlo por inferencia. [ING-02 — propuesta](./ING-02_CONTROL_DANOS_EMERGENCIAS.md) se desarrolla para análisis general por esta instrucción expresa, sin reabrir ING-01.
