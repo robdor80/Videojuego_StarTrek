@@ -1,6 +1,6 @@
 # S05 — ING-08: expediente consolidado y propuesta de cierre de Ingeniería
 
-**Fecha:** 11/12/2026. **Estado:** entrega de consolidación para dictamen final delegado de Control Maestro General. ING-01–07 ratificados y cerrados en diseño; ING-08 autorizado expresamente por el propietario. **291 plazas ya aprobadas; +0 nuevas propuestas.** No autoaprobar ING-08 ni abrir Gestión de Operaciones. No implementación, QA funcional, validación geométrica ni fusión.
+**Fecha:** 11/12/2026. **Estado:** APROBADO Y CERRADO EN DISEÑO por Control Maestro General delegado. ING-01–08 ratificados y cerrados; departamento de Ingeniería cerrado en diseño. **291 plazas ratificadas; +0 nuevas plazas ING-08.** Gestión de Operaciones autorizada como siguiente departamento. No implementación, QA funcional, validación geométrica ni fusión.
 **Ámbito:** USS Enterprise NCC-1701-D modernizada (Valhalla, Galaxy Refit A2). Fuente de revisión: PR #274, resolución vigente y rama a partir de `3ec0ae6e9040031bc3cc7b8bd3c50c4a3dc999da`. No aplicar automáticamente a otras naves, perfil histórico F04 ni Proyecto Especial Defiant.
 
 ## 1. Conciliación de decisiones y trazabilidad
@@ -15,9 +15,9 @@
 | [ING-05](./ING-05_TALLERES_INSTALACIONES_HERRAMIENTAS_REPUESTOS.md) | Programa funcional, cuatro posiciones hipotéticas, custodia 24/7, depósitos y contraste independiente ratificados | +0 = 264 |
 | [ING-06](./ING-06_SERVICIO_GENERAL_REFUERZOS_CONTINGENCIAS.md) | 24 reserva SG fija, descansos, contingencias y escenarios ratificados | +24 = 288 |
 | [ING-07](./ING-07_AYUDANTES_ORGANIZACION_JEFATURA.md) | Tres ayudantes directos de jefatura dual, SG/agenda, ratificados | +3 = 291 |
-| ING-08 (este expediente) | Consolidación, comprobación aritmética, interfaces, tareas y pendientes; entrega para cierre delegado | **+0; 291** |
+| ING-08 (este expediente) | Consolidación, comprobación aritmética, interfaces, tareas y pendientes; ratificado en diseño por Control Maestro | **+0; 291** |
 
-Se respetan decisiones expresas del propietario, ratificación delegada y sucesión. Las propuestas históricas y sus subtotales permanecen como trazabilidad; las resoluciones posteriores vigentes prevalecen, sin reinterpretar borradores antiguos como órdenes actuales. No reabrir ING-01–07 por referencias antiguas de propuesta. [Hoja de ruta](./HOJA_RUTA_INGENIERIA_ING01_ING08.md), [control S05](./CONTROL.md) y [control maestro de sistemas](../CONTROL_MAESTRO.md) deben reflejar entrega, no cierre anticipado. La ficha integral de CAPITÁN conserva su estado independiente.
+Se respetan decisiones expresas del propietario, ratificación delegada y sucesión. Las propuestas históricas y sus subtotales permanecen como trazabilidad; las resoluciones posteriores vigentes prevalecen, sin reinterpretar borradores antiguos como órdenes actuales. No reabrir ING-01–07 por referencias antiguas de propuesta. [Hoja de ruta](./HOJA_RUTA_INGENIERIA_ING01_ING08.md), [control S05](./CONTROL.md) y [control maestro de sistemas](../CONTROL_MAESTRO.md) reflejan el cierre delegado de ING-08. La ficha integral de CAPITÁN conserva su estado independiente.
 
 ## 2. Plantilla conciliada por servicio, rangos y régimen
 
@@ -184,7 +184,7 @@ I+D ratificada de 6 plazas: investigación autónoma de NPC/jugador/Ciencias, ev
 | Mando ordinario | CONN/control vuelo, MANDO, XO y Capitán conservan atribuciones. Decisiones de misión, alertas, prioridades, permisos, recursos y seguimiento según autoridad efectiva. |
 | [Proyecto Especial Defiant y Marines](./PENDIENTE_MANDO_DEFIANT_Y_MARINES.md) | Independiente de tres divisiones y plantilla ordinaria, recinto exclusivo fuera de megahangar, dos comandantes, despliegue exclusivo del mando institucional efectivo de Enterprise. Ingeniería puede prestar apoyo técnico legítimo según necesidades y cobertura, sin adscribir tripulación Defiant a Ingeniería ni autorizar despliegue. Expediente después de los cinco departamentos de Operaciones. |
 
-Secuencia obligatoria del propietario: cerrar Ingeniería por dictamen delegado → Gestión de Operaciones (megahangar ALTA) → Seguridad → Táctica → Comunicaciones → Proyecto Especial Defiant → Ciencias; Mando ordinario posterior según encargo. No iniciar ninguna de estas fases en esta entrega.
+Secuencia obligatoria del propietario: cerrar Ingeniería por dictamen delegado → Gestión de Operaciones (megahangar ALTA) → Seguridad → Táctica → Comunicaciones → Proyecto Especial Defiant → Ciencias; Mando ordinario posterior según encargo. Gestión de Operaciones autorizada tras dictamen; no iniciada en esta entrega.
 
 ## 9. Verificación, defectos documentales y pendientes
 
@@ -215,3 +215,10 @@ Comprobaciones realizadas: resoluciones vigentes ING-01–07, suma por servicio/
 ## 10. Remisión para cierre final delegado
 
 **Resultado de S05: favorable a consolidación y cierre en diseño, +0 plazas, 291 ya ratificadas (285 fuera del puente; 108 rotatorios y 183 SG/agenda).** Recuento, organigrama, cobertura nominal, funciones, instalaciones/medios y mapa de tareas conciliados; incertidumbres de suficiencia, habilitación, geometría, recursos y ejecución expresas y trazables. Solicitar a Control Maestro General ratificar ING-08 y declarar cerrado **en diseño** el departamento de Ingeniería; no significa S05 completo, implementación CoreRPG/HOST/UE, QA, plantilla total de Operaciones o nave, ni fusión. No autoaprobar. El propietario autorizó ING-08; no se ha autorizado abrir Gestión de Operaciones antes de resolución. Mantener todos los precedentes, secuencia especial y política de astillero. Sin MSI, Codex, runtime ni cambios de contratos. 
+
+
+### Resolución Control Maestro — cierre ING-08 e Ingeniería (11/12/2026)
+
+**Resolución vigente (11/12/2026): ING-08 APROBADO Y CERRADO EN DISEÑO por Control Maestro General delegado. DEPARTAMENTO DE INGENIERÍA: 8/8 CERRADOS EN DISEÑO.** Recuento independiente por servicios, rangos mínimos y franjas conciliado: 291 efectivos (285 fuera del puente, seis ya dentro de los 48), 108 rotatorios y 183 SG/agenda; 1 comandante exacto, 20 tenientes comandantes, 69 tenientes, 65 tenientes júnior y 136 alféreces como mínimos de plazas, no rangos reales de NPC. +0 plazas ING-08. Verificadas sumas de calendario, mínimos nominales A60/B56/G48 antes de ausencias y agendas, organigrama, competencias, mapa de tareas, medios, autoridad, interfaces y trazabilidad. No suficiencia certificada ni planos definitivos; quedan pendientes habilitaciones, carga, geometría, accesibilidad, inventario/medios, capacidad efectiva, contratos, ejecución UD-03.06 I2/I3, F04/F11, HOST/UE y QA. Mantener política de astillero y doble autorización; excepción menor reservada. Se cierra diseño de Ingeniería, no Operaciones ni S05 completo ni integración. Preservar todas las resoluciones anteriores y contabilizar jefe/ayudantes y puente sin duplicidad.
+
+Gestión de Operaciones siguiente autorizada según orden de desarrollo.
