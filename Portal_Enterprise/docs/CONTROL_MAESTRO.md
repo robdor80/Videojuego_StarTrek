@@ -1,10 +1,14 @@
 # Control Maestro Portal Enterprise
-Registro inicial 11/12/2026. PR #275; rama portal/companion-arquitectura-20261211. 
-- A00: planificación, contrato preliminar y estructura inicial documentados; revisión por Control Maestro pendiente.
-- A01–A04: pendientes, autorizados sin Codex.
-- A05: pendiente de importar datos ratificados de PR #274.
-- A06: bloqueado por cierre/ratificación final S05.
-- A07–A08: pendientes.
-- Producto B: diferido; no bloquea A.
-No se han ejecutado pruebas de interfaz ni se ha publicado una web. No se ha modificado PR #274 ni Unreal/CoreRPG. El catálogo inicial está vacío por decisión de no inventar datos.
-Próxima orden: ejecutar A01 en serie según PLAN_WEB_ORGANICA.md. Después registrar archivos, pruebas reales, pendientes y commit. Mantener trazabilidad de los paquetes y no consumir Codex.
+11/12/2026 — autorización absoluta del propietario para dirigir, desarrollar y fusionar entregas justificadas sin Codex. PR inicial #275; rama portal/companion-arquitectura-20261211. 
+- A00: arquitectura inicial y contrato registrados.
+- A01: shell HTML/CSS/JS responsive creado; verificación de sintaxis y ejecución con DOM simulado; UX real pendiente.
+- A02: validación inicial de catálogo y pruebas de cuadrante; pendiente ampliar fixtures negativos y validación de esquemas.
+- A03: portada, mando superior, ramas, puente y fichas de puesto navegables; faltan departamentos, equipos y jerarquía completos.
+- A04: búsqueda con filtros de rama/rango, tabla de dotación y módulo de guardias operativos en código; organigrama completo y cómputos multidimensionales pendientes.
+- A05: importación parcial de ocho puestos del puente, 48 rotatorios documentados, revisión S05 a307dc752e57b3c75b1f2c0275da09e0563dc9e9; no es plantilla total. Mando superior resumido sin computar plazas. ING-02 excepción de Servicio General reconocida; dotación pendiente de importar.
+- A06: depende de cierre/ratificación final S05.
+- A07: configuración de publicación manual por GitHub Actions preparada; despliegue no realizado. Prueba visual real y accesibilidad pendientes.
+- A08: pendiente. Producto B (companion): diferido.
+Pruebas efectuadas desde ChatGPT sin Codex: 17 comprobaciones del algoritmo 3×3; 10 comprobaciones del contenido recuperado de GitHub, análisis de sintaxis de los módulos; ejecución de ocho rutas y comprobación de guardia con DOM simulado. No confundir con navegador real ni CI. Se añadieron tests reproducibles Node. 
+La guardia se calcula con D1 relativo, hora civil de a bordo seleccionada y comienzo de día operativo a las 08:00. No es telemetría ni reloj de partida. Fuente S05 fija. No se modificó #274 ni Unreal/CoreRPG.
+Siguiente: revisión de catálogo y ampliación progresiva de departamentos ratificados, QA real, organización jerárquica completa; al finalizar S05, cotejo exhaustivo. GitHub Pages: véase PUBLICACION.md. Nunca publicar datos de partida. 
