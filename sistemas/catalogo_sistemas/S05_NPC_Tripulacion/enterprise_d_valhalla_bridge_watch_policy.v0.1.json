@@ -675,7 +675,7 @@
     "no_auto_appointment_for_new_captain": true,
     "new_captain_must_explicitly_reappoint_for_role_to_continue": true,
     "dismissal_does_not_change_rank_or_erase_identity_history_relationships": true,
-    "existing_global_counselor_id": "REQUIRES_SEMANTIC_RECONCILIATION_DO_NOT_SILENTLY_REPURPOSE",
+    "existing_global_counselor_id": "GENERIC_ROLE_LABEL_ONLY_NO_PROVEN_CLINICAL_APPOINTMENT; TECHNICAL_MAPPING_PENDING",
     "technical_role_id": "PENDING_MAPPING_NO_NEW_ID_ASSUMED",
     "implementation_refs": [
       "F04_F05_S18",
@@ -684,6 +684,7 @@
       "INV-10",
       "CoreRPG"
     ],
-    "runtime_implemented": false
+    "runtime_implemented": false,
+    "no_second_medical_counselor_role_created_by_this_policy": true
   }
 }
