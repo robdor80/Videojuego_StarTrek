@@ -226,7 +226,7 @@ const branchDepartments=[
   },
   {
     "id": "defiant",
-    "label": "Proyecto Defiant",
+    "label": "Defiant",
     "kind": "special-project",
     "chiefTitle": "Mando directo del capitán",
     "chief": "Vicealmirante William Riker",
@@ -341,34 +341,95 @@ const branchDepartments=[
     "departments": [
       {
         "label": "Mando",
-        "detailPending": true,
-        "items": [],
+        "items": [
+          "Comandante de los Marines.",
+          "Segundo al mando de los Marines.",
+          "Dirección y coordinación de unidades.",
+          "Gestión y supervisión del personal.",
+          "Organización de equipos y escuadras.",
+          "Evaluación del desempeño profesional.",
+          "Disciplina y preparación operativa.",
+          "Coordinación con el comandante de la Defiant.",
+          "Cumplimiento de las órdenes del Capitán de la Enterprise."
+        ],
         "unitChief": true
       },
       {
         "label": "Planificación de Operaciones",
-        "detailPending": true,
-        "items": []
+        "items": [
+          "Oficiales de planificación de operaciones.",
+          "Diseño y preparación de misiones.",
+          "Análisis de objetivos y riesgos.",
+          "Coordinación con la Sala de Control de Misiones.",
+          "Planificación de despliegues planetarios.",
+          "Coordinación de operaciones conjuntas con la Defiant.",
+          "Seguimiento de operaciones en curso.",
+          "Planificación de evacuaciones y rescates.",
+          "Coordinación del apoyo logístico y sanitario.",
+          "Evaluación de resultados e informes de misión."
+        ]
       },
       {
         "label": "Combate e Intervención",
-        "detailPending": true,
-        "items": []
+        "items": [
+          "Escuadras de combate.",
+          "Equipos de intervención especial.",
+          "Operaciones de desembarco planetario.",
+          "Operaciones de abordaje.",
+          "Defensa de la Enterprise frente a abordajes.",
+          "Protección de personal en misiones.",
+          "Rescate y evacuación en entornos hostiles.",
+          "Protección de instalaciones estratégicas.",
+          "Apoyo a operaciones de Seguridad.",
+          "Operaciones de respuesta rápida."
+        ]
       },
       {
         "label": "Reconocimiento e Inteligencia",
-        "detailPending": true,
-        "items": []
+        "items": [
+          "Equipos de reconocimiento.",
+          "Exploración de zonas de operaciones.",
+          "Recopilación de inteligencia.",
+          "Análisis de amenazas.",
+          "Vigilancia y observación.",
+          "Evaluación del terreno.",
+          "Análisis de capacidades hostiles.",
+          "Interpretación de información táctica.",
+          "Coordinación con los sensores de la Defiant y la Enterprise.",
+          "Elaboración de informes de inteligencia."
+        ]
       },
       {
         "label": "Armamento y Equipamiento Táctico",
-        "detailPending": true,
-        "items": []
+        "items": [
+          "Armería de los Marines.",
+          "Gestión del armamento individual y colectivo.",
+          "Equipamiento de protección personal.",
+          "Uniformes y equipamiento táctico.",
+          "Equipamiento de comunicaciones.",
+          "Equipamiento de reconocimiento.",
+          "Inspección y mantenimiento del material.",
+          "Control de inventario y suministros.",
+          "Preparación del equipamiento para misiones.",
+          "Coordinación técnica con Ingeniería de la Enterprise."
+        ]
       },
       {
         "label": "Formación y Entrenamiento",
-        "detailPending": true,
-        "items": []
+        "items": [
+          "Formación militar.",
+          "Preparación física.",
+          "Entrenamiento de combate.",
+          "Formación en defensa personal.",
+          "Entrenamiento con armamento.",
+          "Simulaciones tácticas en holocubiertas.",
+          "Entrenamiento de abordaje y desembarco.",
+          "Formación en supervivencia.",
+          "Primeros auxilios en operaciones.",
+          "Ejercicios de coordinación de escuadras.",
+          "Entrenamiento conjunto con la Defiant.",
+          "Evaluación de competencias y preparación operativa."
+        ]
       }
     ]
   }
