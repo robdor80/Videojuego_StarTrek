@@ -85,7 +85,7 @@ Ejemplo: falta un oficial titular en la guardia Beta por enfermedad. El mando de
 
 ## 8. Materias pendientes de aprobación o implementación
 
-- **Rango mínimo y rama ordinarios aprobados:** comandante de Mando; traslado formal de Data a Mando y uniforme granate decididos por el propietario; pendiente validación de la actualización y ejecución efectiva.
+- **Rango mínimo y rama ordinarios aprobados y ratificados:** comandante de Mando; **traslado de Data a Mando y uniforme granate con tres pips dorados RATIFICADOS EN DISEÑO**. Solo está pendiente su ejecución efectiva y validación autoritativa en la historia, no la decisión de división o vestuario.
 - Requisitos exactos de habilitación de mando de nave, evaluación y nombramiento, sin inventar IDs.
 - Facultad de aprobar políticas o solo proponerlas, según delegación del capitán y organización interna concreta.
 - Relaciones con mando institucional de ausencia temporal y tareas de jefes, sin nuevos motores.
@@ -93,9 +93,9 @@ Ejemplo: falta un oficial titular en la guardia Beta por enfermedad. El mando de
 **DICTAMEN DE CONTROL MAESTRO GENERAL — APROBADO EN DISEÑO (11/12/2026):** titular ordinario desde comandante de Mando, experiencia/cualificación de mando acreditada, autoridad ejecutiva institucional con delegaciones verificables, sucesión conforme a F04, independencia de OPS y del Consejero. **Data designado narrativamente como Primer Oficial inicial bajo Riker**, sujeto a formalizar elegibilidad, aptitud, destino y traslado a Mando decidido posteriormente por el propietario, antes de ejercer el cargo. **Riker es vicealmirante por rango y comandante/capitán de nave por cargo**; presentación de insignias de vicealmirante recomendada. Los detalles de Riker se tratan en la ficha CAPITÁN. **2/3 cargos institucionales aprobados en diseño**, con pendientes técnicos; la posterior decisión del propietario sobre adscripción y uniforme se recoge en el apartado 7 bis; no se da por implementado ni activo el nombramiento. Sin cambio en ocho puestos, 48 rotatorios o 3×3; PR Draft.
 
 
-## 9. Ampliación funcional para ratificación de Control Maestro General (11/12/2026)
+## 9. Ampliación funcional RATIFICADA por Control Maestro General (11/12/2026)
 
-La base de requisitos y responsabilidades ya recibió dictamen favorable. Esta ampliación desarrolla el ejercicio práctico del cargo y registra la decisión autoral de traslado de Data. No reabre las ocho estaciones ni revoca lo aprobado; las concreciones nuevas se remiten a Control General.
+La base de requisitos y responsabilidades ya recibió dictamen favorable. **Control Maestro General ratifica esta ampliación** tras comprobar su coherencia con F04/F05/F11/S18, MANDO/OPS y la política del capitán. Desarrolla el ejercicio práctico del cargo y confirma la decisión autoral de traslado de Data; no reabre las ocho estaciones ni altera sus condiciones, ni constituye implementación funcional.
 
 ### 9.1 Perfil profesional y posición institucional
 
@@ -182,6 +182,10 @@ El XO puede impartir órdenes legítimas dentro de su autoridad institucional au
 
 Data conserva su experiencia como oficial de Operaciones; no se convierte en titular ordinario de OPS ni se duplican personajes o plazas. No se inventan ascensos, fechas ni hechos de servicio: usar historial autorizado. La primera dotación de servicio futura no implica nave operativa en 2383 (DEC-0020). Riker conserva su rango de vicealmirante; el detalle del mando especial corresponde a CAPITÁN, todavía en revisión. La futura continuidad de Data con el capitán jugador requiere nombramiento/ratificación legítima según el procedimiento aprobado.
 
-### 9.9 Dictamen solicitado
+### 9.9 Dictamen definitivo de Control Maestro General — RATIFICADO (11/12/2026)
 
-Ratificar el traslado de Data a Mando y uniforme granate decididos por el propietario; validar ampliación de competencias, autonomía, personal, agenda, informes, coordinación y sucesión sin alterar las reglas de autoridad ya aprobadas. No se fija rango de segundo oficial, plantilla departamental ni nueva obligación de acompañar desembarcos. Pendientes: habilitaciones específicas de mando de nave, evaluación F11 efectiva, destino/nombramiento real de Data, materialización de uniforme y permisos runtime. CoreRPG conserva estado y autoridad; Star Trek define reglas específicas; HOST/UE representa. Sin Codex, implementación ni pruebas funcionales nuevas. Tras validación, CAPITÁN y luego Ingeniería principal.
+**APROBADA LA AMPLIACIÓN FUNCIONAL COMPLETA** de los apartados 9.1–9.8: responsabilidad ejecutiva, gestión de personal y disciplina legítima, guardias, preparación, misiones de desembarco, agenda propia, informes, coordinación interdepartamental, contingencias y sucesión. Todo ello respeta la cadena institucional y los límites médicos, normativos y técnicos. Un Primer Oficial puede emitir órdenes legítimas desde su cargo sin apropiarse del MANDO de guardia; para asumirlo efectivamente necesita relevo conforme a F04/F05. No se confunde OPS con Primer Oficial o Segundo Oficial institucional.
+
+**DATA RATIFICADO:** comandante de la división **Mando**, uniforme **granate** y **tres pips dorados**, como Primer Oficial inicial previsto bajo el Vicealmirante Riker. Se aprueba el **traslado formal desde Operaciones** como decisión narrativa, no una excepción a la regla general ni un ascenso; conserva experiencia e identidad. **No se ha ejecutado** el traslado, la asignación en CoreRPG, el equipamiento MetaHuman ni la entrada en servicio de Valhalla. La activación depende de órdenes válidas, aptitud/habilitaciones y cronología DEC-0020.
+
+**PENDIENTES TÉCNICOS NO BLOQUEANTES:** mapeos de cualificación de mando de nave, evaluación profesional F11 ejecutable, acceso y permisos, nombramiento efectivo de Data, uniforme en juego y comprobaciones de runtime. No se fija rango de Segundo Oficial, plantilla departamental ni obligación de acompañar desembarcos. **CAPITÁN pasa a revisión individual**; después Ingeniería principal. Sin Codex, implementación ni pruebas funcionales nuevas. PR #274 permanece en Draft sin fusionar.
