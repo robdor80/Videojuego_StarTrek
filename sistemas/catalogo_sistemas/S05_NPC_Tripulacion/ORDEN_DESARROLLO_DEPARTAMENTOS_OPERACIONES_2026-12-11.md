@@ -51,3 +51,8 @@ Ingeniería: 7 sala + 4 reactor = 11 por guardia; seis turnos = 66 rotatorios + 
 S05 define contenido específico de Star Trek. UD-03.06 I2 desarrollará actividades, procedimientos y rutinas ejecutables; I3, organización, autoridad, cualificaciones, turnos, relevos y desempeño; HOST/Unreal representarán acciones, recorridos y animaciones. No introducir motores paralelos, ni fijar prematuramente coordenadas/animaciones, ni ejecutar implementaciones en esta orden. Mantener prioridad de rutinas detalladas, justificadas y variables, independientes de presencia del jugador.
 
 **Condiciones:** trabajo documental con ChatGPT, sin Codex ni MSI para esta orden; comprobaciones que requieran estos recursos se registran para después. No modificar CoreRPG ni contratos runtime, no fusionar PR #274 por esta orden, no certificar pruebas funcionales. El orden, las profundidades y los mínimos anteriores constituyen la guía de trabajo vigente.
+
+
+## 7. Desarrollo de Ingeniería por bloques
+
+Por autorización del propietario, aplicar [hoja de ruta ING-01–ING-08](./HOJA_RUTA_INGENIERIA_ING01_ING08.md). [ING-01 — equipos móviles](./ING-01_EQUIPOS_MOVILES_REPARACION.md) remitido a análisis de Control General. Dotación adicional, rangos, familias y autoridad pendientes de dictamen. No iniciar ING-02 hasta revisión favorable; no se modifican secuencia ni condiciones de esta orden.
