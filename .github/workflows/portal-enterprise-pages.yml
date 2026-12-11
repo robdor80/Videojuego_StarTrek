@@ -1,6 +1,12 @@
 name: Portal Enterprise - publicar vista preliminar
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'Portal_Enterprise/web/**'
+      - 'Portal_Enterprise/tests/**'
+      - '.github/workflows/portal-enterprise-pages.yml'
 permissions:
   contents: read
   pages: write
