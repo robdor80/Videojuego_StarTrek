@@ -1,6 +1,6 @@
 # S05 — ING-02: Control de daños y emergencias técnicas
 
-**Fecha:** 11/12/2026. **Estado:** propuesta para análisis de Control Maestro General. El propietario da luz verde a ING-01 y ordena desarrollar ING-02, planteando Servicio General y dotación suficiente. No ratifica aún cifras ni organización de ING-02. El dictamen independiente de ING-01 no figura en la última versión leída de la PR; no certificarlo por inferencia. Sin implementación.
+**Fecha:** 11/12/2026. **Estado:** APROBADO EN DISEÑO por Control Maestro General y ratificado por el propietario el 11/12/2026, con corrección de jerarquía: 01 y coordinador efectivo de Control de Daños al mismo nivel bajo el Jefe de Ingeniería. Se mantienen 114 plazas y Servicio General de tres franjas fijas. ING-01 cerrado en diseño; capacidad real y reservas pendientes de comprobación. Sin implementación.
 **Ámbito:** Enterprise-D modernizada (Valhalla).
 **Base:** [ING-01](./ING-01_EQUIPOS_MOVILES_REPARACION.md), [hoja de ruta](./HOJA_RUTA_INGENIERIA_ING01_ING08.md), [turnos y Servicio General](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md), [once puestos](./INGENIERIA_PRINCIPAL_PUESTOS_DE_GUARDIA.md), [Jefe de Ingeniería](./CARGO_ESPECIAL_JEFE_INGENIERIA.md), [orden Operaciones](./ORDEN_DESARROLLO_DEPARTAMENTOS_OPERACIONES_2026-12-11.md).
 
@@ -8,9 +8,9 @@
 
 Fuerza principal especializada de Ingeniería para daños graves, emergencias técnicas y catástrofes a bordo: localizar, evaluar, contener, estabilizar y recuperar capacidades dentro de recursos y seguridad reales. Capacidad de actuación en varios sectores simultáneos, sin convertir toda reparación ordinaria en emergencia. ING-01 mantiene binomios ordinarios; puede colaborar por orden, sin duplicar plazas, sin dejar trabajos incompatibles ficticiamente activos. Seguridad protege zonas y coordina evacuación conforme a su competencia; Medicina realiza asistencia clínica. MANDO decide prioridades generales; Ingeniería aporta viabilidad y dirige intervención técnica.
 
-Control de daños/mantenimiento es servicio crítico ya aprobado. Por tanto la preferencia del propietario por Servicio General se materializa **como horarios fijos escalonados Alpha/Beta/Gamma, no 3×3 ni jornada únicamente de mañana**. Cubrir 24/7 mediante planificación ordinaria, sin depender de despertar siempre a personal de descanso. Es una propuesta a ratificar, no cambio global de turnos.
+Control de daños/mantenimiento es servicio crítico ya aprobado. Por tanto la preferencia del propietario por Servicio General se materializa **como horarios fijos escalonados Alpha/Beta/Gamma, no 3×3 ni jornada únicamente de mañana**. Cubrir 24/7 mediante planificación ordinaria, sin depender de despertar siempre a personal de descanso. Excepción expresa aprobada para ING-02 a la regla general de cobertura crítica por turnos rotatorios; no cambia el 3×3 ni otros servicios.
 
-## 2. Dotación propuesta: 114 plazas adicionales de Servicio General
+## 2. Dotación aprobada en diseño: 114 plazas adicionales de Servicio General
 
 | Modalidad fija | Horario | Equipos de 6 en plantilla | Intervención | Coordinadores | Total |
 |---|---|---:|---:|---:|---:|
@@ -25,7 +25,7 @@ Se proponen 114 por capacidad de concurrencia, extensión de nave y posibilidad 
 
 ## 3. Horario fijo, cobertura y descansos
 
-Hipótesis de planificación para dictamen: cinco jornadas de ocho horas y dos descansos por semana por equipo y coordinador (40 h semanales nominales), descansos escalonados dentro de cada franja fija, sin trasladar el régimen 3×3 ni convertir a todos en disponibilidad permanente. Reutilizar agenda CoreRPG; calendario de a bordo y descansos definitivos pendientes. Ejemplo aritmético para una franja (repetible en las tres, con desplazamientos de días si procede):
+Base de planificación aprobada en diseño: cinco jornadas de ocho horas y dos descansos por semana por equipo y coordinador (40 h semanales nominales), descansos escalonados dentro de cada franja fija, sin trasladar el régimen 3×3 ni convertir a todos en disponibilidad permanente. Reutilizar agenda CoreRPG; calendario de a bordo y descansos definitivos pendientes. Ejemplo aritmético para una franja (repetible en las tres, con desplazamientos de días si procede):
 
 | Equipo | Descansos semanales de ejemplo |
 |---|---|
@@ -38,7 +38,7 @@ Hipótesis de planificación para dictamen: cinco jornadas de ocho horas y dos d
 
 Resultado: lunes a viernes cuatro equipos (24 integrantes); sábado y domingo cinco (30). Dos coordinadores, cada uno cinco jornadas, descansos en pares disjuntos: al menos uno programado todos los días, ambos en tres días. Ejemplo coordinador A descansa lunes/martes; B jueves/viernes. En días de coincidencia, uno dirige y el otro apoya planificación, formación, revisión de incidentes y relevo; una sola autoridad efectiva. **Mínimo planificado 24 + 1 = 25 por franja; máximo del ejemplo 30 + 2 = 32; no mínimo real garantizado frente a ausencias.** 72 integrantes de equipos como mínimo programados sumados entre las tres franjas diarias, no 72 simultáneos. Descansos y fines de semana pueden reorganizarse legítimamente manteniendo cobertura y franja; no imponer los mismos días de descanso perpetuos. Las dos jornadas de equipo extra semanales son capacidad programada, no reserva de baja acreditada.
 
-El 01 de Ingeniería conserva coordinación técnica general continua. No es sustituto permanente ficticio de coordinador ING-02. Cubrir ausencias con personal cualificado y disponible, reorganizar tareas, comunicar carencias; ING-06 dimensionará reservas y relevo. Si una franja pierde cobertura planificada, informar al mando, activar contingencia autorizada y evaluar refuerzos, no generar efectivos. Para relevo de incidentes activos, registrar estado y peligros, continuidad de dirección y transferencia real de equipos, sin asumir desplazamiento instantáneo. La jornada fija no garantiza cobertura en todos los picos ni excluye descanso individual.
+El 01 de Ingeniería conserva dirección de la guardia ordinaria (sala, reactor e ING-01); coordina horizontalmente con el coordinador efectivo de ING-02. No es sustituto permanente ficticio de coordinador ING-02. Cubrir ausencias con personal cualificado y disponible, reorganizar tareas, comunicar carencias; ING-06 dimensionará reservas y relevo. Si una franja pierde cobertura planificada, informar al mando, activar contingencia autorizada y evaluar refuerzos, no generar efectivos. Para relevo de incidentes activos, registrar estado y peligros, continuidad de dirección y transferencia real de equipos, sin asumir desplazamiento instantáneo. La jornada fija no garantiza cobertura en todos los picos ni excluye descanso individual.
 
 ## 4. Composición de cada equipo de seis
 
@@ -57,9 +57,9 @@ Cada equipo dispone de capacidad general de primera intervención y perfiles com
 
 ## 5. Coordinación y mando
 
-Seis coordinadores propuestos (2 por franja, mínimo teniente comandante, experiencia F11 y evaluación favorable, cualificación en dirección técnica de emergencias). Son puestos de SG incluidos en 114, no otros seis cargos de jefatura institucional. En cada franja se designa coordinador efectivo; el otro si coincide apoya sin duplicar mando. Nombramiento y sustitución legítimos, aptitud y disponibilidad, no mando de nave por rango.
+Seis coordinadores aprobados en diseño (2 por franja, mínimo teniente comandante, experiencia F11 y evaluación favorable, cualificación en dirección técnica de emergencias). Son puestos de SG incluidos en 114, no otros seis cargos de jefatura institucional. En cada franja se designa coordinador efectivo; el otro si coincide apoya sin duplicar mando. Nombramiento y sustitución legítimos, aptitud y disponibilidad, no mando de nave por rango.
 
-Capitán/MANDO (prioridades y decisiones reservadas) → Jefe de Ingeniería (dirección técnica institucional) → 01 Oficial al mando de Ingeniería (coordinación técnica general de guardia) → coordinador efectivo de Control de Daños → jefes de equipos. Es relación operativa por alcance; no obliga a que toda orden/alerta transite cada nivel ni altera relación orgánica directa Jefe de Ingeniería-capitán, OPS/CONN ni sucesión institucional. El coordinador organiza equipos, accesos, prioridades técnicas autorizadas, trabajos simultáneos, refuerzos, seguridad, relevo y estado de recuperación. El 01 mantiene sala/reactor, ING-01 y coordinación global; no dirige directamente cada miembro de ING-02. El jefe puede asumir dirección técnica de emergencia según protocolo, explicitando alcance y autoridad; no dos mandos sobre misma tarea.
+**Jerarquía definitiva aprobada por el propietario:** Capitán/MANDO (prioridades y decisiones reservadas) → Jefe de Ingeniería (comandante) → dos ramas paralelas: (A) 01 Oficial al mando de Ingeniería de guardia (mínimo teniente comandante), con sala/reactor e ING-01; (B) coordinador efectivo de Control de Daños (mínimo teniente comandante), con los jefes de equipos ING-02. Ambos responden directamente ante el Jefe de Ingeniería; ninguno es superior orgánico del otro ni tiene autoridad automática sobre los equipos ajenos. El coordinador dirige preparación, asignaciones y respuesta de ING-02; el 01 dirige el funcionamiento técnico ordinario. Se coordinan horizontalmente, intercambian novedades y solicitan colaboración sin órdenes cruzadas incompatibles. Ante incidente conjunto, el Jefe de Ingeniería o el mando efectivo competente determina prioridades y dirección técnica de la incidencia según competencias, protocolos y delegación explícita; designar una autoridad por tarea y escalar conflictos urgentes al mando competente sin esperar al jefe cuando haya actuación ya autorizada. Una delegación temporal no modifica la jerarquía orgánica ni la sucesión. No imponer intermediarios para alertas urgentes ni alterar OPS/CONN. El jefe puede asumir dirección técnica de emergencia según protocolo, explicitando alcance y autoridad.
 
 Jefe de equipo decide ejecución local dentro de autorización, detiene tareas inseguras, solicita medios, transmite situación, verifica resultados. El segundo cubre si habilitado y disponible; asegurar función de origen y tamaño mínimo requerido. Coordinación con Ingeniería del puente (limitaciones), OPS (prioridades/asignaciones), Seguridad (acceso, evacuación y protección), Medicina (heridos y aptitud), Comunicaciones (enlaces), CONN (restricciones de maniobra), Táctica (capacidad de defensa). No atribuir competencia clínica, combate ni piloto a ING-02.
 
@@ -116,13 +116,13 @@ Casos de aceptación de diseño (no ejecutados): madrugada y fin de semana con p
 | Subtotal fuera del puente previo | 103 |
 | Ingeniería del puente (ya dentro de 48) | 6 |
 | **Subtotal identificado previo** | **109** |
-| ING-02 equipos de intervención (propuesta) | 108 |
-| ING-02 coordinadores (propuesta) | 6 |
-| **Subtotal condicionado de Ingeniería** | **223** |
-| **Subtotal condicionado fuera del puente** | **217** |
+| ING-02 equipos de intervención (aprobados en diseño) | 108 |
+| ING-02 coordinadores (aprobados en diseño) | 6 |
+| **Subtotal identificado de Ingeniería** | **223** |
+| **Subtotal identificado fuera del puente** | **217** |
 
-ING-02 no es plantilla definitiva, no ratificada. No se computa otra vez ING-01, especialistas de sala/reactor ni puente. Los 114 no se multiplican por seis. Con mínimo de planificación 25 de ING-02 simultáneos, más 18 rotatorios de Ingeniería contando el puente, habría 43 profesionales programados de especialidad (más jefe si presente); no garantía de disponibilidad en un incidente. No contar a personal en descanso. Las plazas de otros departamentos no se suman aquí.
+ING-02 queda ratificado en diseño con 114 plazas; 223 es subtotal de Ingeniería, no plantilla definitiva. No se computa otra vez ING-01, especialistas de sala/reactor ni puente. Los 114 no se multiplican por seis. Con mínimo de planificación 25 de ING-02 simultáneos, más 18 rotatorios de Ingeniería contando el puente, habría 43 profesionales programados de especialidad (más jefe si presente); no garantía de disponibilidad en un incidente. No contar a personal en descanso. Las plazas de otros departamentos no se suman aquí.
 
-## 12. Dictamen solicitado
+## 12. Dictamen y resolución de Control Maestro General (11/12/2026)
 
-Control General: evaluar propuesta de SG de tres franjas fijas con descansos escalonados, 114 plazas (18 equipos × 6 + 6 coordinadores), 25 programados como mínimo por franja antes de ausencias, composición, rango, dirección y capacidad de respuesta/refuerzo. Validar que la fuerza principal de daños graves quede separada de ING-01 y de mantenimiento ordinario. La cifra es hipótesis de diseño robusta a contrastar, no certificación de suficiencia ni decisión del propietario. Pendientes política de bajas/vacaciones/descanso, carga, tiempos de tránsito, inventario, medios, geometría, pruebas e integración. No iniciar ING-03 sin dictamen. No reabrir puente ni 3×3. Sin Codex, MSI, implementación, pruebas runtime ni fusión.
+DICTAMEN FAVORABLE Y RATIFICACIÓN DEL PROPIETARIO: 114 plazas (18 equipos × 6 + 6 coordinadores), SG fijo escalonado 24/7 como excepción expresa, mínimo programado 25 por franja antes de ausencias, composición, rangos, alcance y coordinación aprobados en diseño. Corrección obligatoria: coordinador efectivo de ING-02 y oficial 01 son pares bajo el Jefe de Ingeniería. La cifra es base de diseño a contrastar, no certificación de suficiencia. Añadir a aceptación futura incidente conjunto con conflicto de prioridades, ausencia del jefe y delegación explícita, comprobando autoridad única por tarea, coordinación horizontal y escalado. Pendientes política de bajas/vacaciones/descanso, carga, tiempos de tránsito, inventario, medios, geometría, pruebas e integración. ING-02 cerrado en diseño; autorizado continuar ING-03 sin reabrir lo aprobado. No reabrir puente ni 3×3. Sin Codex, MSI, implementación, pruebas runtime ni fusión.
