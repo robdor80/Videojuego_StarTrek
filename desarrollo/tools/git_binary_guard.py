@@ -29,7 +29,9 @@ def prohibited(path):
     p = PurePosixPath(path)
     low = path.casefold()
     suffix = p.suffix.casefold()
-    if suffix in MODELS or suffix.startswith('.blend'):
+    # Únicamente GLB de presentación en la raíz web del portal; el límite de tamaño sigue vigente.
+    portal_glb = suffix == '.glb' and p.parent == PurePosixPath('Portal_Enterprise/web')
+    if (suffix in MODELS or suffix.startswith('.blend')) and not portal_glb:
         return 'formato 3D local'
     if suffix in {'.zip', '.7z', '.rar', '.tar', '.gz'}:
         return 'paquete comprimido local'
