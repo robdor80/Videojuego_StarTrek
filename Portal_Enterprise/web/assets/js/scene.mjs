@@ -47,7 +47,7 @@ export function mountScene(host){
  camera.up.copy(up);
  const shipPivot=new THREE.Group();scene.add(shipPivot);
  let ship,earth,shuttle,bee,earthPivot,earthRadius=0,earthPosition=new THREE.Vector3(),shuttleStart=null,beeStart=null;
- let yaw=24*DEG,shuttleNext=12,beeNext=45,wasFront=false;
+ let yaw=-20*DEG,shuttleNext=7,beeNext=25;
  const shuttleDuration=37,beeDuration=95;
  const fail=(e)=>{if(!disposed){message.hidden=false;message.textContent='No se ha podido cargar la escena 3D.';console.error(e);}};
  try{
@@ -100,7 +100,7 @@ export function mountScene(host){
   if(t>=1){shuttle.visible=false;shuttleStart=null;shuttleNext=elapsed+85;return;}
   const a=shuttleStart;
   // Move physically into the distance; the perspective camera makes the craft smaller.
-  const target=earthPosition.clone().addScaledVector(eye,earthRadius*.94);
+  const target=earthPosition.clone().addScaledVector(eye,-earthRadius*.1);
   const first=0.17;
   let p,next;
   if(t<first){p=blend(a.start,a.exit,ease(clamp(t/first)));next=blend(a.start,a.exit,ease(clamp((t+.002)/first)));}
@@ -137,9 +137,9 @@ export function mountScene(host){
    shipPivot.rotation.y=yaw;if(earth)earth.group.rotation.y=elapsed*0.55*DEG;
    shipPivot.updateMatrixWorld(true);
    const front=nearFront(yaw);
-   if(front&&(!wasFront||elapsed<45)&&ship&&shuttle&&earth&&!shuttleStart&&elapsed>=shuttleNext)startShuttle();
-   if(front&&(!wasFront||elapsed<45)&&ship&&bee&&beeStart===null&&elapsed>=beeNext){beeStart=elapsed;bee.visible=true;}
-   wasFront=front;updateShuttle();updateBee();
+   if(front&&ship&&shuttle&&earth&&!shuttleStart&&elapsed>=shuttleNext)startShuttle();
+   if(front&&ship&&bee&&beeStart===null&&elapsed>=beeNext){beeStart=elapsed;bee.visible=true;}
+   updateShuttle();updateBee();
   }
   renderer.render(scene,camera);frame=requestAnimationFrame(tick);
  }
