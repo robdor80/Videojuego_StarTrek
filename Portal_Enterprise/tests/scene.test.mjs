@@ -54,7 +54,7 @@ assert(scene.includes("shuttle:23.1"));
 assert(scene.includes('new THREE.CatmullRomCurve3'));
 assert(scene.includes('shuttle.quaternion.slerp'));
 const routeSource=scene.slice(scene.indexOf('function shuttleRouteKnots'),scene.indexOf('const assets=new Map'));
-const knotsFor=new Function(routeSource+'\nreturn shuttleRouteKnots;')();
+const {knotsFor,depthFor}=new Function(routeSource+'\nreturn {knotsFor:shuttleRouteKnots,depthFor:shuttleRouteDepth};')();
 for(const mobile of [false,true]){
  for(const close of [0.09,0.20,0.36]){
   const exit=[0.1,0.15,1.3],target=[-0.53,-0.65,5.7];
@@ -73,6 +73,8 @@ for(const mobile of [false,true]){
    for(let j=0;j<=20;j++){
     const t=j/20,t2=t*t,t3=t2*t;
     const p=b.map((v,k)=>(2*t3-3*t2+1)*v+(t3-2*t2+t)*0.35*(c[k]-a[k])+(-2*t3+3*t2)*c[k]+(t3-t2)*0.35*(d[k]-b[k]));
+    p[2]=depthFor(knots,(i+t)/(knots.length-1));
+    assert(p[2]>=Math.min(b[2],c[2])-1e-10&&p[2]<=Math.max(b[2],c[2])+1e-10,'monotonic leg depth');
     assert(p[2]>0.05,'positive camera depth');
     assert(Math.abs(p[0])<0.95&&Math.abs(p[1])<0.95,'route stays inside frame');
    }
