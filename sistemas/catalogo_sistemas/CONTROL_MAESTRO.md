@@ -301,3 +301,8 @@ Gestión de Operaciones siguiente autorizada según orden de desarrollo.
 ### S05 — GDO-01 y hoja de ruta remitidos (11/12/2026)
 
 [Organización y jefe GDO](./S05_NPC_Tripulacion/GDO-01_ORGANIZACION_JEFE_DEPARTAMENTAL.md) y [hoja de ruta](./S05_NPC_Tripulacion/HOJA_RUTA_GESTION_OPERACIONES_GDO01_GDO08.md) entregados para dictamen delegado. Ingeniería 291 cerrada intacta. Propuesta +1 jefe de Gestión de Operaciones mínimo teniente comandante, SG/agenda, dependencia Jefe Ingeniería/Operaciones, adscripción profesional propuesta de seis OPS ya contados en 48; subtotal GDO condicionado 7, no plantilla final ni 7 nuevas plazas. Megahangar ALTA en dos bloques obligatorios (dirección/control/plazas/tráfico y tierra/carga/pasajeros), transportadores, logística y abastecimiento, apoyo de misión, cobertura y cierre. Fronteras con Mando, Ingeniería, Seguridad y Comunicaciones, Defiant excluida, no alterar autoridad de puente. No avanzar GDO-02 antes de dictamen ni Seguridad antes de GDO-08; no implementar, QA ni fusión.
+
+
+### Política de vestuario ratificada — 11/12/2026
+
+[Política transversal aprobada](./S05_NPC_Tripulacion/POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Reglamentario Mando granate, Operaciones/Ingeniería mostaza, Ciencias azul, Medicina blanco/azul; mono naranja de mantenimiento y variante mostaza/negro para logística física; Defiant y Marines recursos específicos UE5 separados. Cada expediente S05 debe incluir vestuario por función/actividad. Pendiente identificación y validación de activos e integración. Ingeniería conserva 291 plazas y cierre 8/8; no ratificar GDO-01 por esta anotación.
