@@ -25,7 +25,42 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=10')&&html.includes('assets/js/app.mjs?v=10'));
+assert(app.includes('./scene.mjs?v=11')&&html.includes('assets/js/app.mjs?v=11'));
+// Verify navigation isolation and the pulse without requiring WebGL.
+const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
+const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
+assert.deepEqual(nav.NAV_LIGHTS.map(l=>l.mesh),['mesh_59_mat_10_0','mesh_63_mat_10_0']);
+assert.equal(nav.navigationPulse(0),0);
+assert.equal(nav.navigationPulse(1.5),1);
+assert.equal(nav.navigationPulse(3),0);
+for(let i=0;i<300;i++){
+ const t=i/100,p=nav.navigationPulse(t);
+ assert(p>=0&&p<=1);
+ assert(Math.abs(p-nav.navigationPulse(t+3))<1e-12);
+ if(i>0)assert(Math.abs(p-nav.navigationPulse(t-.01))<.011);
+}
+const originalNav={name:'mat_10',emissiveIntensity:3,clone(){return {...this};}};
+const uniform={value:.5},navMaterial=nav.makeNavigationMaterial(originalNav,uniform);
+assert.notEqual(navMaterial,originalNav);
+assert.equal(originalNav.onBeforeCompile,undefined);
+assert.equal(navMaterial.emissiveIntensity,3);
+const navShader={uniforms:{},fragmentShader:'#include <common>\n#include <emissivemap_fragment>'};
+navMaterial.onBeforeCompile(navShader);
+assert.equal(navShader.uniforms.navPulse,uniform);
+assert(navShader.fragmentShader.includes('fract(vEmissiveMapUv)'));
+assert(navShader.fragmentShader.includes('navRegion*smoothstep'));
+assert(navShader.fragmentShader.includes('mix(1.0,mix(0.20,3.0,navPulse),navMask)'));
+assert(scene.includes('depthTest:true,depthWrite:false'));
+assert(scene.includes('pivot.worldToLocal(mesh.localToWorld'));
+assert(scene.includes('navigationLights?.dispose()'));
+const shipGLB=readFileSync(new URL('../web/star_trek_online__uss_enterprise_d.glb',import.meta.url));
+const shipJSON=JSON.parse(shipGLB.toString('utf8',20,20+shipGLB.readUInt32LE(12)));
+for(const lamp of nav.NAV_LIGHTS){
+ const mesh=shipJSON.meshes.find(m=>m.name===lamp.mesh);
+ assert(mesh);
+ assert.equal(shipJSON.materials[mesh.primitives[0].material].name,'mat_10');
+ assert.equal(shipJSON.materials[mesh.primitives[0].material].emissiveTexture.index,2);
+}
 assert(scene.includes('shipPivot.add(bee)'));
 assert(scene.includes('const MOON_EARTH_RATIO=0.2727'));
 assert(scene.includes('const EARTH_ROTATION_DEG_PER_SEC=0.11'));
