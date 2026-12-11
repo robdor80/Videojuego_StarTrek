@@ -32,7 +32,19 @@ function commandCard(o){
  return '<article class="command-card command-'+escape(o.id)+'"><div class="command-card-top"><div class="command-identity"><p class="command-role">'+escape(o.role)+'</p><h3><span class="command-rank">'+escape(o.rank)+'</span><span class="command-name">'+escape(o.name)+'</span></h3><div class="rank-pips'+(o.framed?' framed':'')+'" role="img" aria-label="'+escape(pipLabel)+'">'+pips+'</div></div><div class="command-portrait">'+portrait+'</div></div><div class="command-functions"><h4>Funciones</h4><ul>'+o.duties.map(x=>'<li>'+escape(x)+'</li>').join('')+'</ul></div></article>';
 }
 function viewCommand(){main.innerHTML='<section class="command-page" aria-label="Mando superior"><div class="command-grid">'+commandCards.map(commandCard).join('')+'</div><p class="command-note">Organigrama institucional. El mando operativo de guardia se consulta en <a href="#puestos">Puestos</a>.</p></section>';}
-function viewBranches(){main.innerHTML='<h2>Ramas y dependencias</h2><p class="notice">El puente es transversal. Sus puestos pertenecen a distintas ramas; no se triplica su plantilla.</p><div class="grid">'+data.branches.map(b=>card(b.label,'<ul>'+data.positions.filter(p=>p.branchId===b.id).map(p=>'<li>'+escape(p.label)+'</li>').join('')+'</ul><a href="#puestos/'+b.id+'">Ver requisitos</a>',b.id)).join('')+'</div><h2 style="margin-top:1.5rem">Dependencias importadas</h2>'+data.units.map(u=>card(u.label,'<p>'+escape(u.description)+'</p>')).join('');}
+function viewBranches(){
+ main.innerHTML='<section class="branches-page" aria-label="Ramas"><div class="branch-grid">'+branchDepartments.map(b=>'<article class="branch-card branch-'+escape(b.id)+'"><h2 class="branch-heading">'+escape(b.label)+'</h2><ul class="branch-departments">'+b.departments.map(d=>'<li>'+escape(d.label)+(d.pending?' <small class="branch-pending">Pendiente de confirmación</small>':'')+'</li>').join('')+'</ul></article>').join('')+'</div></section>';
+}
+// Source: S05 PR #274 at b3b09d3f7d8c373e027afd05a6b201293c4f810f (approved Operations order);
+// PR #288 at 6059477f201cb1bd9c0041a38cf3a45c10c0a10e (flight control and GDO);
+// mundo/lore/federation/starfleet/departments/divisions_and_departments.json at the latter revision.
+// Counseling is a generic catalogue department, not the optional personal adviser to the captain.
+// The specific Valhalla departmental design of Sciences and ordinary Command remains pending.
+const branchDepartments=[
+ {id:'mando',label:'Mando',departments:[{label:'Mando'},{label:'Control de vuelo / Timón / Navegación'}]},
+ {id:'operaciones',label:'Operaciones',departments:[{label:'Ingeniería'},{label:'Gestión de Operaciones'},{label:'Seguridad'},{label:'Táctica'},{label:'Comunicaciones'}]},
+ {id:'ciencias',label:'Ciencias',departments:[{label:'Ciencias'},{label:'Medicina'},{label:'Consejería',pending:true}]}
+];
 function viewPositions(initial=''){main.innerHTML='<h2>Puestos y requisitos</h2><div class="controls"><label>Buscar<input id="search" type="search" placeholder="Rango, puesto o cualificación"></label><label>Rama<select id="branch"><option value="">Todas</option>'+data.branches.map(b=>'<option value="'+escape(b.id)+'">'+escape(b.label)+'</option>').join('')+'</select></label><label>Rango mínimo<select id="rank"><option value="">Todos</option>'+[...new Set(data.positions.map(p=>p.minimumRank).filter(Boolean))].map(r=>'<option>'+escape(r)+'</option>').join('')+'</select></label></div><p id="results" role="status"></p><div id="position-list" class="grid"></div>';
  const search=document.querySelector('#search'),branch=document.querySelector('#branch'),rank=document.querySelector('#rank');branch.value=initial;
  function filter(){const query=normalize(search.value);const found=data.positions.filter(p=>(!branch.value||p.branchId===branch.value)&&(!rank.value||p.minimumRank===rank.value)&&normalize([p.label,p.minimumRank,...p.qualifications.map(q=>q.label),...p.duties].join(' ')).includes(query));document.querySelector('#results').textContent=found.length+' puestos encontrados';document.querySelector('#position-list').innerHTML=found.map(position).join('')||'<p>No hay coincidencias.</p>';}
