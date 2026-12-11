@@ -60,6 +60,19 @@ Si el oficial original dejó de ser elegible, terminó su turno o fue sustituido
 
 **La pertenencia espacial a la zona del puente y la tenencia del mando efectivo son dos estados independientes.** HOST/UE identifica desplazamientos interior/exterior para anuncios; CoreRPG registra autoridad, delegación y continuidad. No se crea otro motor.
 
+### Ejemplo cotidiano — jornada ordinaria de Riker
+
+**El capitán no empieza su jornada tomando el mando del puente.** Puede salir de su camarote y acudir a trabajar a su **despacho privado anexo**, donde realiza las funciones ordinarias de capitanía (leer informes, tramitar asuntos de Flota, examinar expedientes permitidos, planificar misiones y mantener reuniones). Mientras trabaja en el despacho, **el oficial MANDO de guardia conserva su puesto y dirige el puente**.
+
+**Trayecto ilustrativo desde el camarote:**
+1. Si Riker llega **desde fuera del área** y **entra físicamente en la sala operativa** de camino al despacho, se anuncia **una sola vez** «¡Capitán en el puente!». Saluda, puede consultar novedades y continuar hacia el despacho **sin tomar MANDO ni exigir relevo**.
+2. Si el diseño arquitectónico permite llegar al **despacho directamente desde el exterior sin pasar por la sala operativa**, no se anuncia la entrada al despacho. Salir después del despacho hacia la sala operativa **tampoco debe provocar anuncios repetidos**, porque el despacho pertenece al área ceremonial interior. Control General debe especificar ese caso según los accesos reales.
+3. Durante la jornada, Riker puede entrar y salir varias veces del despacho: **sin anuncios adicionales, sin recuperación automática del mando y sin alterar el 3×3**. El oficial de guardia sigue mandando hasta que un relevo legítimo cambie su estado.
+4. Si excepcionalmente Riker **sí tomó el mando operativo** estando en la sala, **antes de regresar al despacho** lo devuelve expresamente al profesional vigente (ej. «El puente es suyo, señor Rodríguez»), con verificación y entrega de situación.
+5. La existencia de informes, decisiones estratégicas, reuniones o instrucciones institucionales dadas desde el despacho **no equivale a dirigir personalmente la guardia del puente**. Lo que cambia el mando operativo es un relevo efectivo, no la actividad laboral ni la ubicación del capitán.
+
+**Objetivo:** una jornada natural, donde la presencia física del capitán, su trabajo institucional y el mando operativo de guardia son **estados distintos**. No generar escenas ceremoniales por cada movimiento interno.
+
 ## 4. Aplicación al Primer Oficial
 
 Se propone exactamente la misma **secuencia ceremonial y operativa** cuando el **Primer Oficial (Comandante Data inicialmente)** entra, toma y devuelve el puente, utilizando el anuncio **«¡Primer oficial en el puente!»** al acceder desde el exterior. El Primer Oficial puede expresar una orden de toma y una de devolución de mando dirigidas al titular actual; el texto concreto podrá adaptarse a personaje y contexto sin cambiar los efectos ni las verificaciones.
