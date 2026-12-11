@@ -19,11 +19,16 @@ on:
       - "desarrollo/tools/validation/f09_interconsole_reference.py"
       - "desarrollo/tools/validation/test_f09_interconsole_reference.py"
       - "proyecto/docs/roadmap/master/fases/F09/**"
+      - "desarrollo/validation/fixtures/f09/**"
       - ".github/workflows/f09-console-reference.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: ci-f09-console-reference-${{ github.event_name }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   f09-reference:

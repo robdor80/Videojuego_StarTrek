@@ -1,7 +1,12 @@
 name: F04 authorized historical compatibility
 on:
   pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
     paths:
+      - 'desarrollo/integration/f05/**'
+      - 'desarrollo/integration/f11/**'
+      - 'mundo/lore/starships/classes/core_starship_classes.json'
+      - 'sistemas/gameplay/ship_operations/class_definition_contract.json'
       - 'desarrollo/integration/f04/**'
       - 'proyecto/docs/architecture/host/evidence/UD-03.02-I2/**'
       - 'proyecto/docs/architecture/host/evidence/UD-03.02-I3/**'
@@ -9,11 +14,18 @@ on:
       - 'proyecto/docs/architecture/host/evidence/UD-03.03-I4-001/**'
       - '.github/workflows/f04-history-compatibility.yml'
 
+  workflow_dispatch:
+
 permissions:
   contents: read
 
+concurrency:
+  group: ci-f04-history-compatibility-${{ github.event_name }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   candidate:
+    if: github.event_name == 'workflow_dispatch' || !github.event.pull_request.draft
     runs-on: windows-latest
     timeout-minutes: 110
     env:
@@ -22,7 +34,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
           fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-python@v5
