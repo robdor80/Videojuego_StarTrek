@@ -1,6 +1,6 @@
 # S05 — GDO-04: servicio de transportadores y conexiones
 
-**Fecha:** 11/12/2026. **Estado:** propuesta documental ALTA para dictamen delegado. [Dictamen Maestro GDO-03](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7628771621): GDO-01–03 cerrados en diseño, 80 GDO ratificados (74 fuera puente); propietario autoriza GDO-04. **+25 plazas propuestas (24 rotatorias +1 SG/agenda)**; no ratificadas ni implementadas. Solo PR #288, rama documental; #274 integración por hitos.
+**Fecha:** 11/12/2026. **Estado:** APROBADO Y CERRADO EN DISEÑO por Control Maestro General (véase resolución vigente al final); profundidad ALTA. [Dictamen Maestro GDO-03](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7628771621): GDO-01–03 cerrados en diseño, 80 GDO ratificados (74 fuera puente); propietario autoriza GDO-04. **+25 plazas ratificadas (24 rotatorias +1 SG/agenda)**; no implementadas. Solo PR #288, rama documental; #274 integración por hitos.
 **Ámbito:** USS Enterprise NCC-1701-D modernizada (Valhalla/Galaxy Refit A2).
 **Base:** [GDO-01](./GDO-01_ORGANIZACION_JEFE_DEPARTAMENTAL.md), [GDO-02](./GDO-02_MEGAHANGAR_DIRECCION_CONTROL_PLAZAS_TRAFICO.md), [GDO-03](./GDO-03_MEGAHANGAR_OPERACIONES_TIERRA_CARGA_PASAJEROS.md), [ING-08](./ING-08_CONSOLIDACION_CIERRE_INGENIERIA.md), [vestuario](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md), [hoja de ruta](./HOJA_RUTA_GESTION_OPERACIONES_GDO01_GDO08.md).
 
@@ -141,3 +141,8 @@ Pruebas de aceptación futuras (no ejecutadas): operación válida persona/carga
 Rangos mínimos GDO condicionado 1 TC, 20 T (13+7), 21 TJ (15+6), 63 A (51+12)=105; no rangos reales NPC. Megahangar GDO sigue 73, servicio transportadores separado 25; 6 OPS ya incluidos en 48. Mínimo nominal GDO por franja excluidas agendas: 1 OPS+3 centro hangar+12 tierra+4 transportadores=20 antes de ausencias, hasta 26 en ejemplo de tres equipos tierra; no personal total del hangar ni disponible libre. No contar nuevamente 291 Ingeniería, 48 puente, 73 hangar, colaboradores, otros departamentos, visitantes o PED. No plantilla final ni suficiencia certificada.
 
 **Dictamen solicitado:** ratificar/corregir +25, rango/funciones de titular y TR01–04, régimen 3×3, cobertura por necesidad, propuesta funcional de dos capacidades personas/una carga sin fijar salas/plataformas, reglas de transporte y conexiones, vestuario y principio transversal. Pendientes geometría, capacidades, habilitaciones, demanda, reserva, medios, contratos y QA. GDO-05 pendiente de dictamen; GDO-08 consolidará interfaz Mando, principio lógico/3D y pendientes. Secuencia Operaciones → Defiant → Ciencias → complemento Mando ordinario antes cierre global S05. Solo #288; #274 intacta, sin workflows, fusión, MSI/Codex ni runtime.
+
+
+### Resolución vigente de Control Maestro — 11/12/2026
+
+[Dictamen oficial](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7629224745): GDO-04 aprobado y cerrado en diseño, +25 (24 rotatorios +1 agenda), dos capacidades de personas y una de carga como hipótesis, no número definitivo de salas. GDO-05 también ratificado; acumulado GDO 136, 130 fuera puente, unión 463. Pendientes capacidades, tránsito, carga, medios, habilitación, reservas, QA y cobertura GDO-07/08. Esta resolución prevalece sobre propuestas y estados históricos; no implementación.

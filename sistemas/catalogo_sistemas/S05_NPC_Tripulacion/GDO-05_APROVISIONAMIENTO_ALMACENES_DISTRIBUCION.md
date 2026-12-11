@@ -1,6 +1,6 @@
 # S05 — GDO-05: aprovisionamiento, almacenes y distribución de recursos
 
-**Fecha:** 11/12/2026. **Estado:** propuesta documental ALTA para dictamen delegado, autorizada por propietario en conversación. GDO-01–03 ratificados (80 GDO); GDO-04 entregado (+25), sin dictamen formal visible al revisar #288. La autorización de continuar no se registra como ratificación automática de GDO-04. **+31 plazas propuestas**, acumulados condicionados a ambas resoluciones. Solo PR #288, #274 integración por hitos.
+**Fecha:** 11/12/2026. **Estado:** APROBADO Y CERRADO EN DISEÑO por Control Maestro General (véase resolución vigente al final), profundidad ALTA. GDO-04 y GDO-05 ratificados; **+31 plazas ratificadas**, acumulado 136 GDO. Solo PR #288, #274 integración por hitos.
 **Ámbito:** USS Enterprise NCC-1701-D modernizada (Valhalla/Galaxy Refit A2).
 **Base:** [GDO-01](./GDO-01_ORGANIZACION_JEFE_DEPARTAMENTAL.md), [GDO-02](./GDO-02_MEGAHANGAR_DIRECCION_CONTROL_PLAZAS_TRAFICO.md), [GDO-03](./GDO-03_MEGAHANGAR_OPERACIONES_TIERRA_CARGA_PASAJEROS.md), [GDO-04](./GDO-04_SERVICIO_TRANSPORTADORES.md), [ING-05](./ING-05_TALLERES_INSTALACIONES_HERRAMIENTAS_REPUESTOS.md), [vestuario](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md), [hoja de ruta](./HOJA_RUTA_GESTION_OPERACIONES_GDO01_GDO08.md).
 
@@ -57,7 +57,7 @@ Alternativas: +13 (responsable y dos rotatorios por guardia, sin equipos) ofrece
 
 ## 4. Turnos, agenda y cobertura
 
-| Franja | AL01/02 | Equipos SG programados | Personas SG físicas programadas | Total nominal (sin jefe) |
+| Franja | AL01/02 | Equipos SG programados | Personal SG de servicio nominal programado | Total nominal (sin jefe) |
 |---|---:|---:|---:|---:|
 | Alpha 08–16 | 2 | 1–2 | 3–6 | 5–8 |
 | Beta 16–00 | 2 | 1–2 | 3–6 | 5–8 |
@@ -175,3 +175,8 @@ Pendientes explícitos: soporte real Core de reserva por trabajo/préstamo, conc
 **80 ratificados; 56 pendientes (25+31).** Si ambos ratificados: 136 GDO = 60 rotatorios +76 SG/agenda, 6 OPS ya en 48 y 130 fuera del puente. Rangos mínimos acumulados: 1 TC, 21 T, 33 TJ, 81 A =136; no rangos reales NPC. Unión Ingeniería 291 (6 puente) + puente 48 + GDO fuera puente 130 =463 (291+48−6+130); no plantilla total nave. Megahangar GDO 73 y transportadores 25 condicionados no se multiplican ni se mezclan; GDO-05 separado 31. Nominal por franja GDO si ambos aprobados: 1 OPS +3 centro hangar +12–18 tierra +4 transportadores +5–8 logística general =25–34 antes de ausencias, excluidas agendas, no personal libre ni carga 3D.
 
 **Dictamen solicitado:** ratificar/corregir responsable, AL01/02, equipos, régimen, +31, custodia general/especializada, política de reservas y distribución, interfaz proveedores y vestuario. Resolver GDO-04 en secuencia si aún pendiente. GDO-06 no iniciado; requiere luz verde y dictamen correspondiente. GDO-07/08 revisarán dimensionamiento, medios, habilitación, simultaneidad, refuerzo, principio lógico/3D y pendientes. Secuencia Operaciones → Defiant → Ciencias → complemento Mando ordinario antes cierre global S05. Solo #288; #274 intacta, sin workflows, fusión, MSI/Codex ni runtime.
+
+
+### Resolución vigente de Control Maestro — 11/12/2026
+
+[Dictamen oficial](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7629224745): GDO-05 aprobado y cerrado en diseño, +31 (12 rotatorios, 19 SG/agenda), 5–8 programados/franja antes de ausencias. Personal SG programado significa personal de servicio nominal, no actores 3D ni disponibilidad libre. GDO-04 y GDO-05 ratificados en secuencia; 136 GDO aprobados, 60 rotatorios/76 SG, 130 fuera puente; mínimos 1 TC/21 T/33 TJ/81 A; unión 463. Esta resolución prevalece sobre propuestas y estados históricos; no suficiencia certificada, quedan pendientes GDO-07/08, contratos y QA. GDO-06 autorizado.
