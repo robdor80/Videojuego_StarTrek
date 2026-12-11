@@ -22,7 +22,7 @@ function shuttleRouteKnots(exit,close,target,mobile){
  // Normalized screen X/Y and depth relative to the flagship camera distance.
  return [
   exit,
-  [mobile?0.48:0.61,0.03,Math.max(1.05,close*2)],
+  [mobile?0.48:0.61,0.03,Math.max(1.30,close*2)],
   [mobile?0.70:0.80,-0.38,Math.max(0.60,close*1.6)],
   [mobile?0.49:0.62,-0.69,close*1.10],
   [0.10,-0.79,close],
