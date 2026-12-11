@@ -925,5 +925,45 @@
       "voice_and_animation_handling",
       "aborted_or_failed_handoff"
     ]
+  },
+  "bridge_design_closure": {
+    "status": "CLOSED_IN_DESIGN_NOT_RUNTIME",
+    "date": "2026-12-11",
+    "approval_authority": "OWNER",
+    "scope": "USS Enterprise NCC-1701-D Valhalla operational main bridge",
+    "closure_document": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/CIERRE_DISENO_PUENTE_VALHALLA_2026-12-11.md",
+    "approved_stations": 8,
+    "ordinary_rotating_staff": 48,
+    "approved_station_ids": [
+      "commanding_officer",
+      "ops",
+      "conn",
+      "tactical",
+      "communications",
+      "sensors",
+      "science",
+      "engineering_aux"
+    ],
+    "watch_cycle_unchanged": true,
+    "ceremonial_and_effective_command_protocol_approved": true,
+    "captains_attached_office_part_of_bridge_ceremonial_area": true,
+    "daily_captain_office_work_does_not_transfer_watch_command": true,
+    "bridge_command_is_independent_of_institutional_captaincy": true,
+    "one_effective_watch_command_holder": true,
+    "technical_followup_not_design_reopening": [
+      "CoreRPG authority_and_handoff_integration",
+      "F04_F05_F11_S18_qualification_mapping",
+      "HOST_UE_scene_animations_and_voice",
+      "bridge_access_and_attached_office_geometry",
+      "runtime_and_visual_qa"
+    ],
+    "outside_closure": [
+      "S05_remaining_departments",
+      "security_department_design",
+      "main_engineering_department",
+      "full_captain_institutional_role_ratification",
+      "entire_PR_274_merge"
+    ],
+    "implementation_certified": false
   }
 }
