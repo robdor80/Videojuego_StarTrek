@@ -195,3 +195,16 @@ main:has(.command-page){width:min(100%,1800px);padding:clamp(.8rem,2vw,2rem) cla
 /* Insignia de vicealmirante: tres PIPs dorados en un marco común. */
 .rank-pips.framed{width:max-content;max-width:100%;flex-wrap:nowrap;gap:clamp(2px,.4vw,6px);padding:3px;border:2px solid #dcb967;border-radius:4px;background:#08090b;box-shadow:inset 0 0 0 1px #805a24}
 .rank-pips.framed .rank-pip{width:clamp(8px,1vw,15px)}
+
+/* Ramas: full-width department cards, ordered like the command cards. */
+main:has(.branches-page){width:min(100%,1800px);padding:clamp(.8rem,2vw,2rem) clamp(.8rem,3vw,3rem)}
+.branch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.65rem,2vw,2rem);align-items:stretch}
+.branch-card{--branch-color:#a34a5f;min-width:0;min-height:clamp(420px,67vh,680px);background:#000;border:1px solid var(--branch-color);border-radius:1rem;overflow:hidden}
+.branch-operaciones{--branch-color:#BF952F}
+.branch-ciencias{--branch-color:#297C9A}
+.branch-heading{display:flex;align-items:center;justify-content:center;min-height:clamp(70px,8vw,116px);padding:.75rem .4rem;margin:0;background:var(--branch-color);color:#000;font-weight:800;font-size:clamp(1.05rem,2.1vw,1.9rem);text-align:center;line-height:1.2;overflow-wrap:anywhere}
+.branch-departments{margin:0;padding:clamp(1.3rem,3vw,2.75rem) clamp(.75rem,2vw,2rem) clamp(1.3rem,3vw,2.75rem) clamp(1.65rem,3vw,3rem);display:grid;gap:clamp(.85rem,2.2vw,2rem);color:#fff;font-size:clamp(.95rem,1.55vw,1.35rem);line-height:1.5;overflow-wrap:anywhere}
+.branch-departments li::marker{color:#fff}
+.branch-pending{display:block;color:#a9bdd0;font-size:.75em}
+@media(min-width:600px) and (max-width:900px){.branch-card{min-height:460px}}
+@media(max-width:599px){.branch-grid{grid-template-columns:1fr;gap:1rem}.branch-card{min-height:0}.branch-heading{min-height:70px;font-size:1.4rem}.branch-departments{font-size:1rem;gap:1rem}}
