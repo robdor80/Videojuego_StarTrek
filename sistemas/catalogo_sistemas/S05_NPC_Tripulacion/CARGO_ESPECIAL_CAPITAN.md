@@ -54,7 +54,7 @@ Se conserva literalmente el principio de [autoridad operativa de capitán](../..
 - Para asumir el puente se verifica identidad, nombramiento vigente y aptitud, se comunica situación y se produce el **relevo efectivo** con constancia de inicio y fin; solo una persona manda el puente en cada instante.
 - El Primer Oficial puede sustituir al capitán y la sucesión institucional sigue el orden vigente; **el titular OPS es segundo de guardia, no segundo oficial institucional**.
 - Una ausencia de minutos del capitán **no deja el puente sin mando**, porque los ocho puestos y el oficial de guardia continúan activos. Si el capitán está indispuesto durante horas/días, se tramita continuidad institucional con el XO u otro sucesor válido; no es una baja de una de las 48 plazas.
-- La incapacidad médica acreditada puede apartar del servicio incluso al capitán según [autoridad médica específica](../../../mundo/lore/federation/starfleet/regulations/medical_command_authority.md); no confundirla con una sugerencia de consejería ni permitir arbitrariedad de IA.
+- La incapacidad médica acreditada puede apartar del servicio incluso al capitán según [autoridad médica específica](../../../mundo/lore/federation/starfleet/regulations/medical_command_authority.md); no confundirla con una recomendación del Consejero del Capitán ni permitir arbitrariedad de IA.
 
 ## 6. Autonomía del capitán NPC y del jugador
 
@@ -74,7 +74,7 @@ La agenda incluye despacho, órdenes, reuniones, guardia ocasional, visitas a de
 | Pilotaje y navegación | Establece objetivos de misión | MANDO de guardia/CONN en ejecución legítima |
 | Combate y alertas | Ordena respuesta dentro de reglas de enfrentamiento | MANDO/TÁCTICA según reglas |
 | Criterio científico y médico | Escucha especialistas y decide dentro de competencia | Ciencia investiga; Jefatura Médica mantiene atribuciones propias |
-| Primer contacto y diplomacia | Actúa dentro de misión y normas | Comunicaciones, Ciencia, consejería si aplica |
+| Primer contacto y diplomacia | Actúa dentro de misión y normas | Comunicaciones, Ciencia, Consejero del Capitán si existe |
 | Mando del puente | Puede asumir tras relevo real | MANDO de guardia, sucesión institucional si procede |
 
 No se presume que el capitán pueda ejercer a la vez como jefe técnico, médico o científico; tampoco que el rango le conceda credenciales de otra especialidad.
