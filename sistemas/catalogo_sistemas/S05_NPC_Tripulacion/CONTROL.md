@@ -215,3 +215,8 @@ ING-06 siguiente autorizado según hoja de ruta.
 ### Pendiente aprobado para Gestión de Operaciones — megahangar (11/12/2026)
 
 [Orden de desarrollo futuro](./PENDIENTE_GESTION_OPERACIONES_MEGAHANGAR.md). El propietario acepta conservar la propuesta de megahangar bajo Gestión de Operaciones, con responsable propio y colaboración de Control de vuelo (Mando), Ingeniería, Seguridad y Comunicaciones; tráfico, despegues/aterrizajes, atraques compatibles, carga/descarga, mercancías, suministros y pasajeros, mantenimiento y actividad autónoma. Profundidad ALTA; desarrollar después de ING-08, no iniciar ahora ni fijar plantilla o geometría. **Propietario confirma autorización de ING-06**, conforme a orden vigente en hoja de ruta. Mantener secuencia y ratificación delegada.
+
+
+### Decisión del propietario — Defiant y Marines (11/12/2026)
+
+[Orden pendiente de desarrollo](./PENDIENTE_MANDO_DEFIANT_Y_MARINES.md). **Defiant bajo mando directo del Capitán de la Enterprise**, con dos comandantes propios diferenciados: comandante de la Defiant (tripulación y Sala de Control de Misiones de la Defiant) y comandante de los Marines (su personal y misiones). Adscripción orgánica y relación entre ambos pendientes de decidir; estudiar unidad especial vinculada a Capitán/Mando, sin confundir Marines con Seguridad ni subordinarlos al megahangar. Coordinar con departamentos sin alterar mando directo, sucesión, plantilla de Ingeniería ni puente. Recuperar al desarrollar interfaces de Operaciones y encaje de Mando/unidades especiales; no iniciar ahora, no fijar plantilla adicional ni ratificar ficha integral de CAPITÁN por esta anotación.
