@@ -174,6 +174,8 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 
 | 11-12-2026 | S05 — luz verde del propietario a ING-01, autorización de ING-02. Propuesta fuerza de daños graves de Servicio General con 18 equipos de seis y 6 coordinadores, 114 plazas; cobertura 24/7 por franjas fijas, al menos 25 programados por franja antes de ausencias. | [Ficha ING-02](./S05_NPC_Tripulacion/ING-02_CONTROL_DANOS_EMERGENCIAS.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Dictamen favorable y ratificación; subtotal identificado 223 (217 fuera del puente). ING-01 registrado. ING-03 siguiente. |
 
+| 11-12-2026 | S05 — ING-03 mantenimiento programado: 35 plazas SG propuestas (8 equipos de 4 + 3 planificación), 5 equipos Alpha/3 Beta, nueva rama de mantenimiento propuesta; reutilización de ING-01/02 y contratos. | [Ficha ING-03](./S05_NPC_Tripulacion/ING-03_MANTENIMIENTO_PREVENTIVO_CORRECTIVO.md) · [PR #274](https://github.com/robdor80/Videojuego_StarTrek/pull/274) | Pendiente análisis general; 223 base aprobada, 258 condicionado (252 fuera del puente). ING-04 no iniciado. |
+
 ## Próxima coordinación
 
 - Estructura inicial #268 ya fusionada. Revisar cada entrega nueva por su alcance, evidencias y dependencias con CoreRPG antes de autorizar su fusión.
@@ -198,3 +200,5 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 ### Dictámenes ING-01 e ING-02 — resolución vigente (11/12/2026)
 
 **Resolución del 11/12/2026:** ING-01 cerrado en diseño (36 plazas, tres binomios por guardia). ING-02 aprobado y cerrado en diseño (114 plazas SG, 108 intervención + 6 coordinación, 25 programados por franja como mínimo antes de ausencias). El oficial al mando de Ingeniería de guardia (01) y el coordinador efectivo de Control de Daños, ambos mínimo teniente comandante, son pares con dependencia directa del Jefe de Ingeniería; 01 dirige sala/reactor/ING-01 y el coordinador dirige ING-02. Coordinación horizontal; en incidentes conjuntos, dirección y prioridades explícitas por autoridad competente, sin subordinación automática ni duplicidad de órdenes. Excepción de cobertura crítica por SG fijo 24/7, sin alterar 3×3. Subtotal identificado 223 profesionales de Ingeniería, 217 fuera del puente, 43 programados simultáneos como mínimo incluyendo al ingeniero de puente, más jefe si está de servicio. No plantilla final ni capacidad efectiva certificada. Reservas, bajas, carga, geometría, medios e integración pendientes. Siguiente autorizado: ING-03.
+
+- **ING-03:** [propuesta de mantenimiento programado](./S05_NPC_Tripulacion/ING-03_MANTENIMIENTO_PREVENTIVO_CORRECTIVO.md) remitida a dictamen. Mantener 223 aprobados; +35 propuestos. No avanzar a ING-04 sin revisión.
