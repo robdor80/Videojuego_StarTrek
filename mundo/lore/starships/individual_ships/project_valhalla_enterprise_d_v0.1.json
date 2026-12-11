@@ -144,5 +144,34 @@
     "status": "DESIGN_APPROVED_NOT_RUNTIME",
     "bridge_watch_policy_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/enterprise_d_valhalla_bridge_watch_policy.v0.1.json",
     "scope": "active galaxy_refit_a2 only; historical Galaxy and legacy class unchanged"
+  },
+  "author_decision_2026_12_11_initial_command": {
+    "status": "DESIGN_INTENT_NOT_RUNTIME_OR_2383_AUTOMATIC_ASSIGNMENT",
+    "note": "Nombres definidos por propietario para la dotación inicial de la Enterprise-D modernizada cuando efectivamente entre en servicio; no forzar mando activo durante reconstrucción.",
+    "ship_id": "uss_enterprise_ncc_1701_d",
+    "commanding_officer": {
+      "name": "William T. Riker",
+      "rank_id": "vice_admiral",
+      "position_id": "commanding_officer",
+      "rank_preserved_not_demoted_to_captain": true,
+      "vice_admiral_insignia_and_uniform_recommended": true,
+      "flag_officer_ship_command_requires_specific_starfleet_appointment": true
+    },
+    "first_officer": {
+      "name": "Data",
+      "rank_id": "commander",
+      "position_id": "first_officer",
+      "historic_division_id": "operations",
+      "ordinary_valhalla_xo_division_requirement": "command",
+      "division_change_or_express_exception_pending": true
+    },
+    "actual_start_requires": [
+      "valhalla_ship_operational_readiness",
+      "legitimate_fleet_appointments",
+      "character_current_status_and_professional_qualification",
+      "command_effective_handoff"
+    ],
+    "later_player_captaincy_requires_explicit_succession_and_riker_reassignment": true,
+    "reference": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/enterprise_d_valhalla_bridge_watch_policy.v0.1.json"
   }
 }
