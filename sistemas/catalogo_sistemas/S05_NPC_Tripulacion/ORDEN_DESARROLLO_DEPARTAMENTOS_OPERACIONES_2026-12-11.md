@@ -121,3 +121,8 @@ Autorización expresa del propietario. [Ficha jefe/organización](./GDO-01_ORGAN
 ### Política de vestuario ratificada — 11/12/2026
 
 [Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Obligatorio en cada ficha de departamento y puesto: uniforme reglamentario y de trabajo/protección, por actividad; aplicar política vigente de vestuario. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
+
+
+### Actualización vinculante de Control Maestro — 11/12/2026
+
+[Orden transversal oficial](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7630237822) y [norma de suficiencia](./NORMA_AUDITORIA_SUFICIENCIA_TRIPULACION.md). Se mantiene el trabajo en serie y los cinco departamentos de Operaciones. Tras dictamen GDO-08, insertar revisión complementaria de cobertura del puente y después Ingeniería antes de Seguridad, sin reabrir diseño funcional ni alterar cifras de partida sin dictamen; aplicar auditoría a cada departamento y PED, comprobación transversal antes cierre global S05. Ningún objetivo numérico previo, mínimo ni techo de población autoral; sumar necesidades justificadas. Conservados 48 puente, 291 Ingeniería, 148 GDO como base de diseño, reservas 24 ING/12 GDO sin duplicar, unión parcial 475. Esta actualización prevalece sobre secuencia histórica directa Gestión de Operaciones→Seguridad. No iniciar revisiones en GDO-08.
