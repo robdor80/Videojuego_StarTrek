@@ -728,7 +728,7 @@
     },
     "technical_qualification_ids": "PENDING_MAPPING_NO_NEW_CORE_IDS",
     "runtime_implemented": false,
-    "functional_extension_ratifed": {
+    "functional_extension_ratified": {
       "status": "DESIGN_APPROVED_NOT_RUNTIME",
       "date": "2026-12-11",
       "scope": [
