@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=9')&&html.includes('assets/js/app.mjs?v=9'));
+assert(app.includes('./scene.mjs?v=10')&&html.includes('assets/js/app.mjs?v=10'));
 assert(scene.includes('shipPivot.add(bee)'));
 assert(scene.includes('const MOON_EARTH_RATIO=0.2727'));
 assert(scene.includes('const EARTH_ROTATION_DEG_PER_SEC=0.11'));
@@ -49,6 +49,36 @@ const lunarMap=Buffer.from(readFileSync(new URL('../web/assets/textures/moon_204
 assert.equal(lunarMap.length,549787);
 assert.equal(lunarMap.readUInt16BE(0),0xffd8);
 assert(scene.includes('camera.position.clone().sub(p).dot(eye)'));
+assert(scene.includes('const SHUTTLE_LAUNCH_SECONDS=5,SHUTTLE_FLIGHT_SECONDS=40'));
+assert(scene.includes("shuttle:23.1"));
+assert(scene.includes('new THREE.CatmullRomCurve3'));
+assert(scene.includes('shuttle.quaternion.slerp'));
+const routeSource=scene.slice(scene.indexOf('function shuttleRouteKnots'),scene.indexOf('const assets=new Map'));
+const knotsFor=new Function(routeSource+'\nreturn shuttleRouteKnots;')();
+for(const mobile of [false,true]){
+ for(const close of [0.09,0.20,0.36]){
+  const exit=[0.1,0.15,1.3],target=[-0.53,-0.65,5.7];
+  const knots=knotsFor(exit,close,target,mobile);
+  assert.deepEqual(knots[0],exit);
+  assert.deepEqual(knots.at(-1),target);
+  assert(knots[2][0]>knots[1][0]);
+  assert(knots[3][0]<knots[2][0]&&knots[4][0]<knots[3][0]);
+  assert.equal(knots[4][2],close);
+  assert(knots[4][1]<-0.7);
+  assert(knots[5][2]>close&&knots[6][2]>knots[5][2]&&target[2]>knots[6][2]);
+  assert(knots.every(k=>Math.abs(k[0])<0.9&&Math.abs(k[1])<0.9&&k[2]>0));
+  // Uniform Catmull-Rom interpolation, same tension as Three.js.
+  for(let i=0;i<knots.length-1;i++){
+   const a=knots[Math.max(0,i-1)],b=knots[i],c=knots[i+1],d=knots[Math.min(knots.length-1,i+2)];
+   for(let j=0;j<=20;j++){
+    const t=j/20,t2=t*t,t3=t2*t;
+    const p=b.map((v,k)=>(2*t3-3*t2+1)*v+(t3-2*t2+t)*0.35*(c[k]-a[k])+(-2*t3+3*t2)*c[k]+(t3-t2)*0.35*(d[k]-b[k]));
+    assert(p[2]>0.05,'positive camera depth');
+    assert(Math.abs(p[0])<0.95&&Math.abs(p[1])<0.95,'route stays inside frame');
+   }
+  }
+ }
+}
 assert(html.includes('type="importmap"'));
 assert(css.includes('height:100dvh')&&css.includes('pointer-events:none'));
 assert(css.includes('#primary-nav{position:absolute;top:100%'));
