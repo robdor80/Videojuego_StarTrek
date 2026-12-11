@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "0.1",
+  "catalogueVersion": "0.0.0",
+  "status": "empty",
+  "ship": {
+    "id": "enterprise-d-valhalla",
+    "label": "USS Enterprise NCC-1701-D"
+  },
+  "source": {
+    "pr": 274,
+    "revision": null,
+    "reviewedAt": null
+  },
+  "branches": [],
+  "units": [],
+  "positions": [],
+  "staffingPools": [],
+  "issues": [
+    {
+      "id": "pending-ingest",
+      "message": "Pendiente de importar y cotejar S05 ratificado. Ninguna dotación registrada."
+    }
+  ]
+}
