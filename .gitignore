@@ -21,6 +21,8 @@
 *.[bB][lL][eE][nN][dD]*
 *.[fF][bB][xX]
 *.[gG][lL][bB]
+# Excepción: modelos GLB ligeros de presentación del portal web (solo raíz web).
+!/Portal_Enterprise/web/*.[gG][lL][bB]
 *.[gG][lL][tT][fF]
 *.[oO][bB][jJ]
 *.[mM][tT][lL]
