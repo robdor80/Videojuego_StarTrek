@@ -19,6 +19,10 @@ El capitán recibe el informe directamente cuando:
 
 Las novedades rutinarias pueden ser resueltas por el mando de guardia sin interrumpir al capitán.
 
+## Propuesta en S05 pendiente de Control General: anuncio de presencia y relevo verbal
+
+Se ha propuesto para Valhalla que la entrada de capitán y Primer Oficial se anuncie ceremonialmente como **«¡Capitán en el puente!»** y **«¡Oficial en el puente!»**, respectivamente. **El anuncio no cambia al destinatario de informes**: se mantienen dirigidos al oficial que ejerce MANDO hasta que el capitán o XO **ordene expresamente la toma**, se compruebe su legitimación y se realice el relevo efectivo. Ejemplos: «Tomo el mando de la nave, señor Rodríguez» y «El puente es suyo, señor Rodríguez». La salida física por sí misma no devuelve autoridad. [Ver protocolo documental propuesto](../../catalogo_sistemas/S05_NPC_Tripulacion/PROTOCOLO_ENTRADA_Y_RELEVO_PUENTE.md). Sin modificar la regla vigente de autoridad; **pendiente de ratificación, no runtime**.
+
 ## Aplicación a Sensores
 
 El oficial de Sensores comunica contactos, anomalías, degradaciones y otros hallazgos relevantes al mando operativo presente. Ese mando decide si mantener vigilancia, ordenar análisis adicional, cambiar prioridades o avisar al capitán.
