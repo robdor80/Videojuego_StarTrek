@@ -74,3 +74,8 @@ Por autorización del propietario, aplicar [hoja de ruta ING-01–ING-08](./HOJA
 
 
 **Actualización ING-04:** [matriz especialistas](./ING-04A_ESPECIALISTAS_MATRIZ_COBERTURA.md) y [I+D tecnológica](./ING-04B_ID_TECNOLOGICA_A_BORDO.md) remitidas a Control General. Base ratificada 258, +0 especialistas de servicio y +6 célula I+D propuestos. Reutilizar B06/LORE-02 D, conservar ruta de astillero y doble autorización; posible adaptación menor a bordo pendiente decisión. No abrir ING-05 hasta dictamen.
+
+
+### Resolución vigente de Control Maestro — ING-04 (11/12/2026)
+
+**ING-04A/B cerrados en diseño por ratificación delegada.** +0 especialistas de servicio (condicionado a ING-06/08); +6 I+D dedicada (SG/agenda propia), célula de apoyo directo al Jefe de Ingeniería sin autoridad sobre las tres ramas operativas. Subtotal identificado 264 (258 fuera del puente). Investigación, pruebas, doble autorización Capitán y Flota, persistencia y reconocimiento ratificados en diseño. Mantener instalación de reformas tecnológicas en astillero conforme a LORE-02 D/B06; excepción de adaptación menor a bordo reservada al propietario, no aprobada. Recomendación favorable de estudiar transferencia portable a CoreRPG bajo encargo específico, sin crear fase ni PR en ese repositorio. ING-05 autorizado: medios de I+D, talleres, laboratorios, bancos de pruebas compartidos y capacidades reales; distinguir trabajo a bordo de instalación en astillero. No ejecución ni certificación funcional.
