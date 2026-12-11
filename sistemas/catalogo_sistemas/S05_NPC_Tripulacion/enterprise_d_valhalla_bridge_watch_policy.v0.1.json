@@ -889,5 +889,41 @@
     "ship_not_active_in_2383_by_default": true,
     "general_captain_professional_role_still_under_review": true,
     "runtime_implemented": false
+  },
+  "bridge_arrival_and_temporary_command_protocol": {
+    "status": "OWNER_APPROVED_DESIGN_PENDING_CONTROL_GENERAL_REVIEW_NOT_RUNTIME",
+    "scope": "VALHALLA_BRIDGE_AREA",
+    "design_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/PROTOCOLO_ENTRADA_Y_RELEVO_PUENTE.md",
+    "announcements": {
+      "captain_es": "¡Capitán en el puente!",
+      "first_officer_es": "¡Primer oficial en el puente!",
+      "trigger": "EXTERIOR_TO_OPERATIONAL_BRIDGE_AREA_ENTRY",
+      "captains_private_office_is_internal_to_bridge_area": true,
+      "internal_office_to_bridge_room_has_no_announcement": true,
+      "bridge_room_to_internal_office_has_no_announcement": true,
+      "ceremonial_announcement_alone_never_transfers_command": true,
+      "no_repetitions_for_same_presence": true
+    },
+    "operational_command": {
+      "institutional_command_is_independent_of_watch_command": true,
+      "command_take_requires_explicit_order_and_verified_effective_handoff": true,
+      "command_take_illustrative_es": "Tomo el mando de la nave, señor Rodríguez",
+      "command_return_illustrative_es": "El puente es suyo, señor Rodríguez",
+      "captain_retires_to_attached_office_with_current_watch_command": false,
+      "captain_must_return_watch_command_before_retiring_to_office_if_holding_it": true,
+      "no_return_needed_if_captain_was_never_effective_watch_command_holder": true,
+      "watch_officer_retains_effective_bridge_command_while_captain_works_in_private_office": true,
+      "return_from_private_office_never_reassumes_watch_command_automatically": true,
+      "former_watch_officer_stays_available_after_valid_handoff": true,
+      "reassignment_requires_real_qualified_current_watch_officer": true,
+      "authentication_and_handoff_ref": "sistemas/gameplay/chain_of_command/VERIFICACION_Y_RELEVO_DE_AUTORIDAD_2026-12-10.md",
+      "no_unattended_bridge": true
+    },
+    "unresolved_implementation_details": [
+      "announcement_when_approaching_bridge_from_independent_private_office_external_entry",
+      "announcement_suppression_during_emergency",
+      "voice_and_animation_handling",
+      "aborted_or_failed_handoff"
+    ]
   }
 }
