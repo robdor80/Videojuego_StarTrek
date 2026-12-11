@@ -164,3 +164,30 @@ main.home .space model-viewer{position:absolute;inset:0;width:100%;max-width:non
  body:not(:has(main.home)) #primary-nav.is-open{left:.6rem;right:auto;width:max-content;max-width:calc(100% - 1.2rem);margin-top:.35rem;padding:.3rem 1rem .5rem;background:#000;border-radius:.75rem;box-shadow:0 6px 18px #0008}
  body:not(:has(main.home)) #primary-nav a{text-shadow:none;white-space:normal}
 }
+
+/* Mando superior: three vertical cards, portrait at upper right. */
+main:has(.command-page){width:min(100%,1800px);padding:clamp(.8rem,2vw,2rem) clamp(.8rem,3vw,3rem)}
+.command-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.65rem,2vw,2rem);align-items:stretch}
+.command-card{min-width:0;min-height:clamp(420px,67vh,680px);display:flex;flex-direction:column;gap:clamp(1.1rem,3vw,2.4rem);padding:clamp(.65rem,1.8vw,1.65rem);background:linear-gradient(155deg,#151f2c,#0b111a);border:1px solid #46566a;border-radius:1rem}
+.command-captain{border-color:#9bbbd0}
+.command-card-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,42%);gap:clamp(.45rem,1.3vw,1.25rem);align-items:start}
+.command-identity{min-width:0;padding-top:.45rem}
+.command-role{margin:0 0 .85rem;color:var(--accent);font-size:clamp(.68rem,1.2vw,1rem);font-weight:650;text-transform:uppercase;letter-spacing:.045em;overflow-wrap:anywhere}
+.command-identity h3{margin:0;line-height:1.3;font-size:clamp(.78rem,1.65vw,1.45rem);overflow-wrap:anywhere}
+.command-rank,.command-name{display:block}
+.command-name{margin-top:.35rem;color:var(--muted);font-weight:500;font-size:.86em}
+.rank-pips{display:flex;align-items:center;gap:clamp(3px,.5vw,7px);margin-top:1.15rem;flex-wrap:wrap}
+.rank-pip{width:clamp(9px,1.05vw,16px);aspect-ratio:1;border:1.5px solid #dcb967;border-radius:50%;display:block;flex:none}
+.rank-pip.gold{background:radial-gradient(circle at 30% 25%,#fff0b0,#d4ad55 50%,#9b6824);box-shadow:0 1px 3px #0008}
+.rank-pip.hollow{background:#08090b}
+.command-portrait{aspect-ratio:9/16;border:1px solid #435568;border-radius:.65rem;overflow:hidden;background:#080e16;display:grid;place-items:center}
+.command-portrait img{width:100%;height:100%;display:block;object-fit:cover}
+.portrait-placeholder{display:grid;justify-items:center;gap:.45rem;color:var(--muted);padding:.3rem;text-align:center;font-size:clamp(.6rem,.9vw,.8rem);line-height:1.3}
+.portrait-placeholder svg{width:54%;max-width:64px;fill:#536577}
+.command-functions{border-top:1px solid #34485c;padding-top:1rem}
+.command-functions h4{margin:0 0 .7rem;font-size:clamp(.9rem,1.35vw,1.15rem);color:var(--accent)}
+.command-functions ul{margin:0;padding-left:1.15em;display:grid;gap:clamp(.5rem,1.15vw,1rem);font-size:clamp(.8rem,1.15vw,1.05rem);line-height:1.55;overflow-wrap:anywhere}
+.command-functions li::marker{color:#8dcef4}
+.command-note{color:var(--muted);font-size:.82rem;margin:1rem 0 0;text-align:center}
+@media(min-width:600px) and (max-width:900px){.command-card{min-height:460px;gap:1.2rem}.command-card-top{grid-template-columns:minmax(0,1fr) minmax(0,40%)}}
+@media(max-width:599px){.command-grid{grid-template-columns:1fr;gap:1rem}.command-card{min-height:0;padding:1.1rem;gap:1.4rem}.command-card-top{grid-template-columns:minmax(0,1fr) minmax(0,36%)}.command-role{font-size:.85rem}.command-identity h3{font-size:1.2rem}.rank-pip{width:14px}.command-functions ul{font-size:.95rem}.portrait-placeholder{font-size:.75rem}}
