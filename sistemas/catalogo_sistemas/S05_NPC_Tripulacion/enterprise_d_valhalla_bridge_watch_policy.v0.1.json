@@ -641,5 +641,49 @@
     "engineering_station_contextually_critical": true,
     "brief_ops_console_relief_requires": "ACTUAL_OPS_TECHNICAL_QUALIFICATION_AVAILABILITY_AND_AUTHORIZATION_NO_SECOND_IN_COMMAND",
     "extended_absence": "REQUEST_AVAILABLE_QUALIFIED_REPLACEMENT_FROM_GENERAL_SERVICE_OR_OTHER_PERSONNEL_PER_SCHEDULED_WATCH"
+  },
+  "captain_personal_advisor_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "scope": "VALHALLA_SPECIFIC_NOT_GLOBAL_STARFLEET_ROLE_REDEFINITION",
+    "conceptual_role_es": "Consejero del Capitán",
+    "optional": true,
+    "max_simultaneous_appointed_personal_advisors": 1,
+    "minimum_rank_id": "commander",
+    "allowed_divisions": [
+      "command",
+      "operations",
+      "sciences"
+    ],
+    "personal_appointment_and_release_by_current_ship_captain": true,
+    "appointment_requires_valid_personnel_assignment_and_rank": true,
+    "agenda": "OWN_NON_ROTATING_AGENDA_NOT_3X3",
+    "counts_as_bridge_station": false,
+    "counts_within_rotating_staff_48": false,
+    "professional_purpose": [
+      "captain_trusted_independent_advice",
+      "challenge_decisions_with_reasoned_dissent",
+      "assess_alternatives_and_consequences_from_known_information",
+      "advice_on_any_subject_WITH_LIMITS_OF_REAL_KNOWLEDGE"
+    ],
+    "authority": "ADVISORY_AND_SCOPE_LIMITED_VERIFIABLE_DELEGATION_ONLY",
+    "no_automatic_ship_or_bridge_command": true,
+    "no_automatic_succession_or_first_officer_status": true,
+    "no_automatic_clinical_medical_or_mental_health_authority": true,
+    "no_automatic_access_to_private_or_classified_records": true,
+    "no_mandatory_agreement_or_compliance_as_relationship_trait": true,
+    "no_mandatory_substitute_when_absent": true,
+    "no_auto_appointment_for_new_captain": true,
+    "new_captain_must_explicitly_reappoint_for_role_to_continue": true,
+    "dismissal_does_not_change_rank_or_erase_identity_history_relationships": true,
+    "existing_global_counselor_id": "REQUIRES_SEMANTIC_RECONCILIATION_DO_NOT_SILENTLY_REPURPOSE",
+    "technical_role_id": "PENDING_MAPPING_NO_NEW_ID_ASSUMED",
+    "implementation_refs": [
+      "F04_F05_S18",
+      "F11",
+      "S06",
+      "INV-10",
+      "CoreRPG"
+    ],
+    "runtime_implemented": false
   }
 }
