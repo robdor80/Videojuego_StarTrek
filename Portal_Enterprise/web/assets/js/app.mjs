@@ -55,7 +55,7 @@ function viewBranches(){
  dialog.addEventListener('close',()=>{if(opener?.isConnected)opener.focus({preventScroll:true});opener=null;});
 }
 function branchPageMarkup(){
- return '<section class="branches-page" aria-label="Ramas"><div class="branch-grid">'+branchDepartments.map((b,bi)=>'<article class="branch-card branch-'+escape(b.id)+'"><h2 class="branch-heading">'+escape(b.label)+'</h2><div class="branch-chief"><span>Jefe de rama</span><strong>'+escape(b.chief)+'</strong></div><ul class="branch-departments">'+b.departments.map((d,di)=>'<li><button type="button" class="department-trigger" data-department="'+bi+':'+di+'" aria-haspopup="dialog" aria-controls="department-dialog"><span>'+escape(d.label)+'</span><span class="department-chevron" aria-hidden="true">›</span></button></li>').join('')+'</ul></article>').join('')+'</div><dialog id="department-dialog" class="department-dialog" aria-labelledby="department-title"></dialog></section>';
+ return '<section class="branches-page" aria-label="Ramas"><div class="branch-grid">'+branchDepartments.map((b,bi)=>'<article class="branch-card branch-'+escape(b.id)+'"><h2 class="branch-heading">'+escape(b.label)+'</h2><div class="branch-chief"><span>'+escape(b.chiefTitle)+'</span><strong>'+escape(b.chief)+'</strong></div><ul class="branch-departments">'+b.departments.map((d,di)=>'<li><button type="button" class="department-trigger" data-department="'+bi+':'+di+'" aria-haspopup="dialog" aria-controls="department-dialog"><span>'+escape(d.label)+'</span><span class="department-chevron" aria-hidden="true">›</span></button></li>').join('')+'</ul></article>').join('')+'</div><dialog id="department-dialog" class="department-dialog" aria-labelledby="department-title"></dialog></section>';
 }
 function departmentMarkup(b,d){
  return '<div class="department-modal-content"><header class="department-modal-header"><div><p>'+escape(b.label)+'</p><h2 id="department-title">Departamento de '+escape(d.label)+'</h2></div><button type="button" class="department-close" aria-label="Cerrar departamento">×</button></header><div class="department-modal-body">'+(d.pending?'<p>Pendiente de confirmar su existencia y funciones específicas.</p>':'<h3>Servicios, especialidades y funciones</h3><ul>'+d.items.map(item=>'<li>'+escape(item)+'</li>').join('')+'</ul>'+(d.orientative?'<p class="department-note">Funciones orientativas, sujetas a revisión posterior en S05.</p>':''))+'</div></div>';
@@ -68,6 +68,7 @@ const branchDepartments=[
   {
     "id": "mando",
     "label": "Mando",
+    "chiefTitle": "Primer Oficial",
     "chief": "Comandante Data",
     "departments": [
       {
@@ -100,6 +101,7 @@ const branchDepartments=[
   {
     "id": "operaciones",
     "label": "Operaciones",
+    "chiefTitle": "Jefe de Ingeniería",
     "chief": "Comandante X",
     "departments": [
       {
@@ -180,6 +182,7 @@ const branchDepartments=[
   {
     "id": "ciencias",
     "label": "Ciencias",
+    "chiefTitle": "Jefe de Medicina",
     "chief": "Comandante Y",
     "departments": [
       {
