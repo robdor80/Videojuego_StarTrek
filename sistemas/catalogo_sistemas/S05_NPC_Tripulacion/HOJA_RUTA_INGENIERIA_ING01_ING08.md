@@ -14,9 +14,9 @@
 
 | Bloque | Objetivo | Entrega / estado |
 |---|---|---|
-| ING-01 | Equipos móviles de reparación e intervención: composición, dotación, rangos, tareas, movilidad, cobertura y mando técnico | [Ficha ING-01](./ING-01_EQUIPOS_MOVILES_REPARACION.md) remitida a análisis; 36 plazas y luz verde para continuar por el propietario; pendiente registrar dictamen independiente de Control General |
-| ING-02 | Control de daños y emergencias técnicas: fuerza principal adicional propia, medios y refuerzos; colaboración de ING-01 sin doble recuento | [Ficha ING-02](./ING-02_CONTROL_DANOS_EMERGENCIAS.md) remitida a análisis: propuesta 114 plazas SG (108 intervención + 6 coordinación), 25 programados como mínimo por franja antes de ausencias; no duplicar ING-01 |
-| ING-03 | Mantenimiento preventivo y correctivo: programación, prioridades, carga, trabajos pendientes | Pendiente; aprovechar ING-01/02 y contratos existentes |
+| ING-01 | Equipos móviles de reparación e intervención: composición, dotación, rangos, tareas, movilidad, cobertura y mando técnico | [Ficha ING-01](./ING-01_EQUIPOS_MOVILES_REPARACION.md) CERRADO EN DISEÑO; 36 plazas aprobadas por propietario y dictamen favorable de Control General registrado |
+| ING-02 | Control de daños y emergencias técnicas: fuerza principal adicional propia, medios y refuerzos; colaboración de ING-01 sin doble recuento | [Ficha ING-02](./ING-02_CONTROL_DANOS_EMERGENCIAS.md) CERRADO EN DISEÑO: 114 plazas SG aprobadas (108 intervención + 6 coordinación), 25 programados como mínimo por franja antes de ausencias; coordinador y 01 pares bajo Jefe de Ingeniería; no duplicar ING-01 |
+| ING-03 | Mantenimiento preventivo y correctivo: programación, prioridades, carga, trabajos pendientes | SIGUIENTE AUTORIZADO; aprovechar ING-01/02 y contratos existentes |
 | ING-04 | Especialistas técnicos por sistemas: cobertura profunda, conocimientos y cualificaciones; determinar cuáles ya están cubiertos | Pendiente |
 | ING-05 | Talleres, instalaciones, herramientas y repuestos: instalaciones existentes/compartidas, jugables/lógicas, acceso y capacidad | Pendiente; geometría condicionada |
 | ING-06 | Servicio General, refuerzos, descansos, relevos, bajas y contingencias: dimensionamiento por demanda y cualificación real | Pendiente |
