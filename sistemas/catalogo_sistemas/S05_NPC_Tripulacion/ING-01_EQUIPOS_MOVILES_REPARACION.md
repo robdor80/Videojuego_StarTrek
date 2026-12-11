@@ -129,3 +129,8 @@ Incremento de dotación +36 aprobado por el propietario (18 responsables de bino
 ## Luz verde del propietario — 11/12/2026
 
 El propietario autoriza expresamente continuar con ING-02, manteniendo las 36 plazas de ING-01 y su ámbito ordinario. Dictamen independiente de Control General favorable registrado en esta PR; ING-01 cerrado en diseño. [ING-02 — propuesta](./ING-02_CONTROL_DANOS_EMERGENCIAS.md) se desarrolla para análisis general por esta instrucción expresa, sin reabrir ING-01.
+
+
+### Política de vestuario ratificada — 11/12/2026
+
+[Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Mono naranja para reparación física, reglamentario mostaza para actividad ordinaria; no alterar rangos o efectivos. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
