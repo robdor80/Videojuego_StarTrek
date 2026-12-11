@@ -16,8 +16,8 @@
 | Fase | Entregable | Estado |
 |---|---|---|
 | SEG-01 | Organización, autoridad y jefatura | RATIFICADA EN DISEÑO |
-| SEG-02 | Seguridad interior, patrullas y vigilancia | ENTREGADA, pendiente dictamen |
-| SEG-03 | Control de accesos y protección de instalaciones | Pendiente |
+| SEG-02 | Seguridad interior, patrullas y vigilancia | RATIFICADA EN DISEÑO |
+| SEG-03 | Control de accesos y protección de instalaciones | ENTREGADA, pendiente dictamen |
 | SEG-04 | Incidentes, investigación, detención y custodia | Pendiente |
 | SEG-05 | Equipos de intervención, emergencias y defensa interior | Pendiente |
 | SEG-06 | Preparación profesional, medios, instalaciones y apoyo departamental | Pendiente |
@@ -58,3 +58,7 @@ Desarrollar en serie; exclusivamente SEG-01 autorizada en este momento. Cada fas
 
 ### SEG-02 — seguridad interior, patrullas y vigilancia: entrega (11/12/2026)
 Propietario aprueba SEG-01 y autoriza expresamente SEG-02 en conversación S05. **SEG-01 ratificado**, Brixon comandante mínimo general y titular inicial, +1 SG/agenda, interinidad TC mínimo; base 554. [Expediente SEG-02](./SEG-02_SEGURIDAD_INTERIOR_PATRULLAS_VIGILANCIA.md) y [anexo cuadrante/carga](./SEG-02_ANEXO_CUADRANTE_Y_CARGA.md), MUY ALTA: propuesta **+162 rotatorios (27 por guardia, 6 turnos 3×3)**, 6 TC/6 T/78 TJ/72 A. 3 funciones dirección/coordinación + 10 binomios territoriales (A1/B1/C1/D2/E2/F1/G1/H1) +2 móviles, 24 patrulleros; Brixon fuera 3×3. Seguridad **163 condicionados**, unión parcial **716=554+162**, 554 ratificado hasta dictamen. Arquitectura de ocho cubiertas consultada (antecedentes, sin planos/rutas inventados), cobertura H/puente batalla condicionada, ámbitos D/E dobles por carga ilustrativa, alternativas 19/21/25/27/29 por guardia y H compartida; 42 días,126 guardias,27216 h nominales, 20 escenarios, carga/pausas/ausencias, funciones cotidianas y autoridades; no suficiencia efectiva. Relevo de dirección e interinidad, medios y demanda a validar SEG-06/07, no predimensionar accesos/custodia/intervención ni duplicar TÁCTICA/Marines. SEG-03 no iniciado, requiere dictamen y autorización expresa. Solo #288; #274 intacta, sin workflows, contratos, runtime, CoreRPG, fusión, MSI/Codex.
+
+
+### SEG-03 — control de accesos y protección de instalaciones: entrega (11/12/2026)
+Propietario autoriza SEG-03 y aprueba SEG-02 en conversación S05; SEG-02 cerrada en diseño, 163 Seguridad, 716 parcial. [Expediente SEG-03](./SEG-03_CONTROL_ACCESOS_PROTECCION_INSTALACIONES.md), [anexo cobertura y casos](./SEG-03_ANEXO_COBERTURA_Y_CASOS.md), MUY ALTA. **+48 rotatorios propuestos, 8 por guardia ×6 turnos 3×3 (6 T/24 TJ/18 A)**: responsable T, atención TJ, tres binomios TJ+A (recepción/megahangar, transportadores, instalaciones sensibles/acompañamientos). No guardia por puerta, no duplicar 27 SEG-02, GDO, ING, TÁCTICA ni PED. **211 Seguridad condicionada (35 rotatorios/guardia), unión parcial 764**, 716 ratificado hasta dictamen. S18 contratos/24 casos/status consultados, no runtime ni motor duplicado; identidad, permiso, apertura física, traslado, custodia, privacidad y autoridad separados. Matriz instalaciones, visitantes, escolta, emergencias, tareas NPC, alternativas +0/+30/+36/+48/+60, 42 días/126 guardias/8064 h SEG-03 (35280 h rotatorias conjuntas), 26 escenarios y 13 oráculos; carga/tiempos ilustrativos, no suficiencia efectiva. Relevos y medios/ubicación/carga pendientes SEG-06/07; SEG-04 no iniciado, requiere dictamen y autorización. Solo #288; #274 intacta, sin workflows, contratos, runtime, CoreRPG, fusión, MSI/Codex.

@@ -120,3 +120,7 @@ Caso micro de exclusividad, D2 Alpha: M1 y M2 reciben a 10:00 dos avisos fictici
 10. Agenda y observación autónoma, ausencia del jugador, actores UE por relevancia, Core autoritativo.
 11. Pausas, bajas, vacaciones, formación, tránsito, medios, recuperación, carga real y simultaneidad a auditar SEG-07.
 12. No aprobación de SEG-03–08 ni implementación por este anexo.
+
+
+### Ratificación del propietario y autorización SEG-03 — 11/12/2026
+El propietario en conversación S05 recomienda aprobar SEG-02 y autorizar SEG-03 y ordena desarrollar. Se registra aprobación de diseño SEG-02: **+162 rotatorios**, 27 por guardia, 3 coordinación+10 binomios territoriales+2 móviles, 6 TC/6 T/78 TJ/72 A. Seguridad 163 incluyendo Brixon, unión parcial **716**. No certifica suficiencia, conservar pendientes SEG-07. [SEG-03](./SEG-03_CONTROL_ACCESOS_PROTECCION_INSTALACIONES.md) entregado para evaluación, sin iniciar SEG-04.
