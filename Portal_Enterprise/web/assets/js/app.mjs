@@ -33,17 +33,194 @@ function commandCard(o){
 }
 function viewCommand(){main.innerHTML='<section class="command-page" aria-label="Mando superior"><div class="command-grid">'+commandCards.map(commandCard).join('')+'</div><p class="command-note">Organigrama institucional. El mando operativo de guardia se consulta en <a href="#puestos">Puestos</a>.</p></section>';}
 function viewBranches(){
- main.innerHTML='<section class="branches-page" aria-label="Ramas"><div class="branch-grid">'+branchDepartments.map(b=>'<article class="branch-card branch-'+escape(b.id)+'"><h2 class="branch-heading">'+escape(b.label)+'</h2><ul class="branch-departments">'+b.departments.map(d=>'<li>'+escape(d.label)+(d.pending?' <small class="branch-pending">Pendiente de confirmación</small>':'')+'</li>').join('')+'</ul></article>').join('')+'</div></section>';
+ main.innerHTML=branchPageMarkup();
+ const dialog=main.querySelector('.department-dialog');
+ const page=main.querySelector('.branches-page');
+ let opener=null;
+ page.addEventListener('click',event=>{
+  const button=event.target.closest('button[data-department]');
+  if(!button||!page.contains(button))return;
+  const [bi,di]=button.dataset.department.split(':').map(Number);
+  const b=branchDepartments[bi],d=b?.departments[di];
+  if(!d||dialog.open)return;
+  opener=button;
+  dialog.className='department-dialog branch-'+b.id;
+  dialog.innerHTML=departmentMarkup(b,d);
+  dialog.showModal();
+  dialog.querySelector('.department-close').focus({preventScroll:true});
+ });
+ dialog.addEventListener('click',event=>{
+  if(event.target===dialog||event.target.closest('.department-close'))dialog.close();
+ });
+ dialog.addEventListener('close',()=>{if(opener?.isConnected)opener.focus({preventScroll:true});opener=null;});
 }
-// Source: S05 PR #274 at b3b09d3f7d8c373e027afd05a6b201293c4f810f (approved Operations order);
-// PR #288 at 6059477f201cb1bd9c0041a38cf3a45c10c0a10e (flight control and GDO);
-// mundo/lore/federation/starfleet/departments/divisions_and_departments.json at the latter revision.
-// Counseling is a generic catalogue department, not the optional personal adviser to the captain.
-// The specific Valhalla departmental design of Sciences and ordinary Command remains pending.
+function branchPageMarkup(){
+ return '<section class="branches-page" aria-label="Ramas"><div class="branch-grid">'+branchDepartments.map((b,bi)=>'<article class="branch-card branch-'+escape(b.id)+'"><h2 class="branch-heading">'+escape(b.label)+'</h2><div class="branch-chief"><span>Jefe de rama</span><strong>'+escape(b.chief)+'</strong></div><ul class="branch-departments">'+b.departments.map((d,di)=>'<li><button type="button" class="department-trigger" data-department="'+bi+':'+di+'" aria-haspopup="dialog" aria-controls="department-dialog"><span>'+escape(d.label)+'</span><span class="department-chevron" aria-hidden="true">›</span></button></li>').join('')+'</ul></article>').join('')+'</div><dialog id="department-dialog" class="department-dialog" aria-labelledby="department-title"></dialog></section>';
+}
+function departmentMarkup(b,d){
+ return '<div class="department-modal-content"><header class="department-modal-header"><div><p>'+escape(b.label)+'</p><h2 id="department-title">Departamento de '+escape(d.label)+'</h2></div><button type="button" class="department-close" aria-label="Cerrar departamento">×</button></header><div class="department-modal-body">'+(d.pending?'<p>Pendiente de confirmar su existencia y funciones específicas.</p>':'<h3>Servicios, especialidades y funciones</h3><ul>'+d.items.map(item=>'<li>'+escape(item)+'</li>').join('')+'</ul>'+(d.orientative?'<p class="department-note">Funciones orientativas, sujetas a revisión posterior en S05.</p>':''))+'</div></div>';
+}
+// Presentation scope: owner-provided department/function lists, 11/12/2026.
+// References: S05 PR #274 and #288; catalogue divisions_and_departments.json.
+// The three cards exclude the special Defiant project and Marines.
+// Provisional names X/Y and orientative services do not ratify S05 design.
 const branchDepartments=[
- {id:'mando',label:'Mando',departments:[{label:'Mando'},{label:'Control de vuelo / Timón / Navegación'}]},
- {id:'operaciones',label:'Operaciones',departments:[{label:'Ingeniería'},{label:'Gestión de Operaciones'},{label:'Seguridad'},{label:'Táctica'},{label:'Comunicaciones'}]},
- {id:'ciencias',label:'Ciencias',departments:[{label:'Ciencias'},{label:'Medicina'},{label:'Consejería',pending:true}]}
+  {
+    "id": "mando",
+    "label": "Mando",
+    "chief": "Comandante Data",
+    "departments": [
+      {
+        "label": "Mando",
+        "orientative": true,
+        "items": [
+          "Dirección y coordinación ejecutiva.",
+          "Oficiales de mando del puente.",
+          "Oficiales de reserva de mando.",
+          "Planificación de misiones.",
+          "Gestión y supervisión de personal.",
+          "Coordinación interdepartamental."
+        ]
+      },
+      {
+        "label": "Control de vuelo / Timón / Navegación",
+        "orientative": true,
+        "items": [
+          "Oficiales CONN del puente.",
+          "Oficiales de reserva CONN.",
+          "Pilotaje y navegación de la Enterprise.",
+          "Control de tráfico aéreo y espacial.",
+          "Controladores de vuelo del megahangar.",
+          "Pilotos de lanzaderas.",
+          "Formación y entrenamiento de vuelo."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "operaciones",
+    "label": "Operaciones",
+    "chief": "Comandante X",
+    "departments": [
+      {
+        "label": "Ingeniería",
+        "items": [
+          "Oficiales de Ingeniería del puente.",
+          "Ingeniería principal.",
+          "Reactor.",
+          "Propulsión Warp e impulso.",
+          "Sistemas energéticos.",
+          "Sistemas vitales y estructurales.",
+          "Equipos móviles de reparación.",
+          "Control de daños y emergencias.",
+          "Mantenimiento preventivo y correctivo.",
+          "Talleres y repuestos técnicos.",
+          "Investigación y desarrollo tecnológico.",
+          "Personal de reserva."
+        ]
+      },
+      {
+        "label": "Gestión de Operaciones",
+        "items": [
+          "Oficiales OPS del puente.",
+          "Dirección y gestión del megahangar.",
+          "Operaciones de tierra.",
+          "Carga y descarga.",
+          "Atención y tránsito de pasajeros.",
+          "Transportadores de personal y mercancías.",
+          "Aprovisionamiento y almacenes.",
+          "Distribución interna de recursos.",
+          "Apoyo logístico a misiones.",
+          "Personal de reserva."
+        ]
+      },
+      {
+        "label": "Seguridad",
+        "orientative": true,
+        "items": [
+          "Seguridad interior.",
+          "Patrullas y vigilancia.",
+          "Control de accesos.",
+          "Protección de instalaciones.",
+          "Equipos de intervención.",
+          "Investigación de incidentes.",
+          "Detención y custodia.",
+          "Defensa frente a abordajes.",
+          "Formación en seguridad."
+        ]
+      },
+      {
+        "label": "Táctica",
+        "orientative": true,
+        "items": [
+          "Oficiales de Táctica del puente.",
+          "Sistemas de armamento.",
+          "Sistemas defensivos y escudos.",
+          "Planificación táctica.",
+          "Preparación para el combate.",
+          "Entrenamiento táctico.",
+          "Personal de reserva."
+        ]
+      },
+      {
+        "label": "Comunicaciones",
+        "orientative": true,
+        "items": [
+          "Oficiales de Comunicaciones del puente.",
+          "Comunicaciones internas.",
+          "Comunicaciones externas.",
+          "Comunicaciones subespaciales.",
+          "Traducción e interpretación.",
+          "Cifrado y seguridad de transmisiones.",
+          "Comunicaciones de emergencia."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ciencias",
+    "label": "Ciencias",
+    "chief": "Comandante Y",
+    "departments": [
+      {
+        "label": "Ciencias",
+        "orientative": true,
+        "items": [
+          "Oficiales de Ciencia del puente.",
+          "Oficiales de Sensores del puente.",
+          "Cartografía estelar.",
+          "Astrofísica y astronomía.",
+          "Astrobiología y xenobiología.",
+          "Geología y planetología.",
+          "Investigación de anomalías.",
+          "Laboratorios científicos.",
+          "Exploración planetaria.",
+          "Investigación y descubrimientos científicos."
+        ]
+      },
+      {
+        "label": "Medicina",
+        "orientative": true,
+        "items": [
+          "Enfermería principal.",
+          "Medicina general.",
+          "Cirugía.",
+          "Enfermería y asistencia sanitaria.",
+          "Medicina de urgencias.",
+          "Diagnóstico médico.",
+          "Investigación médica.",
+          "Medicina preventiva.",
+          "Psicología y psiquiatría.",
+          "Asistencia sanitaria en misiones."
+        ]
+      },
+      {
+        "label": "Consejería",
+        "pending": true,
+        "items": []
+      }
+    ]
+  }
 ];
 function viewPositions(initial=''){main.innerHTML='<h2>Puestos y requisitos</h2><div class="controls"><label>Buscar<input id="search" type="search" placeholder="Rango, puesto o cualificación"></label><label>Rama<select id="branch"><option value="">Todas</option>'+data.branches.map(b=>'<option value="'+escape(b.id)+'">'+escape(b.label)+'</option>').join('')+'</select></label><label>Rango mínimo<select id="rank"><option value="">Todos</option>'+[...new Set(data.positions.map(p=>p.minimumRank).filter(Boolean))].map(r=>'<option>'+escape(r)+'</option>').join('')+'</select></label></div><p id="results" role="status"></p><div id="position-list" class="grid"></div>';
  const search=document.querySelector('#search'),branch=document.querySelector('#branch'),rank=document.querySelector('#rank');branch.value=initial;
