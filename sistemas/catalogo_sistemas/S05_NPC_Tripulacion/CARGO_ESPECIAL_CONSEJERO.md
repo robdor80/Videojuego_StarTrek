@@ -111,6 +111,23 @@ Esta definición sustituye el modelo de consejero psicológico de Troi en Valhal
 
 No se concede acceso a historiales clínicos, conversaciones privadas, pensamientos, expedientes restringidos ni datos clasificados por mera confianza con el capitán. S18 y CoreRPG aplican permisos, finalidad y conocimiento autorizado. Mantener confidencialidad de las consultas según reglas vigentes; no convertir la intimidad en herramienta de espionaje. La autoridad médica sobre aptitud para servicio permanece en su ámbito conforme a [normativa médica](../../../mundo/lore/federation/starfleet/regulations/medical_command_authority.md). El consejero no diagnostica ni destituye al capitán por su consejo. Los deberes legítimos de informar riesgos se conservan.
 
+## 11 bis. Propuesta de conducta autónoma: ¿cuándo decide un capitán NPC tener Consejero?
+
+**Estado de este apartado:** **PROPUESTA DE DISEÑO PARA ANÁLISIS**, aún no ratificada como algoritmo ni implementada. La **facultad** del capitán NPC de nombrar Consejero sí queda aprobada, también para Riker. El mecanismo concreto reutilizará **CoreRPG/S06/INV-10** cuando existan sus contratos funcionales.
+
+El nombramiento **no es una obligación de cubrir vacante**, ni un sorteo porcentual, ni una reacción fija a «tres problemas» o a una estadística de estrés. El capitán puede **nunca** desear un Consejero. La toma de decisión tendrá cuatro fases razonadas:
+
+1. **Situación real y motivación del capitán:** valorar si desea una voz independiente distinta de su Primer Oficial. Puede aumentar la pertinencia ante dilemas estratégicos, controversias diplomáticas, aislamiento en el mando, errores pasados o necesidad de interlocución personal; no implica incapacidad, diagnóstico psicológico ni que «necesite terapia». También puede sentir que su XO y jefaturas proporcionan asesoramiento suficiente.
+2. **Personalidad y memoria:** su estilo de mando, autoconfianza, tolerancia a la crítica, propensión a delegar, experiencias previas y relaciones persistentes influyen en **si desea** confiar institucionalmente en alguien, sin parámetros mágicos de «necesidad» ni modificación forzada de su voluntad. La IA no conoce hechos que el NPC no ha podido conocer.
+3. **Candidatos reales:** si decide que quiere Consejero, considerar **oficiales reales identificables**, con mínimo comandante, división libre, aptitud, criterio, confianza profesional y disponibilidad. Puede solicitar referencias, conversar o renunciar si nadie es adecuado. No fabricar amistad, ascenso, historia profesional o candidato ideal al surgir una necesidad; F11 y S06 conservan las evidencias y relaciones reales.
+4. **Decisión y validación autoritativa:** elegir **no nombrar**, **posponer**, **proponer a un candidato** o **nombrar** a uno que cumpla condiciones y acepte un destino válido. Solo CoreRPG/F04/F11/S18 autorizan, registran y hacen efectivo el nombramiento, los permisos y las consecuencias. Revalorar con motivo significativo, no cada minuto; no generar reuniones ni cambios de Consejero artificiales. Si la confianza evoluciona o desaparece, el capitán también puede conservar, reemplazar o cesar al oficial conforme a normas, sin cese automático por una puntuación.
+
+**Ejemplo de Riker:** durante su etapa como capitán de Valhalla, puede concluir que su historial compartido con **Data** le da el asesoramiento suficiente y dejar la plaza indefinidamente vacante. Años después, una situación política o un antiguo compañero con experiencia pertinente podría convencerlo de nombrar a una persona concreta. También puede mantener la plaza vacante aunque existan candidatos excelentes. **No se fija un Consejero predeterminado para Riker** ni se fuerza una escena de nombramiento por guion.
+
+**Jugador:** si el jugador es capitán titular, decide él mismo si quiere Consejero y a quién nombra; CoreRPG valida los requisitos, **sin elección autónoma del NPC en su lugar**. Cuando el jugador releve a Riker, cualquier Consejero de Riker necesita ratificación explícita del nuevo capitán si se desea conservar el cargo.
+
+**Prohibiciones de diseño:** crear un motor independiente de Consejeros; introducir porcentajes aleatorios o un marcador obligatorio de «necesidad de Consejero»; inferir síntomas de salud o aptitud del capitán; usar relaciones románticas como requisito; conceder nombramientos y autorizaciones mediante texto IA; elegir un candidato no conocido por Riker; ocupar automáticamente puestos rotatorios; invalidar el principio de un solo consejero opcional.
+
 ## 12. Integración y petición de dictamen
 
 | Sistema | Competencia |
