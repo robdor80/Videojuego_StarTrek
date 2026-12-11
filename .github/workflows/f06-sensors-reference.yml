@@ -3,7 +3,6 @@ name: F06 — Sensores referencia independiente
 on:
   push:
     branches:
-      - feat/f06-sensors-functional-reference
       - main
     paths:
       - "desarrollo/tools/simulation/f06_reference.py"
@@ -38,6 +37,10 @@ on:
 
 permissions:
   contents: read
+
+concurrency:
+  group: ci-f06-sensors-reference-${{ github.event_name }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   reference-sensors:

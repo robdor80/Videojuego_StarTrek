@@ -2,27 +2,44 @@ name: P2-B08 Systemic Crises Reference
 
 on:
   push:
+    branches: [main]
     paths:
+      - "desarrollo/tools/generation/**"
+      - "desarrollo/tools/validation/*f13*.py"
+      - "desarrollo/validation/fixtures/f13/**"
+      - "sistemas/universe/generation/**"
       - "desarrollo/tools/generation/simulate_systemic_crises.py"
       - "desarrollo/tools/generation/test_simulate_systemic_crises.py"
       - "desarrollo/validation/fixtures/systemic_crises/**"
       - "sistemas/universe/generation/systemic_crises_galactic_consequences_reference_contract_v0.1.json"
-      - "proyecto/docs/roadmap/**"
+      - "proyecto/docs/roadmap/*"
+      - "proyecto/docs/roadmap/master/fases/F13/**"
+      - "proyecto/docs/roadmap/master/fases/F10/**"
       - "CONTENT_STATUS.md"
       - ".github/workflows/p2-b08-systemic-crises.yml"
   pull_request:
     paths:
+      - "desarrollo/tools/generation/**"
+      - "desarrollo/tools/validation/*f13*.py"
+      - "desarrollo/validation/fixtures/f13/**"
+      - "sistemas/universe/generation/**"
       - "desarrollo/tools/generation/simulate_systemic_crises.py"
       - "desarrollo/tools/generation/test_simulate_systemic_crises.py"
       - "desarrollo/validation/fixtures/systemic_crises/**"
       - "sistemas/universe/generation/systemic_crises_galactic_consequences_reference_contract_v0.1.json"
-      - "proyecto/docs/roadmap/**"
+      - "proyecto/docs/roadmap/*"
+      - "proyecto/docs/roadmap/master/fases/F13/**"
+      - "proyecto/docs/roadmap/master/fases/F10/**"
       - "CONTENT_STATUS.md"
       - ".github/workflows/p2-b08-systemic-crises.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: ci-p2-b08-systemic-crises-${{ github.event_name }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   offline-reference:
