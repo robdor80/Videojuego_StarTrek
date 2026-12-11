@@ -1,6 +1,6 @@
 # S05 — ING-03: mantenimiento preventivo y correctivo programado
 
-**Fecha:** 11/12/2026. **Estado:** propuesta para dictamen de Control Maestro General y propietario. ING-01/02 cerrados en diseño según resolución vigente de PR #274; ING-03 autorizado para desarrollo, nuevas plazas y organización no ratificadas. No implementado.
+**Fecha:** 11/12/2026. **Estado:** APROBADO Y CERRADO EN DISEÑO por Control Maestro General, por delegación expresa del propietario (11/12/2026). ING-01/02 cerrados; 35 plazas y organización ratificadas. No implementado.
 **Ámbito:** Enterprise-D modernizada (Valhalla).
 **Base:** [hoja de ruta](./HOJA_RUTA_INGENIERIA_ING01_ING08.md), [ING-01](./ING-01_EQUIPOS_MOVILES_REPARACION.md), [ING-02](./ING-02_CONTROL_DANOS_EMERGENCIAS.md), [Jefe de Ingeniería](./CARGO_ESPECIAL_JEFE_INGENIERIA.md), [once puestos](./INGENIERIA_PRINCIPAL_PUESTOS_DE_GUARDIA.md), [turnos](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md), [orden](./ORDEN_DESARROLLO_DEPARTAMENTOS_OPERACIONES_2026-12-11.md).
 
@@ -8,7 +8,7 @@
 
 Conservar la nave en condiciones de servicio mediante planificación, inspección profunda, diagnóstico de tendencias, revisiones preventivas, sustitución de componentes según estado/uso, mantenimiento correctivo diferible, pruebas y seguimiento. ING-01 (36) conserva primera intervención ordinaria 24/7 y mantenimiento ligero compatible; ING-02 (114) conserva fuerza principal de daños graves con disponibilidad protegida. ING-03 realiza los trabajos programados que por duración, preparación, especialidad, coordinación o necesidad de ventanas de servicio exceden la intervención ordinaria. Un trabajo no cambia de dueño por mero nombre preventivo/correctivo: asignación conforme a carga, cualificación, riesgo y recursos. No duplicar trabajos ni personal. Tras una emergencia, ING-02 estabiliza y transfiere reparación planificable a ING-03 u otro proveedor competente, sin declarar restauración completa.
 
-## 2. Dotación propuesta: 35 plazas de Servicio General
+## 2. Dotación aprobada en diseño: 35 plazas de Servicio General
 
 | Adscripción | Equipos | Personas |
 |---|---:|---:|
@@ -44,7 +44,7 @@ Familias de competencia de referencia (no especialidades cerradas ni nueva plant
 | Oficial de planificación | 1 | Teniente | Revisar vencimientos, uso, dependencias, recursos, disponibilidad; preparar y coordinar agenda y órdenes de trabajo |
 | Oficial de seguimiento y verificación | 1 | Teniente júnior | Controlar trabajos abiertos, evidencias, resultados, repuestos pendientes, discrepancias y coordinación de pruebas |
 
-Propuesta de responsable de mantenimiento programado bajo Jefe de Ingeniería, al mismo nivel orgánico que 01 y coordinador ING-02 en sus ámbitos, sin mando sobre ellos ni nueva jefatura institucional. Mantener corrección jerárquica aprobada 01/coordinador ING-02. El responsable ING-03 dirige sus equipos y planifica, no altera prioridades de misión, no toma guardia, no concede permisos ajenos. Los dos oficiales apoyan planificación y seguimiento, no crean motor ni cola paralela; no necesidad de ocupar tres puestos fijos ni estar simultáneamente en servicio siempre. Jornada diurna/agenda individual ajustada a carga, no cobertura administrativa 24/7; 01/03 mantienen coordinación urgente fuera de horario. Suplencia legítima por profesional habilitado (candidato planificación si cumple competencias/alcance) sin ascenso automático; si no disponible, elevar al jefe. Verificación técnica final por personal competente, independiente cuando procedimiento lo exija; el oficial de seguimiento no certifica por rango ni revisa personalmente todas las reparaciones.
+Responsable de mantenimiento programado aprobado bajo Jefe de Ingeniería, al mismo nivel orgánico que 01 y coordinador ING-02 en sus ámbitos, sin mando sobre ellos ni nueva jefatura institucional. Mantener corrección jerárquica aprobada 01/coordinador ING-02. El responsable ING-03 dirige sus equipos y planifica, no altera prioridades de misión, no toma guardia, no concede permisos ajenos. Los dos oficiales apoyan planificación y seguimiento, no crean motor ni cola paralela; no necesidad de ocupar tres puestos fijos ni estar simultáneamente en servicio siempre. Jornada diurna/agenda individual ajustada a carga, no cobertura administrativa 24/7; 01/03 mantienen coordinación urgente fuera de horario. Suplencia legítima por profesional habilitado (candidato planificación si cumple competencias/alcance) sin ascenso automático; si no disponible, elevar al jefe. Verificación técnica final por personal competente, independiente cuando procedimiento lo exija; el oficial de seguimiento no certifica por rango ni revisa personalmente todas las reparaciones.
 
 ## 5. Qué se mantiene y ejemplos
 
@@ -76,7 +76,7 @@ Priorizar por riesgo de vida/seguridad y capacidad crítica, efectos en misión,
 
 ## 7. Coordinación y exclusividad
 
-Jefe de Ingeniería comandante dirige tres ramas propuestas: 01 (guardia, sala/reactor, ING-01), coordinador efectivo ING-02 (daños graves), responsable ING-03 (programa y sus equipos). 01 y coordinador ING-02 son pares aprobados; tercera rama es propuesta. Ingeniería del puente informa de capacidad; OPS decide asignaciones/prioridades dentro de autoridad; CONN pilotaje. Seguridad/Medicina conservan protección y asistencia; servicios usuarios coordinan ventanas/pruebas. Logística/Operaciones gestiona suministros según definición posterior, Ingeniería determina necesidad técnica. Ante conflicto escalar a autoridad competente; no subordinación automática por presencia o rango igual.
+Jefe de Ingeniería comandante dirige tres ramas aprobadas en diseño: 01 (guardia, sala/reactor, ING-01), coordinador efectivo ING-02 (daños graves), responsable ING-03 (programa y sus equipos). 01, coordinador ING-02 y responsable ING-03 son pares aprobados. Ingeniería del puente informa de capacidad; OPS decide asignaciones/prioridades dentro de autoridad; CONN pilotaje. Seguridad/Medicina conservan protección y asistencia; servicios usuarios coordinan ventanas/pruebas. Logística/Operaciones gestiona suministros según definición posterior, Ingeniería determina necesidad técnica. Ante conflicto escalar a autoridad competente; no subordinación automática por presencia o rango igual.
 
 ING-01 puede ejecutar mantenimiento ligero y correctivo ordinario; si excede capacidad, transferir trabajo con continuidad de estado. ING-03 no consume permanentemente capacidad de ING-02; en emergencia puede aportar equipos disponibles con órdenes legítimas, cualificación, protección y evaluación, aplazar trabajos con parada segura. No contar equipo como disponible en otro trabajo; no sumar como plazas nuevas especialistas compartidos o refuerzos. ING-04 especialistas, ING-05 instalaciones/medios, ING-06 reserva, ING-07 ayudantes no predeterminados.
 
@@ -99,9 +99,14 @@ Contrastar inventario y frecuencias/umbrales de uso, backlog, duración, ventana
 | ING-01 | 36 |
 | ING-02 | 114 |
 | **Subtotal aprobado en diseño** | **223** |
-| ING-03 equipos programados (propuesta) | 32 |
-| ING-03 dirección/planificación (propuesta) | 3 |
-| **Subtotal condicionado** | **258** |
-| **Subtotal condicionado fuera del puente** | **252** |
+| ING-03 equipos programados (aprobados en diseño) | 32 |
+| ING-03 dirección/planificación (aprobada en diseño) | 3 |
+| **Subtotal identificado** | **258** |
+| **Subtotal identificado fuera del puente** | **252** |
 
-No plantilla final ni garantía de suficiencia. ING-03 no se multiplica por seis ni se suma nuevamente por especialidad. Solicitar dictamen de 35 plazas SG, 5/3 equipos Alpha/Beta, composición/rangos, tres plazas de planificación, tercera rama orgánica propuesta, cobertura, trabajo y límites. No reabrir ING-01/02 ni puente. Pendientes geometría, inventario, carga, ventanas, especialistas, reservas y pruebas. CoreRPG autoritativo, S05 contenido, UD-03.06 I2/I3 y HOST/UE futura ejecución. Sin Codex/MSI, runtime ni fusión. ING-04 solo tras dictamen.
+No plantilla final ni garantía de suficiencia. ING-03 no se multiplica por seis ni se suma nuevamente por especialidad. Dictamen favorable y ratificación delegada de 35 plazas SG, 5/3 equipos Alpha/Beta, composición/rangos, tres plazas de planificación, tercera rama orgánica, cobertura, trabajo y límites. No reabrir ING-01/02 ni puente. Pendientes geometría, inventario, carga, ventanas, especialistas, reservas y pruebas. CoreRPG autoritativo, S05 contenido, UD-03.06 I2/I3 y HOST/UE futura ejecución. Sin Codex/MSI, runtime ni fusión. ING-04 autorizado como siguiente bloque.
+
+
+## 11. Resolución de Control Maestro
+
+**Resolución vigente (11/12/2026): ING-03 APROBADO Y CERRADO EN DISEÑO** por Control Maestro General en virtud de delegación expresa del propietario. Se ratifican 35 plazas de Servicio General: 32 en ocho equipos de cuatro (5 Alpha, 3 Beta, sin Gamma permanente) y tres de dirección/planificación; mínimos de 3 equipos Alpha y 2 Beta antes de ausencias, 1.280 horas-persona nominales semanales de intervención. Responsable mínimo teniente comandante, planificador teniente, seguimiento teniente júnior; responsable ING-03 par de 01 y coordinador ING-02, todos bajo Jefe de Ingeniería. Se ratifican composición, rangos, funciones, autonomía, horarios y cobertura programada sin cambios. Subtotal de Ingeniería 258 (252 fuera del puente), no plantilla definitiva; capacidad, especialidades, ventanas, geometría, medios, reservas y pruebas pendientes. ING-04 siguiente autorizado.
