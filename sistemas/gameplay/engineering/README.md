@@ -73,3 +73,6 @@ Una propuesta debe:
 
 
 [Hoja de ruta ING-01–ING-08](../../catalogo_sistemas/S05_NPC_Tripulacion/HOJA_RUTA_INGENIERIA_ING01_ING08.md) y [ING-01 — equipos móviles](../../catalogo_sistemas/S05_NPC_Tripulacion/ING-01_EQUIPOS_MOVILES_REPARACION.md): tres binomios ordinarios por guardia (36 plazas) aprobados por propietario; pendiente dictamen general. ING-02 dimensionará dotación adicional propia para daños graves, sin doble recuento. Reutiliza bucle de Ingeniería, daños, mantenimiento e inventario; no modifica contratos ni acredita ejecución.
+
+
+[ING-02 — Control de daños y emergencias](../../catalogo_sistemas/S05_NPC_Tripulacion/ING-02_CONTROL_DANOS_EMERGENCIAS.md): propuesta de 114 plazas adicionales de Servicio General, no rotación 3×3; fuerza principal separada de ING-01. Pendiente análisis, cobertura real y validación técnica; reutiliza daños, reparaciones e inventario sin modificar contratos.
