@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=12')&&html.includes('assets/js/app.mjs?v=12'));
+assert(app.includes('./scene.mjs?v=13')&&html.includes('assets/js/app.mjs?v=13'));
 // Verify navigation isolation and the pulse without requiring WebGL.
 const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
 const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
@@ -99,7 +99,8 @@ for(const mobile of [false,true]){
   assert(knots[2][0]>knots[1][0]);
   assert(knots[3][0]<knots[2][0]&&knots[4][0]<knots[3][0]);
   assert.equal(knots[4][2],close);
-  assert(knots[4][1]<-0.7);
+  assert(knots[4][1]>-0.30&&knots[4][1]<-0.12);
+  assert(knots.slice(1,6).every(k=>k[0]<=0.34&&k[1]>=-0.30));
   assert(knots[5][2]>close&&knots[6][2]>knots[5][2]&&target[2]>knots[6][2]);
   assert(knots.every(k=>Math.abs(k[0])<0.9&&Math.abs(k[1])<0.9&&k[2]>0));
   // Uniform Catmull-Rom interpolation, same tension as Three.js.
@@ -145,7 +146,7 @@ for(const [sec,expected] of [[-1,0],[0,0],[2,.5],[4,1],[24,1],[44,1],[46,.5],[48
 for(const mobile of [false,true])for(let i=0;i<=480;i++){
  const sec=i/10,r=cloak.defiantReveal(sec),p=cloak.defiantScreen(sec,mobile);
  assert(r>=0&&r<=1);
- assert(p.x>0&&p.x<.75&&p.y<0&&p.y>-.8);
+ assert(p.x>=.64&&p.x<.76&&p.y<-.12&&p.y>-.25);
 }
 const originalCloak={clone(){return {...this};}};
 const cloakR={value:.5},cloakT={value:2},cloaked=cloak.makeCloakMaterial(originalCloak,cloakR,cloakT);
@@ -159,6 +160,19 @@ assert(cloakShader.vertexShader.includes('gl_Position.x+='));
 assert(cloakShader.fragmentShader.includes('mask>cloakReveal) discard'));
 assert(scene.includes('defiant:100')&&scene.includes('scene.add(defiant)'));
 assert(scene.includes('defiantCloak?.dispose()'));
+assert(scene.includes("defiant.rotation.set(24*DEG,(-58+seconds*0.20)*DEG,7*DEG,'YXZ')"));
+// Sample the continuous shuttle flyby, not only its control points.
+for(const mobile of [false,true]){
+ const knots=knotsFor([0.1,0.15,1.3],.20,[-.53,-.65,5.7],mobile);
+ for(let i=1;i<knots.length-1;i++){
+  const a=knots[i-1],b=knots[i],c=knots[i+1],d=knots[Math.min(knots.length-1,i+2)];
+  for(let j=0;j<=100;j++){
+   const u=j/100,u2=u*u,u3=u2*u;
+   const x=(2*u3-3*u2+1)*b[0]+(u3-2*u2+u)*.35*(c[0]-a[0])+(-2*u3+3*u2)*c[0]+(u3-u2)*.35*(d[0]-b[0]);
+   assert(x<cloak.defiantScreen(0,mobile).x-.25,'separation of shuttle flyby and Defiant centres');
+  }
+ }
+}
 const defiantGLB=readFileSync(new URL('../web/star_trek_defiant_class.glb',import.meta.url));
 assert.equal(defiantGLB.toString('ascii',0,4),'glTF');
 assert.equal(defiantGLB.readUInt32LE(8),defiantGLB.length);

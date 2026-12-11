@@ -22,12 +22,12 @@ function shuttleRouteKnots(exit,close,target,mobile){
  // Normalized screen X/Y and depth relative to the flagship camera distance.
  return [
   exit,
-  [mobile?0.48:0.61,0.03,Math.max(1.30,close*2)],
-  [mobile?0.70:0.80,-0.38,Math.max(0.60,close*1.6)],
-  [mobile?0.49:0.62,-0.69,close*1.10],
-  [0.10,-0.79,close],
-  [-0.27,-0.67,Math.max(0.95,close*2.7)],
-  [(target[0]-0.27)/2,(target[1]-0.67)/2,2.4],
+  [mobile?0.26:0.29,0.10,Math.max(1.30,close*2)],
+  [mobile?0.34:0.32,-0.02,Math.max(0.60,close*1.6)],
+  [mobile?0.23:0.24,-0.18,close*1.10],
+  [0.02,-0.21,close],
+  [-0.23,-0.25,Math.max(0.95,close*2.7)],
+  [(target[0]-0.23)/2,(target[1]-0.25)/2,2.4],
   target
  ];
 }
@@ -160,7 +160,7 @@ function defiantReveal(seconds){
 }
 function defiantScreen(seconds,mobile){
  const p=Math.max(0,Math.min(1,seconds/DEFIANT_CYCLE));
- return {x:(mobile?0.48:0.54)+(mobile?0.12:0.15)*p,y:(mobile?-0.48:-0.68)-0.055*p};
+ return {x:(mobile?0.64:0.71)+(mobile?0.035:0.035)*p,y:(mobile?-0.20:-0.13)-0.035*p};
 }
 function makeCloakMaterial(source,reveal,clock){
  const material=source.clone();
@@ -270,8 +270,7 @@ export function mountScene(host){
   const q=defiantScreen(seconds,host.clientWidth<600);
   const halfH=camera.position.dot(eye)*Math.tan(camera.fov*DEG/2);
   defiant.position.copy(screen(q.x*halfH*camera.aspect,q.y*halfH));
-  defiant.rotation.y=(-32+seconds*0.55)*DEG;
-  defiant.rotation.x=-4*DEG;
+  defiant.rotation.set(24*DEG,(-58+seconds*0.20)*DEG,7*DEG,'YXZ');
   const r=defiantReveal(seconds);
   defiant.visible=r>0;defiantCloak.update(r,elapsed);
  }
