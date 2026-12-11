@@ -250,3 +250,8 @@ ING-06 siguiente autorizado según hoja de ruta.
 ### Decisión del propietario — Defiant y Marines (11/12/2026)
 
 [Orden pendiente de desarrollo](./S05_NPC_Tripulacion/PENDIENTE_MANDO_DEFIANT_Y_MARINES.md). **Defiant bajo mando directo del Capitán de la Enterprise**, con dos comandantes propios diferenciados: comandante de la Defiant (tripulación y Sala de Control de Misiones de la Defiant) y comandante de los Marines (su personal y misiones). Adscripción orgánica y relación entre ambos pendientes de decidir; estudiar unidad especial vinculada a Capitán/Mando, sin confundir Marines con Seguridad ni subordinarlos al megahangar. Coordinar con departamentos sin alterar mando directo, sucesión, plantilla de Ingeniería ni puente. Recuperar al desarrollar interfaces de Operaciones y encaje de Mando/unidades especiales; no iniciar ahora, no fijar plantilla adicional ni ratificar ficha integral de CAPITÁN por esta anotación.
+
+
+### ING-06 — refuerzos y contingencias remitidos a Control Maestro (11/12/2026)
+
+[Ficha ING-06](./S05_NPC_Tripulacion/ING-06_SERVICIO_GENERAL_REFUERZOS_CONTINGENCIAS.md): matriz nominal/efectiva, alternativas y justificación de reserva funcional SG +24 propuesta (8 por franja, 5–6 programados, cuatro pares de perfiles), horarios y descansos, cualificación, asignación, sustitución, vacaciones, bajas, formación, relevo, movilización, escenarios de demanda/duración y medios ING-05. 264 aprobados, 288 condicionado (282 fuera del puente); no multiplicación ni doble cómputo, no nueva rama ni jefatura. Pendiente dictamen delegado y contraste de cualificaciones, carga, geometría, accesibilidad y medios en ING-08/futura ejecución. No abrir ING-07 ni Gestión de Operaciones/megahangar. Sin MSI, Codex, runtime, pruebas ni fusión.
