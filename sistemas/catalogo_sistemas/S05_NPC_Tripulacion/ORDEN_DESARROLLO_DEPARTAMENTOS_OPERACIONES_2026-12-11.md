@@ -55,4 +55,4 @@ S05 define contenido específico de Star Trek. UD-03.06 I2 desarrollará activid
 
 ## 7. Desarrollo de Ingeniería por bloques
 
-Por autorización del propietario, aplicar [hoja de ruta ING-01–ING-08](./HOJA_RUTA_INGENIERIA_ING01_ING08.md). [ING-01 — equipos móviles](./ING-01_EQUIPOS_MOVILES_REPARACION.md) remitido a análisis de Control General. Dotación adicional, rangos, familias y autoridad pendientes de dictamen. No iniciar ING-02 hasta revisión favorable; no se modifican secuencia ni condiciones de esta orden.
+Por autorización del propietario, aplicar [hoja de ruta ING-01–ING-08](./HOJA_RUTA_INGENIERIA_ING01_ING08.md). [ING-01 — equipos móviles](./ING-01_EQUIPOS_MOVILES_REPARACION.md) remitido a análisis de Control General. Dotación adicional de 36 (6 por guardia) y alcance ordinario aprobados por propietario; ficha, rangos, familias y autoridad pendientes de dictamen general. ING-02 dimensionará fuerza principal adicional propia para daños graves; no duplicar los equipos ordinarios. No iniciar ING-02 hasta revisión favorable; no se modifican secuencia ni condiciones de esta orden.
