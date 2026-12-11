@@ -88,3 +88,8 @@ La antigua [plantilla de la clase Valhalla de F04](../../../proyecto/docs/roadma
 Posteriormente estudiar: requisitos y funciones de cada puesto; jefatura y ayudantes; equipos móviles de reparación, especialistas y personal de Servicio General; relación con Control de daños y mantenimiento (servicio crítico ya diferenciado), evitando doble adscripción; contingencias y dimensionamiento completo del departamento.
 
 **No se ha realizado inspección geométrica ni prueba visual en MSI/Unreal.** No se modifica la política cerrada del puente, los 48 rotatorios, la organización 3×3 ni los contratos de CoreRPG. El cierre de diseño del puente sigue vigente; el estado independiente de ratificación integral de CAPITÁN permanece como figura en su ficha. **La dotación inicial de estos espacios sí está aprobada en diseño**, pero **no se ha aprobado ni cerrado íntegramente Ingeniería Principal o S05**. Funciones, plantilla departamental completa, integración y pruebas siguen pendientes. Sin Codex, implementación funcional, pruebas runtime ni fusión de PR.
+
+
+## Desarrollo posterior de los once puestos — 11/12/2026
+
+[Once puestos de guardia](./INGENIERIA_PRINCIPAL_PUESTOS_DE_GUARDIA.md): propuesta funcional remitida a análisis de Control Maestro General. Conserva los 7+4, 66 rotatorios y jefe ya aprobados. Define funciones, rangos propuestos, formación, autonomía, coordinación, actividad y relevos sin fijar geometría ni obligación de ocupar todas las pantallas. Pendiente dictamen de la ficha; después desarrollar Jefe de Ingeniería. Sin implementación.
