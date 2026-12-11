@@ -1,6 +1,6 @@
 # S05 — ING-01: equipos móviles de reparación e intervención
 
-**Fecha:** 11/12/2026. **Estado:** dotación de tres binomios (6 por guardia, 36 plazas adicionales) y alcance ordinario aprobados expresamente por el propietario; ficha remitida a dictamen de Control Maestro General. No implementado.
+**Fecha:** 11/12/2026. **Estado:** dotación de tres binomios (6 por guardia, 36 plazas adicionales) y alcance ordinario aprobados expresamente por el propietario; dictamen favorable de Control Maestro General registrado el 11/12/2026; cerrado en diseño. No implementado.
 **Ámbito:** USS Enterprise NCC-1701-D modernizada (Valhalla).
 **Base:** [hoja de ruta](./HOJA_RUTA_INGENIERIA_ING01_ING08.md), [orden Operaciones](./ORDEN_DESARROLLO_DEPARTAMENTOS_OPERACIONES_2026-12-11.md), [once puestos de guardia](./INGENIERIA_PRINCIPAL_PUESTOS_DE_GUARDIA.md), [Jefe de Ingeniería](./CARGO_ESPECIAL_JEFE_INGENIERIA.md), [turnos](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md). No reabrir dotación 7+4 y jefe ni los seis ingenieros de puente.
 
@@ -12,7 +12,7 @@ Distinguir monitorización central, intervención física, mantenimiento planifi
 
 ## 2. Dotación aprobada por el propietario y justificación
 
-**Tres equipos móviles de dos profesionales por guardia = seis efectivos adicionales en servicio; seis turnos comunes = 36 profesionales adicionales. Dotación aprobada por el propietario el 11/12/2026, pendiente de dictamen general.** Binomio estable como unidad habitual de intervención: facilita cooperación, comprobación, comunicación y seguridad; no implica que dos personas basten para todos los trabajos. Dos equipos pueden intervenir en dos incidencias distintas y el tercero realizar mantenimiento/inspección o estar disponible para otra necesidad. No se reserva obligatoriamente un equipo ocioso ni se garantiza capacidad para toda emergencia.
+**Tres equipos móviles de dos profesionales por guardia = seis efectivos adicionales en servicio; seis turnos comunes = 36 profesionales adicionales. Dotación aprobada por el propietario el 11/12/2026, dictamen general favorable.** Binomio estable como unidad habitual de intervención: facilita cooperación, comprobación, comunicación y seguridad; no implica que dos personas basten para todos los trabajos. Dos equipos pueden intervenir en dos incidencias distintas y el tercero realizar mantenimiento/inspección o estar disponible para otra necesidad. No se reserva obligatoriamente un equipo ocioso ni se garantiza capacidad para toda emergencia.
 
 | Equipo funcional de referencia | Responsable | Técnico | Por guardia | Seis turnos |
 |---|---|---|---:|---:|
@@ -61,7 +61,7 @@ Cuando no existan averías, realizar inspecciones, mantenimiento preventivo, com
 - Especialistas 02/04/05/06/07/09: apoyo técnico según sistema, sin doble asignación. Ingeniería del puente informa de capacidad/riesgo, OPS coordina recursos y prioridades operativas, MANDO decide prioridades superiores y CONN conserva navegación.
 - Seguridad/Medicina: control de zona, permisos, protección y asistencia según competencias; otros departamentos notifican anomalías, solicitan intervención y verifican funcionalidad cuando proceda. Gestión de Operaciones/logística conserva aprovisionamiento y coordinación según definición posterior; Ingeniería define necesidad técnica y utiliza material autorizado.
 
-El 01 pasaría de coordinar diez profesionales de sala/reactor a coordinar también tres responsables móviles y sus tres técnicos: 16 profesionales bajo su responsabilidad de guardia, además del propio 01 (10+6), con interlocución habitual por tres responsables de binomio y especialistas ya existentes. No alterar autoridad institucional o puestos aprobados. Este encaje es propuesta a validar, incluida capacidad de supervisión.
+El 01 pasaría de coordinar diez profesionales de sala/reactor a coordinar también tres responsables móviles y sus tres técnicos: 16 profesionales bajo su responsabilidad de guardia, además del propio 01 (10+6), con interlocución habitual por tres responsables de binomio y especialistas ya existentes. No alterar autoridad institucional o puestos aprobados. Encaje aprobado en diseño; capacidad efectiva de supervisión pendiente de contraste en ING-07/08.
 
 ## 6. Flujo de trabajo y autonomía
 
@@ -116,16 +116,16 @@ La idoneidad cuantitativa deberá contrastarse con concurrencia real de incidenc
 | Reactor (aprobado) | 4 | 24 |
 | Jefe (aprobado, agenda propia) | No rotatorio | 1 |
 | **Subtotal existente fuera del puente** | **11 + jefe si presente** | **67** |
-| Equipos móviles ING-01 (dotación aprobada por propietario; dictamen pendiente) | 6 | 36 |
+| Equipos móviles ING-01 (dotación aprobada por propietario; dictamen favorable) | 6 | 36 |
 | **Subtotal fuera del puente según dotación aprobada por propietario** | **17 + jefe si presente** | **103** |
 | Ingeniería del puente (ya dentro de 48) | 1 | 6 |
 | **Subtotal de especialidad según dotación aprobada por propietario** | **18 + jefe si presente** | **109** |
 
 Incremento de dotación +36 aprobado por el propietario (18 responsables de binomio mínimo teniente júnior y 18 técnicos mínimo alférez, sin imponer rango superior máximo). No se duplica 01, 03, jefe, personal de reactor ni puente. No computar los mismos binomios de nuevo en ING-02/03/04 por realizar otra función. No es plantilla definitiva ni cobertura de ausencias acreditada.
 
-**Petición a Control Maestro General:** analizar y ratificar la dotación y alcance ordinario ya aprobados por el propietario (tres binomios de dos, 36 plazas adicionales), composición y rangos, familias de referencia, mando 01 y apoyo 03, capacidad/limitaciones, trabajo móvil 24/7, coordinación, autonomía y suplencias; cualquier modificación de la dotación deberá justificarse y someterse a decisión del propietario. ING-02 dimensionará separadamente la fuerza principal de respuesta a daños graves. Pendientes: evaluación carga/tránsito y geometría, equipos de emergencia ING-02, mantenimiento, especialistas, talleres, medios, reservas y ayudantes; integración y pruebas runtime. Sin Codex, MSI, modificación de CoreRPG, implementación ni fusión. Tras dictamen de ING-01, desarrollar ING-02.
+**Dictamen favorable de Control Maestro General (11/12/2026):** ratificados en diseño dotación y alcance ordinario (tres binomios de dos, 36 plazas adicionales), composición, rangos, familias, mando 01 y apoyo 03, trabajo móvil, autonomía y suplencias condicionadas; cualquier modificación de la dotación deberá justificarse y someterse a decisión del propietario. ING-02 dimensionará separadamente la fuerza principal de respuesta a daños graves. Pendientes: evaluación carga/tránsito y geometría, equipos de emergencia ING-02, mantenimiento, especialistas, talleres, medios, reservas y ayudantes; integración y pruebas runtime. Sin Codex, MSI, modificación de CoreRPG, implementación ni fusión. Tras dictamen de ING-01, desarrollar ING-02.
 
 
 ## Luz verde del propietario — 11/12/2026
 
-El propietario autoriza expresamente continuar con ING-02, manteniendo las 36 plazas de ING-01 y su ámbito ordinario. La última PR consultada aún no recoge dictamen independiente de Control General de ING-01; queda pendiente de registrar, sin certificarlo por inferencia. [ING-02 — propuesta](./ING-02_CONTROL_DANOS_EMERGENCIAS.md) se desarrolla para análisis general por esta instrucción expresa, sin reabrir ING-01.
+El propietario autoriza expresamente continuar con ING-02, manteniendo las 36 plazas de ING-01 y su ámbito ordinario. Dictamen independiente de Control General favorable registrado en esta PR; ING-01 cerrado en diseño. [ING-02 — propuesta](./ING-02_CONTROL_DANOS_EMERGENCIAS.md) se desarrolla para análisis general por esta instrucción expresa, sin reabrir ING-01.
