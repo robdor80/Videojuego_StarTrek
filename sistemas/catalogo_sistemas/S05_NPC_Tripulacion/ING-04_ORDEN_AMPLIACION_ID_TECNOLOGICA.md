@@ -88,3 +88,8 @@ ING-04 deberá presentar en la misma PR #274:
 - Recuento conciliado de plantilla sin duplicidades, supuestos, límites y comprobaciones pendientes.
 
 Control Maestro General revisará y ratificará en virtud de delegación vigente las decisiones justificadas. No pasar a ING-05 hasta cierre de ING-04. Sin Codex, MSI, implementación, cambios runtime, certificación de pruebas ni fusión. Mantener decisiones de puente, turnos y tres ramas existentes salvo nueva decisión documentada.
+
+
+## 8. Entrega de desarrollo para dictamen
+
+[ING-04A — matriz de especialistas](./ING-04A_ESPECIALISTAS_MATRIZ_COBERTURA.md) y [ING-04B — I+D aplicada](./ING-04B_ID_TECNOLOGICA_A_BORDO.md) desarrolladas conforme a esta orden. Propuesta +0 especialistas de servicio (condicionada a comprobación de cobertura) y +6 I+D SG, subtotal 264 condicionado. Antecedentes recuperados B06 18/18 COMPLETE_REFERENCE y LORE-02 D: reforma tecnológica exige astillero real; la ampliación no deroga inequívocamente esa decisión. Mantener ruta previa y doble autorización; elevar posible categoría menor de instalación a bordo para decisión expresa. Evaluación de portabilidad incluida, no PR CoreRPG. Pendiente dictamen delegado, sin implementación ni cierre anticipado.
