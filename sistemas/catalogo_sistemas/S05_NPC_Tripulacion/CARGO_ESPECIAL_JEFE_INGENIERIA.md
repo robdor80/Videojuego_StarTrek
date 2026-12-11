@@ -17,7 +17,7 @@
 | Cualificaciones | Ingeniería avanzada, dirección técnica, liderazgo y organización; habilitaciones efectivas según tareas |
 | Nombramiento | Destino institucional legítimo, aptitud y disponibilidad, por autoridad competente |
 | Agenda | Individual, despacho propio, fuera del ciclo rotatorio 3×3 |
-| Dotación | Una persona, ya incluida en 67 de Ingeniería Principal; no se crea otra jefatura de división ni plaza rotatoria |
+| Dotación | Una persona, incluida en el subtotal histórico de 67 (sala 42 + reactor 24 + jefe 1) y en las 291 plazas ratificadas de [ING-08](./ING-08_CONSOLIDACION_CIERRE_INGENIERIA.md); no se crea otra jefatura de división ni plaza rotatoria |
 | Dependencia | Responde directamente ante el capitán como jefe de división; el Primer Oficial conserva dirección ejecutiva y coordinación general, sin ser intermediario obligatorio |
 
 Reutilizar [rangos](../../../mundo/lore/federation/starfleet/ranks/officer_ranks.json), [divisiones y departamentos](../../../mundo/lore/federation/starfleet/departments/divisions_and_departments.json), [catálogo de cargos](../../../mundo/lore/federation/starfleet/positions/positions.json), [evidencias F11](../../gameplay/careers/starfleet_service/professional_evidence_model.json) y formación existente. No inventar identificadores de cualificación, fechas de servicio, años mínimos, XP ni nombramientos. La jefatura no exige por sí sola habilitación de mando de nave/puente ni concede competencia profesional universal. No se designa todavía un NPC concreto: La Forge es referencia funcional, no nombramiento.
