@@ -8,16 +8,26 @@
 
 CAPITÁN es el **oficial que ostenta el mando institucional de la nave por nombramiento competente**, no simplemente una persona de rango de capitán ni el ocupante de MANDO 01/08 durante una guardia. El cargo debe referirse al nombramiento, nave, duración, vigencia y autoridad; el rango es atributo distinto del personaje.
 
-**Rango ordinario propuesto para Valhalla: capitán (`captain`)** y división Mando, sujeto a ratificación del propietario como regla específica de esta nave; no elevarlo a ley universal para naves pequeñas, mandos provisionales o situaciones extraordinarias. Nombramiento, experiencia y cualificación de mando de nave deben existir y validarse mediante las herramientas de carrera y autoridad F04/F11. La situación del **jugador al ascender a capitán y recibir Valhalla** será un nombramiento de juego con antecedentes reales, no una licencia para asumir otra nave por ponerse galones.
+**Rango ordinario propuesto para los capitanes titulares de Flota: capitán (`captain`)**, pero el propietario ha elegido para la **primera dotación de Valhalla** a **William T. Riker, con rango militar de vicealmirante (`vice_admiral`) y cargo institucional `commanding_officer`**. La regla de rango ordinario no es un máximo ni prohíbe un nombramiento especial de oficial de bandera: **Riker conservaría su grado y sus insignias de vicealmirante, no se degradaría a capitán para mandar la nave**. Los requisitos exactos de una asignación excepcional de Flota y el cargo institucional de Capitán siguen pendientes de dictamen específico, sin generalizar a naves pequeñas o mandos provisionales. Nombramiento, experiencia y cualificación de mando de nave deben existir y validarse mediante las herramientas de carrera y autoridad F04/F11. La situación del **jugador al ascender a capitán y recibir Valhalla** será un nombramiento de juego con antecedentes reales, no una licencia para asumir otra nave por ponerse galones.
 
 El capitán **no consume una de las ocho estaciones ni de los 48 oficiales rotatorios**, ni cumple las tres guardias diarias. Tiene agenda propia. Puede estar en el puente o dirigir desde otros lugares y **no asume automáticamente el MANDO efectivo de guardia por su sola presencia**; sí puede asumirlo mediante relevo institucional auténtico y efectivo, conservando el sistema de ocho profesionales.
+
+## 1 bis. Selección de la dotación inicial y futura transición al jugador (11/12/2026)
+
+**Decisión narrativa del propietario:** cuando la Enterprise-D modernizada de Valhalla **entre realmente en servicio**, la primera estructura institucional prevista será **Vicealmirante William T. Riker — Oficial al mando de la nave** y **Comandante Data — Primer Oficial**. La ficha de [Primer Oficial](./CARGO_ESPECIAL_PRIMER_OFICIAL.md) queda aprobada en diseño. **La ficha integral de CAPITÁN sigue en revisión** hasta definir la naturaleza de este mando especial y el nombramiento del jugador.
+
+**Rango no equivale a cargo:** Riker sigue siendo vicealmirante; «capitán de la Enterprise» describe su función al mando, no una disminución de graduación. **Recomendación de vestuario:** insignias y uniforme de vicealmirante, no los cuatro galones ordinarios de capitán. Es una misión especial de rango de bandera, a justificar con autorización de Flota. No cambia la jerarquía normal de rangos.
+
+**Cronología:** el inicio de la campaña es en **2383**, cuando la Enterprise-D **está en reconstrucción** según DEC-0020; el proyecto no garantiza que esté lista en 2387. No convertir la selección futura de Riker/Data en una asignación activa de una nave operativa en 2383, ni inventar fecha de entrada en servicio. El mando solo queda efectivo tras reconstrucción, nombramiento competente, destino válido y relevo real.
+
+**Hacia el jugador capitán:** cuando en una etapa posterior se conceda el mando al jugador, Riker deberá ceder legítimamente el cargo y obtener nuevo destino/estatus; solo un comandante institucional titular a la vez. La continuidad de Data como XO del jugador dependerá de ratificación/nombramiento válido. Data fue históricamente de Operaciones: antes de ejecutar su cargo de XO en Valhalla se decidirá si cambia formalmente a Mando (división exigida normalmente) o si se aprueba una excepción individual. No se altera su rango de comandante ni se le asigna a una plaza rotatoria de OPS por defecto.
 
 ## 2. Perfil profesional — propuesta para aprobación
 
 | Dimensión | Propuesta |
 |---|---|
 | Cargo | Mando institucional de la nave, por nombramiento válido (posición y autoridad, no atributo solo de rango) |
-| Rango ordinario | Capitán; **ratificación específica pendiente** |
+| Rango ordinario / caso especial | Capitán para nombramientos ordinarios; **dotación inicial prevista: Vicealmirante Riker**, como oficial al mando especial con nombramiento de Flota, pendiente de validación institucional detallada |
 | División | Mando; **ratificación específica pendiente** |
 | Habilitación | Competencia demostrada para mandar nave estelar y misión, conocer límites técnicos y normativos y ejercer la cadena de mando |
 | Experiencia | Historial pertinente de carrera y responsabilidad acreditado con F11, sin umbrales de años, misiones o XP arbitrarios |
@@ -81,7 +91,7 @@ No se presume que el capitán pueda ejercer a la vez como jefe técnico, médico
 
 ## 8. Pendientes para aprobación e implementación
 
-1. Ratificar rango ordinario y reglas de nombramiento del capitán de Valhalla (incluido jugador), sin generalizar a todas las naves.
+1. Definir nombramiento especial del **Vicealmirante Riker** como primer comandante de Valhalla una vez operativa, y futura sustitución institucional por capitán jugador, sin confundir rango y puesto.
 2. Concretar cualificación/habilitación de mando de nave, experiencia y criterios de nombramiento con F04/F11, sin crear IDs sin conciliar.
 3. Aprobar límites de delegación política/personnel/operacional y seguimiento de decisiones sensibles sin duplicar el contrato ya vigente.
 4. Integrar estado de mando, avisos, agenda y consecuencias con CoreRPG/F04/F05/HOST/UE cuando corresponda.
