@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=29'));
+assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=30'));
 // Verify navigation isolation and the pulse without requiring WebGL.
 const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
 const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
@@ -326,3 +326,33 @@ const primaryNavMarkup=html.match(/<nav id="primary-nav"[\s\S]*?<\/nav>/)[0];
 assert.deepEqual([...primaryNavMarkup.matchAll(/<a href="#([^"]+)">([^<]+)<\/a>/g)].map(m=>[m[1],m[2]]),[['mando','Mando superior'],['ramas','Ramas'],['dotacion','Dotación'],['turnos','Guardias'],['tripulacion','Tripulación']]);
 assert(app.includes('dotacion:viewStaff'));
 console.log('Main menu Dotación passed');
+
+const {buildStaffModel}=await import('../web/assets/js/staff-model.mjs');
+const {staffRow,staffDetail}=await import('../web/assets/js/staff-explorer.mjs');
+const staff=buildStaffModel(branchView.branchDepartments);
+assert.equal(staff.slots.size,553);
+assert.equal(staff.nodes.get('enterprise').count,553);
+for(const [id,count] of Object.entries({mando:30,operaciones:511,ciencias:12,'dep-mando':15,'dep-conn':15,'dep-ing':348,'dep-gdo':151,ing02:132,ing06:63,'gdo-res':15,'gdo-res-RO':9,'gdo-res-RL':6}))assert.equal(staff.nodes.get(id).count,count,id);
+const refs=[...staff.nodes.values()].filter(n=>n.kind==='alias'&&n.parentId?.startsWith('bridge-t'));
+assert.equal(refs.length,48);assert.equal(new Set(refs.map(n=>n.target)).size,48);
+for(const s of staff.slots.values()){assert.equal(staff.nodes.get('person-'+s.slotId).label,'Nombre por asignar');assert(staff.nodes.has(s.departmentId));assert(staff.nodes.has(s.serviceId));}
+for(const id of ['ING-SALA-01-T1','ING02-G-E07-6','GDO-TR04-T3','RC-B-03']){
+ const node=staff.nodes.get('slot-'+id),person=staff.nodes.get('person-'+id);
+ assert(staff.path(person.id).some(n=>n.id===node.id));assert(staff.search(id).some(n=>n.id===node.id));assert(staffDetail(staff,person).includes(id));assert(staffRow(node,node.id).includes('is-selected'));
+}
+assert.equal(staff.nodes.get('ped').count,0);assert.equal(staff.nodes.get('dep-seg').status,'Por crear en S05');
+assert.equal(staff.search('',true).length,553);
+assert(staffDetail(staff,staff.nodes.get('cargo-capitan-person')).includes('William T. Riker'));
+assert(staffDetail(staff,staff.nodes.get('cargo-primer-oficial-person')).includes('Data'));
+const person={personId:'test-person',displayName:'Identidad de prueba',rank:'Teniente',assignmentIds:['BR-ING-T1'],status:'Fixture'};
+const reassigned=buildStaffModel(branchView.branchDepartments,[person],{'BR-ING-T1':'test-person'});
+assert.equal(reassigned.nodes.get('person-BR-ING-T1').label,person.displayName);
+const alias=reassigned.nodes.get('bridge-t1-ING');
+assert(staffDetail(reassigned,reassigned.nodes.get(alias.target)).includes(person.displayName));
+assert.equal(reassigned.search('',true).length,552);
+const staffCss=read('assets/css/staff.css'),staffUi=read('assets/js/staff-explorer.mjs');
+assert(staffCss.includes('grid-template-columns:minmax(0,25%) minmax(0,45%) minmax(0,30%)'));
+assert(staffCss.includes('flex:0 0 clamp(150px,48%,190px)'));
+assert(staffUi.includes('columns.scrollTo(')&&staffUi.includes('dialog.showModal()'));
+assert(html.includes('assets/css/staff.css?v=1'));
+console.log('Dotación: 553 unique slots, 48 aliases, exact routes, assignment and responsive markup passed');
