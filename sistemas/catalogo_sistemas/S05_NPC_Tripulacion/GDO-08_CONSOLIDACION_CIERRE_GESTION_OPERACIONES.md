@@ -208,3 +208,7 @@ Secuencia vigente: **GDO-08 dictamen → revisión complementaria de cobertura d
 ## 10. Dictamen solicitado y cierre
 
 Solicitar Control Maestro ratificar GDO-08 con **+0 plazas**, consolidación 148 GDO (60 R, 72 SG equipos, 12 SG reservas, 4 agendas; 142 fuera puente, unión parcial 475), organigrama, funciones, rangos, horarios, vestuario, cobertura, mapa de tareas, interfaces y pendientes. GDO-01–07 cerrados; **GDO-08 entregado, pendiente de dictamen**; departamento no declarado definitivamente cerrado hasta resolución. No certificar suficiencia absoluta, ejecución, integración o QA; conservar bloqueos residuales y planificación retroactiva. No iniciar Seguridad ni revisar puente/Ingeniería hasta dictamen GDO-08 y autorización correspondiente. Solo #288, un commit documental, #274 intacta, sin workflows, runtime, CoreRPG, Codex/MSI ni fusión.
+
+
+## Dictamen final posterior (11/12/2026)
+[Control Maestro ratifica GDO-08](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7630693916): +0, cierre en diseño 8/8, 148 GDO y unión parcial 475 ratificados, no suficiencia efectiva. La [auditoría complementaria puente](./PUENTE_AUDITORIA_COMPLEMENTARIA_COBERTURA.md) propone posteriormente +3 RO como parte de A3 (+21 total), sin modificar censo aprobado ni funciones GDO hasta nuevo dictamen. No reabre el diseño funcional ni cuenta de nuevo los seis RO y seis RL existentes.
