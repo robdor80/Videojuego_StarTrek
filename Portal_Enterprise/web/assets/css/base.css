@@ -191,3 +191,7 @@ main:has(.command-page){width:min(100%,1800px);padding:clamp(.8rem,2vw,2rem) cla
 .command-note{color:var(--muted);font-size:.82rem;margin:1rem 0 0;text-align:center}
 @media(min-width:600px) and (max-width:900px){.command-card{min-height:460px;gap:1.2rem}.command-card-top{grid-template-columns:minmax(0,1fr) minmax(0,40%)}}
 @media(max-width:599px){.command-grid{grid-template-columns:1fr;gap:1rem}.command-card{min-height:0;padding:1.1rem;gap:1.4rem}.command-card-top{grid-template-columns:minmax(0,1fr) minmax(0,36%)}.command-role{font-size:.85rem}.command-identity h3{font-size:1.2rem}.rank-pip{width:14px}.command-functions ul{font-size:.95rem}.portrait-placeholder{font-size:.75rem}}
+
+/* Insignia de vicealmirante: tres PIPs dorados en un marco común. */
+.rank-pips.framed{width:max-content;max-width:100%;flex-wrap:nowrap;gap:clamp(2px,.4vw,6px);padding:3px;border:2px solid #dcb967;border-radius:4px;background:#08090b;box-shadow:inset 0 0 0 1px #805a24}
+.rank-pips.framed .rank-pip{width:clamp(8px,1vw,15px)}
