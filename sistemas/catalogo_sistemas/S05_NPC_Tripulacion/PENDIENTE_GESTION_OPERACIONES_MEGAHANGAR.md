@@ -39,3 +39,8 @@ Ingeniería cerrada 8/8 y Gestión de Operaciones autorizada por propietario. Es
 ### Política de vestuario ratificada — 11/12/2026
 
 [Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Controladores GO: reglamentario mostaza; logística física/carga/descarga: mono mostaza y negro. Control de vuelo adscrito a Mando conserva granate; colaboradores mantienen vestuario propio. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
+
+
+### GDO-02 — dirección y control entregados en PR #288 (11/12/2026)
+
+[Desarrollo GDO-02](./GDO-02_MEGAHANGAR_DIRECCION_CONTROL_PLAZAS_TRAFICO.md): propuesta +19 GDO (1 responsable institucional +3 por guardia ×6), funciones Mando de tráfico y vuelo sin fijar plantilla; compatibilidad, plazas, autorizaciones, llegadas/salidas, contingencias y vestuario. GDO-01 y 02 pendientes de dictamen registrado en secuencia; GDO-03 (tierra, pasajeros, mercancías) pendiente, no dimensionado. Geometría, capacidad y habilitaciones pendientes. Preservar Defiant excluida. PR #288 documental; #274 integración por hitos.

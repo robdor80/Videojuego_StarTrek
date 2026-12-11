@@ -5,7 +5,7 @@
 | Bloque | Alcance / entregable | Estado |
 |---|---|---|
 | GDO-01 | Organización, jefe departamental, misión, autoridad, relación con OPS, dependencias y hoja de ruta; +1 jefe propuesto y adscripción de seis OPS existentes sin incremento | [Entregado para dictamen](./GDO-01_ORGANIZACION_JEFE_DEPARTAMENTAL.md) |
-| GDO-02 | **Megahangar I: dirección, centro de control, plazas y tráfico. ALTA.** Responsable propio; puestos por competencia, rangos, horario, cobertura; llegadas/salidas, compatibilidad, espera, autorización, maniobra, atraques exteriores, alarmas, control de vuelo/Mando, Seguridad y Comunicaciones; geometría e inventario recuperados, sin aprobar cotas | Pendiente |
+| GDO-02 | **Megahangar I: dirección, centro de control, plazas y tráfico. ALTA.** Responsable propio; puestos por competencia, rangos, horario, cobertura; llegadas/salidas, compatibilidad, espera, autorización, maniobra, atraques exteriores, alarmas, control de vuelo/Mando, Seguridad y Comunicaciones; geometría e inventario recuperados, sin aprobar cotas | [Entregado para dictamen](./GDO-02_MEGAHANGAR_DIRECCION_CONTROL_PLAZAS_TRAFICO.md); +19 GDO propuestos, condicionado a resolución GDO-01 |
 | GDO-03 | **Megahangar II: operaciones de tierra, carga/descarga y pasajeros. ALTA.** Equipos, gestión de plazas, preparación, recepción/entrega, manifiestos, custodia, embarque, equipajes, traslados, visitantes, logística de lanzaderas, apoyo técnico Ingeniería, rutas y contingencias; no duplicar GDO-05 | Pendiente |
 | GDO-04 | Servicio de transportadores de personas y carga, operadores y responsabilidades, capacidad, seguridad, horarios/localización, conexión con lanzaderas/atraque, prioridades, fallos y transferencias parciales, coordinación con OPS/Medicina/Seguridad/Ingeniería; cualificación y permisos | Pendiente |
 | GDO-05 | Aprovisionamiento, almacenes, inventario, distribución interna, reservas y reposición: recepción, custodia, acceso, materiales críticos y restringidos, alimentación/consumibles logísticos sin invadir servicios ajenos; interfaces con ING-05 y entrega de mercancías GDO-03; suministros externos, recursos y trazabilidad | Pendiente |
@@ -17,9 +17,14 @@ Los bloques describen trabajo, no ocho unidades ni nuevas plazas automáticas. P
 
 GDO-02/03 obligatorios antes de cierre; megahangar pertenece a Gestión de Operaciones, vuelo y pilotos a Mando, Ingeniería mantiene, Seguridad protege, Comunicaciones canales. Centro de control por competencia, sin atribuir a jefe local permiso de vuelo. Recuperar orden megahangar, PR #265 y medidas de activos; diferenciar J/A/L, compatibilidad, atraques externos y recinto Defiant excluido. Conservar Defiant independiente y secuencia Operaciones → Proyecto Especial Defiant → Ciencias; Mando ordinario posterior.
 
-Reutilizar contratos de logística, inventario, transferencia, atraque, transportadores, guardias, autoridad, F11, UD-03.06 I2/I3, CoreRPG y HOST/UE. S05 propone y remite cada bloque **en PR #274** para dictamen delegado; no autoaprobar ni avanzar sin ratificación. No abrir Seguridad antes de cierre GDO-08. Sin Codex, MSI, implementación, contratos runtime, QA ni fusión.
+Reutilizar contratos de logística, inventario, transferencia, atraque, transportadores, guardias, autoridad, F11, UD-03.06 I2/I3, CoreRPG y HOST/UE. S05 propone y remite cada bloque **en PR #288**, rama documental, para dictamen delegado; #274 reservada a integración por hitos; no autoaprobar ni avanzar sin ratificación. No abrir Seguridad antes de cierre GDO-08. Sin Codex, MSI, implementación, contratos runtime, QA ni fusión.
 
 
 ### Política de vestuario ratificada — 11/12/2026
 
 [Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Aplicar reglamentario mostaza a jefatura/control/administración/transportadores; mono mostaza y negro, variante del mono naranja, a logística física, almacenes, carga/descarga y transporte interno. Desarrollar por puesto sin alterar adscripciones. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
+
+
+### GDO-02 — reanudación y entrega (11/12/2026)
+
+Autorización expresa del propietario para reanudar y cambiar a PR #288. [GDO-02](./GDO-02_MEGAHANGAR_DIRECCION_CONTROL_PLAZAS_TRAFICO.md): +19 GDO propuestos, jefe teniente SG/agenda y 3 puestos rotatorios por guardia (T/TJ/A); necesidades de controlador Mando sin fijar su plantilla, compatibilidad/plazas, tráfico y autoridad, vestuario, medios y contingencias. GDO-01 pendiente de dictamen registrado; ambos bloques se remiten en secuencia. Subtotal GDO 26 condicionado (20 fuera puente), no plantilla final. No abrir GDO-03 sin dictamen; no modificar workflows ni fusionar.

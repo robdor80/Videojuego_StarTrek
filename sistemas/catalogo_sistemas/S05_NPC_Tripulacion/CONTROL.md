@@ -276,3 +276,8 @@ Propietario autoriza inicio. Ingeniería 8/8 cerrada, 291 plazas intactas. [GDO-
 ### Política de vestuario ratificada — 11/12/2026
 
 [Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Decisión autoral vigente de vestuario aplicable a todo S05; conservar mono naranja de mantenimiento y variante mostaza/negro para logística física. No reabrir Ingeniería ni ratificar GDO-01 por esta anotación. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
+
+
+### GDO-02 — reanudación y entrega documental (11/12/2026)
+
+Propietario autoriza reanudar y publicar en PR #288 (`sistemas/s05-documental-20261211`); #274 reservada a integración por hitos. [GDO-02](./GDO-02_MEGAHANGAR_DIRECCION_CONTROL_PLAZAS_TRAFICO.md) remitido a dictamen delegado. GDO-01 todavía sin ratificación registrada; resolver en secuencia. +19 GDO propuestos: jefe megahangar mínimo T, SG/agenda, H01 T/H02 TJ/H03 A por guardia (18 rotatorios), 3 programados antes de ausencias, no personal total del centro. Requisito de controlador Mando habilitado durante maniobras, dimensionamiento Mando pendiente. Compatibilidad/plazas, tráfico, autorizaciones, llegada/salida, relevo, contingencias, interfaces, vestuario y geometría recuperada sin certificar. 26 GDO condicionado incluyendo 6 OPS previos; 20 fuera puente, +19 en GDO-02; Ingeniería 291 y puente 48 intactos. GDO-03 pendiente. Sin workflow, fusión, Codex/MSI ni implementación.
