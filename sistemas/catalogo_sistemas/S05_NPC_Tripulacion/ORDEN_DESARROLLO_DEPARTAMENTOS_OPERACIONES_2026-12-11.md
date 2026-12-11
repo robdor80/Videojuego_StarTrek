@@ -40,7 +40,7 @@ La profundidad depende de la relevancia jugable, la complejidad real, la presenc
 ## 5. Método de entrega y aprobación
 
 - S05 desarrolla un departamento a la vez, reutilizando lo ya aprobado y trabajando por apartados manejables (responsable, dotación, puestos, etc.).
-- Cada entrega se incorpora a la **misma PR #274**, con ficha propia, descripción actualizada, CONTROL S05 y CONTROL_MAESTRO cuando proceda. Elevar a Control Maestro General para análisis y al propietario para las decisiones que requieran su aprobación.
+- Cada entrega se incorpora a la **misma PR #274**, con ficha propia, descripción actualizada, CONTROL S05 y CONTROL_MAESTRO cuando proceda. Elevar a Control Maestro General para análisis y ratificación delegada; elevar al propietario solo las decisiones reservadas conforme a la delegación vigente.
 - Resolver observaciones, registrar dictámenes y decisiones expresas, distinguir diseño de implementación. No pasar al siguiente departamento sin cierre documental del anterior ratificado por Control Maestro/propietario según corresponda. Si falta evidencia geométrica o técnica, registrarla como bloqueo independiente con alcance y comprobar si permite cierre de diseño condicionado; no simular aceptación visual.
 - Al finalizar los cinco, conciliar el organigrama, competencias, plantilla total de Operaciones, turnos y coberturas sin dobles recuentos; presentar informe y propuesta de cierre de la división. No cerrar S05 global por ese solo hito.
 
@@ -60,4 +60,9 @@ Por autorización del propietario, aplicar [hoja de ruta ING-01–ING-08](./HOJA
 
 **Actualización:** propietario da luz verde a ING-01 y autoriza ING-02. [Ficha ING-02](./ING-02_CONTROL_DANOS_EMERGENCIAS.md) remitida a análisis de Control General: 114 plazas propuestas SG en tres franjas fijas; cobertura mínima programada 25 por franja antes de ausencias. Dictamen independiente ING-01 pendiente de registrar. No iniciar ING-03 sin dictamen de ING-02.
 
-**Actualización ING-03:** [ficha](./ING-03_MANTENIMIENTO_PREVENTIVO_CORRECTIVO.md) remitida para dictamen de 35 plazas SG y organización de mantenimiento programado. ING-01/02 cerrados en diseño; ING-04 pendiente de revisión favorable. No alterar condiciones de la orden.
+**Actualización ING-03:** [ficha](./ING-03_MANTENIMIENTO_PREVENTIVO_CORRECTIVO.md) aprobada y cerrada en diseño por Control Maestro General delegado; 35 plazas SG, subtotal 258. ING-04 siguiente autorizado conforme a [hoja de ruta y orden específica](./HOJA_RUTA_INGENIERIA_ING01_ING08.md#ing-04--orden-de-desarrollo-especialistas-técnicos-por-sistemas).
+
+
+### Delegación de ratificación vigente
+
+**Delegación expresa del propietario (11/12/2026):** desde ING-03, Control Maestro General queda facultado para ratificar y cerrar en diseño las entregas de S05 que, tras revisión, considere correctas, coherentes y justificadas; no se exige nueva confirmación del propietario para cada decisión ordinaria. Registrar dictamen, motivo, cambios y pendientes; si existen defectos, devolver para subsanar o corregir documentalmente dentro del alcance autorizado. Elevar al propietario las decisiones que contradigan sus instrucciones expresas, alteren compromisos fundamentales, requieran una elección creativa de su competencia o presenten dudas materiales no resolubles con evidencia. No confundir delegación de diseño con autorización de implementación, uso de Codex/MSI, certificación de pruebas o fusión de PR. Se conserva la revisión secuencial por Control Maestro; S05 no se autoaprueba.
