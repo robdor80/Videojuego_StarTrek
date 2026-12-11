@@ -84,3 +84,6 @@ Una propuesta debe:
 
 
 **Resolución vigente (11/12/2026): ING-03 aprobado y cerrado en diseño por Control Maestro General, por delegación expresa del propietario.** 35 plazas SG (8 equipos de 4, cinco Alpha y tres Beta; 3 de dirección/planificación), responsable mínimo teniente comandante par de 01 y coordinador ING-02 bajo Jefe de Ingeniería. Subtotal identificado 258 (252 fuera del puente); no plantilla final ni capacidad efectiva certificada. ING-04 autorizado como siguiente bloque: inventariar capacidades existentes, elaborar matriz de cobertura/especialidades y justificar carencias antes de proponer plazas nuevas; +0 es válido si cobertura suficiente. No crear una cuarta rama automáticamente.
+
+
+[ING-04A — especialistas](../../catalogo_sistemas/S05_NPC_Tripulacion/ING-04A_ESPECIALISTAS_MATRIZ_COBERTURA.md) y [ING-04B — I+D tecnológica](../../catalogo_sistemas/S05_NPC_Tripulacion/ING-04B_ID_TECNOLOGICA_A_BORDO.md): propuestas para dictamen, reutilizan B06 y LORE-02 D, no crean motor de investigación ni alteran contratos. +0 especialización de servicio y +6 I+D SG propuestos, doble autorización Capitán/Flota y ruta de astillero vigente; posible excepción menor pendiente. Sin ejecución ni certificación.
