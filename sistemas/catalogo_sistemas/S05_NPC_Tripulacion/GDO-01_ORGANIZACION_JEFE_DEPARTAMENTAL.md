@@ -118,3 +118,8 @@ No plantilla total de nave, división Operaciones o GDO; no contar capitán, XO,
 Casos de aceptación de diseño (no ejecutados): jefe en despacho y OPS de guardia; conflicto de solicitud crítica; jefe ausente y relevo legítimo; OPS no libera consola por trabajo logístico; dos lanzaderas compiten por plaza, una incompatible; carga parcial y transporte abortado; acceso denegado; petición de material sin stock; mantenimiento limita transportador; Defiant solicita despliegue (derivar a autoridad y recinto propios); jugador ausente y agenda/estado persisten. No decidir casos por diálogo ni crear resultados.
 
 **Remitir GDO-01 y hoja de ruta a Control Maestro General para dictamen delegado:** rango, plaza, atribuciones, adscripción propuesta de OPS, suplencia, límites y bloques. No autoaprobar ni comenzar GDO-02 antes de resolución. Mantener Ingeniería cerrada, 8/48 puente, 3×3, jerarquía, astillero/doble autorización y secuencia Operaciones → Proyecto Especial Defiant → Ciencias; Mando ordinario posterior. Sin MSI, Codex, implementación, cambios de contratos, pruebas ni fusión.
+
+
+### Política de vestuario ratificada — 11/12/2026
+
+[Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Jefe y funciones administrativas/de coordinación: reglamentario mostaza. Logística física: mono mostaza y negro; incorporar política en los bloques siguientes. Esta anotación no ratifica GDO-01. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
