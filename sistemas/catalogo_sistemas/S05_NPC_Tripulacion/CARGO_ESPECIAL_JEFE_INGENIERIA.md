@@ -216,3 +216,10 @@ ING-07 autorizado según hoja de ruta.
 ### ING-07 — propuesta de apoyo a la jefatura (11/12/2026)
 
 [Expediente ING-07](./ING-07_AYUDANTES_ORGANIZACION_JEFATURA.md) remitido a dictamen delegado: tres ayudantes SG/agenda propuestos, personal/guardias, coordinación técnica/departamental y despacho/agenda. No modifica titularidad, rango obligatorio, autoridad, interinidad, dependencia del capitán ni tres ramas operativas; no crea intermediario obligatorio ni segundo jefe. Incremento neto +3 condicionado a ratificación; no implementación.
+
+
+### Resolución Control Maestro — ING-07 (11/12/2026)
+
+**Resolución vigente (11/12/2026): ING-07 APROBADO Y CERRADO EN DISEÑO por Control Maestro General delegado.** +3 ayudantes de Ingeniería/jefatura divisional de Operaciones: personal/guardias/disponibilidad (teniente mínimo, Alpha), coordinación técnica/departamental (teniente mínimo, Alpha) y despacho/agenda/comunicaciones (teniente júnior mínimo, Beta); SG/agenda flexible, 5×8, descansos escalonados, 120 horas-persona/semana nominales. Ratificadas funciones, dependencia directa, autoridad limitada, transmisión de órdenes auténticas, interinidad previa, canales directos de urgencia, privacidad, suplencias y agenda. Sin nuevo segundo jefe, superioridad sobre responsables, filtro obligatorio ni secretaría nocturna permanente. En Gamma el servicio actúa mediante 01/coordinador y autoridad competente; el ayudante de personal Alpha solo revisa/prepara seguimiento cuando esté disponible, no retarda una sustitución nocturna. Verificado ejemplo de calendario, sin tres simultáneos por horario A/A/B salvo ajuste legítimo. **288 +3 = 291 efectivos identificados (285 fuera del puente); 108 rotatorios +183 SG/agenda.** Contabilizar ayudantes una sola vez en Ingeniería, no repetir en otros departamentos. Conservar mínimos nominales previos Alpha 60, Beta 56, Gamma 48 excluidas agendas individuales, no suficiencia certificada. Pendientes carga/automatización, cualificaciones, espacio y capacidad efectiva en ING-08 y QA posterior. Sin runtime, cambios de contratos ni fusión.
+
+ING-08 autorizado según hoja de ruta.
