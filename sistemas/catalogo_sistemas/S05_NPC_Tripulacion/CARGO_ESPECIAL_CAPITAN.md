@@ -143,3 +143,8 @@ El eventual modelo de lenguaje para conversaciones, si se incorpora más adelant
 4. Integrar estado de mando, avisos, agenda y consecuencias con CoreRPG/F04/F05/HOST/UE cuando corresponda.
 
 **Dictamen de Control Maestro General (11/12/2026): FAVORABLE PARA APROBACIÓN INTEGRAL**, condicionada a la aceptación del propietario de los criterios ordinarios resumidos en el apartado 7 bis. **No se ha ratificado todavía la ficha general de CAPITÁN** por el mero análisis; las decisiones personales de Riker sí permanecen aprobadas. La arquitectura de motivación 7 ter es **solo una propuesta técnica**, pendiente de INV-10. No modificar ocho puestos, 48 profesionales, plantilla de guardias ni sistemas genéricos. **Exclusivamente documental; no runtime, Codex ni UE5.**
+
+
+### Decisión del propietario — Defiant y Marines (11/12/2026)
+
+[Orden pendiente de desarrollo](./PENDIENTE_MANDO_DEFIANT_Y_MARINES.md). **Defiant bajo mando directo del Capitán de la Enterprise**, con dos comandantes propios diferenciados: comandante de la Defiant (tripulación y Sala de Control de Misiones de la Defiant) y comandante de los Marines (su personal y misiones). Adscripción orgánica y relación entre ambos pendientes de decidir; estudiar unidad especial vinculada a Capitán/Mando, sin confundir Marines con Seguridad ni subordinarlos al megahangar. Coordinar con departamentos sin alterar mando directo, sucesión, plantilla de Ingeniería ni puente. Recuperar al desarrollar interfaces de Operaciones y encaje de Mando/unidades especiales; no iniciar ahora, no fijar plantilla adicional ni ratificar ficha integral de CAPITÁN por esta anotación.
