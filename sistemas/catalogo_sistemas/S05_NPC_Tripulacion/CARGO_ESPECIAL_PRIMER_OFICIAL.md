@@ -67,9 +67,21 @@ Ejemplo: falta un oficial titular en la guardia Beta por enfermedad. El mando de
 - **MANDO de guardia:** relación institucional y posibilidad de asumir mando tras relevo; no desplazamiento automático.
 - **OPS:** recursos y sucesión temporal del puente, no identidad de segundo oficial institucional.
 - **Jefes de departamento:** supervisión organizativa sin apropiación técnica, médica, científica ni de seguridad.
-- **Consejero del Capitán:** asesor personal opcional, no segundo Primer Oficial ni autoridad ejecutiva automática; colaboración dentro de competencias y delegaciones verificadas. Véase [ficha redefinida](./CARGO_ESPECIAL_CONSEJERO.md), pendiente de dictamen general.
+- **Consejero del Capitán:** asesor personal opcional, no segundo Primer Oficial ni autoridad ejecutiva automática; colaboración dentro de competencias y delegaciones verificadas. Véase [ficha aprobada en diseño](./CARGO_ESPECIAL_CONSEJERO.md).
 - **Medicina:** apoyo clínico, protección de datos y aptitud real; la atención psicológica no corresponde por defecto al Consejero del Capitán.
 - **F04/F05/F11 y CoreRPG:** cargos, delegaciones, órdenes, evaluación, agenda, persistencia. HOST/UE: representación autorizada.
+
+## 7 bis. Recomendación de Control Maestro — para decisión del propietario
+
+**Propuesta, no regla aprobada todavía para Valhalla:**
+
+1. **Rango mínimo del Primer Oficial titular: COMANDANTE (`commander`)**, perteneciente a la división de **Mando**. Es una exigencia de responsabilidad institucional en nuestra Enterprise-D, no una regla universal para otras clases de nave. Un **teniente comandante** suficientemente cualificado podría ejercer funciones de Primer Oficial **interino** por sucesión/designación legítima cuando proceda, sin convertirse automáticamente en titular ordinario.
+2. **Experiencia en mando, liderazgo y organización** acreditada en expediente F11 y evaluación profesional favorable, sin años mínimos, número de misiones ni XP artificiales. Haber alcanzado comandante no demuestra por sí solo esa aptitud.
+3. **Cargo institucional estable**, con nombramiento por autoridad competente y conocimiento/participación del capitán conforme a F04. No es un **cargo de libre designación personal** como el Consejero, ni se genera automáticamente por ascenso o por ocupar OPS.
+4. **Segundo en la cadena de mando institucional** después del capitán. Coordina jefes departamentales, personal y ejecución cotidiana dentro de competencias. El **Segundo Oficial** institucional, si existe, es un nombramiento independiente, no el oficial de OPS por defecto. Los titulares de OPS son segundos solo **de la guardia** por su cualificación de mando temporal y situación operativa.
+5. **Agenda propia y mando operacional no automático**: puede asumir el puente mediante sucesión o relevo efectivo y verificado, pero no desplaza al oficial de guardia por entrar en la sala. Conserva autoridad delegada real, sin sustituir el criterio médico, científico, técnico o legal del especialista.
+
+**Cuestión pendiente de aprobación expresa:** fijar **comandante** como rango mínimo de titular ordinario y **Mando** como su división, reservando interinidades justificadas a personal apto de rango inferior según normas de sucesión. Mientras tanto, todo este apartado es propuesta para debate.
 
 ## 8. Materias pendientes de aprobación
 
