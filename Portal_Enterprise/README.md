@@ -3,6 +3,14 @@
 **Apertura: 11/12/2026. Estado: propuesta arquitectónica / desarrollo autorizado sin Codex.**
 Proyecto auxiliar independiente del videojuego. No es una implementación UE ni un servicio desplegado.
 
+## 0. Prioridad vinculante del propietario — 11/12/2026
+
+**Producto A (inmediato): catálogo orgánico de diseño.** Web autónoma, de consulta completa por el propietario, sin nombres ni datos de partida. Debe estar lista para consultar toda la organización cuando S05 concluya, independientemente de UE5, Firebase, autenticación de juego o integración. Se permite construir y probar antes del cierre de S05; no declarar completo el catálogo hasta cotejar la revisión ratificada final. La autoridad diegética por personaje no limita este manual de diseño, que no debe confundirse con la futura aplicación de jugador.
+
+**Producto B (posterior): companion operativo de partida.** UI nativa UE5 y web externa, con proyección autorizada y sincronización. No es requisito para entregar A. Las secciones siguientes que describen permisos de personaje, Firebase y persistencia se aplican a B. No activar servicios externos en A.
+
+La planificación ejecutable se encuentra en [docs/PLAN_WEB_ORGANICA.md](docs/PLAN_WEB_ORGANICA.md) y el contrato de datos en [docs/CONTRATO_ORGANICO.md](docs/CONTRATO_ORGANICO.md). Estas dos especificaciones tienen precedencia sobre propuestas generales anteriores para la primera entrega. El trabajo se organiza en paquetes seriales, reproducibles en Instant sin Codex.
+
 ## 1. Objetivo
 Una extensión diegética de la computadora de la Flota Estelar, tanto mediante UI nativa LCARS dentro de UE5 como mediante web externa responsive y eventualmente PWA. Consultar el estado de la partida en curso y la última versión sincronizada cuando está cerrada, sin que la web simule ni modifique el mundo. Evolución desde la carrera de alférez hasta capitán. El capitán tendrá acceso operativo integral dentro de su autoridad; las restricciones de conocimiento, confidencialidad o clasificación que establezca el juego seguirán vigentes.
 
