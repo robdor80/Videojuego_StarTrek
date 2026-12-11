@@ -10,6 +10,12 @@ MANDO pertenece a la división de Mando. Su titular dirige operativamente la gua
 
 Capitán y primer oficial tienen agenda propia y no se contabilizan como plazas rotatorias. Pueden asumir y devolver expresamente el mando conforme a la cadena de autoridad; su mera presencia no implica relevo. El oficial de guardia conserva su adscripción al turno y queda a sus órdenes mientras el superior ejerce el mando. El mando operativo de guardia no equivale al mando institucional permanente de la nave.
 
+## 1 bis. Propuesta de ceremonia y relevo hablado de superior (11/12/2026)
+
+**PENDIENTE DE REVISIÓN DE CONTROL GENERAL, no cambia el protocolo de autoridad vigente.** El oficial titular de MANDO mantiene su guardia cuando el capitán entra y alguien anuncia **«¡Capitán en el puente!»**, o cuando el Primer Oficial entra y se anuncia **«¡Oficial en el puente!»**. Si el superior expresa su voluntad de asumir el puente (ejemplo: «Tomo el mando de la nave, señor Rodríguez»), se autentica la orden, se informa la situación y se registra el relevo efectivo: **solo entonces** el superior pasa a ejercer MANDO; el oficial relevado se aparta y permanece disponible para órdenes. La vuelta requiere orden y relevo (ejemplo: «El puente es suyo, señor Rodríguez»), con validación del profesional receptor. El abandono físico del superior **no crea un relevo tácito**; hay que garantizar continuidad real.
+
+[Protocolo completo propuesto](./PROTOCOLO_ENTRADA_Y_RELEVO_PUENTE.md). No se altera el titular ordinario 01/08, seis rotatorios MANDO, ni la norma de ocho estaciones / 48 oficiales, ni la cadena de sucesión institucional.
+
 ## 2. Rangos y habilitaciones
 
 **Criterio acordado con el propietario en esta conversación y sometido al visto bueno general:**
