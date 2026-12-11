@@ -236,3 +236,13 @@ body:has(.department-dialog[open]){overflow:hidden}
 .department-modal-body li::marker{color:var(--branch-color)}
 .department-note{margin:1.2rem 0 0;padding-top:.85rem;border-top:1px solid #34485c;color:var(--muted);font-size:.85rem}
 @media(max-width:599px){.department-dialog{width:calc(100% - 1rem);max-width:calc(100% - 1rem);max-height:calc(100dvh - 1rem)}.department-modal-header{padding:.75rem 1rem}.department-modal-body{font-size:.95rem}.department-trigger{padding:.55rem .4rem}.branch-chief{padding:.85rem 1rem}}
+
+/* Proyecto Defiant: special project, not a fourth ordinary branch. */
+.branch-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.branch-defiant{--branch-color:#454c54}
+.branch-defiant .branch-heading,.department-dialog.branch-defiant .department-modal-header{color:#fff}
+.branch-defiant .department-chevron{color:#b0bac6}
+.branch-defiant .department-modal-body li::marker{color:#b0bac6}
+@media(min-width:600px) and (max-width:1099px){.branch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:599px){.branch-grid{grid-template-columns:1fr}}
+@media(min-width:1100px){.branch-grid{gap:clamp(.65rem,1.5vw,1.5rem)}.branch-departments{padding-left:clamp(1.3rem,2.1vw,2.3rem);padding-right:clamp(.6rem,1.25vw,1.3rem);font-size:clamp(.9rem,1.25vw,1.2rem)}.branch-chief{padding-inline:clamp(.75rem,1.5vw,1.6rem)}}
