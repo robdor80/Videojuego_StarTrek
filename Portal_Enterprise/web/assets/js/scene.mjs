@@ -7,6 +7,7 @@ import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 const FILES={ship:'star_trek_online__uss_enterprise_d.glb',earth:'earth.glb',shuttle:'Lanzadera.glb',bee:'Workbee_Comprimido.glb'};
 const LENGTH={ship:641,shuttle:23.1,bee:8.5}; // Workbee length provisional.
 const DEG=Math.PI/180;
+const MOON_EARTH_RATIO=0.2727; // Mean diameter ratio; separation is scenic, not astronomical.
 const eye=new THREE.Vector3(0,-Math.sin(7*DEG),Math.cos(7*DEG));
 const up=new THREE.Vector3(0,Math.cos(7*DEG),Math.sin(7*DEG));
 const right=new THREE.Vector3(1,0,0);
@@ -65,7 +66,7 @@ export function mountScene(host){
  const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,1,150000);
  camera.up.copy(up);
  const shipPivot=new THREE.Group();scene.add(shipPivot);
- let ship,earth,shuttle,bee,earthPivot,earthRadius=0,earthPosition=new THREE.Vector3(),shuttleStart=null,beeStart=null;
+ let ship,earth,moon,moonTexture,shuttle,bee,earthPivot,earthRadius=0,earthPosition=new THREE.Vector3(),shuttleStart=null,beeStart=null;
  let yaw=-20*DEG,shuttleNext=7,beeNext=25;
  const shuttleDuration=37,beeDuration=95;
  const fail=(e)=>{if(!disposed){message.hidden=false;message.textContent='No se ha podido cargar la escena 3D.';console.error(e);}};
@@ -97,12 +98,24 @@ export function mountScene(host){
   earthRadius=Math.min(halfW*(mobile?0.86:0.78),halfH*(mobile?0.78:1.04))*projection;
   earthPosition.copy(screen(-halfW*0.83*projection,-halfH*(mobile?1.00:0.99)*projection,distance-depth));
   if(earthPivot){earthPivot.position.copy(earthPosition);earthPivot.scale.setScalar(earthRadius*2);}
+  if(moon){
+   // Same depth as Earth, so the apparent diameter follows the real ratio.
+   moon.position.copy(screen(-halfW*(mobile?0.57:0.60)*projection,halfH*(mobile?0.69:0.51)*projection,distance-depth));
+   moon.scale.setScalar(earthRadius*MOON_EARTH_RATIO);
+  }
  }
  observer=new ResizeObserver(layout);observer.observe(host);layout();
  const promises=[
   load('ship').then(root=>{if(disposed)return;ship=normalizeModel(root,LENGTH.ship);shipPivot.add(ship.group);shipPivot.rotation.y=yaw;}),
   load('earth').then(root=>{if(disposed)return;earth=normalizeModel(tuneEarthMaterials(root),1);earthPivot=new THREE.Group();earthPivot.add(earth.group);scene.add(earthPivot);layout();}).catch(e=>console.warn('Tierra:',e))
  ];
+ // Small, locally hosted NASA LROC color map; no GLB or external runtime request needed.
+ fetch(new URL('assets/textures/moon_2048.b64',document.baseURI)).then(r=>{if(!r.ok)throw Error('Textura lunar no disponible');return r.text();}).then(data=>new THREE.TextureLoader().loadAsync('data:image/jpeg;base64,'+data.trim())).then(texture=>{
+  if(disposed){texture.dispose();return;}
+  moonTexture=texture;texture.colorSpace=THREE.SRGBColorSpace;
+  moon=new THREE.Mesh(new THREE.SphereGeometry(1,48,32),new THREE.MeshStandardMaterial({map:texture,color:0xbcbcbc,roughness:1,metalness:0,envMapIntensity:0.25}));
+  moon.rotation.y=-Math.PI/2;scene.add(moon);layout();
+ }).catch(e=>console.warn('Luna:',e));
  // Start the large auxiliary download after the flagship has loaded.
  promises[0].then(()=>{if(disposed)return;load('shuttle').then(root=>{if(disposed)return;shuttle=normalizeModel(root,LENGTH.shuttle).group;shuttle.visible=false;scene.add(shuttle);}).catch(e=>console.warn('Lanzadera:',e));load('bee').then(root=>{if(disposed)return;bee=normalizeModel(root,LENGTH.bee).group;bee.visible=false;shipPivot.add(bee);}).catch(e=>console.warn('Workbee:',e));}).catch(fail);
  function local(x,y,z){return anchor(ship,[x,y,z]);}
@@ -165,6 +178,7 @@ export function mountScene(host){
  frame=requestAnimationFrame(tick);
  return ()=>{
   disposed=true;cancelAnimationFrame(frame);observer?.disconnect();
+  moon?.geometry.dispose();moon?.material.dispose();moonTexture?.dispose();
   environment?.dispose();pmrem?.dispose();room?.dispose();renderer?.dispose();renderer?.domElement.remove();
  };
 }
