@@ -3,7 +3,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const leaf=n=>['slot','person','role'].includes(n.kind);
 export function staffRow(n,selected,tree=false,expanded=false,level=1){
  const has=n.children.length>0, arrow=n.kind==='alias'?'↗':has?'›':'', active=n.id===selected;
- const caption=n.count?(n.count+' '+(n.count===1?'plaza':'plazas')+(n.status==='Parcial'?' · parcial':'')):n.kind==='alias'?'Referencia':n.kind==='slot'?'Plaza ratificada':n.kind==='person'?'Expediente':n.status;
+ const caption=n.kind==='slot'?'Mínimo: '+(ranks[n.minRank]??n.minRank??'Por determinar'):n.referenceCount&&n.kind==='reference'?n.referenceCount+' referencias · no sumar':n.count?(n.count+' '+(n.count===1?'plaza':'plazas')+(n.status==='Parcial'?' · parcial':'')):n.kind==='alias'?'Referencia':n.kind==='slot'?'Plaza ratificada':n.kind==='person'?'Expediente':n.status;
  const attributes=tree?' role="treeitem" aria-level="'+level+'" aria-selected="'+active+'"'+(has?' aria-expanded="'+expanded+'"':''):'';
  return '<div class="staff-row staff-'+esc(n.branch||'neutral')+(active?' is-selected':'')+'"'+attributes+' data-node="'+esc(n.id)+'"'+(tree?' style="--level:'+level+'"':'')+'>'+(tree?'<button type="button" class="staff-toggle" data-toggle="'+esc(n.id)+'" aria-label="'+(expanded?'Contraer ':'Expandir ')+esc(n.label)+'" '+(has?'':'disabled')+' tabindex="-1">'+(has?(expanded?'▾':'▸'):'·')+'</button>':'')+'<button type="button" class="staff-row-select" data-select="'+esc(n.id)+'" '+(tree?'tabindex="'+(active?'0':'-1')+'"':'aria-current="'+(active?'true':'false')+'"')+'><span class="staff-row-label">'+esc(n.label)+'</span><span class="staff-row-meta">'+esc(caption)+'</span>'+(tree?'':'<span class="staff-row-arrow" aria-hidden="true">'+arrow+'</span>')+'</button></div>';
 }
@@ -33,13 +33,15 @@ export function mountStaff(main,branchCards,initial){
  function drawTree(){
   const top=tree.scrollTop;const render=(id,level)=>{const n=model.nodes.get(id);const open=expanded.has(id);return staffRow(n,selected,true,open,level)+(open&&n.children.length?'<div role="group">'+n.children.map(c=>render(c,level+1)).join('')+'</div>':'');};
   tree.innerHTML=render(root.id,1);tree.scrollTop=top;
+  if(!tree.querySelector('[data-select][tabindex="0"]')){const first=tree.querySelector('[data-select]');if(first)first.tabIndex=0;}
  }
  function draw(scroll=true){
   const n=model.nodes.get(selected),path=model.path(selected);
   for(const a of path.slice(0,-1))expanded.add(a.id);
   if(n.children.length)expanded.add(n.id);
   crumbs.innerHTML=path.map((a,i)=>'<button type="button" data-select="'+esc(a.id)+'" '+(i===path.length-1?'aria-current="page"':'')+'>'+esc(a.label)+'</button>').join('<span aria-hidden="true">›</span>');
-  page.querySelector('[data-back]').disabled=path.length===1;
+  page.querySelector('[data-back]').disabled=path.length===1;crumbs.scrollLeft=crumbs.scrollWidth;
+  showSearch();
   if(!mobile.matches){
    drawTree();
    content.innerHTML='<div class="staff-selection"><h2>'+esc(n.label)+'</h2><p>'+esc(n.count?n.count+' plazas conocidas'+(n.status==='Parcial'?' · parcial':''):n.status)+'</p>'+(n.note?'<p>'+esc(n.note)+'</p>':'')+'</div>'+n.children.map(id=>staffRow(model.nodes.get(id),selected)).join('')+(!n.children.length&&!leaf(n)?'<p class="staff-note">'+esc(n.status)+'</p>':'')+(leaf(n)&&!three.matches?'<button class="staff-more" type="button" data-open>Consultar expediente</button>':'');
@@ -52,7 +54,6 @@ export function mountStaff(main,branchCards,initial){
    for(const c of columns.children)c.querySelector('.staff-column-list').scrollTop=scrolls.get(c.dataset.column)??0;
    if(scroll)columns.scrollTo({left:columns.scrollWidth,behavior:reduced.matches?'auto':'smooth'});else columns.scrollLeft=priorLeft;
   }
-  showSearch();
   history.replaceState(null,'','#dotacion'+(selected==='enterprise'?'':'/'+encodeURIComponent(selected)));
  }
  function openDetail(n){dialog.querySelector('.staff-dialog-body').innerHTML=staffDetail(model,n);if(!dialog.open)dialog.showModal();dialog.querySelector('[data-close]').focus();}
@@ -77,15 +78,15 @@ export function mountStaff(main,branchCards,initial){
   const b=e.target.closest('[data-select]');if(!b)return;const id=b.dataset.select,n=model.nodes.get(id);
   const items=[...tree.querySelectorAll('[data-select]')],i=items.indexOf(b);let target=null;
   if(e.key==='ArrowDown')target=items[i+1];else if(e.key==='ArrowUp')target=items[i-1];else if(e.key==='Home')target=items[0];else if(e.key==='End')target=items.at(-1);
-  else if(e.key==='ArrowRight'){if(n.children.length&&!expanded.has(id)){expanded.add(id);drawTree();target=[...tree.querySelectorAll('[data-select]')].find(x=>x.dataset.select===id);}else target=items[i+1];}
+  else if(e.key==='ArrowRight'){if(n.children.length&&!expanded.has(id)){expanded.add(id);drawTree();target=[...tree.querySelectorAll('[data-select]')].find(x=>x.dataset.select===id);}else if(n.children.length)target=items[i+1];}
   else if(e.key==='ArrowLeft'){if(expanded.has(id)&&n.children.length){expanded.delete(id);drawTree();target=[...tree.querySelectorAll('[data-select]')].find(x=>x.dataset.select===id);}else target=items.find(x=>x.dataset.select===n.parentId);}
   else return;
   e.preventDefault();if(target){tree.querySelectorAll('[data-select]').forEach(x=>x.tabIndex=-1);target.tabIndex=0;target.focus();}
  });
  query.addEventListener('input',()=>{limit=50;showSearch();});filter.addEventListener('change',()=>{limit=50;showSearch();});
  dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});dialog.addEventListener('close',()=>{if(opener?.isConnected)opener.focus({preventScroll:true});opener=null;});
- const resize=()=>{if(page.isConnected)draw(false);};
+ const resize=()=>{if(page.isConnected)draw();};
  mobile.addEventListener('change',resize);three.addEventListener('change',resize);
- draw(false);
+ draw();
  return ()=>{mobile.removeEventListener('change',resize);three.removeEventListener('change',resize);if(dialog.open)dialog.close();};
 }

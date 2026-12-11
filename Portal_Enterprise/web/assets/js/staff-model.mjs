@@ -52,7 +52,7 @@ export function buildStaffModel(branchCards=[],personList=people,assigned=assign
    if(personId&&!persons.has(personId))throw Error('Unknown person: '+personId);
    const slot={slotId,departmentId,serviceId,roleLabel,minRank,scheduleKind,shiftOrBand:shift??schedule,teamId,personId,source:g.source,status:'Ratificado en diseño',schedule};
    if(slots.has(slotId))throw Error('Duplicate slot '+slotId);slots.set(slotId,slot);
-   const n=add('slot-'+slotId,parent,'slot',roleLabel,'known',g.source,{slotId});
+   const n=add('slot-'+slotId,parent,'slot',roleLabel,'known',g.source,{slotId,minRank});
    add('person-'+slotId,n.id,'person',persons.get(personId)?.displayName??'Nombre por asignar','known',g.source,{slotId,personId});
   }
  }
@@ -80,6 +80,9 @@ export function buildStaffModel(branchCards=[],personList=people,assigned=assign
  }
  add('bridge','enterprise','reference','Puente · vista transversal','shared',sourceBase+'DOTACION_PUENTE_Y_CRITICIDAD.md',{note:'48 referencias a plazas existentes, no un censo adicional.'});
  for(let t=1;t<=6;t++){const turn=add('bridge-t'+t,'bridge','reference','Turno '+t,'shared');for(const code of ['MANDO','OPS','CONN','TACT','COM','SENS','CIEN','ING']){const slot=slots.get('BR-'+code+'-T'+t);add(turn.id+'-'+code,turn.id,'alias',slot.roleLabel,'shared',slot.source,{target:'slot-'+slot.slotId});}}
+ const reserveView=add('bridge-reserves','bridge','reference','Reservas de puente','shared',src,{note:'Referencias a reservas existentes; no añadir al censo.'});
+ for(const [id,label,target] of [['rm','Reserva MANDO','mando-res'],['rc','Reserva CONN','conn-res'],['ro','Reserva OPS','gdo-res-RO'],['rb','Reserva Ingeniería','ing06-RB']])add('bridge-res-'+id,reserveView.id,'alias',label,'shared',src,{target});
+ nodes.get('bridge').referenceCount=48;for(let t=1;t<=6;t++)nodes.get('bridge-t'+t).referenceCount=8;
  const path=id=>{const out=[];let n=nodes.get(id);while(n){out.unshift(n);n=nodes.get(n.parentId);}return out;};
  for(const n of nodes.values()){n.count=0;n.unassigned=0;}
  for(const s of slots.values())for(const n of path('slot-'+s.slotId)){n.count++;if(!s.personId)n.unassigned++;}

@@ -356,3 +356,7 @@ assert(staffCss.includes('flex:0 0 clamp(150px,48%,190px)'));
 assert(staffUi.includes('columns.scrollTo(')&&staffUi.includes('dialog.showModal()'));
 assert(html.includes('assets/css/staff.css?v=1'));
 console.log('Dotación: 553 unique slots, 48 aliases, exact routes, assignment and responsive markup passed');
+
+assert.equal(staff.nodes.get('bridge').referenceCount,48);
+assert.equal(staff.nodes.get('bridge-reserves').children.length,4);
+assert(staffRow(staff.nodes.get('slot-ING-SALA-01-T1'),'slot-ING-SALA-01-T1').includes('Teniente comandante'));
