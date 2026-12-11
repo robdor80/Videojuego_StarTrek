@@ -686,5 +686,66 @@
     ],
     "runtime_implemented": false,
     "no_second_medical_counselor_role_created_by_this_policy": true
+  },
+  "first_officer_institutional_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "scope": "VALHALLA_SPECIFIC",
+    "position_id": "first_officer",
+    "ordinary_minimum_rank_id": "commander",
+    "ordinary_required_division_id": "command",
+    "actual_command_qualification_required": true,
+    "relevant_leadership_and_command_experience_f11_required": true,
+    "favorable_competent_assessment_required": true,
+    "formal_appointment_required": true,
+    "acting_from_rank_id": "lieutenant_commander",
+    "acting_requires_specific_valid_designation_qualification_and_succession": true,
+    "ordinary_post_does_not_equal_ops_watch_second": true,
+    "independent_non_rotating_agenda": true,
+    "counts_as_bridge_station": false,
+    "counts_in_48_rotating_staff": false,
+    "does_not_assume_bridge_watch_by_presence": true,
+    "bridge_watch_assumption_requires_valid_effective_handoff": true,
+    "does_not_automatically_grant_department_specialist_authority": true,
+    "named_initial_first_officer": {
+      "character_name": "Data",
+      "intended_rank_id": "commander",
+      "assignment_intent": "AUTHOR_APPROVED_DESIGN_NOT_LIVE_APPOINTMENT",
+      "reports_to_initial_ship_commanding_officer": "william_t_riker",
+      "historic_division_id": "operations",
+      "ordinary_requirement_division_id": "command",
+      "division_change_or_explicit_owner_authorized_exception_required": true,
+      "transfer_not_automatically_inferred": true,
+      "individual_division_exception_not_yet_approved": true,
+      "uniform_colour_and_insignia_decision_pending": true,
+      "must_not_duplicate_ordinary_ops_station_holder": true,
+      "appointment_requires_ship_in_service_personnel_order_current_qualifications_and_fitness": true,
+      "not_automatically_retained_as_player_first_officer_without_valid_appointment": true
+    },
+    "technical_qualification_ids": "PENDING_MAPPING_NO_NEW_CORE_IDS",
+    "runtime_implemented": false
+  },
+  "initial_valhalla_command_design_intent": {
+    "status": "AUTHOR_CHOICE_DOCUMENTARY_NOT_LIVE_ASSIGNMENT",
+    "ship_id": "uss_enterprise_ncc_1701_d",
+    "applies_to": "INITIAL_ACTUAL_SERVICE_OF_MODERNIZED_ENTERPRISE_D_ONLY",
+    "not_automatically_active_in_2383": true,
+    "ship_readiness_and_assignment_date_not_guaranteed": true,
+    "proposed_institutional_commanding_officer": {
+      "character_name": "William T. Riker",
+      "rank_id": "vice_admiral",
+      "position_id": "commanding_officer",
+      "captain_as_function_not_rank": true,
+      "vice_admiral_insignia_recommended": true,
+      "temporary_or_special_flag_officer_ship_assignment_requires_legitimate_starfleet_order": true,
+      "flag_command_narrative_justification": "PROJECT_VALHALLA_SPECIAL_ASSIGNMENT",
+      "final_captain_role_review_pending": true
+    },
+    "designated_initial_first_officer": {
+      "character_name": "Data",
+      "rank_id": "commander",
+      "position_id": "first_officer",
+      "command_division_eligibility_pending": true
+    },
+    "later_player_captaincy_requires_separate_legitimate_transfer_and_no_two_concurrent_commanding_officers": true
   }
 }
