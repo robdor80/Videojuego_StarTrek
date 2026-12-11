@@ -31,6 +31,12 @@ function shuttleRouteKnots(exit,close,target,mobile){
   target
  ];
 }
+function shuttleRouteDepth(knots,q){
+ // Monotonic depth per leg avoids spline overshoot toward or behind the camera.
+ const at=Math.max(0,Math.min(1,q))*(knots.length-1);
+ const i=Math.min(knots.length-2,Math.floor(at)),t=at-i,k=t*t*(3-2*t);
+ return knots[i][2]+(knots[i+1][2]-knots[i][2])*k;
+}
 const assets=new Map();
 const loader=new GLTFLoader();
 const draco=new DRACOLoader().setDecoderPath('https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/libs/draco/gltf/');
@@ -181,13 +187,18 @@ export function mountScene(host){
    // Target inside the visible upper-right limb; Earth naturally occludes the arriving craft.
    const target=earthPosition.clone().add(screen(earthRadius*0.66,earthRadius*0.40,earthRadius*0.10));
    const knots=shuttleRouteKnots(a.exit,close,shuttleScreenPoint(target),host.clientWidth<600);
+   a.knots=knots;
    a.route=new THREE.CatmullRomCurve3(knots.map(k=>new THREE.Vector3(...k)),false,'catmullrom',0.35);
    a.viewport=viewport;
   }
   const q=clamp((seconds-SHUTTLE_LAUNCH_SECONDS)/SHUTTLE_FLIGHT_SECONDS);
-  const p=shuttleWorldPoint(a.route.getPoint(q));
-  const before=shuttleWorldPoint(a.route.getPoint(clamp(q-0.002)));
-  const after=shuttleWorldPoint(a.route.getPoint(clamp(q+0.002)));
+  const point=t=>{
+   const v=a.route.getPoint(t);v.z=shuttleRouteDepth(a.knots,t);
+   return shuttleWorldPoint(v);
+  };
+  const p=point(q);
+  const before=point(clamp(q-0.002));
+  const after=point(clamp(q+0.002));
   const direction=after.sub(before);
   shuttle.position.copy(p);
   if(direction.lengthSq()>1e-10){
