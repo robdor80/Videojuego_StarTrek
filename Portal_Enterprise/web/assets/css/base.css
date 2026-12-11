@@ -152,3 +152,9 @@ main.home .space model-viewer{position:absolute;inset:0;width:100%;max-width:non
  #primary-nav.is-open{display:flex;position:absolute;top:100%;left:0;right:0;z-index:20}
  #primary-nav a{flex-shrink:0;text-shadow:0 1px 3px #000,0 0 6px #000}
 }
+
+/* Explicit two-line title on portrait phones only. */
+@media(max-width:599px) and (orientation:portrait){
+ .site-header h1{font-size:clamp(.65rem,3.25vw,1.1rem);letter-spacing:.015em}
+ .site-header .title-name,.site-header .title-registry{display:block;white-space:nowrap}
+}
