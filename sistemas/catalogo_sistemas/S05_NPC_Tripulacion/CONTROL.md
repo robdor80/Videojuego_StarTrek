@@ -203,3 +203,10 @@ Registrar aquí las decisiones o bloqueos que afecten a CoreRPG, HOST, Unreal, L
 ### ING-05 — contraste independiente S05 completado (11/12/2026)
 
 [Ficha ING-05](./ING-05_TALLERES_INSTALACIONES_HERRAMIENTAS_REPUESTOS.md) revisada de forma independiente conforme a última orden de PR #274. Favorable condicionado, sin rehacer programa ni alterar ING-01–04. Ampliadas únicamente concurrencia/colas del taller (§4.1: ejemplos Alpha/Beta/Gamma/emergencia, cuatro posiciones como hipótesis, preparación y banco no sumados como capacidad general), custodia y acceso 24/7 (§6.1: puestos existentes, Gamma, suplencias, entrega/devolución, accesos restringidos, propiedad de estado Core y carencias de préstamos/reservas por trabajo), depósitos por riesgo y rutas alternativas (§7.1: kits funcionales, revisión, reposición y concurrencia ING-02). +0 provisional, subtotal 264 (258 fuera del puente). Pendientes geometría/ubicaciones/stocks, cualificaciones, capacidad efectiva y carga en ING-06/08, sin cambios de contratos ni pruebas. **Remitido a Control Maestro General para cierre definitivo; ING-06 no iniciado.**
+
+
+### Resolución Control Maestro — ING-05 (11/12/2026)
+
+**Resolución vigente (11/12/2026): ING-05 APROBADO Y CERRADO EN DISEÑO por Control Maestro General delegado**, tras contraste independiente S05 de §§4.1, 6.1 y 7.1. Ratificados programa funcional, cuatro posiciones de taller como hipótesis inicial (sin contar preparación/banco como plazas adicionales), custodia y acceso controlado 24/7 por puestos existentes, depósitos distribuidos por riesgo y rutas alternativas, protección de reservas y logística trazable; +0 plazas, subtotal 264 (258 fuera del puente). No implica capacidad certificada ni planos definitivos. Pendientes geometría/ubicaciones/stock, capacidades, carga, concurrencia, cualificaciones, reservas y conciliación futura de préstamo/custodia y reserva por trabajo en contratos existentes. Mantener doble autorización y astillero. No reabrir ING-01–04 ni crear almacenero permanente por defecto.
+
+ING-06 siguiente autorizado según hoja de ruta.
