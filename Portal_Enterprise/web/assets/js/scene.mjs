@@ -39,6 +39,25 @@ function normalizeModel(model,length){
 function anchor(model,xyz){return new THREE.Vector3(...xyz).sub(model.center).multiplyScalar(model.factor);}
 function face(obj,direction){if(direction.lengthSq()>1e-10)obj.quaternion.setFromUnitVectors(forward,direction.clone().normalize());}
 function nearFront(yaw){return Math.cos(yaw)>Math.cos(32*DEG);}
+function tuneEarthMaterials(root){
+ // Clone only the Earth's materials: cached GLTF materials must remain unchanged.
+ const tuned=new Map();
+ function tune(source){
+  if(!source)return source;
+  if(!tuned.has(source)){
+   const mat=source.clone();
+   if(mat.color)mat.color.multiplyScalar(0.84);
+   if('emissiveIntensity' in mat)mat.emissiveIntensity*=0.92;
+   if('envMapIntensity' in mat)mat.envMapIntensity*=0.72;
+   tuned.set(source,mat);
+  }
+  return tuned.get(source);
+ }
+ root.traverse(obj=>{
+  if(obj.isMesh)obj.material=Array.isArray(obj.material)?obj.material.map(tune):tune(obj.material);
+ });
+ return root;
+}
 export function mountScene(host){
  let disposed=false,frame=0,last=0,renderedAt=0,elapsed=0,renderer,pmrem,environment,room,observer;
  const message=host.querySelector('.space-message');
@@ -82,7 +101,7 @@ export function mountScene(host){
  observer=new ResizeObserver(layout);observer.observe(host);layout();
  const promises=[
   load('ship').then(root=>{if(disposed)return;ship=normalizeModel(root,LENGTH.ship);shipPivot.add(ship.group);shipPivot.rotation.y=yaw;}),
-  load('earth').then(root=>{if(disposed)return;earth=normalizeModel(root,1);earthPivot=new THREE.Group();earthPivot.add(earth.group);scene.add(earthPivot);layout();}).catch(e=>console.warn('Tierra:',e))
+  load('earth').then(root=>{if(disposed)return;earth=normalizeModel(tuneEarthMaterials(root),1);earthPivot=new THREE.Group();earthPivot.add(earth.group);scene.add(earthPivot);layout();}).catch(e=>console.warn('Tierra:',e))
  ];
  // Start the large auxiliary download after the flagship has loaded.
  promises[0].then(()=>{if(disposed)return;load('shuttle').then(root=>{if(disposed)return;shuttle=normalizeModel(root,LENGTH.shuttle).group;shuttle.visible=false;scene.add(shuttle);}).catch(e=>console.warn('Lanzadera:',e));load('bee').then(root=>{if(disposed)return;bee=normalizeModel(root,LENGTH.bee).group;bee.visible=false;shipPivot.add(bee);}).catch(e=>console.warn('Workbee:',e));}).catch(fail);
