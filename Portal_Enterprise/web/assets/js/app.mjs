@@ -233,33 +233,101 @@ const branchDepartments=[
     "departments": [
       {
         "label": "Mando",
-        "detailPending": true,
-        "items": []
+        "items": [
+          "Comandante de la Defiant.",
+          "Segundo al mando.",
+          "Dirección operativa de la nave.",
+          "Oficiales de mando del puente.",
+          "Coordinación de departamentos.",
+          "Gestión y supervisión de la tripulación.",
+          "Cumplimiento de las órdenes del Capitán de la Enterprise.",
+          "Evaluación del desempeño profesional.",
+          "Preparación operativa de la nave."
+        ]
       },
       {
         "label": "Control de vuelo y navegación (CONN)",
-        "detailPending": true,
-        "items": []
+        "items": [
+          "Oficiales CONN del puente.",
+          "Pilotaje de la Defiant.",
+          "Navegación estelar.",
+          "Planificación de rutas.",
+          "Maniobras tácticas y evasivas.",
+          "Aproximación y atraque.",
+          "Maniobras de salida y recuperación en la Enterprise.",
+          "Coordinación con el control de vuelo de la Enterprise.",
+          "Formación y entrenamiento de pilotos."
+        ]
       },
       {
         "label": "Planificación y Control de Misiones",
-        "detailPending": true,
-        "items": []
+        "items": [
+          "Sala de Control de Misiones de la Defiant.",
+          "Oficiales de planificación de misiones.",
+          "Oficiales de control y seguimiento de misiones.",
+          "Análisis de objetivos y amenazas.",
+          "Evaluación de riesgos operativos.",
+          "Preparación y planificación de operaciones.",
+          "Coordinación del despliegue de la Defiant.",
+          "Seguimiento de misiones en tiempo real.",
+          "Coordinación con los Marines.",
+          "Coordinación con los departamentos de la Enterprise.",
+          "Planificación de contingencias, rescate y evacuación.",
+          "Evaluación de resultados e informes posteriores a las misiones."
+        ]
       },
       {
         "label": "Ingeniería",
-        "detailPending": true,
-        "items": []
+        "items": [
+          "Oficiales de Ingeniería del puente.",
+          "Ingeniería principal de la Defiant.",
+          "Reactor.",
+          "Propulsión Warp e impulso.",
+          "Sistemas energéticos.",
+          "Sistemas vitales y estructurales.",
+          "Sistemas informáticos y electrónicos.",
+          "Mantenimiento preventivo y correctivo.",
+          "Reparaciones de emergencia.",
+          "Control de daños.",
+          "Mantenimiento técnico de armamento y escudos.",
+          "Preparación técnica previa a las misiones.",
+          "Talleres, herramientas y repuestos técnicos.",
+          "Coordinación con Ingeniería de la Enterprise."
+        ]
       },
       {
         "label": "Táctica",
-        "detailPending": true,
-        "items": []
+        "items": [
+          "Oficiales de Táctica del puente.",
+          "Sistemas de armamento.",
+          "Sistemas defensivos y escudos.",
+          "Sensores tácticos.",
+          "Identificación y seguimiento de amenazas.",
+          "Preparación para el combate.",
+          "Operaciones de combate espacial.",
+          "Protección y escolta de la Enterprise.",
+          "Patrullaje e interceptación.",
+          "Apoyo táctico a los Marines.",
+          "Entrenamiento y simulaciones de combate.",
+          "Evaluación de capacidades ofensivas y defensivas."
+        ]
       },
       {
         "label": "Comunicaciones",
-        "detailPending": true,
-        "items": []
+        "items": [
+          "Oficiales de Comunicaciones del puente.",
+          "Comunicaciones internas.",
+          "Comunicaciones externas.",
+          "Comunicaciones subespaciales.",
+          "Comunicaciones tácticas.",
+          "Comunicaciones cifradas y seguras.",
+          "Enlace con la Enterprise.",
+          "Enlace con la Sala de Control de Misiones.",
+          "Comunicaciones con los Marines desplegados.",
+          "Comunicaciones de emergencia.",
+          "Traducción e interpretación.",
+          "Gestión de transmisiones y señales de socorro."
+        ]
       }
     ]
   }
