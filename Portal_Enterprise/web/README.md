@@ -1,0 +1,2 @@
+# Web orgánica Enterprise
+Vista preliminar funcional en código, catálogo parcial, sin UE5 ni Firebase. Servir esta carpeta por HTTP: python -m http.server 8000, abrir http://localhost:8000. Navegación en index.html, CSS en assets/css, módulos en assets/js y catálogo en data. Pruebas y publicación: ../docs/PUBLICACION.md. La hora y día de consulta del cuadrante son relativos; no representan una partida. No publicar la raíz del repositorio ni incluir credenciales o datos privados.

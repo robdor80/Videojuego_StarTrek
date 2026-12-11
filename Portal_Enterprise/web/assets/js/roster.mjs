@@ -1,0 +1,3 @@
+// S05 approved 3×3; D1 is a relative reference, not a game date.
+export function roster(day){if(!Number.isSafeInteger(day))throw new Error("Día inválido");const states=["Alpha","Beta","Gamma","Saliente","Libre","Libre"];return Array.from({length:6},(_,i)=>({team:i+1,state:states[((day-1+i)%6+6)%6]}));}
+export function atCivil(day,minute){if(!Number.isInteger(day)||!Number.isInteger(minute)||minute<0||minute>=1440)throw new Error("Hora inválida");const op=minute<480?day-1:day;const guard=minute<480?"Gamma":minute<960?"Alpha":"Beta";return {day:op,guard,team:roster(op).find(x=>x.state===guard).team};}
