@@ -18,14 +18,14 @@ No consume plaza entre los **48 oficiales rotatorios** ni crea una novena consol
 | Elemento | Criterio |
 |---|---|
 | Cargo institucional | `first_officer` existente |
-| División | **Mando** (`command`) para titular ordinario de Valhalla; no generalizar a otras naves. Para Data se requiere acreditar traslado formal de su rama histórica Operaciones o excepción expresa competente, aún no decidida |
+| División | **Mando** (`command`) para titular ordinario de Valhalla; no generalizar a otras naves. Para Data el propietario decide traslado formal de Operaciones a Mando, con uniforme granate; ejecución efectiva pendiente de nombramiento y adscripción válidos |
 | Rango mínimo | **Comandante** (`commander`) para titular ordinario; interinidad desde teniente comandante solo en designación/sucesión válida y si cualificado |
 | Cualificaciones | Mando de puente/nave, liderazgo, planificación y organización de servicio, procedimiento de sucesión y seguridad de misión, con habilitaciones reales pertinentes |
 | Experiencia | Servicio de responsabilidad pertinente acreditado por F11, evaluación de criterio y aptitud y nombramiento institucional legítimo |
 | Ejercicio de mando | Identidad, designación, aptitud, ámbito, órdenes y relevo efectivos; la cualificación profesional por sí sola no concede un mando ajeno |
 | Formación cruzada | Puede poseer especializaciones técnicas sin convertirse en titular simultáneo de otra consola |
 
-**APROBADO EN DISEÑO:** rango mínimo comandante, adscripción ordinaria a Mando, experiencia profesional de liderazgo/guardias acreditada y evaluación favorable conforme a F11, cualificaciones reales y nombramiento institucional legítimo. **No convertir automáticamente a Data de Operaciones a Mando** por escribir su nombre en una ficha: comprobar la transición formal o tramitar con el propietario la excepción consciente. Al valorar a cualquier oficial, no confundir ser comandante con ser Primer Oficial ni inferir el cargo del rango.
+**APROBADO EN DISEÑO:** rango mínimo comandante, adscripción ordinaria a Mando, experiencia profesional de liderazgo/guardias acreditada y evaluación favorable conforme a F11, cualificaciones reales y nombramiento institucional legítimo. **Decisión expresa del propietario (11/12/2026): Data pasará de Operaciones a Mando, con uniforme granate y rango comandante.** No se solicita excepción personal. El traslado está decidido en diseño; su ejecución requiere orden/destino válidos en el estado autoritativo. Al valorar a cualquier oficial, no confundir ser comandante con ser Primer Oficial ni inferir el cargo del rango.
 
 ## 3. Responsabilidades institucionales
 
@@ -59,7 +59,7 @@ La agenda de Primer Oficial **no se encadena a turnos 1–6**; necesita descanso
 
 Agenda mixta de reuniones con jefes, despacho, supervisión de entrenamiento, inspecciones, puente, comidas, ocio, relaciones sociales y descanso. Es un NPC persistente con personalidad y relaciones, no una figura fija junto al capitán. Puede convocar al jugador, entrevistarlo, felicitar, corregir, mediar profesionalmente y asignar misiones dentro de competencias, con consecuencias y memoria de las acciones reales.
 
-Ejemplo: falta un oficial titular en la guardia Beta por enfermedad. El mando de guardia activa cobertura segura, Servicio General busca profesional cualificado y XO evalúa si necesita reajustar recursos humanos. Las seis guardias mantienen continuidad de asignación, sin aparecer una novena persona ficticia.
+Ejemplo: falta un oficial titular en la guardia Beta por enfermedad. El mando de guardia activa cobertura segura, Servicio General busca profesional cualificado y XO evalúa si necesita reajustar recursos humanos. Los seis turnos mantienen continuidad de asignación, sin aparecer una novena persona ficticia.
 
 ## 7. Coordinaciones y límites
 
@@ -77,17 +77,111 @@ Ejemplo: falta un oficial titular en la guardia Beta por enfermedad. El mando de
 
 **Designación narrativa inicial expresamente elegida: Comandante Data**, como Primer Oficial de la **Enterprise-D modernizada de Valhalla**, bajo el mando institucional del **Vicealmirante William T. Riker**. Es una elección de personaje y planificación aprobada por el propietario; su alta efectiva en el mundo requiere que Valhalla entre en servicio y que Flota tramite/valide nombramiento, aptitud y competencia. **No se fija 2383 como año de entrada en servicio**: el registro DEC-0020 indica que en 2383 la Enterprise-D continúa en reconstrucción y no garantiza disponibilidad ni siquiera en 2387.
 
-**Coherencia de división y uniforme de Data:** el Data histórico de TNG pertenecía a **Operaciones** y vestía dorado, mientras que la regla general que acaba de aprobarse para el XO de Valhalla exige división **Mando**. Para hacer plenamente efectivo su nombramiento se deberá acreditar **traslado/adscripción formal a Mando** o, si el propietario quiere conservar su división y uniforme históricos, aprobar **una excepción individual documentada**, sin alterar el requisito general de forma implícita. **No se presume una transferencia, excepción o cambio visual automáticos.** Data no ocupa por ello la plaza OPS rotatoria ni desplaza a uno de sus seis titulares. Si cambia de división, la representación visual deberá seguir la decisión que se apruebe.
+**Decisión expresa del propietario sobre Data (11/12/2026):** traslado de su división histórica Operaciones (`operations`) a **Mando (`command`)**, conservando rango **comandante (`commander`)** y adoptando el **uniforme masculino granate de Mando y las insignias de comandante (tres pips dorados)** según el diseño de vestuario de Valhalla. No hay excepción a la regla general de elegibilidad del XO. El cambio no borra su historial ni sus competencias técnicas anteriores; no implica ocupar OPS ni duplicar identidad. El traslado y nombramiento se harán efectivos mediante órdenes/destinos legítimos y habilitaciones verificadas al entrar en servicio Valhalla; no se fijan fechas ni se afirma cambio runtime/visual ya realizado. HOST/Unreal deberán representar rango y división efectivos, no inferirlos del cargo.
 
 **Riker:** se conserva en esta propuesta de asignación el **rango militar de vicealmirante** (`vice_admiral`) independientemente de que ostente el **cargo institucional de comandante/capitán de la nave** (`commanding_officer`). No hay degradación a rango de capitán. **Propuesta de presentación:** uniforme, insignias y tratamiento de **vicealmirante**; «capitán de la Enterprise» describe su función, no el rango. Es una asignación de mando especial que requiere decisión/nombramiento de Flota y justificación narrativa por el Proyecto Valhalla. El alcance y condiciones del mando de Riker se terminarán de definir y aprobar en la ficha de **CAPITÁN**, sin equiparar automáticamente a todo vicealmirante con capitán de una nave ni desplazar por mera presencia a otra autoridad legítima.
 
 **Transición futura al jugador capitán:** el cargo de capitán solo puede tener un titular institucional efectivo a la vez. Cuando llegue el relevo de Riker por el jugador, deberá registrarse el destino o nueva situación de Riker, el nombramiento/autoridad del jugador, el relevo real y el estado de Data como Primer Oficial. Data **no pasa automáticamente a ser XO del jugador** por haberlo sido de Riker: conservarlo requerirá ratificación o nombramiento válido conforme a F04. No se anticipa la fecha ni se atribuye al jugador el mando antes de acreditarlo.
 
-## 8. Materias pendientes de aprobación
+## 8. Materias pendientes de aprobación o implementación
 
-- **Rango mínimo y rama ordinarios aprobados:** comandante de Mando; pendiente elegir de forma consciente transferencia de Data a Mando o excepción individual que permita conservar Operaciones y su uniforme histórico.
+- **Rango mínimo y rama ordinarios aprobados:** comandante de Mando; traslado formal de Data a Mando y uniforme granate decididos por el propietario; pendiente validación de la actualización y ejecución efectiva.
 - Requisitos exactos de habilitación de mando de nave, evaluación y nombramiento, sin inventar IDs.
 - Facultad de aprobar políticas o solo proponerlas, según delegación del capitán y organización interna concreta.
 - Relaciones con mando institucional de ausencia temporal y tareas de jefes, sin nuevos motores.
 
-**DICTAMEN DE CONTROL MAESTRO GENERAL — APROBADO EN DISEÑO (11/12/2026):** titular ordinario desde comandante de Mando, experiencia/cualificación de mando acreditada, autoridad ejecutiva institucional con delegaciones verificables, sucesión conforme a F04, independencia de OPS y del Consejero. **Data designado narrativamente como Primer Oficial inicial bajo Riker**, sujeto a formalizar elegibilidad de división, aptitud y destino tras puesta en servicio. **Riker es vicealmirante por rango y comandante/capitán de nave por cargo**; presentación de insignias de vicealmirante recomendada. Los detalles de Riker se tratan en la ficha CAPITÁN. **2/3 cargos institucionales aprobados en diseño**, con pendientes técnicos y la decisión visual/adscripción histórica de Data; no se da por implementado ni activo el nombramiento. Sin cambio en ocho puestos, 48 rotatorios o 3×3; PR Draft.
+**DICTAMEN DE CONTROL MAESTRO GENERAL — APROBADO EN DISEÑO (11/12/2026):** titular ordinario desde comandante de Mando, experiencia/cualificación de mando acreditada, autoridad ejecutiva institucional con delegaciones verificables, sucesión conforme a F04, independencia de OPS y del Consejero. **Data designado narrativamente como Primer Oficial inicial bajo Riker**, sujeto a formalizar elegibilidad, aptitud, destino y traslado a Mando decidido posteriormente por el propietario, antes de ejercer el cargo. **Riker es vicealmirante por rango y comandante/capitán de nave por cargo**; presentación de insignias de vicealmirante recomendada. Los detalles de Riker se tratan en la ficha CAPITÁN. **2/3 cargos institucionales aprobados en diseño**, con pendientes técnicos; la posterior decisión del propietario sobre adscripción y uniforme se recoge en el apartado 7 bis; no se da por implementado ni activo el nombramiento. Sin cambio en ocho puestos, 48 rotatorios o 3×3; PR Draft.
+
+
+## 9. Ampliación funcional para ratificación de Control Maestro General (11/12/2026)
+
+La base de requisitos y responsabilidades ya recibió dictamen favorable. Esta ampliación desarrolla el ejercicio práctico del cargo y registra la decisión autoral de traslado de Data. No reabre las ocho estaciones ni revoca lo aprobado; las concreciones nuevas se remiten a Control General.
+
+### 9.1 Perfil profesional y posición institucional
+
+Un Primer Oficial es el **segundo al mando institucional de la nave y principal responsable ejecutivo** bajo el capitán. Debe transformar sus directrices en actuaciones coordinadas y verificables, facilitar decisiones y garantizar continuidad de la misión. Su rango mínimo es comandante de Mando; requiere experiencia profesional relevante de liderazgo y mando, evidencia F11 y evaluación favorable, cualificación vigente y nombramiento legítimo. Reutilizar la [cualificación de mando existente](../../../mundo/lore/federation/starfleet/qualifications/command_qualification.json) (`command_qualified`), sin equiparar automáticamente aptitud de mando de puente a habilitación completa de mando de nave. Interinidad de teniente comandante cualificado solo conforme a la sucesión/designación aprobada.
+
+El Primer Oficial no es un asesor personal opcional, un director técnico universal, un titular de OPS ni el oficial rotatorio MANDO. Puede asesorar y discrepar profesionalmente, pero su responsabilidad distintiva es **ejecutar, coordinar y supervisar**. Su autoridad ejecutiva se ejerce dentro de competencias institucionales y delegaciones verificables; no se presume acceso total ni autoridad clínica, técnica o jurídica ilimitada.
+
+### 9.2 Responsabilidades y autonomía
+
+| Materia | Responsabilidad del Primer Oficial |
+|---|---|
+| Misión | Preparar planes operativos y alternativas, coordinar su ejecución y supervisar progreso |
+| Órdenes | Traducir directrices válidas del capitán en tareas de responsables cualificados; controlar cumplimiento e informar de impedimentos |
+| Departamentos | Coordinar jefaturas, resolver dependencias y establecer reuniones de servicio dentro de atribuciones |
+| Personal | Supervisar dotaciones, disponibilidad, destinos, permisos, bajas, rendimiento y formación; proponer decisiones reservadas |
+| Guardias | Mantener continuidad de seis turnos 3×3 y Servicio General, coordinar coberturas y elevar carencias reales |
+| Preparación | Supervisar estado operativo, ejercicios y prioridades delegadas sin apropiarse del diagnóstico técnico |
+| Disciplina | Corregir incumplimientos y tramitar incidencias conforme a normas, competencia y garantías; no sancionar arbitrariamente |
+| Desembarcos | Organizar equipos, responsables, objetivos y apoyo conforme a autorización; puede dirigirlos si designado y apto |
+| Emergencias | Coordinar respuesta interdepartamental y asumir mando por sucesión o relevo válido cuando corresponda |
+| Capitán | Informar, asesorar, presentar alternativas y ejecutar decisiones legítimas; pedir aclaración ante conflicto |
+
+| Decisión | Tratamiento propuesto |
+|---|---|
+| Convocar jefaturas, solicitar informes operativos autorizados, comprobar cumplimiento | XO dentro de competencias |
+| Reajustar tareas ordinarias y coordinar sustituciones compatibles con política aprobada | XO si dispone de autoridad efectiva |
+| Resolver conflictos rutinarios de servicio y organizar entrenamiento | XO dentro de delegación y normativa |
+| Cambiar estructura 3×3, dotación permanente, política general o prioridades mayores | Capitán/autoridad competente; XO propone salvo delegación expresa admisible |
+| Ascender, trasladar, cesar o sancionar personal | Solo autoridad competente según F11 y normativa; XO puede evaluar y tramitar propuestas |
+| Cambiar objetivo estratégico, comprometer a la Federación o autorizar riesgo extraordinario | Capitán/autoridad competente |
+| Asumir mando por ausencia del capitán | Sucesión y autoridad legítimas, aptitud y relevo; no por rango aislado |
+
+Aplicar el [contrato de autoridad del capitán](../../gameplay/chain_of_command/captain_operational_decision_authority_contract_v0.1.json): modo manual, propuesta sujeta a aprobación y autonomía delegada. Toda decisión tiene alcance, origen, vigencia y límites. No exigir confirmación del capitán para cada tarea rutinaria delegada ni permitir que el XO imponga al jugador una decisión reservada. Las reglas médicas, de seguridad, acceso, descanso, cualificación y capacidad siguen vigentes. No convertir una propuesta de planificación en una orden ya ejecutada.
+
+### 9.3 Gestión de personal, carrera y disciplina
+
+El XO puede entrevistar, orientar, felicitar, corregir y evaluar a oficiales y tripulantes cuando le corresponda; recabar evaluaciones de sus responsables directos y comunicar al capitán problemas importantes. Reutilizar [evidencias F11](../../gameplay/careers/starfleet_service/professional_evidence_model.json) y [reglas de carrera](../../gameplay/careers/starfleet_service/career_progression_rules.json): las evaluaciones se basan en hechos registrados y autoridad competente, no simpatía, relación romántica ni conocimiento oculto. No automatizar ascensos, sanciones o traslados por diálogo. Las jefaturas conservan gestión profesional de sus departamentos. Medicina determina aptitud clínica conforme a su normativa; el XO solo recibe datos autorizados necesarios para organizar el servicio.
+
+### 9.4 Información y espacio de trabajo
+
+Consultar situación de misión, órdenes vigentes, disponibilidad de personal, cuadrantes, cobertura, informes departamentales, preparación, tareas y recursos pertinentes conforme a permisos. Puede trabajar desde despacho, puente, salas de reuniones o mediante comunicaciones autorizadas. No necesita una novena consola ni otro estado de nave. Distinguir consultar, proponer, ordenar y ejecutar; el acceso real a cada dato se valida en CoreRPG/S18.
+
+### 9.5 Agenda ordinaria y vida a bordo
+
+Agenda individual y flexible, no adscrita a seis turnos. Ejemplo orientativo: revisar situación y novedades; reunión de coordinación cuando sea necesaria; revisar personal/guardias, tareas de misión y preparación; inspecciones, entrevistas, formación o desembarcos si proceden; informar al capitán y dejar asuntos pendientes. Las horas y frecuencia dependen de misión, carga y descansos. Conservar comidas, vida social, ocio y disponibilidad real. No crear un itinerario rígido ni generar reuniones de relleno.
+
+El XO puede actuar con el jugador ausente: detectar necesidades conocidas, solicitar informes, asignar tareas autorizadas, resolver incidencias y escalar problemas. NPC y jugador comparten competencias y límites del cargo. Las aptitudes y personalidad influyen en criterio, trato y eficiencia, no en permisos ni en conocimiento de la verdad oculta.
+
+### 9.6 Coordinación del puente y departamentos
+
+| Interlocutor | Función |
+|---|---|
+| Capitán | Directrices, propuestas, decisiones reservadas y rendición de cuentas |
+| Consejero personal, si existe | Intercambio de opiniones y cooperación; sin cadena ejecutiva paralela |
+| MANDO de guardia | Recibir novedades y dar directrices institucionales legítimas; asumir mando solo mediante relevo efectivo |
+| OPS | Coordinación operativa y recursos, sin confundir segundo de guardia con XO |
+| CONN / TÁCTICA / COMUNICACIONES / SENSORES / CIENCIA / INGENIERÍA | Coordinar necesidades de misión mediante órdenes legítimas y responsables; no operar consolas sin habilitación |
+| Jefaturas departamentales | Objetivos, personal, preparación, informes, ejecución técnica y problemas de cobertura |
+| Servicio General | Coordinar refuerzos reales cualificados, sin inventar reservas |
+| Medicina y Seguridad | Respeto a autoridad clínica, seguridad, privacidad y normativa |
+
+El XO puede impartir órdenes legítimas dentro de su autoridad institucional aunque no haya asumido el puesto MANDO. No se convierte en mando efectivo del puente por entrar en él ni se sustituye el destinatario ordinario de informes por mera presencia. Reutilizar [verificación de mando](../../gameplay/chain_of_command/VERIFICACION_Y_RELEVO_DE_AUTORIDAD_2026-12-10.md) y [protocolo de informes](../../gameplay/chain_of_command/bridge_watch_reporting_protocol_v0.1.md).
+
+### 9.7 Ejemplos y continuidad
+
+**Baja durante guardia Beta:** el oficial de guardia activa cobertura segura según protocolos. El XO coordina con jefatura y Servicio General un relevo real, respetando habilitación, descanso y duración; no modifica permanentemente el turno ni duplica personas. Si falta personal, informa al capitán y adapta el plan dentro de autoridad.
+
+**Misión de exploración:** Riker encarga preparar un equipo de desembarco. Data coordina especialidades, disponibilidad, seguridad, objetivos y apoyo de departamentos; presenta propuesta si requiere autorización; tras aprobación asigna tareas dentro de su competencia. No se presume que deba bajar personalmente en todas las misiones.
+
+**Capitán incapacitado:** aplicar autoridad médica y sucesión institucional ya aprobadas. El Primer Oficial asume conforme a condiciones reales y autoridad vigente; si toma el puente, relevo efectivo. Cuando el capitán recupera aptitud y autoridad, se registra devolución. Si falta el XO, utilizar segundo oficial institucional si existe y es elegible, o sucesor cualificado conforme a F04. No crear un segundo oficial nuevo ni ascender automáticamente a OPS. Separar ausencia del cargo institucional y ausencia de la guardia.
+
+### 9.8 Data, primera dotación prevista de Valhalla
+
+| Atributo | Decisión autoral |
+|---|---|
+| Persona | Data, misma identidad persistente |
+| Rango | Comandante |
+| División anterior | Operaciones |
+| Nueva división | Mando |
+| Uniforme | Granate de Mando, tres pips dorados de comandante |
+| Cargo | Primer Oficial (`first_officer`) |
+| Superior | Vicealmirante William T. Riker, futuro oficial al mando institucional |
+| Activación | Solo con nave operativa, destino y traslado válidos, cualificaciones/aptitud, nombramiento y relevo que procedan |
+
+Data conserva su experiencia como oficial de Operaciones; no se convierte en titular ordinario de OPS ni se duplican personajes o plazas. No se inventan ascensos, fechas ni hechos de servicio: usar historial autorizado. La primera dotación de servicio futura no implica nave operativa en 2383 (DEC-0020). Riker conserva su rango de vicealmirante; el detalle del mando especial corresponde a CAPITÁN, todavía en revisión. La futura continuidad de Data con el capitán jugador requiere nombramiento/ratificación legítima según el procedimiento aprobado.
+
+### 9.9 Dictamen solicitado
+
+Ratificar el traslado de Data a Mando y uniforme granate decididos por el propietario; validar ampliación de competencias, autonomía, personal, agenda, informes, coordinación y sucesión sin alterar las reglas de autoridad ya aprobadas. No se fija rango de segundo oficial, plantilla departamental ni nueva obligación de acompañar desembarcos. Pendientes: habilitaciones específicas de mando de nave, evaluación F11 efectiva, destino/nombramiento real de Data, materialización de uniforme y permisos runtime. CoreRPG conserva estado y autoridad; Star Trek define reglas específicas; HOST/UE representa. Sin Codex, implementación ni pruebas funcionales nuevas. Tras validación, CAPITÁN y luego Ingeniería principal.
