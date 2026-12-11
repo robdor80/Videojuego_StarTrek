@@ -27,3 +27,7 @@ Siguiente: revisión de catálogo y ampliación progresiva de departamentos rati
 - No se modifica catálogo S05 ni archivos del juego. Comprobar WebGL, CDN, orientación, escala aparente, trayectoria, menú, rendimiento y encuadre real en MSI/tablet/móvil. 
 
 - Comprobaciones ejecutadas tras recuperar código de GitHub: 24 PASS de sintaxis/contrato, DOM simulado, navegación, guardia, ciclo de montaje y desmontaje y límites conservadores proyectados en cinco formatos. Se corrigió encuadre vertical antes del PASS. Test Node reproducible scene.test.mjs y comprobación de sintaxis añadidos al workflow de Pages; CI y render WebGL reales pendientes. Render decorativo limitado a 30 FPS, resolución de píxel acotada y dos workers Draco. No se ejecutó Codex.
+
+## 11/12/2026 — Portada v0.4/v0.5
+- PR #281: encuadre próximo y cámara inferior de 7°; publicación 48817711078 SUCCESS. El propietario acepta explícitamente tamaño y ángulo de Enterprise mediante captura de la web. Conservar configuración.
+- PR #282: nuevo modelo Tierra Realistic Earth 8K (1.691.460 B), GLB 2.0; metadatos embebidos Shady Tex, CC BY 4.0, fuente Sketchfab 899b7a8202ed48f0a0903c33cb5501b6. Se activa el nuevo modelo, actualiza atribución y versión de importación; el anterior se conserva para reversión. No se altera encuadre ni trayectorias, ni proporciones de auxiliares (Danube 23,1 m, Enterprise 641 m; comprobación visual pendiente). Validar materiales y apariencia del planeta en navegador real. Licencia declarada en GLB, no verificada independientemente.
