@@ -9,13 +9,19 @@ assert(html.includes('type="importmap"'));
 assert(css.includes('height:100dvh')&&css.includes('pointer-events:none'));
 assert(css.includes('#primary-nav{position:absolute;top:100%'));
 assert(app.includes('sceneCleanup?.()'));
-assert(scene.includes('Math.max(mobile?690:590,(mobile?540:630)/aspect)'));
+assert(scene.includes('Math.max(mobile?690:320,(mobile?540:600)/aspect)'));
 for(const [name,size] of [['star_trek_online__uss_enterprise_d.glb',13928924],['Lanzadera.glb',2531976],['Workbee_Comprimido.glb',8324700],['earth.glb',1155604]])assert.equal(statSync(new URL('../web/'+name,import.meta.url)).size,size);
-const r=Math.hypot(641/2,641*33.538/46.146/2,641*10.226/46.146/2);
-for(const [w,h] of [[2560,1440],[1280,720],[800,1100],[1100,800],[360,640]]){
- const aspect=w/h,mobile=w<600,halfH=Math.max(mobile?690:590,(mobile?540:630)/aspect),halfW=halfH*aspect,dist=halfH/Math.tan(35*Math.PI/360);
- const projected=(center,half)=>{const a=dist*dist-r*r;return dist*(center*dist+r*Math.sqrt(dist*dist+center*center-r*r))/a/half};
- assert(projected(halfW*(mobile?.1:.23),halfW)<1,'horizontal '+w+'x'+h);
- assert(projected(halfH*(mobile?.27:.23),halfH)<1,'vertical '+w+'x'+h);
+// Conservative yaw-independent hull bounds: horizontal disk and vertical interval.
+const angle=7*Math.PI/180,r=Math.hypot(641/2,641*33.538/46.146/2),y=641*10.226/46.146/2;
+assert(scene.includes('Math.sin(7*DEG)')&&scene.includes('Math.cos(7*DEG)'));
+assert(scene.includes('halfW*(mobile?0.10:0.18),halfH*(mobile?0.27:0.15)'));
+for(const [w,h] of [[2560,1440],[1280,720],[800,1100],[1100,800],[360,640],[1536,808],[2560,1600],[3440,1440],[600,1000]]){
+ const aspect=w/h,mobile=w<600,halfH=Math.max(mobile?690:320,(mobile?540:600)/aspect),halfW=halfH*aspect,dist=halfH/Math.tan(35*Math.PI/360);
+ const k=halfW/dist,l=halfH/dist,c=Math.cos(angle),sn=Math.sin(angle);
+ const x=halfW*(mobile?.1:.18)+r*Math.hypot(1,k*c)+y*k*sn;
+ const top=halfH*(mobile?.27:.15)+r*Math.abs(sn+l*c)+y*Math.abs(c-l*sn);
+ const bottom=-halfH*(mobile?.27:.15)+r*Math.abs(-sn+l*c)+y*Math.abs(-c-l*sn);
+ assert(x<halfW,'horizontal '+w+'x'+h);
+ assert(top<halfH&&bottom<halfH,'vertical '+w+'x'+h);
 }
 console.log('Scene assets, static contract and conservative framing passed; no WebGL test');
