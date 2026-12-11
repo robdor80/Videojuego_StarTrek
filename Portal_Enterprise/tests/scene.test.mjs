@@ -354,7 +354,7 @@ const staffCss=read('assets/css/staff.css'),staffUi=read('assets/js/staff-explor
 assert(staffCss.includes('grid-template-columns:minmax(0,25%) minmax(0,45%) minmax(0,30%)'));
 assert(staffCss.includes('flex:0 0 clamp(150px,48%,190px)'));
 assert(staffUi.includes('columns.scrollTo(')&&staffUi.includes('dialog.showModal()'));
-assert(html.includes('assets/css/staff.css?v=2'));
+assert(html.includes('assets/css/staff.css?v=3'));
 console.log('Dotación: 553 unique slots, 48 aliases, exact routes, assignment and responsive markup passed');
 
 assert.equal(staff.nodes.get('bridge').referenceCount,48);
@@ -369,3 +369,6 @@ assert(!staffCss.includes('.staff-person dl>div{display:flow-root'));
 const dossier=staffDetail(staff,staff.nodes.get('cargo-primer-oficial-person'));
 assert(dossier.indexOf('class="staff-portrait"')<dossier.indexOf('<dl>'));
 console.log('Dossier portrait text flow passed');
+
+assert(staffCss.includes('.staff-person dl>div{padding:.5rem 0}'));
+assert(!staffCss.includes('.staff-person dl>div{border-bottom:'));

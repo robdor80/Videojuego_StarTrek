@@ -57,7 +57,7 @@ main:has(.staff-page){width:min(100%,2100px);padding:clamp(.65rem,1.8vw,1.6rem);
 .staff-portrait svg{width:52px;fill:none;stroke:#71869b;stroke-width:2}
 .staff-person h3{text-align:left;margin:0 0 .75rem;color:#fff}
 .staff-person dl{margin:0 0 1rem}
-.staff-person dl>div{border-bottom:1px solid #34485c77;padding:.5rem 0}
+.staff-person dl>div{padding:.5rem 0}
 .staff-person dt{font-size:.75rem;color:var(--muted)}
 .staff-person dd{margin:.15rem 0 0;font-size:.92rem}
 .staff-person>a{font-size:.8rem}
