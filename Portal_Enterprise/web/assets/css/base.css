@@ -240,7 +240,7 @@ body:has(.department-dialog[open]){overflow:hidden}
 /* Proyecto Defiant: special project, not a fourth ordinary branch. */
 .branch-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .branch-defiant{--branch-color:#454c54}
-.branch-defiant .branch-heading,.department-dialog.branch-defiant .department-modal-header{color:#fff}
+.branch-defiant .branch-heading,.department-dialog.branch-defiant .department-modal-header{color:#000}
 .branch-defiant .department-chevron{color:#b0bac6}
 .branch-defiant .department-modal-body li::marker{color:#b0bac6}
 @media(min-width:600px) and (max-width:1099px){.branch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

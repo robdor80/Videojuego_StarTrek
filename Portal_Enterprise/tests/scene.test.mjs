@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=25'));
+assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=26'));
 // Verify navigation isolation and the pulse without requiring WebGL.
 const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
 const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
@@ -121,7 +121,7 @@ assert(html.includes('type="importmap"'));
 assert(css.includes('height:100dvh')&&css.includes('pointer-events:none'));
 assert(css.includes('#primary-nav{position:absolute;top:100%'));
 assert(css.includes('#primary-nav.is-open{display:flex;position:absolute;top:100%'));
-assert(html.includes('assets/css/base.css?v=13'));
+assert(html.includes('assets/css/base.css?v=14'));
 assert(css.includes('body:not(:has(main.home)) #primary-nav.is-open{left:.6rem;right:auto;width:max-content;max-width:calc(100% - 1.2rem);margin-top:.35rem;padding:.3rem 1rem .5rem;background:#000;border-radius:.75rem;box-shadow:0 6px 18px #0008}'));
 assert(css.includes('body:not(:has(main.home)) #primary-nav a{text-shadow:none;white-space:normal}'));
 assert(html.includes('<span class="title-name">ORGANIGRAMA USS ENTERPRISE</span> <span class="title-registry">NCC-1701-D</span>'));
@@ -277,7 +277,7 @@ assert.deepEqual(branchView.branchDepartments.map(b=>b.chief),['Comandante Data'
 assert.deepEqual(branchView.branchDepartments.map(b=>b.chiefTitle),['Primer Oficial','Jefe de Ingeniería','Jefe de Medicina','Mando directo del capitán']);
 for(const b of branchView.branchDepartments)assert(branchHost.innerHTML.includes('<span>'+b.chiefTitle+'</span><strong>'+b.chief+'</strong>'));
 assert(!branchHost.innerHTML.includes('Jefe de rama'));
-assert.deepEqual(branchView.branchDepartments.flatMap(b=>b.departments.map(d=>d.items.length)),[6,7,12,10,9,7,7,10,10,0,0,0,0,0,0,0]);
+assert.deepEqual(branchView.branchDepartments.flatMap(b=>b.departments.map(d=>d.items.length)),[6,7,12,10,9,7,7,10,10,0,9,9,12,14,12,12]);
 assert.equal((branchHost.innerHTML.match(/aria-haspopup="dialog"/g)||[]).length,16);
 assert(branchHost.innerHTML.includes('<dialog id="department-dialog"'));
 for(const b of branchView.branchDepartments)for(const d of b.departments){
@@ -297,3 +297,11 @@ assert.equal(branchView.branchDepartments[3].kind,'special-project');
 assert.equal(branchView.branchDepartments.filter(b=>b.kind!=='special-project').length,3);
 assert(css.includes('.branch-grid{grid-template-columns:repeat(4,minmax(0,1fr))}'));
 assert(css.includes('.branch-defiant{--branch-color:#454c54}'));
+
+assert(css.includes('.branch-defiant .branch-heading,.department-dialog.branch-defiant .department-modal-header{color:#000}'));
+assert.deepEqual(branchView.branchDepartments[3].departments.map(d=>d.items),[["Comandante de la Defiant.","Segundo al mando.","Dirección operativa de la nave.","Oficiales de mando del puente.","Coordinación de departamentos.","Gestión y supervisión de la tripulación.","Cumplimiento de las órdenes del Capitán de la Enterprise.","Evaluación del desempeño profesional.","Preparación operativa de la nave."],["Oficiales CONN del puente.","Pilotaje de la Defiant.","Navegación estelar.","Planificación de rutas.","Maniobras tácticas y evasivas.","Aproximación y atraque.","Maniobras de salida y recuperación en la Enterprise.","Coordinación con el control de vuelo de la Enterprise.","Formación y entrenamiento de pilotos."],["Sala de Control de Misiones de la Defiant.","Oficiales de planificación de misiones.","Oficiales de control y seguimiento de misiones.","Análisis de objetivos y amenazas.","Evaluación de riesgos operativos.","Preparación y planificación de operaciones.","Coordinación del despliegue de la Defiant.","Seguimiento de misiones en tiempo real.","Coordinación con los Marines.","Coordinación con los departamentos de la Enterprise.","Planificación de contingencias, rescate y evacuación.","Evaluación de resultados e informes posteriores a las misiones."],["Oficiales de Ingeniería del puente.","Ingeniería principal de la Defiant.","Reactor.","Propulsión Warp e impulso.","Sistemas energéticos.","Sistemas vitales y estructurales.","Sistemas informáticos y electrónicos.","Mantenimiento preventivo y correctivo.","Reparaciones de emergencia.","Control de daños.","Mantenimiento técnico de armamento y escudos.","Preparación técnica previa a las misiones.","Talleres, herramientas y repuestos técnicos.","Coordinación con Ingeniería de la Enterprise."],["Oficiales de Táctica del puente.","Sistemas de armamento.","Sistemas defensivos y escudos.","Sensores tácticos.","Identificación y seguimiento de amenazas.","Preparación para el combate.","Operaciones de combate espacial.","Protección y escolta de la Enterprise.","Patrullaje e interceptación.","Apoyo táctico a los Marines.","Entrenamiento y simulaciones de combate.","Evaluación de capacidades ofensivas y defensivas."],["Oficiales de Comunicaciones del puente.","Comunicaciones internas.","Comunicaciones externas.","Comunicaciones subespaciales.","Comunicaciones tácticas.","Comunicaciones cifradas y seguras.","Enlace con la Enterprise.","Enlace con la Sala de Control de Misiones.","Comunicaciones con los Marines desplegados.","Comunicaciones de emergencia.","Traducción e interpretación.","Gestión de transmisiones y señales de socorro."]]);
+for(const d of branchView.branchDepartments[3].departments){
+ assert(!d.detailPending);
+ assert(!branchView.departmentMarkup(branchView.branchDepartments[3],d).includes('pendientes de desarrollo en S05'));
+}
+console.log('Defiant department details and black headings passed');
