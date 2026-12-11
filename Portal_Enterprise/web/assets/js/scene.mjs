@@ -17,6 +17,26 @@ const clamp=t=>Math.max(0,Math.min(1,t));
 const ease=t=>t*t*(3-2*t);
 const forward=new THREE.Vector3(0,0,1);
 const blend=(a,b,t)=>a.clone().lerp(b,t);
+const SHUTTLE_LAUNCH_SECONDS=5,SHUTTLE_FLIGHT_SECONDS=40;
+function shuttleRouteKnots(exit,close,target,mobile){
+ // Normalized screen X/Y and depth relative to the flagship camera distance.
+ return [
+  exit,
+  [mobile?0.48:0.61,0.03,Math.max(1.30,close*2)],
+  [mobile?0.70:0.80,-0.38,Math.max(0.60,close*1.6)],
+  [mobile?0.49:0.62,-0.69,close*1.10],
+  [0.10,-0.79,close],
+  [-0.27,-0.67,Math.max(0.95,close*2.7)],
+  [(target[0]-0.27)/2,(target[1]-0.67)/2,2.4],
+  target
+ ];
+}
+function shuttleRouteDepth(knots,q){
+ // Monotonic depth per leg avoids spline overshoot toward or behind the camera.
+ const at=Math.max(0,Math.min(1,q))*(knots.length-1);
+ const i=Math.min(knots.length-2,Math.floor(at)),t=at-i,k=t*t*(3-2*t);
+ return knots[i][2]+(knots[i+1][2]-knots[i][2])*k;
+}
 const assets=new Map();
 const loader=new GLTFLoader();
 const draco=new DRACOLoader().setDecoderPath('https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/libs/draco/gltf/');
@@ -79,7 +99,7 @@ export function mountScene(host){
  const shipPivot=new THREE.Group();scene.add(shipPivot);
  let ship,earth,moon,moonTexture,shuttle,bee,earthPivot,earthRadius=0,earthPosition=new THREE.Vector3(),shuttleStart=null,beeStart=null;
  let yaw=-20*DEG,shuttleNext=7,beeNext=25;
- const shuttleDuration=37,beeDuration=95;
+ const shuttleDuration=SHUTTLE_LAUNCH_SECONDS+SHUTTLE_FLIGHT_SECONDS,beeDuration=95;
  const fail=(e)=>{if(!disposed){message.hidden=false;message.textContent='No se ha podido cargar la escena 3D.';console.error(e);}};
  try{
   renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'high-performance'});
@@ -132,30 +152,64 @@ export function mountScene(host){
  function local(x,y,z){return anchor(ship,[x,y,z]);}
  function world(p){return shipPivot.localToWorld(p.clone());}
  function startShuttle(){
-  // Mesh_90 bounds identify the aft saucer hatch region. Final anchor needs visual QA.
+  // Mesh_90 identifies the aft saucer hatch. Departure stays attached to the rotating ship.
   const start=world(local(0,1.15,-7.9)),exit=world(local(0,2.6,-17.5));
-  shuttleStart={time:elapsed,start,exit,heading:exit.clone().sub(start)};
-  shuttle.position.copy(start);face(shuttle,shuttleStart.heading);shuttle.visible=true;
+  shuttleStart={time:elapsed,exit:null,route:null,viewport:''};
+  shuttle.position.copy(start);face(shuttle,exit.sub(start));shuttle.visible=true;
  }
- function updateShuttle(){
+ function shuttleScreenPoint(p){
+  camera.updateMatrixWorld(true);
+  const projected=p.clone().project(camera);
+  return [projected.x,projected.y,camera.position.clone().sub(p).dot(eye)/camera.position.dot(eye)];
+ }
+ function shuttleWorldPoint(q){
+  const distance=camera.position.dot(eye),depth=Math.max(0.05,q.z)*distance;
+  const halfH=depth*Math.tan(camera.fov*DEG/2);
+  return screen(q.x*halfH*camera.aspect,q.y*halfH,distance-depth);
+ }
+ function updateShuttle(dt){
   if(!shuttleStart||!shuttle)return;
-  const t=(elapsed-shuttleStart.time)/shuttleDuration;
-  if(t>=1){shuttle.visible=false;shuttleStart=null;shuttleNext=elapsed+85;return;}
+  const seconds=elapsed-shuttleStart.time;
+  if(seconds>=shuttleDuration){shuttle.visible=false;shuttleStart=null;shuttleNext=elapsed+85;return;}
   const a=shuttleStart;
-  // Move physically into the distance; the perspective camera makes the craft smaller.
-  const target=earthPosition.clone().addScaledVector(eye,-earthRadius*.1);
-  const first=0.17;
-  let p,next;
-  if(t<first){p=blend(a.start,a.exit,ease(clamp(t/first)));next=blend(a.start,a.exit,ease(clamp((t+.002)/first)));}
-  else{
-   const q=clamp((t-first)/(1-first)),path=new THREE.CubicBezierCurve3(a.exit,a.exit.clone().addScaledVector(a.heading,1.8),blend(a.exit,target,.58).addScaledVector(up,earthRadius*.10),target);
-   p=path.getPoint(ease(q));next=path.getPoint(ease(clamp(q+.003)));
+  if(seconds<SHUTTLE_LAUNCH_SECONDS){
+   const start=world(local(0,1.15,-7.9)),exit=world(local(0,2.6,-17.5));
+   shuttle.position.copy(blend(start,exit,ease(clamp(seconds/SHUTTLE_LAUNCH_SECONDS))));
+   face(shuttle,exit.sub(start));shuttle.visible=true;return;
   }
-  shuttle.position.copy(p);face(shuttle,next.sub(p));
-  // Hide only once it is at the distant destination or sub-pixel in projection.
+  if(!a.exit)a.exit=shuttleScreenPoint(world(local(0,2.6,-17.5)));
+  const viewport=host.clientWidth+'x'+host.clientHeight;
+  if(!a.route||a.viewport!==viewport){
+   // Close pass occupies up to 10% of viewport height or 19% of width; physical length never changes.
+   const fraction=Math.min(0.10,0.19*camera.aspect);
+   const halfH=camera.position.dot(eye)*Math.tan(camera.fov*DEG/2);
+   const close=LENGTH.shuttle/(2*halfH*fraction);
+   // Target inside the visible upper-right limb; Earth naturally occludes the arriving craft.
+   const target=earthPosition.clone().add(screen(earthRadius*0.66,earthRadius*0.40,earthRadius*0.10));
+   const knots=shuttleRouteKnots(a.exit,close,shuttleScreenPoint(target),host.clientWidth<600);
+   a.knots=knots;
+   a.route=new THREE.CatmullRomCurve3(knots.map(k=>new THREE.Vector3(...k)),false,'catmullrom',0.35);
+   a.viewport=viewport;
+  }
+  const q=clamp((seconds-SHUTTLE_LAUNCH_SECONDS)/SHUTTLE_FLIGHT_SECONDS);
+  const point=t=>{
+   const v=a.route.getPoint(t);v.z=shuttleRouteDepth(a.knots,t);
+   return shuttleWorldPoint(v);
+  };
+  const p=point(q);
+  const before=point(clamp(q-0.002));
+  const after=point(clamp(q+0.002));
+  const direction=after.sub(before);
+  shuttle.position.copy(p);
+  if(direction.lengthSq()>1e-10){
+   const orientation=new THREE.Quaternion().setFromUnitVectors(forward,direction.normalize());
+   const bank=-12*DEG*Math.sin(Math.PI*q);
+   orientation.multiply(new THREE.Quaternion().setFromAxisAngle(forward,bank));
+   shuttle.quaternion.slerp(orientation,1-Math.exp(-5*dt));
+  }
   const depth=camera.position.clone().sub(p).dot(eye);
   const apparent=LENGTH.shuttle*host.clientHeight/(2*Math.max(depth,1)*Math.tan(camera.fov*DEG/2));
-  shuttle.visible=t<.98&&apparent>.55;
+  shuttle.visible=apparent>.55;
  }
  function updateBee(){
   if(beeStart===null||!bee||!ship)return;
@@ -182,7 +236,7 @@ export function mountScene(host){
    const front=nearFront(yaw);
    if(front&&ship&&shuttle&&earth&&!shuttleStart&&elapsed>=shuttleNext)startShuttle();
    if(front&&ship&&bee&&beeStart===null&&elapsed>=beeNext){beeStart=elapsed;bee.visible=true;}
-   updateShuttle();updateBee();
+   updateShuttle(dt);updateBee();
   }
   if(now-renderedAt>=1000/30){renderer.render(scene,camera);renderedAt=now;}frame=requestAnimationFrame(tick);
  }
