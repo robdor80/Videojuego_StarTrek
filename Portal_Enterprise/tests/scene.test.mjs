@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=26'));
+assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=27'));
 // Verify navigation isolation and the pulse without requiring WebGL.
 const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
 const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
@@ -121,7 +121,7 @@ assert(html.includes('type="importmap"'));
 assert(css.includes('height:100dvh')&&css.includes('pointer-events:none'));
 assert(css.includes('#primary-nav{position:absolute;top:100%'));
 assert(css.includes('#primary-nav.is-open{display:flex;position:absolute;top:100%'));
-assert(html.includes('assets/css/base.css?v=14'));
+assert(html.includes('assets/css/base.css?v=15'));
 assert(css.includes('body:not(:has(main.home)) #primary-nav.is-open{left:.6rem;right:auto;width:max-content;max-width:calc(100% - 1.2rem);margin-top:.35rem;padding:.3rem 1rem .5rem;background:#000;border-radius:.75rem;box-shadow:0 6px 18px #0008}'));
 assert(css.includes('body:not(:has(main.home)) #primary-nav a{text-shadow:none;white-space:normal}'));
 assert(html.includes('<span class="title-name">ORGANIGRAMA USS ENTERPRISE</span> <span class="title-registry">NCC-1701-D</span>'));
@@ -259,12 +259,12 @@ console.log('Command cards layout and rank insignia passed');
 const branchesSource=app.slice(app.indexOf('function viewBranches('),app.indexOf('function viewPositions('));
 const branchHost={innerHTML:''};
 const branchView=new Function('escape','main',branchesSource+'\nreturn {branchDepartments,viewBranches,branchPageMarkup,departmentMarkup};')(String,branchHost);
-assert.deepEqual(branchView.branchDepartments.map(b=>b.label),['Mando','Operaciones','Ciencias','Proyecto Defiant']);
-assert.deepEqual(branchView.branchDepartments.map(b=>b.departments.map(d=>d.label)),[['Mando','Control de vuelo / Timón / Navegación'],['Ingeniería','Gestión de Operaciones','Seguridad','Táctica','Comunicaciones'],['Ciencias','Medicina','Consejería'],['Mando','Control de vuelo y navegación (CONN)','Planificación y Control de Misiones','Ingeniería','Táctica','Comunicaciones']]);
+assert.deepEqual(branchView.branchDepartments.map(b=>b.label),['Mando','Operaciones','Ciencias','Proyecto Defiant','Marines']);
+assert.deepEqual(branchView.branchDepartments.map(b=>b.departments.map(d=>d.label)),[['Mando','Control de vuelo / Timón / Navegación'],['Ingeniería','Gestión de Operaciones','Seguridad','Táctica','Comunicaciones'],['Ciencias','Medicina','Consejería'],['Mando','Control de vuelo y navegación (CONN)','Planificación y Control de Misiones','Ingeniería','Táctica','Comunicaciones'],['Mando','Planificación de Operaciones','Combate e Intervención','Reconocimiento e Inteligencia','Armamento y Equipamiento Táctico','Formación y Entrenamiento']]);
 assert.equal(branchView.branchDepartments[2].departments[2].pending,true);
 branchHost.innerHTML=branchView.branchPageMarkup();
-assert.equal((branchHost.innerHTML.match(/<article class="branch-card /g)||[]).length,4);
-assert.equal((branchHost.innerHTML.match(/<li>/g)||[]).length,16);
+assert.equal((branchHost.innerHTML.match(/<article class="branch-card /g)||[]).length,5);
+assert.equal((branchHost.innerHTML.match(/<li>/g)||[]).length,22);
 assert(!branchHost.innerHTML.includes('Dependencias importadas'));
 assert(css.includes('.branch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))'));
 assert(css.includes('.branch-heading{display:flex'));
@@ -273,12 +273,12 @@ assert(css.includes('.branch-ciencias{--branch-color:#297C9A}'));
 assert(css.includes('@media(max-width:599px){.branch-grid{grid-template-columns:1fr'));
 console.log('Branch department cards passed');
 
-assert.deepEqual(branchView.branchDepartments.map(b=>b.chief),['Comandante Data','Comandante X','Comandante Y','Vicealmirante William Riker']);
-assert.deepEqual(branchView.branchDepartments.map(b=>b.chiefTitle),['Primer Oficial','Jefe de Ingeniería','Jefe de Medicina','Mando directo del capitán']);
+assert.deepEqual(branchView.branchDepartments.map(b=>b.chief),['Comandante Data','Comandante X','Comandante Y','Vicealmirante William Riker','Vicealmirante William Riker']);
+assert.deepEqual(branchView.branchDepartments.map(b=>b.chiefTitle),['Primer Oficial','Jefe de Ingeniería','Jefe de Medicina','Mando directo del capitán','Mando directo del capitán']);
 for(const b of branchView.branchDepartments)assert(branchHost.innerHTML.includes('<span>'+b.chiefTitle+'</span><strong>'+b.chief+'</strong>'));
 assert(!branchHost.innerHTML.includes('Jefe de rama'));
-assert.deepEqual(branchView.branchDepartments.flatMap(b=>b.departments.map(d=>d.items.length)),[6,7,12,10,9,7,7,10,10,0,9,9,12,14,12,12]);
-assert.equal((branchHost.innerHTML.match(/aria-haspopup="dialog"/g)||[]).length,16);
+assert.deepEqual(branchView.branchDepartments.flatMap(b=>b.departments.map(d=>d.items.length)),[6,7,12,10,9,7,7,10,10,0,9,9,12,14,12,12,0,0,0,0,0,0]);
+assert.equal((branchHost.innerHTML.match(/aria-haspopup="dialog"/g)||[]).length,22);
 assert(branchHost.innerHTML.includes('<dialog id="department-dialog"'));
 for(const b of branchView.branchDepartments)for(const d of b.departments){
  const modal=branchView.departmentMarkup(b,d);
@@ -305,3 +305,11 @@ for(const d of branchView.branchDepartments[3].departments){
  assert(!branchView.departmentMarkup(branchView.branchDepartments[3],d).includes('pendientes de desarrollo en S05'));
 }
 console.log('Defiant department details and black headings passed');
+
+assert.equal(branchView.branchDepartments[4].kind,'special-project');
+assert.equal(branchView.branchDepartments[4].unitChief,'Comandante de los Marines');
+assert(branchView.departmentMarkup(branchView.branchDepartments[4],branchView.branchDepartments[4].departments[0]).includes('Comandante de los Marines'));
+assert(css.includes('.branch-marines{--branch-color:#69733d}'));
+assert(css.includes('.branch-marines .branch-heading,.department-dialog.branch-marines .department-modal-header{color:#000}'));
+assert(css.includes('grid-template-columns:repeat(5,minmax(0,1fr))'));
+console.log('Marines independent unit and department modals passed');
