@@ -204,5 +204,13 @@
         "MA_DEFIANT_CLASS"
       ]
     }
+  ],
+  "individual_ship_overrides": [
+    {
+      "ship_id": "uss_enterprise_ncc_1701_d",
+      "configuration_intent": "galaxy_refit_a2",
+      "policy_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/enterprise_d_valhalla_bridge_watch_policy.v0.1.json",
+      "precedence": "Specific approved design for the active individual refit; historical Galaxy template is not the selected design. Runtime selection not implemented."
+    }
   ]
 }

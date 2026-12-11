@@ -683,3 +683,8 @@ Contrato: `sistemas/gameplay/ship_operations/interconsole/sensor_to_operations_p
 - `sensor_console_interaction_model.json` — arquitectura de paneles, navegación y concurrencia.
 - `sensor_context_actions.json` — botones contextuales y reglas para mostrarlos/bloquearlos/ocultarlos.
 - Las skins de Academia o de cada era/nave pueden reorganizar visualmente estos elementos, pero no alterar su semántica funcional.
+
+
+## S05 — puesto profesional SENSORES 06/08 (Valhalla)
+
+[Ficha profesional S05 — SENSORES 06/08](../../../../catalogo_sistemas/S05_NPC_Tripulacion/PUESTO_06_SENSORES.md), **aprobada en diseño por Control Maestro General**. Define rango/división, cualificación, agenda, autonomía y relevos sin alterar el árbol funcional, DEC-0021, F06 ni el motor de resolución. Formación cruzada condicionada a habilitación efectiva. No acredita implementación runtime.

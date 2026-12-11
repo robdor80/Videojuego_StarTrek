@@ -1,0 +1,25 @@
+# S05 — Hoja de ruta Gestión de Operaciones GDO-01–GDO-08
+
+**Fecha:** 11/12/2026. **Estado:** propuesta para dictamen delegado, profundidad ALTA. Ingeniería 8/8 cerrada, 291 plazas; propietario autoriza Gestión de Operaciones. No implementación. Basada en [orden vigente](./ORDEN_DESARROLLO_DEPARTAMENTOS_OPERACIONES_2026-12-11.md) y [megahangar obligatorio](./PENDIENTE_GESTION_OPERACIONES_MEGAHANGAR.md). GDO es abreviatura documental local propuesta, no identificador runtime ni nuevo sistema.
+
+| Bloque | Alcance / entregable | Estado |
+|---|---|---|
+| GDO-01 | Organización, jefe departamental, misión, autoridad, relación con OPS, dependencias y hoja de ruta; +1 jefe propuesto y adscripción de seis OPS existentes sin incremento | [Entregado para dictamen](./GDO-01_ORGANIZACION_JEFE_DEPARTAMENTAL.md) |
+| GDO-02 | **Megahangar I: dirección, centro de control, plazas y tráfico. ALTA.** Responsable propio; puestos por competencia, rangos, horario, cobertura; llegadas/salidas, compatibilidad, espera, autorización, maniobra, atraques exteriores, alarmas, control de vuelo/Mando, Seguridad y Comunicaciones; geometría e inventario recuperados, sin aprobar cotas | Pendiente |
+| GDO-03 | **Megahangar II: operaciones de tierra, carga/descarga y pasajeros. ALTA.** Equipos, gestión de plazas, preparación, recepción/entrega, manifiestos, custodia, embarque, equipajes, traslados, visitantes, logística de lanzaderas, apoyo técnico Ingeniería, rutas y contingencias; no duplicar GDO-05 | Pendiente |
+| GDO-04 | Servicio de transportadores de personas y carga, operadores y responsabilidades, capacidad, seguridad, horarios/localización, conexión con lanzaderas/atraque, prioridades, fallos y transferencias parciales, coordinación con OPS/Medicina/Seguridad/Ingeniería; cualificación y permisos | Pendiente |
+| GDO-05 | Aprovisionamiento, almacenes, inventario, distribución interna, reservas y reposición: recepción, custodia, acceso, materiales críticos y restringidos, alimentación/consumibles logísticos sin invadir servicios ajenos; interfaces con ING-05 y entrega de mercancías GDO-03; suministros externos, recursos y trazabilidad | Pendiente |
+| GDO-06 | Apoyo logístico a misiones y coordinación operativa: demanda, previsión de recursos, pequeñas naves disponibles, solicitudes de servicio, proveedores, viabilidad y contingencias, relación OPS/CONN/MANDO; evitar centro paralelo | Pendiente |
+| GDO-07 | Conciliar puestos, cobertura 3×3/SG, cualificaciones, relevos, bajas, vacaciones, refuerzos, organización y medios; decidir plazas netas y ayudantes solo si carga justifica, aprovechar personal existente; instalaciones/rutas/medios y casos de concurrencia | Pendiente |
+| GDO-08 | Consolidar plantilla única por rango/franja, organigrama, funciones, mapa de tareas, contratos, interfaces y pendientes; entrega a Maestro para cierre en diseño | Pendiente |
+
+Los bloques describen trabajo, no ocho unidades ni nuevas plazas automáticas. Para cada uno: recuperar fuentes, funciones ordinarias/emergencia, responsable/rango/cualificación/nombramiento, autoridad y suplencia, dotación por demanda, horarios/criticidad, agenda/desplazamientos, instalaciones/recursos y límites, casos de aceptación y recuento incremental único; distinguir nominal y efectivo, hipótesis y aprobación. No certificar geometría o carga sin evidencia, no fijar stock/plazas/tiempos inventados. Conservar régimen común 3×3, SG fijo/agenda según necesidad, sin multiplicar por seis salvo puestos rotatorios. No contar nuevamente 291 Ingeniería, seis OPS ni otros 48 puente, técnicos prestados, tres ayudantes divisionales ni personal de otras divisiones. No fijar plantilla de Mando, Seguridad, Táctica, Comunicaciones, Ciencias o Defiant antes de su turno; registrar interfaces.
+
+GDO-02/03 obligatorios antes de cierre; megahangar pertenece a Gestión de Operaciones, vuelo y pilotos a Mando, Ingeniería mantiene, Seguridad protege, Comunicaciones canales. Centro de control por competencia, sin atribuir a jefe local permiso de vuelo. Recuperar orden megahangar, PR #265 y medidas de activos; diferenciar J/A/L, compatibilidad, atraques externos y recinto Defiant excluido. Conservar Defiant independiente y secuencia Operaciones → Proyecto Especial Defiant → Ciencias; Mando ordinario posterior.
+
+Reutilizar contratos de logística, inventario, transferencia, atraque, transportadores, guardias, autoridad, F11, UD-03.06 I2/I3, CoreRPG y HOST/UE. S05 propone y remite cada bloque **en PR #274** para dictamen delegado; no autoaprobar ni avanzar sin ratificación. No abrir Seguridad antes de cierre GDO-08. Sin Codex, MSI, implementación, contratos runtime, QA ni fusión.
+
+
+### Política de vestuario ratificada — 11/12/2026
+
+[Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Aplicar reglamentario mostaza a jefatura/control/administración/transportadores; mono mostaza y negro, variante del mono naranja, a logística física, almacenes, carga/descarga y transporte interno. Desarrollar por puesto sin alterar adscripciones. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.

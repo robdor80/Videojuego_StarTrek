@@ -1,0 +1,969 @@
+{
+  "schema_version": "0.1.0",
+  "contract_id": "enterprise_d_valhalla_bridge_watch_policy",
+  "status": "DESIGN_APPROVED_NOT_RUNTIME",
+  "approval_date": "2026-12-10",
+  "scope": {
+    "ship_id": "uss_enterprise_ncc_1701_d",
+    "configuration_intent": "galaxy_refit_a2",
+    "project_id": "project_valhalla",
+    "historical_galaxy_template_unchanged": true,
+    "apply_only_to_active_refit": true
+  },
+  "authority": "CoreRPG_ONLY",
+  "design_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md",
+  "watch_policy_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md",
+  "watch_cycle": {
+    "operational_day_start": "08:00",
+    "guard_hours": 8,
+    "watch_labels": [
+      "alpha",
+      "beta",
+      "gamma"
+    ],
+    "stable_team_count": 6,
+    "team_cycle": [
+      "alpha",
+      "beta",
+      "gamma",
+      "saliente",
+      "libre",
+      "libre"
+    ],
+    "one_phase_offset_per_team": true,
+    "nominal_weekly_watch_hours": 28
+  },
+  "stations": [
+    {
+      "station_id": "commanding_officer",
+      "display_es": "MANDO",
+      "station_type": "command",
+      "minimum_continuous_coverage": true,
+      "primary_responsibility_es": "Dirección operativa de la guardia y decisiones",
+      "complementary_training_es": "Dirección y coordinación del puente",
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "minimum_rank_id": "lieutenant_commander",
+        "higher_ranks_allowed": true,
+        "commander_rank_eligible_without_executive_officer_position": true,
+        "command_qualification_id": "command_qualified",
+        "requires_actual_assignment": true,
+        "requires_current_fitness_and_authorization": true,
+        "executive_officer_appointment_not_implied": true,
+        "note_es": "Teniente comandante es el mínimo, no el único rango: un comandante puede ocupar MANDO de guardia sin ser primer oficial. Rango, cargo institucional y autoridad efectiva son distintos."
+      }
+    },
+    {
+      "station_id": "ops",
+      "display_es": "OPS",
+      "station_type": "operations",
+      "minimum_continuous_coverage": true,
+      "primary_responsibility_es": "Operaciones y coordinación de sistemas; segundo al mando habitual de guardia (OPS exige rango mínimo teniente y cualificación de OPS y mando temporal)",
+      "complementary_training_es": "Cualificación profesional de OPS y habilitación de mando temporal obligatorias para acceder a la estación",
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "minimum_rank_id": "lieutenant",
+        "required_qualification_es": [
+          "OPS",
+          "mando temporal"
+        ],
+        "known_existing_command_qualification_id": "command_qualified",
+        "ops_specific_qualification_id": "PENDING_MAPPING",
+        "required_before_assignment": true,
+        "temporary_command_execution_requires": [
+          "valid_designation_or_delegation",
+          "current_availability",
+          "medical_fitness",
+          "effective_handoff"
+        ],
+        "institutional_second_officer_appointment_not_implied": true
+      }
+    },
+    {
+      "station_id": "conn",
+      "display_es": "CONN",
+      "station_type": "conn",
+      "minimum_continuous_coverage": true,
+      "primary_responsibility_es": "Pilotaje, navegación, rumbos y maniobras",
+      "complementary_training_es": "Procedimientos de operaciones",
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "minimum_rank_id": "ensign",
+        "higher_ranks_allowed": true,
+        "mandatory_division_es": "Mando",
+        "mandatory_division_id": "command",
+        "flight_and_navigation_qualification_required": true,
+        "exact_qualification_id": "PENDING_CATALOG_MAPPING",
+        "actual_appointment_fitness_and_availability_required": true,
+        "officer_formation_role": "early_command_division_bridge_flight_service",
+        "other_division_ordinary_post_requires_formal_transfer_and_flight_qualification": true,
+        "promotion_alone_not_sufficient": true,
+        "pilot_role_does_not_confer_bridge_command": true
+      }
+    },
+    {
+      "station_id": "tactical",
+      "display_es": "TÁCTICA",
+      "station_type": "tactical",
+      "minimum_continuous_coverage": true,
+      "primary_responsibility_es": "Armamento, escudos, defensa y coordinación táctica",
+      "complementary_training_es": "Seguridad y respuesta a emergencias",
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "minimum_rank_id": "lieutenant",
+        "higher_ranks_allowed": true,
+        "mandatory_division_id": "operations",
+        "required_professional_qualifications_es": [
+          "Táctica",
+          "Seguridad"
+        ],
+        "qualification_ids": "PENDING_CATALOG_MAPPING",
+        "specialized_training_and_actual_credential_required": true,
+        "assignment_fitness_and_availability_required": true,
+        "chief_security_officer_can_occupy_if_fully_qualified": true,
+        "holding_chief_security_position_not_required": true,
+        "department_chief_does_not_inherit_bridge_command": true
+      }
+    },
+    {
+      "station_id": "communications",
+      "display_es": "COMUNICACIONES",
+      "station_type": "communications",
+      "minimum_continuous_coverage": false,
+      "primary_responsibility_es": "Comunicaciones internas y externas, canales y transmisiones",
+      "complementary_training_es": "CONN",
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "minimum_rank_id": "ensign",
+        "higher_ranks_allowed": true,
+        "mandatory_division_id": "operations",
+        "required_professional_qualification_es": "Comunicaciones",
+        "exact_qualification_id": "PENDING_CATALOG_MAPPING",
+        "qualification_required_before_assignment": true,
+        "actual_assignment_fitness_and_availability_required": true,
+        "bridge_temporary_command_qualification_required": false,
+        "conn_flight_qualification_required_for_ordinary_communications_post": false,
+        "complementary_conn_training_recommended": true,
+        "note_es": "Ser titular de COMUNICACIONES no exige ser piloto; la habilitación CONN solo es imprescindible para quien realmente cubra CONN."
+      }
+    },
+    {
+      "station_id": "sensors",
+      "display_es": "SENSORES",
+      "station_type": "sensors",
+      "minimum_continuous_coverage": false,
+      "primary_responsibility_es": "Detección, vigilancia y seguimiento de contactos",
+      "complementary_training_es": "COMUNICACIONES; TÁCTICA para suplencia técnica breve, solo con habilitación real y permisos autorizados",
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "minimum_rank_id": "ensign",
+        "higher_ranks_allowed": true,
+        "mandatory_division_id": "sciences",
+        "required_professional_qualification_es": "Sensores",
+        "exact_qualification_id": "PENDING_CATALOG_MAPPING",
+        "qualification_required_before_assignment": true,
+        "actual_assignment_fitness_and_availability_required": true,
+        "bridge_temporary_command_qualification_required": false,
+        "communications_and_tactical_qualification_not_universal_assignment_requirements": true,
+        "note_es": "Alférez de Ciencias habilitado puede ser titular de Sensores; formación cruzada de otras consolas no crea permisos ni requisitos obligatorios universales."
+      }
+    },
+    {
+      "station_id": "science",
+      "display_es": "CIENCIA",
+      "station_type": "science",
+      "minimum_continuous_coverage": false,
+      "primary_responsibility_es": "Investigación, análisis e interpretación científica",
+      "complementary_training_es": "OPS y SENSORES",
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "minimum_rank_id": "lieutenant",
+        "higher_ranks_allowed": true,
+        "mandatory_division_id": "sciences",
+        "required_professional_qualification_es": "Oficial científico",
+        "exact_qualification_id": "PENDING_CATALOG_MAPPING",
+        "qualification_required_before_assignment": true,
+        "relevant_prior_operational_scientific_experience_required": true,
+        "favorable_competent_professional_assessment_required": true,
+        "actual_assignment_fitness_and_availability_required": true,
+        "experience_not_proven_by_rank_degree_tenure_or_iq_alone": true,
+        "scientific_specialization_may_be_focused": true,
+        "bridge_temporary_command_qualification_required": false,
+        "cross_qualification_ops_and_sensors_not_universal_assignment_requirements": true,
+        "science_chief_position_not_required": true,
+        "note_es": "Teniente de Ciencias cualificado, con experiencia científica operacional acreditada y evaluación favorable conforme a evidencias profesionales F11. La experiencia justifica criterio autónomo, no criticidad; puesto liberable según contexto."
+      }
+    },
+    {
+      "station_id": "engineering_aux",
+      "display_es": "INGENIERÍA",
+      "station_type": "engineering",
+      "minimum_continuous_coverage": false,
+      "primary_responsibility_es": "Supervisión técnica y enlace con Ingeniería principal",
+      "complementary_training_es": "OPS cuando esté habilitado",
+      "ordinary_staff_per_team": 1,
+      "assignment_requirements": {
+        "status": "DESIGN_APPROVED_NOT_RUNTIME",
+        "minimum_rank_id": "lieutenant",
+        "higher_ranks_allowed": true,
+        "mandatory_division_id": "operations",
+        "professional_department_id": "engineering",
+        "required_professional_qualification_es": "Ingeniería de puente",
+        "exact_qualification_id": "PENDING_CATALOG_MAPPING",
+        "qualification_required_before_assignment": true,
+        "relevant_prior_operational_engineering_experience_required": true,
+        "favorable_competent_professional_assessment_required": true,
+        "actual_assignment_fitness_and_availability_required": true,
+        "experience_not_proven_by_rank_degree_tenure_or_iq_alone": true,
+        "bridge_temporary_command_qualification_required": false,
+        "ops_cross_qualification_not_universal_assignment_requirement": true,
+        "engineering_chief_position_not_required": true,
+        "note_es": "Titular ordinario: mínimo teniente de Operaciones, especialidad Ingeniería, cualificación profesional vigente, experiencia operativa pertinente acreditada con F11 y evaluación profesional favorable. La criticidad es contextual; no autoriza mando ni ejecución fuera de permisos."
+      }
+    }
+  ],
+  "staffing": {
+    "ordinary_bridge_posts": 8,
+    "rotating_staff_per_team": 8,
+    "rotating_staff_total": 48,
+    "own_agenda_excluded": [
+      "captain",
+      "executive_officer",
+      "counselor_if_present"
+    ],
+    "general_service_relief_excluded_from_base": true
+  },
+  "functional_ownership": {
+    "flight_and_navigation": "conn",
+    "ordinary_communications": "communications",
+    "habitual_acting_command": "ops",
+    "no_separate_helm_navigation_station": true
+  },
+  "cross_training": {
+    "basis_is_not_automatic_qualification": true,
+    "station_specific_examples": [
+      {
+        "absent": "commanding_officer",
+        "acting": "ops",
+        "cover_acting_station_candidates": [
+          "science",
+          "engineering_aux"
+        ]
+      },
+      {
+        "absent": "conn",
+        "candidate": "communications",
+        "conditional_communications_relief": "sensors"
+      },
+      {
+        "absent": "tactical",
+        "candidate": "sensors",
+        "requires_explicit_tactical_qualification": true,
+        "fallback": "qualified_available_general_service_or_other_real_person",
+        "candidate_scope": "SHORT_TECHNICAL_RELIEF_ONLY_WITH_ACTUAL_TACTICAL_CONSOLE_QUALIFICATION",
+        "requires_sufficient_capabilities_for_current_critical_operations": true,
+        "no_automatic_firing_or_command_authority": true
+      },
+      {
+        "absent": "sensors",
+        "candidate": "science",
+        "candidate_scope": "SHORT_TECHNICAL_RELIEF_ONLY_WITH_ACTUAL_SENSORS_CONSOLE_QUALIFICATION",
+        "requires_actual_sensor_qualification": true,
+        "requires_science_station_releasable_or_really_covered": true,
+        "no_automatic_ordinary_sensor_station_post": true,
+        "fallback": "qualified_available_general_service_or_other_real_person"
+      }
+    ],
+    "tactical_internal_relief": "SENSORS_FIRST_IF_ACTUALLY_QUALIFIED_AVAILABLE_AND_STATION_RELEASABLE",
+    "universal_donor_priority": "NOT_APPROVED_FOR_NEW_CONFIGURATION",
+    "cross_training_does_not_imply_active_qualification": true
+  },
+  "criticality": {
+    "minimum_protected_station_ids": [
+      "commanding_officer",
+      "ops",
+      "conn",
+      "tactical"
+    ],
+    "conditionally_releasable_station_ids": [
+      "communications",
+      "sensors",
+      "science",
+      "engineering_aux"
+    ],
+    "authorized_actor": "effective_bridge_command",
+    "may_elevate_contextually": true,
+    "may_lower_minimum": false,
+    "decision_records": [
+      "actor",
+      "station",
+      "reason",
+      "validity_or_review_condition"
+    ],
+    "reassess_on_context_change": true
+  },
+  "relief_rules": [
+    "Only actual qualified available authorized personnel may substitute.",
+    "Do not leave any effectively critical station without effective cover for a planned absence.",
+    "Transfer or authorized automation for temporarily unoccupied station only if safe and actually available.",
+    "No simultaneous incompatible physical assignments; coordinate handoff and travel.",
+    "Temporary relief preserves stable team membership.",
+    "If no valid candidate, request qualified General Service or other available personnel; declare real shortage if unavoidable."
+  ],
+  "integration": {
+    "runtime_implemented": false,
+    "qualification_labels_are_design_not_new_core_ids": true,
+    "core_generic_mechanisms": [
+      "qualifications",
+      "availability",
+      "assignments",
+      "authorized_decisions",
+      "scheduling",
+      "persistence"
+    ],
+    "host_ue": "consume_authorized_state",
+    "pending": [
+      "actual_qualification_ids_and_capabilities",
+      "runtime_consumer_mapping",
+      "automation_capabilities",
+      "absence_and_reserve_policies",
+      "tactical_cross_training_runtime_qualification_and_coverage_verification"
+    ]
+  },
+  "authority_transfer_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "protocol_ref": "sistemas/gameplay/chain_of_command/VERIFICACION_Y_RELEVO_DE_AUTORIDAD_2026-12-10.md",
+    "higher_rank_alone_does_not_transfer_command": true,
+    "professional_qualification_alone_does_not_transfer_command": true,
+    "captain_or_xo_may_assume_command_with_authorized_effective_handoff": true,
+    "mere_presence_does_not_transfer_command": true,
+    "claimant_self_assertion_not_proof": true,
+    "authenticated_verbal_order_may_authorize_with_record": true,
+    "requires_authoritative_validation": [
+      "requesting_actor_identity",
+      "authorizing_actor_identity_and_power",
+      "appointment_or_delegation_or_valid_succession",
+      "scope",
+      "validity_and_revocation",
+      "rank_and_professional_qualification",
+      "fitness_and_availability",
+      "precedence_and_order_constraints"
+    ],
+    "authorization_distinct_from_effective_handoff": true,
+    "effective_bridge_command_holder_count": 1,
+    "critical_console_cover_required_before_handoff": true,
+    "denied_or_unverifiable_claim": "PRESERVE_CURRENT_EFFECTIVE_COMMAND_AND_SEEK_CONFIRMATION",
+    "emergency_exception": "ONLY_PREEXISTING_VALID_CONTINGENCY_OR_SUCCESSION; RECORD_AND_RECONCILE",
+    "recorded_fields": [
+      "grantor",
+      "grantee",
+      "source_order_or_succession",
+      "scope",
+      "valid_from",
+      "expires_or_condition",
+      "decision_and_reason",
+      "handoff_from",
+      "handoff_to",
+      "effective_at",
+      "revocation_or_end"
+    ],
+    "architecture": "StarTrek assigns command and limits; CoreRPG validates authority and persists; HOST/UE present; NO_NEW_ENGINE"
+  },
+  "ops_temporary_technical_relief": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "ordinary_ops_officer_must_meet_full_assignment_requirements": true,
+    "temporary_console_operator_is_not_ops_post_holder": true,
+    "requires": [
+      "actual_ops_console_technical_qualification",
+      "individual_authorized_temporary_assignment",
+      "current_fitness_and_availability",
+      "effective_handoff",
+      "respect_station_permissions_and_scope",
+      "no_conflicting_critical_post_abandonment"
+    ],
+    "may_come_from": [
+      "science",
+      "engineering_aux",
+      "other_real_qualified_personnel"
+    ],
+    "inherits_ops_second_in_command": false,
+    "inherits_ops_command_qualification": false,
+    "temporary_ops_console_coverage_does_not_create_new_second_in_command": true,
+    "any_new_acting_command_requires": "SEPARATE_VALID_NOMINATION_AND_AUTHORITY",
+    "note_es": "La suplencia operativa de la consola no crea titular de OPS ni segundo al mando. Todo titular ordinario de OPS cumple rango mínimo teniente, cualificación OPS y mando temporal. La sucesión del mando se verifica por separado."
+  },
+  "absence_coverage_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "no_fixed_universal_minutes_cutoff": true,
+    "mode_selection_factors": [
+      "expected_duration",
+      "expected_return",
+      "medical_fitness",
+      "current_criticality",
+      "available_qualified_staff",
+      "ongoing_mission_risks"
+    ],
+    "brief_absence": {
+      "use": "qualified_intra_bridge_short_cover",
+      "examples": [
+        "commanding_officer_to_bridge_bathroom"
+      ],
+      "example_chain": [
+        "ops_temporarily_assumes_command",
+        "qualified_releasable_science_or_other_staff_temporarily_covers_ops_console"
+      ],
+      "console_cover_inherits_second_in_command": false,
+      "only_one_effective_command_at_a_time": true,
+      "no_simultaneous_uncovered_critical_posts": true
+    },
+    "extended_absence": {
+      "use": "qualified_continuity_replacement",
+      "default": "call_available_qualified_general_service_or_other_authorized_staff_for_absent_specific_post",
+      "alternative_for_missing_command": "ops_temporarily_assumes_command_and_qualified_replacement_covers_ops_for_remaining_watch",
+      "internal_chain_only_transitional_until_real_replacement": true,
+      "plan_until_end_of_current_watch": true,
+      "medical_emergency_overrides_ordinary_departure_delay": true
+    },
+    "continuing_sick_leave": {
+      "persistent_status_across_watches": true,
+      "plan_replacement_for_each_future_scheduled_watch_while_unfit": true,
+      "do_not_create_coverage_need_on_unassigned_rest_days": true,
+      "same_replacement_may_continue_only_if_available_and_rest_compliant": true,
+      "substitute_may_change_between_watches": true,
+      "return_requires_actual_fitness_and_effective_handoff": true,
+      "original_team_membership_persists": true,
+      "no_auto_callup_of_resting_crew": true
+    },
+    "architecture": "Star Trek defines staffing and role requirements; CoreRPG owns generic leave, assignment, availability, scheduling, persistence. No runtime claimed."
+  },
+  "conn_short_relief_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "ordinary_post_requirements_differ_from_temporary_console_operation": true,
+    "communications_officer_can_cover_conn_if_flight_qualified_available_authorized": true,
+    "alternative_division_permitted_for_temporary_console_cover": true,
+    "no_formal_command_division_transfer_for_short_relief": true,
+    "no_automatic_ordinary_conn_post_title": true,
+    "long_absence": "REQUEST_QUALIFIED_REPLACEMENT_FROM_GENERAL_SERVICE_OR_OTHER_AVAILABLE_CREW",
+    "flight_console_does_not_grant_bridge_command": true
+  },
+  "tactical_short_relief_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "preferred_internal_console_reliever": "sensors",
+    "requirements": [
+      "actual_tactical_console_technical_qualification",
+      "individual_permission_and_valid_handoff",
+      "availability_and_fitness",
+      "source_sensors_station_releasable_or_really_covered",
+      "capacity_for_tactical_functions_critical_in_current_context",
+      "respect_current_roe_and_weapon_authority"
+    ],
+    "titular_rank_and_operations_division_requirements_do_not_automatically_apply_to_short_console_relief": true,
+    "no_ordinary_tactical_post_or_security_chief_appointment": true,
+    "no_automatic_ability_to_fire_weapons": true,
+    "firing_additionally_requires": [
+      "specific_weapon_operation_qualification",
+      "valid_firing_authority_or_existing_emergency_self_defense_rule",
+      "target_and_technical_validation",
+      "rules_of_engagement"
+    ],
+    "if_insufficient_qualification_or_current_criticality": "DO_NOT_COUNT_AS_EFFECTIVE_COVER; REQUEST_OTHER_QUALIFIED_PERSON",
+    "extended_absence": "CALL_AVAILABLE_FULLY_QUALIFIED_GENERAL_SERVICE_OR_OTHER_PERSONNEL_PER_WATCH",
+    "persistent_illness": "PLAN_REPLACEMENT_EACH_FUTURE_SCHEDULED_WATCH"
+  },
+  "communications_short_relief_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "communications_station_contextually_releasable": true,
+    "communications_station_may_become_critical": true,
+    "conn_relief_candidate": "communications",
+    "flight_navigation_qualification_required_to_actually_cover_conn": true,
+    "generic_conn_complementary_training_does_not_confer_qualification": true,
+    "all_communications_officers_flight_qualified_not_assumed": true,
+    "recommend_qualified_backup_per_watch_when_available_not_guaranteed": true,
+    "communications_console_must_have_safe_cover_or_authorized_automation_when_reliever_absent": true,
+    "sensors_may_cover_communications_if_authorized_qualified_and_releasable": true,
+    "sensors_may_also_cover_tactical_but_no_simultaneous_incompatible_assignments": true,
+    "no_automatic_change_of_division_or_command_permission": true,
+    "if_no_qualified_conn_relief": "SEEK_AVAILABLE_REAL_QUALIFIED_PERSON_OR_GENERAL_SERVICE; DO_NOT_LEAVE_CRITICAL_CONN_UNCOVERED",
+    "extended_absence": "REQUEST_QUALIFIED_REPLACEMENT_FROM_GENERAL_SERVICE_OR_OTHER_AVAILABLE_CREW",
+    "persistent_sick_leave": "REPLAN_EACH_FUTURE_SCHEDULED_WATCH"
+  },
+  "sensors_short_relief_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "preferred_internal_console_reliever": "science",
+    "requires": [
+      "actual_sensors_console_qualification",
+      "individual_authorized_temporary_assignment",
+      "current_fitness_and_availability",
+      "effective_handoff",
+      "science_station_releasable_or_really_covered",
+      "capacity_for_currently_critical_sensors_operations"
+    ],
+    "no_automatic_cross_qualification_for_any_officer": true,
+    "sensor_personnel_can_relieve": [
+      "communications",
+      "tactical"
+    ],
+    "other_stations_require_separate_specific_qualification_and_permissions": true,
+    "no_simultaneous_tactical_and_communications_or_sensor_station_occupation": true,
+    "sensors_contextually_critical_if_ordered": true,
+    "if_sensor_station_critical_or_science_not_releasable": "SEEK_OTHER_REAL_QUALIFIED_REPLACEMENT",
+    "long_absence": "REQUEST_QUALIFIED_REPLACEMENT_FROM_GENERAL_SERVICE_OR_OTHER_AVAILABLE_CREW",
+    "persistent_sick_leave": "REPLAN_EACH_FUTURE_SCHEDULED_WATCH"
+  },
+  "sensors_operational_doctrine": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "decision_ref": "sistemas/gameplay/ship_operations/sensor_resolution/enterprise_d_valhalla_sensor_superiority_v0.1.json",
+    "scope": "USS_ENTERPRISE_NCC_1701_D_REFIT_ONLY_WHEN_INSTALLED_AND_OPERATIVE",
+    "ordinary_contact_correct_complete_immediate_readout": true,
+    "no_random_ordinarily_false_reads_due_to_operator_rank": true,
+    "no_artificial_repeated_scan_grind": true,
+    "no_unrevealed_world_truth_or_classified_data": true,
+    "preserve_F06_sensor_menu_families": true,
+    "operational_results_shared_for_NPC_and_player": true,
+    "readiness_does_not_certify_implementation": true
+  },
+  "science_experience_accreditation_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "authoritative_evidence_model_ref": "sistemas/gameplay/careers/starfleet_service/professional_evidence_model.json",
+    "career_rules_ref": "sistemas/gameplay/careers/starfleet_service/career_progression_rules.json",
+    "dossier_evidence_types": [
+      "operational_event_log",
+      "service_record",
+      "qualification_history",
+      "mission_debrief",
+      "formal_report",
+      "supervisor_observation"
+    ],
+    "all_evidence_types_required": false,
+    "evaluation_by_competent_supervisor_or_authorized_evaluator": true,
+    "professional_dimensions": [
+      "interpret_evidence_and_distinguish_hypothesis_from_fact",
+      "evaluate_risk_uncertainty_and_scientific_alternatives",
+      "communicate_professional_advice_and_collaborate_in_operations"
+    ],
+    "relevant_experience_examples": [
+      "starship_scientific_duties",
+      "space_exploration_or_anomaly_investigation",
+      "research_with_demonstrated_operational_responsibility",
+      "supervised_scientific_watch_or_equivalent_professional_work"
+    ],
+    "required_specific_previous_post": "NONE",
+    "requires_prior_sensors_post": false,
+    "fixed_minimum_service_years": null,
+    "fixed_minimum_mission_count": null,
+    "xp_point_threshold_required": false,
+    "every_science_curriculum_course_required": false,
+    "conceptual_assessment_outcomes_es": [
+      "apto",
+      "no apto",
+      "pendiente de evidencias"
+    ],
+    "favorable_outcome_required_for_ordinary_post": true,
+    "unverified_or_pending_evidence_blocks_ordinary_assignment": true,
+    "evaluation_records_professional_reason_and_evidence_refs": true,
+    "evaluation_does_not_confer_post_rank_command_or_unrelated_permissions": true,
+    "procedural_npc_prior_service_requires_persistent_coherent_authorized_history": true,
+    "ai_may_summarize_records_but_never_invent_service_events": true,
+    "no_favoritism_as_substitute_for_evidence": true,
+    "technical_outcome_ids_not_created": true,
+    "runtime_qualification_evaluation_implementation_pending": true
+  },
+  "engineering_experience_accreditation_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "authoritative_evidence_model_ref": "sistemas/gameplay/careers/starfleet_service/professional_evidence_model.json",
+    "career_rules_ref": "sistemas/gameplay/careers/starfleet_service/career_progression_rules.json",
+    "dossier_evidence_types": [
+      "operational_event_log",
+      "service_record",
+      "qualification_history",
+      "mission_debrief",
+      "formal_report",
+      "supervisor_observation"
+    ],
+    "all_evidence_types_required": false,
+    "evaluation_by_competent_supervisor_or_authorized_evaluator": true,
+    "professional_dimensions": [
+      "technical_execution",
+      "procedure",
+      "judgment",
+      "communication",
+      "teamwork",
+      "pressure_management",
+      "readiness_for_responsibility"
+    ],
+    "relevant_experience_examples": [
+      "documented_diagnosis_and_repair",
+      "supervised_engineering_watch",
+      "damage_control_or_equivalent_professional_work",
+      "propulsion_power_or_critical_systems_work"
+    ],
+    "required_specific_previous_post": "NONE",
+    "fixed_minimum_service_years": null,
+    "fixed_minimum_mission_count": null,
+    "xp_point_threshold_required": false,
+    "every_engineering_curriculum_course_required": false,
+    "actual_emergency_experience_required": false,
+    "conceptual_assessment_outcomes_es": [
+      "apto",
+      "no apto",
+      "pendiente de evidencias"
+    ],
+    "favorable_outcome_required_for_ordinary_post": true,
+    "unverified_or_pending_evidence_blocks_ordinary_assignment": true,
+    "evaluation_records_professional_reason_and_evidence_refs": true,
+    "evaluation_does_not_confer_post_rank_command_or_unrelated_permissions": true,
+    "procedural_npc_prior_service_requires_persistent_coherent_authorized_history": true,
+    "ai_may_summarize_records_but_never_invent_service_events": true,
+    "no_favoritism_as_substitute_for_evidence": true,
+    "technical_outcome_ids_not_created": true,
+    "runtime_qualification_evaluation_implementation_pending": true
+  },
+  "engineering_bridge_scope_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "engineering_bridge_station_id": "engineering_aux",
+    "bridge_engineering_focus": [
+      "technical_telemetry",
+      "damage_assessment",
+      "propulsion_and_power_generation_health",
+      "technical_limits_and_feasibility",
+      "authorized_remote_technical_actions",
+      "coordination_with_main_engineering"
+    ],
+    "ops_remains_authority_for": "mission_resource_priorities_and_power_allocations_within_delegated_scope",
+    "command_remains_authority_for": "higher_mission_risks_and_out_of_scope_priorities",
+    "main_engineering_retains": [
+      "hands_on_technical_work",
+      "department_team_management",
+      "maintenance_and_repairs_under_its_competence"
+    ],
+    "ordinary_post_does_not_confer_command_or_chief_engineer_role": true,
+    "technical_action_requires": "ACTUAL_CAPABILITY_PERMISSION_AND_VALID_AUTHORITY",
+    "engineering_station_contextually_critical": true,
+    "brief_ops_console_relief_requires": "ACTUAL_OPS_TECHNICAL_QUALIFICATION_AVAILABILITY_AND_AUTHORIZATION_NO_SECOND_IN_COMMAND",
+    "extended_absence": "REQUEST_AVAILABLE_QUALIFIED_REPLACEMENT_FROM_GENERAL_SERVICE_OR_OTHER_PERSONNEL_PER_SCHEDULED_WATCH"
+  },
+  "captain_personal_advisor_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "scope": "VALHALLA_SPECIFIC_NOT_GLOBAL_STARFLEET_ROLE_REDEFINITION",
+    "conceptual_role_es": "Consejero del Capitán",
+    "optional": true,
+    "max_simultaneous_appointed_personal_advisors": 1,
+    "minimum_rank_id": "commander",
+    "allowed_divisions": [
+      "command",
+      "operations",
+      "sciences"
+    ],
+    "personal_appointment_and_release_by_current_ship_captain": true,
+    "appointment_requires_valid_personnel_assignment_and_rank": true,
+    "agenda": "OWN_NON_ROTATING_AGENDA_NOT_3X3",
+    "counts_as_bridge_station": false,
+    "counts_within_rotating_staff_48": false,
+    "professional_purpose": [
+      "captain_trusted_independent_advice",
+      "challenge_decisions_with_reasoned_dissent",
+      "assess_alternatives_and_consequences_from_known_information",
+      "advice_on_any_subject_WITH_LIMITS_OF_REAL_KNOWLEDGE"
+    ],
+    "authority": "ADVISORY_AND_SCOPE_LIMITED_VERIFIABLE_DELEGATION_ONLY",
+    "no_automatic_ship_or_bridge_command": true,
+    "no_automatic_succession_or_first_officer_status": true,
+    "no_automatic_clinical_medical_or_mental_health_authority": true,
+    "no_automatic_access_to_private_or_classified_records": true,
+    "no_mandatory_agreement_or_compliance_as_relationship_trait": true,
+    "no_mandatory_substitute_when_absent": true,
+    "no_auto_appointment_for_new_captain": true,
+    "new_captain_must_explicitly_reappoint_for_role_to_continue": true,
+    "dismissal_does_not_change_rank_or_erase_identity_history_relationships": true,
+    "existing_global_counselor_id": "GENERIC_ROLE_LABEL_ONLY_NO_PROVEN_CLINICAL_APPOINTMENT; TECHNICAL_MAPPING_PENDING",
+    "technical_role_id": "PENDING_MAPPING_NO_NEW_ID_ASSUMED",
+    "implementation_refs": [
+      "F04_F05_S18",
+      "F11",
+      "S06",
+      "INV-10",
+      "CoreRPG"
+    ],
+    "runtime_implemented": false,
+    "no_second_medical_counselor_role_created_by_this_policy": true,
+    "riker_may_personally_decide_whether_to_appoint_or_leave_vacant": true,
+    "riker_appointment_independent_of_xo_or_player_before_player_captaincy": true,
+    "npc_autonomous_appointment_motivation_proposal": {
+      "status": "PROPOSED_DESIGN_NOT_APPROVED_AS_ALGORITHM_NOT_RUNTIME",
+      "principle": "DELIBERATIVE_CHARACTER_DECISION_NOT_RANDOM_SLOT_FILLING",
+      "uses_existing_context": [
+        "personality",
+        "memory",
+        "trust_relationships",
+        "experience",
+        "current_mission_context",
+        "qualified_real_candidates",
+        "actual_availability"
+      ],
+      "allows": [
+        "keep_vacant_indefinitely",
+        "postpone",
+        "consult_existing_officers",
+        "propose_appointment",
+        "appoint_eligible_officer",
+        "dismiss_existing_advisor_when_valid"
+      ],
+      "only_actual_knowledge_and_authorized_actions": true,
+      "no_fixed_probability_or_magic_need_threshold": true,
+      "no_forced_appointment": true,
+      "no_invented_candidate_or_relation": true,
+      "player_captain_retains_manual_choice": true,
+      "authority_checked_by": "CoreRPG_F04_F11_S18",
+      "implementation_ref": "CARGO_ESPECIAL_CONSEJERO.md §11 bis"
+    }
+  },
+  "first_officer_institutional_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "scope": "VALHALLA_SPECIFIC",
+    "position_id": "first_officer",
+    "ordinary_minimum_rank_id": "commander",
+    "ordinary_required_division_id": "command",
+    "actual_command_qualification_required": true,
+    "relevant_leadership_and_command_experience_f11_required": true,
+    "favorable_competent_assessment_required": true,
+    "formal_appointment_required": true,
+    "acting_from_rank_id": "lieutenant_commander",
+    "acting_requires_specific_valid_designation_qualification_and_succession": true,
+    "ordinary_post_does_not_equal_ops_watch_second": true,
+    "independent_non_rotating_agenda": true,
+    "counts_as_bridge_station": false,
+    "counts_in_48_rotating_staff": false,
+    "does_not_assume_bridge_watch_by_presence": true,
+    "bridge_watch_assumption_requires_valid_effective_handoff": true,
+    "does_not_automatically_grant_department_specialist_authority": true,
+    "named_initial_first_officer": {
+      "character_name": "Data",
+      "intended_rank_id": "commander",
+      "assignment_intent": "AUTHOR_APPROVED_DESIGN_NOT_LIVE_APPOINTMENT",
+      "reports_to_initial_ship_commanding_officer": "william_t_riker",
+      "historic_division_id": "operations",
+      "ordinary_requirement_division_id": "command",
+      "transfer_not_automatically_inferred": true,
+      "must_not_duplicate_ordinary_ops_station_holder": true,
+      "appointment_requires_ship_in_service_personnel_order_current_qualifications_and_fitness": true,
+      "not_automatically_retained_as_player_first_officer_without_valid_appointment": true,
+      "intended_division_id": "command",
+      "formal_division_transfer_required": true,
+      "division_exception_required": false,
+      "uniform_colour_es": "granate",
+      "uniform_division_id": "command",
+      "rank_insignia_design": "three_gold_pips",
+      "transfer_and_uniform_decision_status": "OWNER_DECISION_RATIFIED_BY_CONTROL_GENERAL_DESIGN_NOT_RUNTIME",
+      "historical_experience_preserved": true
+    },
+    "technical_qualification_ids": "PENDING_MAPPING_NO_NEW_CORE_IDS",
+    "runtime_implemented": false,
+    "functional_extension_ratified": {
+      "status": "DESIGN_APPROVED_NOT_RUNTIME",
+      "date": "2026-12-11",
+      "scope": [
+        "executive_authority",
+        "mission_execution_coordination",
+        "department_management",
+        "personnel_management_and_F11_evidence",
+        "lawful_discipline",
+        "watch_and_relief_coordination",
+        "away_team_planning",
+        "briefings_and_reporting",
+        "personal_schedule_and_life",
+        "emergency_and_institutional_succession"
+      ],
+      "does_not_override_captains_reserved_decisions": true,
+      "does_not_grant_unrelated_clinical_or_technical_authority": true,
+      "does_not_replace_rotating_command_watch_without_real_handoff": true,
+      "no_mandatory_away_team_accompaniment": true,
+      "core_authoritative_state_unchanged": true
+    }
+  },
+  "initial_valhalla_command_design_intent": {
+    "status": "AUTHOR_CHOICE_DOCUMENTARY_NOT_LIVE_ASSIGNMENT",
+    "ship_id": "uss_enterprise_ncc_1701_d",
+    "applies_to": "INITIAL_ACTUAL_SERVICE_OF_MODERNIZED_ENTERPRISE_D_ONLY",
+    "not_automatically_active_in_2383": true,
+    "ship_readiness_and_assignment_date_not_guaranteed": true,
+    "proposed_institutional_commanding_officer": {
+      "character_name": "William T. Riker",
+      "rank_id": "vice_admiral",
+      "position_id": "commanding_officer",
+      "captain_as_function_not_rank": true,
+      "vice_admiral_insignia_recommended": true,
+      "temporary_or_special_flag_officer_ship_assignment_requires_legitimate_starfleet_order": true,
+      "flag_command_narrative_justification": "EXPLICIT_REQUEST_BY_FLEET_ADMIRAL_JEAN_LUC_PICARD_FOR_PROJECT_VALHALLA",
+      "final_captain_role_review_pending": true,
+      "explicit_fleet_admiral_request_by": "Jean-Luc Picard",
+      "picard_rank_id": "fleet_admiral",
+      "picard_request_status": "OWNER_APPROVED_AUTHORIAL_LORE",
+      "captain_assignment_by_fleet_appointment_not_rank_reduction": true,
+      "command_role_title_es": "Capitán de la USS Enterprise NCC-1701-D",
+      "rank_remains": "vice_admiral",
+      "allowed_verbal_addresses_es": [
+        "Vicealmirante",
+        "Capitán"
+      ],
+      "allowed_verbal_addresses_do_not_change_rank_or_authority": true,
+      "vice_admiral_insignia_owner_approved": true,
+      "pip_count": 3,
+      "pip_color": "gold",
+      "common_pip_frame_color": "gold",
+      "frame_applies_to_three_pips_as_group": true,
+      "flag_officer_uniform_rank_preserved": true,
+      "pips_3d_asset_created": false,
+      "pips_3d_asset_spec_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/INSIGNIA_VICEALMIRANTE_RIKER.md"
+    },
+    "designated_initial_first_officer": {
+      "character_name": "Data",
+      "rank_id": "commander",
+      "position_id": "first_officer",
+      "intended_division_id": "command",
+      "formal_transfer_from_operations_required": true,
+      "uniform_colour_es": "granate",
+      "actual_division_eligibility_validation_pending": true,
+      "decision_status": "OWNER_DECISION_RATIFIED_BY_CONTROL_GENERAL_DESIGN_NOT_RUNTIME"
+    },
+    "later_player_captaincy_requires_separate_legitimate_transfer_and_no_two_concurrent_commanding_officers": true,
+    "named_initial_command_is_valid_until_player_succeeds_via_legitimate_handoff": true,
+    "counselor_selection_decision_by_initial_npc_captain": "RIKER_AUTONOMOUS_OPTIONAL_WITH_VALID_APPOINTMENT"
+  },
+  "institutional_second_officer_policy": {
+    "status": "DESIGN_APPROVED_NOT_RUNTIME",
+    "scope": "VALHALLA_SPECIFIC",
+    "institutional_position_id": "second_officer",
+    "institutional_command_priority": 3,
+    "post_based_assignment": true,
+    "linked_unique_department_head_position_id": "chief_security_officer",
+    "position_holder_source": "CURRENT_VALID_INCUMBENT_OF_CHIEF_SECURITY_OFFICER",
+    "automatic_eligibility_when_valid_chief_security_appointment_and_requirements_met": true,
+    "no_individual_selection_at_each_absence": true,
+    "required_actual_command_qualification": "command_qualified_AND_APPLICABLE_SHIP_COMMAND_AUTHORIZATION",
+    "professional_experience_and_fitness_required": true,
+    "real_assignment_validity_required": true,
+    "qualified_chief_has_second_officer_duties_and_responsibilities": true,
+    "unqualified_or_unavailable_chief_does_not_inherit_effective_command": true,
+    "no_instant_promotion_rank_change_or_unrelated_permission": true,
+    "no_separate_second_officer_npc_or_new_console_created": true,
+    "security_head_remains_department_lead": true,
+    "security_head_on_bridge_tactical_console_only_if_qualified_available_and_appointed": true,
+    "security_coverage_required_if_department_head_assumes_command": true,
+    "institutional_succession_order": [
+      "commanding_officer",
+      "first_officer",
+      "second_officer",
+      "designated_qualified_successor"
+    ],
+    "fallback_if_unqualified_absent_incapacitated_or_conflict": "EXISTING_DESIGNATED_QUALIFIED_SUCCESSOR_PER_F04",
+    "no_ops_watch_holder_automatic_third_in_command": true,
+    "no_console_technical_relief_authority_change": true,
+    "bridge_command_assumption_requires_valid_orders_authority_verification_and_effective_handoff": true,
+    "personnel_change_rechecks_second_officer_eligibility": true,
+    "implementation_ref": "mundo/lore/federation/starfleet/command_structure/succession_rules.json",
+    "runtime_implemented": false
+  },
+  "captain_role_special_assignment_policy": {
+    "status": "OWNER_DECISIONS_APPROVED_DESIGN_NOT_FULL_CAPTAIN_ROLE_APPROVAL_NOT_RUNTIME",
+    "ship_id": "uss_enterprise_ncc_1701_d",
+    "initial_commanding_officer": "william_t_riker",
+    "current_rank_id": "vice_admiral",
+    "appointment_request_by": "Jean-Luc Picard",
+    "requesting_rank_id": "fleet_admiral",
+    "appointment_reason": "PROJECT_VALHALLA_SPECIAL_CAPTAINCY",
+    "captain_job_and_rank_are_separate": true,
+    "allowed_forms_of_address_es": [
+      "Vicealmirante",
+      "Capitán"
+    ],
+    "retains_flag_rank_and_uniform": true,
+    "vice_admiral_pips": {
+      "count": 3,
+      "material": "gold",
+      "common_frame": "gold",
+      "status": "REQUIRED_ASSET_NOT_CREATED",
+      "spec": "INSIGNIA_VICEALMIRANTE_RIKER.md"
+    },
+    "may_independently_appoint_personal_counselor_per_approved_rules": true,
+    "player_takes_over_only_after_valid_command_transfer": true,
+    "ship_not_active_in_2383_by_default": true,
+    "general_captain_professional_role_still_under_review": true,
+    "runtime_implemented": false
+  },
+  "bridge_arrival_and_temporary_command_protocol": {
+    "status": "OWNER_APPROVED_DESIGN_PENDING_CONTROL_GENERAL_REVIEW_NOT_RUNTIME",
+    "scope": "VALHALLA_BRIDGE_AREA",
+    "design_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/PROTOCOLO_ENTRADA_Y_RELEVO_PUENTE.md",
+    "announcements": {
+      "captain_es": "¡Capitán en el puente!",
+      "first_officer_es": "¡Primer oficial en el puente!",
+      "trigger": "EXTERIOR_TO_OPERATIONAL_BRIDGE_AREA_ENTRY",
+      "captains_private_office_is_internal_to_bridge_area": true,
+      "internal_office_to_bridge_room_has_no_announcement": true,
+      "bridge_room_to_internal_office_has_no_announcement": true,
+      "ceremonial_announcement_alone_never_transfers_command": true,
+      "no_repetitions_for_same_presence": true
+    },
+    "operational_command": {
+      "institutional_command_is_independent_of_watch_command": true,
+      "command_take_requires_explicit_order_and_verified_effective_handoff": true,
+      "command_take_illustrative_es": "Tomo el mando de la nave, señor Rodríguez",
+      "command_return_illustrative_es": "El puente es suyo, señor Rodríguez",
+      "captain_retires_to_attached_office_with_current_watch_command": false,
+      "captain_must_return_watch_command_before_retiring_to_office_if_holding_it": true,
+      "no_return_needed_if_captain_was_never_effective_watch_command_holder": true,
+      "watch_officer_retains_effective_bridge_command_while_captain_works_in_private_office": true,
+      "return_from_private_office_never_reassumes_watch_command_automatically": true,
+      "former_watch_officer_stays_available_after_valid_handoff": true,
+      "reassignment_requires_real_qualified_current_watch_officer": true,
+      "authentication_and_handoff_ref": "sistemas/gameplay/chain_of_command/VERIFICACION_Y_RELEVO_DE_AUTORIDAD_2026-12-10.md",
+      "no_unattended_bridge": true
+    },
+    "unresolved_implementation_details": [
+      "announcement_when_approaching_bridge_from_independent_private_office_external_entry",
+      "announcement_suppression_during_emergency",
+      "voice_and_animation_handling",
+      "aborted_or_failed_handoff"
+    ]
+  },
+  "bridge_design_closure": {
+    "status": "CLOSED_IN_DESIGN_NOT_RUNTIME",
+    "date": "2026-12-11",
+    "approval_authority": "OWNER",
+    "scope": "USS Enterprise NCC-1701-D Valhalla operational main bridge",
+    "closure_document": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/CIERRE_DISENO_PUENTE_VALHALLA_2026-12-11.md",
+    "approved_stations": 8,
+    "ordinary_rotating_staff": 48,
+    "approved_station_ids": [
+      "commanding_officer",
+      "ops",
+      "conn",
+      "tactical",
+      "communications",
+      "sensors",
+      "science",
+      "engineering_aux"
+    ],
+    "watch_cycle_unchanged": true,
+    "ceremonial_and_effective_command_protocol_approved": true,
+    "captains_attached_office_part_of_bridge_ceremonial_area": true,
+    "daily_captain_office_work_does_not_transfer_watch_command": true,
+    "bridge_command_is_independent_of_institutional_captaincy": true,
+    "one_effective_watch_command_holder": true,
+    "technical_followup_not_design_reopening": [
+      "CoreRPG authority_and_handoff_integration",
+      "F04_F05_F11_S18_qualification_mapping",
+      "HOST_UE_scene_animations_and_voice",
+      "bridge_access_and_attached_office_geometry",
+      "runtime_and_visual_qa"
+    ],
+    "outside_closure": [
+      "S05_remaining_departments",
+      "security_department_design",
+      "main_engineering_department",
+      "full_captain_institutional_role_ratification",
+      "entire_PR_274_merge"
+    ],
+    "implementation_certified": false
+  }
+}
