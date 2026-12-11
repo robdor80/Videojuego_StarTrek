@@ -1,0 +1,53 @@
+# S05 — Orden de Control Maestro: desarrollo de la división de Operaciones
+
+**Fecha:** 11/12/2026. **Estado:** orden documental autorizada por el propietario; vigente para S05, PR #274. **Ámbito:** Enterprise-D modernizada (Valhalla). No constituye implementación ni aprobación anticipada de las propuestas de cada departamento.
+
+## 1. Objetivo y organización aprobada
+
+Completar de manera secuencial, coherente y proporcionada el diseño profesional, organizativo y funcional de los cinco departamentos de Operaciones. Cada departamento tendrá un responsable que dirige su servicio, personal y funcionamiento, recibe órdenes y rinde cuentas al jefe de Operaciones (el Jefe de Ingeniería, comandante obligatorio), quien responde directamente ante el capitán. El Primer Oficial es jefe de Mando y conserva coordinación ejecutiva transversal; no es intermediario orgánico obligatorio. Ciencias tendrá jefe propio, a desarrollar posteriormente. Mantener autoridad orgánica separada de autoridad profesional, mando de guardia y sucesión institucional.
+
+Referencias: [Jefe de Ingeniería](./CARGO_ESPECIAL_JEFE_INGENIERIA.md), [Primer Oficial](./CARGO_ESPECIAL_PRIMER_OFICIAL.md), [once puestos de Ingeniería](./INGENIERIA_PRINCIPAL_PUESTOS_DE_GUARDIA.md), [turnos](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md), [cierre del puente](./CIERRE_DISENO_PUENTE_VALHALLA_2026-12-11.md), [catálogo de divisiones](../../../mundo/lore/federation/starfleet/departments/divisions_and_departments.json).
+
+## 2. Secuencia obligatoria de trabajo
+
+| Orden | Departamento | Profundidad orientativa | Alcance de partida |
+|---|---|---|---|
+| 1 | Ingeniería | Muy alta | Completar lo ya iniciado: mantenimiento preventivo/correctivo, equipos móviles, daños, especialistas, talleres, cobertura adicional, ayudantes solo si se justifican y plantilla completa. |
+| 2 | Gestión de Operaciones | Media-alta | Coordinación de recursos, logística, suministros, servicios, necesidades y disponibilidad. Delimitar gestión orgánica frente a OPS del puente, Ingeniería y otros servicios. |
+| 3 | Seguridad | Muy alta | Protección, vigilancia, patrullas, accesos, incidentes, detenciones, equipos de intervención e instalaciones útiles. Conservar al Jefe de Seguridad como Segundo Oficial institucional habilitado. |
+| 4 | Táctica | Alta | Preparación táctica, disponibilidad de armamento/defensas, formación y apoyo al combate; delimitar Seguridad, Ingeniería y mando del puente. |
+| 5 | Comunicaciones | Media | Comunicaciones internas y externas, subespacio, disponibilidad, incidencias y emergencias; determinar si necesita dependencias auxiliares o si bastan capacidades existentes. |
+
+Los ejemplos son ámbitos para estudiar, no nuevas plazas, edificios, funciones ni instalaciones automáticamente aprobados. No confundir departamentos con puestos de guardia del puente. **Trabajo en serie: terminar el diseño de Ingeniería antes de abrir Gestión de Operaciones, y así sucesivamente.** No iniciar Ciencias o Mando departamental hasta cerrar el diseño de Operaciones y recibir instrucción de Control Maestro.
+
+## 3. Contenido mínimo de cada expediente
+
+1. Responsable: cargo, rango propuesto, cualificaciones, experiencia, nombramiento, superior y suplencia; justificar si una responsabilidad puede acumularse sin duplicar plazas.
+2. Responsabilidades profesionales, objetivos y servicios que presta; separar trabajo habitual, incidencias y emergencias.
+3. Autoridad, autonomía, órdenes, decisiones reservadas, informes y límites frente a otros cargos/departamentos.
+4. Instalaciones: existentes, necesarias, compartidas, jugables o solo simuladas; distinguir evidencia de propuestas y contrastar modelos cuando proceda.
+5. Dotación: justificar personas por función y por guardia, personal no rotatorio y refuerzos; subtotal único por departamento y justificación de necesidades.
+6. Turnos, criticidad, cobertura, relevos, cualificación cruzada efectiva, ausencias, descanso, Servicio General y contingencias. Aplicar 3×3 donde corresponda sin imponerlo a toda agenda.
+7. Puestos y especialidades: rango, cualificación, función, movilidad y actividad ordinaria; referencias a tareas y procedimientos sin simular todavía la ejecución física.
+8. Relaciones y coordinación con el jefe de Operaciones, puente, otros departamentos, recursos y sistemas existentes; evitar solapamientos, reconocer límites y escalar conflictos.
+
+Añadir al expediente: fuentes del repositorio y contratos reutilizados, decisiones ya aprobadas, propuestas pendientes de ratificar, riesgos, dependencias técnicas y recuento conciliado. No fabricar cualificaciones, capacidades, evidencias ni datos canónicos. No duplicar personal de puente, especialistas compartidos o responsables con doble cargo.
+
+## 4. Proporcionalidad y jugabilidad
+
+La profundidad depende de la relevancia jugable, la complejidad real, la presencia en escenarios y las necesidades de simulación. Ingeniería y Seguridad requieren especial detalle; Táctica debe cubrir preparación y combate; Gestión de Operaciones debe justificar su organización y logística; Comunicaciones puede ser más compacta si cumple sus funciones con recursos existentes. No construir salas ni generar NPC para rellenar pantallas u organigramas. Distinguir cobertura efectiva de ocupación física permanente y no exigir que todos sean visibles a la vez. No copiar mecánicamente 11 por guardia a otros departamentos. Proponer únicamente puestos e instalaciones con una función real; evaluar si servicios pueden compartir recursos o funcionar lógicamente fuera de escena.
+
+## 5. Método de entrega y aprobación
+
+- S05 desarrolla un departamento a la vez, reutilizando lo ya aprobado y trabajando por apartados manejables (responsable, dotación, puestos, etc.).
+- Cada entrega se incorpora a la **misma PR #274**, con ficha propia, descripción actualizada, CONTROL S05 y CONTROL_MAESTRO cuando proceda. Elevar a Control Maestro General para análisis y al propietario para las decisiones que requieran su aprobación.
+- Resolver observaciones, registrar dictámenes y decisiones expresas, distinguir diseño de implementación. No pasar al siguiente departamento sin cierre documental del anterior ratificado por Control Maestro/propietario según corresponda. Si falta evidencia geométrica o técnica, registrarla como bloqueo independiente con alcance y comprobar si permite cierre de diseño condicionado; no simular aceptación visual.
+- Al finalizar los cinco, conciliar el organigrama, competencias, plantilla total de Operaciones, turnos y coberturas sin dobles recuentos; presentar informe y propuesta de cierre de la división. No cerrar S05 global por ese solo hito.
+
+## 6. Punto de partida y límites
+
+Ingeniería: 7 sala + 4 reactor = 11 por guardia; seis turnos = 66 rotatorios + 1 jefe fuera de guardia = 67. Seis ingenieros de puente ya incluidos en 48; 73 es subtotal identificado de especialidad, no plantilla final. Once destinos con dictamen favorable, puesto 09 mínimo teniente ratificado, jefe comandante y responsabilidad divisional ratificados. Completar personal adicional antes de pasar a Gestión de Operaciones. No reabrir decisiones aprobadas sin causa justificada. Puente cerrado en diseño (8/48); CAPITÁN conserva su expediente independiente.
+
+S05 define contenido específico de Star Trek. UD-03.06 I2 desarrollará actividades, procedimientos y rutinas ejecutables; I3, organización, autoridad, cualificaciones, turnos, relevos y desempeño; HOST/Unreal representarán acciones, recorridos y animaciones. No introducir motores paralelos, ni fijar prematuramente coordenadas/animaciones, ni ejecutar implementaciones en esta orden. Mantener prioridad de rutinas detalladas, justificadas y variables, independientes de presencia del jugador.
+
+**Condiciones:** trabajo documental con ChatGPT, sin Codex ni MSI para esta orden; comprobaciones que requieran estos recursos se registran para después. No modificar CoreRPG ni contratos runtime, no fusionar PR #274 por esta orden, no certificar pruebas funcionales. El orden, las profundidades y los mínimos anteriores constituyen la guía de trabajo vigente.
