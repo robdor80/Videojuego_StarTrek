@@ -1,6 +1,6 @@
 # S05 — Ingeniería Principal: once puestos de guardia (7 sala + 4 reactor)
 
-**Fecha:** 11/12/2026. **Estado:** desarrollo funcional remitido por el propietario para análisis de Control General. Dotación 11 por guardia + jefe aparte ya aprobada en diseño por el propietario; rangos, especializaciones, autoridad y relevos de esta ficha son propuestas pendientes de dictamen. No implementado.
+**Fecha:** 11/12/2026. **Estado:** dictamen favorable de Control Maestro General sobre los once puestos; dotación 11 por guardia + jefe aparte y ajuste del rango mínimo del puesto 09 a teniente aprobados expresamente por el propietario el 11/12/2026. Relevos sujetos a habilitación efectiva y cobertura. No implementado.
 **Ámbito:** USS Enterprise NCC-1701-D modernizada (Valhalla, Galaxy Refit A2).
 **Base:** [dotación aprobada](./INGENIERIA_PRINCIPAL_COBERTURA_PRESENCIAL.md), [cuadrante 3×3](./ORGANIZACION_TURNOS_Y_SERVICIO_GENERAL.md), [Ingeniería del puente](./PUESTO_08_INGENIERIA.md), [OPS](./PUESTO_02_OPS.md), [cierre de puente](./CIERRE_DISENO_PUENTE_VALHALLA_2026-12-11.md).
 
@@ -21,13 +21,13 @@ Todos los destinos propuestos son de división Operaciones, especialidad Ingenie
 | 07 | Propulsión de impulso | Teniente júnior | 1 | 6 |
 | | **Subtotal sala** | | **7** | **42** |
 | 08 | Reactor — alimentación de materia | Alférez | 1 | 6 |
-| 09 | Reactor — reacción y contención | Teniente júnior | 1 | 6 |
+| 09 | Reactor — reacción y contención | Teniente | 1 | 6 |
 | 10 | Reactor — alimentación de antimateria | Alférez | 1 | 6 |
 | 11 | Reactor — transferencia energética | Alférez | 1 | 6 |
 | | **Subtotal reactor** | | **4** | **24** |
 | | **TOTAL ROTATORIO** | | **11** | **66** |
 
-Si todos ostentaran la graduación mínima: 1 teniente comandante, 2 tenientes, 3 tenientes júnior y 5 alféreces por turno (6, 12, 18 y 30 respectivamente en los seis turnos). No son cuotas de rango definitivo.
+Si todos ostentaran la graduación mínima: 1 teniente comandante, 3 tenientes, 2 tenientes júnior y 5 alféreces por turno (6, 18, 12 y 30 respectivamente en los seis turnos). No son cuotas de rango definitivo.
 
 ## 2. Sala de Ingeniería Principal — siete puestos
 
@@ -69,7 +69,7 @@ Mínimo propuesto alférez. Cualificación en alimentación de materia/deuterio 
 
 ### 09 — Reacción y contención
 
-Mínimo propuesto teniente júnior. Cualificación específica avanzada de reactor y contención, experiencia operativa acreditada y evaluación favorable. Supervisa estabilidad de reacción materia-antimateria, cámara, dilitio, contención, alarmas y parámetros críticos dentro del modelo ficticio disponible. Coordina localmente a 08/10/11 cuando proceda, bajo 06 y mando departamental 01. Evalúa incidencias, comunica riesgos sin demora, solicita apoyo y ejecuta respuestas técnicas autorizadas conforme a protecciones y protocolos. No crea una jefatura separada, no tiene mando de nave ni facultad ilimitada para anular salvaguardas.
+Mínimo **teniente, aprobado expresamente por el propietario**. Cualificación específica avanzada de reactor y contención, experiencia operativa acreditada y evaluación favorable. Supervisa estabilidad de reacción materia-antimateria, cámara, dilitio, contención, alarmas y parámetros críticos dentro del modelo ficticio disponible. Coordina localmente a 08/10/11 cuando proceda, bajo 06 y mando departamental 01. Evalúa incidencias, comunica riesgos sin demora, solicita apoyo y ejecuta respuestas técnicas autorizadas conforme a protecciones y protocolos. No crea una jefatura separada, no tiene mando de nave ni facultad ilimitada para anular salvaguardas.
 
 ### 10 — Alimentación de antimateria
 
@@ -134,8 +134,8 @@ Si no hay relevo interno válido, solicitar profesional real cualificado de Serv
 
 No equivale a plantilla completa de Ingeniería. No duplicar ingenieros del puente al totalizar nave. No trasladar automáticamente perfil histórico F04 de 405 plazas. Se mantiene puente cerrado 8/48 y cuadrante 3×3.
 
-## 8. Solicitud a Control Maestro General y siguientes pasos
+## 8. Dictamen de Control Maestro General y siguientes pasos
 
-Validar las once funciones, mínimos de rango, requisitos profesionales, fronteras 01/06/09, relevos, autonomía y coordinación. La dotación 7+4 y jefe ya está decidida por el propietario; no reabrirla sin causa y decisión expresa. Son propuestas específicas pendientes de validación los rangos, reparto funcional del reactor, experiencia exigida a ciertos destinos, posibles relevos y asignación de los once como oficiales. No se ha inspeccionado geometría, accesibilidad ni consolas reales; la altura histórica del reactor no acredita cuatro cubiertas. No fijar niveles definitivos, recorridos, animaciones ni mapeos técnicos sin evidencia. La ejecución concreta de tareas, desplazamientos, interacción con consolas y comportamiento físico se desarrollará en la fase correspondiente (UD-03.06 I2), reutilizando CoreRPG, HOST y Unreal; no se certifica aquí.
+Dictamen favorable de Control Maestro General para las once funciones, requisitos profesionales, fronteras 01/06/09, relevos, autonomía y coordinación. El propietario aprueba el ajuste del puesto 09 de teniente júnior a teniente; se mantienen los demás mínimos. La dotación 7+4 y jefe ya está decidida por el propietario; no reabrirla sin causa y decisión expresa. El reparto funcional, los restantes rangos y la asignación de los once como oficiales reciben dictamen favorable de diseño. En implementación se comprobarán cualificaciones, experiencia, cobertura efectiva y relevos; no se presume capacidad de sustitución por el mero destino. No se ha inspeccionado geometría, accesibilidad ni consolas reales; la altura histórica del reactor no acredita cuatro cubiertas. No fijar niveles definitivos, recorridos, animaciones ni mapeos técnicos sin evidencia. La ejecución concreta de tareas, desplazamientos, interacción con consolas y comportamiento físico se desarrollará en la fase correspondiente (UD-03.06 I2), reutilizando CoreRPG, HOST y Unreal; no se certifica aquí.
 
-**Siguiente apartado, tras dictamen: JEFE DE INGENIERÍA**, rango, autoridad, responsabilidades, despacho y agenda. Después estudiar ayudantes, equipos móviles, especialistas y Servicio General, con límites frente a Control de daños/mantenimiento. Sin Codex, MSI, implementación, pruebas runtime ni fusión de PR.
+**Siguiente apartado: JEFE DE INGENIERÍA**, rango, autoridad, responsabilidades, despacho y agenda. Después estudiar ayudantes, equipos móviles, especialistas y Servicio General, con límites frente a Control de daños/mantenimiento. Sin Codex, MSI, implementación, pruebas runtime ni fusión de PR.
