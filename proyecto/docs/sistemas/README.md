@@ -1,8 +1,8 @@
-# Sistemas S01–S21 — catálogo conceptual vigente (S01–S19 formalizados; S20 y S21 añadidos posteriormente)
+# Sistemas S01–S22 — catálogo conceptual vigente (S01–S19 formalizados; S20–S22 añadidos posteriormente)
 
-**Base histórica:** 19-11-2026 · **Catálogo ampliado:** 09-12-2026 · **Ámbito:** exclusivamente SISTEMAS · **Estado:** revisión y ampliación conceptual, sin implementación nueva.
+**Base histórica:** 19-11-2026 · **Catálogo ampliado:** 12-12-2026 · **Ámbito:** exclusivamente SISTEMAS · **Estado:** revisión y ampliación conceptual, sin implementación nueva.
 
-Este directorio es la **entrada de referencia** para los sistemas funcionales del videojuego Star Trek RPG: S01–S19 formalizados en la auditoría histórica, S20 aprobado el 20/11 y S21 incorporado conceptualmente el 09/12/2026. Consolida la auditoría [AUDITORIA_SISTEMAS_S01_S19_2026-11-19](../auditorias/AUDITORIA_SISTEMAS_S01_S19_2026-11-19.md) (PR #172, fusionada), sin reescribir decisiones históricas, Lore, Planificación 1, Planificación 2, HOST, CoreRPG ni código UE5.
+Este directorio es la **entrada de referencia** para los sistemas funcionales del videojuego Star Trek RPG: S01–S19 formalizados en la auditoría histórica, S20 aprobado el 20/11 y S21 incorporado conceptualmente el 09/12/2026 y S22 por orden de Control General Maestro el 12/12/2026. Consolida la auditoría [AUDITORIA_SISTEMAS_S01_S19_2026-11-19](../auditorias/AUDITORIA_SISTEMAS_S01_S19_2026-11-19.md) (PR #172, fusionada), sin reescribir decisiones históricas, Lore, Planificación 1, Planificación 2, HOST, CoreRPG ni código UE5.
 
 ## Documentos
 
@@ -97,3 +97,8 @@ La estrategia vigente sustituye la creación de voces originales por un casting 
 Por decisión autoral se incorpora [**S21 — Generación procedural de nombres e identidad onomástica de NPC**](S21_GENERACION_PROCEDURAL_NOMBRES_NPC_2026-12-09.md) como sistema **conceptualmente aprobado**. La composición de especies y la distribución de nacionalidades de cada nave se definirán con el propietario; los ejemplos de la ficha no son porcentajes ni nombres definitivos. Se preserva la separación entre nacionalidad española y los países latinoamericanos, así como entre EE. UU., Reino Unido, Australia y Canadá. Para especies extraterrestres se definen perfiles dependientes de especie/planeta, empezando por la propuesta vulcana de nombre simple o prefijo con apóstrofo.
 
 **Madurez S21: SOLO DISEÑO.** Las bibliotecas masivas, los pesos, el contrato de producción, CoreRPG, HOST, Unreal, pruebas y aceptación están pendientes. CoreRPG conservará la autoridad sobre la identidad persistente y podrá ofrecer el mecanismo reutilizable a otros juegos; los datos culturales específicos serán del paquete Star Trek. No se altera la auditoría histórica S01–S19 ni el alcance de S20, ni se abre una fase funcional nueva por esta incorporación documental.
+
+
+## Ampliación posterior — S22 (12-12-2026)
+
+Por orden expresa de Control General Maestro se incorpora [**S22 — Legislación, régimen disciplinario y justicia**](S22_LEGISLACION_REGIMEN_DISCIPLINARIO_JUSTICIA_2026-12-12.md) al catálogo, con **22 sistemas conceptuales**, sin renumerar ni reabrir los anteriores. Diseño de Alto Mando y aplicación funcional de LEG-01–06 remitido para evaluación independiente; no ratificación de la propuesta, integración ni implementación. [Control S22](../../../sistemas/catalogo_sistemas/S22_Legislacion_Disciplina_Justicia/CONTROL.md). LORE #320 y S05 #288 se conservan; F04/F11 y CoreRPG retienen sus responsabilidades. La planificación técnica será posterior.

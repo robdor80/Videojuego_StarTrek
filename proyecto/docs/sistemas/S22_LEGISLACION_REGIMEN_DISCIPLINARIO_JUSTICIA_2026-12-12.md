@@ -1,0 +1,28 @@
+# S22 — Legislación, régimen disciplinario y justicia
+
+**Alta conceptual ordenada por Control General Maestro, 12/12/2026.** Propuesta funcional para evaluación; sin autorización de implementación, sin nueva legislación, sin ratificación propia. S22 es parte de Star Trek Legends, no simulador judicial independiente. El Alto Mando da una contraparte institucional persistente al capitán, a otros mandos y a toda la carrera del jugador.
+
+## 1. Propósito y límites
+
+LORE define las normas LEG-01–06; S22 define cómo aplicarlas y cómo representar decisiones institucionales externas. CoreRPG valida, decide y conserva hechos y efectos; F04/F05/F11 y los dominios existentes retienen sus competencias. S22 no crea un WorldState, motor de NPC, motor de carrera, motor de órdenes, almacén de pruebas, scheduler, inventario, permisos, diálogos ni segundo expediente profesional. Una decisión de un almirante es una acción institucional de un NPC autorizado, no texto libre de IA ni privilegio del HOST. La existencia de una norma no implica que todo acto físicamente posible deba bloquearse: preservar la distinción de F04-P04 entre límites no anulables, autoridad, aptitud y transgresión jugable con consecuencias.
+
+**Incluye:** organización de Alto Mando, canal de solicitudes y decisiones; aplicación de normas, disciplina, remisión judicial, medidas provisionales, garantías, recurso y cierre; coordinación de efectos con carrera, mando y acceso; proyecciones de conocimiento por actor. **Excluye:** nuevo código penal, jurisdicción civil universal, edificios/tribunales 3D obligatorios, personal administrativo simulado, nuevas plazas a bordo, legislación inventada, fijación de contratos/APIs, planificación de implementación.
+
+## 2. Fuentes de partida y precedencia
+
+- [PR #320 — LEG-01–06](https://github.com/robdor80/Videojuego_StarTrek/pull/320), HEAD 50f0ac468d6927ee4c68af56a861bb903374067d: seis bloques y control recuperados. Entrega documental pendiente de ratificación final según descripción y CONTROL_LEG. No asumir vigencia definitiva ni fusionar. Esta propuesta queda condicionada al texto finalmente ratificado.
+- [PR #288 — SEG-01–04](https://github.com/robdor80/Videojuego_StarTrek/pull/288), HEAD a7252da4a8418300b8458f0df5971be07edc6045; [dictamen SEG-03/04](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7649659695). Seguridad 271 efectivos de diseño ratificado; unión parcial 824, no censo total ni suficiencia real. Brixon jefe de Seguridad/segundo oficial; investigación y custodia separadas de adjudicación. SEG-05–08 no se desarrollan aquí.
+- [F04](../roadmap/master/fases/F04/README.md), [F11](../roadmap/master/fases/F11/README.md), [matriz transversal](MATRIZ_TRANSVERSAL_Y_PENDIENTES_S01_S19_2026-11-19.md); F04 referencia probada, no UE5 jugable; F11 incremento nativo limitado. [Informe de integración y escenarios S22](../../../sistemas/catalogo_sistemas/S22_Legislacion_Disciplina_Justicia/DEPENDENCIAS_Y_ACEPTACION.md).
+- [Alto Mando y solicitudes](../../../sistemas/catalogo_sistemas/S22_Legislacion_Disciplina_Justicia/ALTO_MANDO_Y_SOLICITUDES.md), [aplicación LEG](../../../sistemas/catalogo_sistemas/S22_Legislacion_Disciplina_Justicia/APLICACION_LEG_Y_JUSTICIA.md) y [control operativo](../../../sistemas/catalogo_sistemas/S22_Legislacion_Disciplina_Justicia/CONTROL.md) contienen el diseño, sin duplicar la legislación.
+
+## 3. Modelo institucional resumido
+
+Cinco autoridades propuestas por el propietario: Picard máxima autoridad ejecutiva de Flota; Janeway operaciones y exploración; Rourke seguridad y defensa; T’Vaen ciencia y tecnología; Myers personal y carrera. Una función judicial independiente de la cadena ejecutiva decide asuntos reservados, con revisión por instancia distinta. No se asigna a Rourke el poder de juzgar ni a Picard de revocar sentencias. No se fijan nuevos grados, nombres, retratos o biografías; reutilizar los personajes LORE existentes y comprobar sus identidades antes de instanciarlos. La competencia depende de nombramiento, mandato, alcance, vigencia e imparcialidad, no de rango solamente.
+
+Los cinco almirantes existen lógicamente aunque el jugador no los vea; pueden recibir informes, resolver solicitudes, emitir órdenes válidas, delegar o ser sustituidos según estado real. Sus decisiones deben afectar al universo aun cuando el jugador no esté presente. LCARS, comunicaciones, texto y voz pueden representar la interacción, sin 3D permanente, ni llamada a IA para cada trámite.
+
+## 4. Criterio conceptual de aceptación
+
+La solicitud que excede al capitán tiene una autoridad identificable y un circuito con respuesta motivada; una negativa puede ser jugable sin convertirse en bloqueo arbitrario de la carrera. Un expediente distingue conocimiento de verdad, protección de sanción, investigación de juicio, decisión de ejecución; el resultado solo muta el mundo mediante el mecanismo autoritativo existente o futuro autorizado. Guardar/cargar, ausencia de escena, cambios de mando y revocaciones no duplican decisiones ni reinician plazos. Los criterios de comprobación futura están en la matriz S22. No se han ejecutado pruebas funcionales.
+
+**Estado:** alta conceptual ordenada; diseño propuesto entregado, pendiente de evaluación de Control General Maestro. Integración CoreRPG y Star Trek no acreditada. No se abre plan de implementación ni se modifican fases, contratos, workflows, código, S05 o LORE.
