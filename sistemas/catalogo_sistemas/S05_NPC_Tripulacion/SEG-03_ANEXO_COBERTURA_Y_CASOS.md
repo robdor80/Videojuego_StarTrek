@@ -129,3 +129,7 @@ Microcaso de carga: tres solicitudes ficticias de atención con necesidad de dos
 11. Pausas, bajas, vacaciones, licencias, medios, colas, demanda y tránsito para SEG-07.
 12. Core autoritativo, HOST/UE representación; no runtime certificado.
 13. SEG-04/05/06/07/08 no desarrollados ni dimensionados en este bloque.
+
+
+### Autorización del propietario para continuar — 12/12/2026
+El propietario da luz verde expresa a SEG-04 y ordena registrar en PR. Conforme secuencia, se interpreta como aceptación de SEG-03 para continuación: +48 rotatorios (8/guardia), Seguridad 211, parcial 764. No consta dictamen independiente posterior en comentarios #288 a la base 01021cc13ed2ad5baea7759111e0f71b14323086; dejar la conciliación a Control Maestro y conservar histórico 716. No certifica suficiencia ni runtime. [SEG-04](./SEG-04_INCIDENTES_INVESTIGACION_DETENCION_CUSTODIA.md) entregado para evaluación; SEG-05 no iniciado.
