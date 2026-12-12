@@ -1,10 +1,10 @@
 # S05 — Hoja de ruta del Departamento de Táctica, TAC-01–07
 
-12/12/2026 | Profundidad ALTA | Plan propuesto para ratificación junto con TAC-01. [Orden vinculante](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7653989851), [cierre Seguridad](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7653745399), base 80091da5048882572f8af93f0c2d98fd20c1da7b. Seguridad cerrada 484, unión parcial 1037. Táctica, cuarto departamento de Operaciones, no es otro motor de combate. Seis titulares TÁCTICA 04/08 ratificados dentro de 48 puente, no duplicarlos. Exclusivo #288, sin Codex/MSI, implementación, contratos, workflows, fusión, portal ni modificaciones de otros sistemas/PR. Cada bloque requiere dictamen y nueva autorización.
+12/12/2026 | Profundidad ALTA | Plan ratificado por Control Maestro. [Orden vinculante](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7653989851), [cierre Seguridad](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7653745399), base 80091da5048882572f8af93f0c2d98fd20c1da7b. Seguridad cerrada 484, unión parcial 1037. Táctica, cuarto departamento de Operaciones, no es otro motor de combate. Seis titulares TÁCTICA 04/08 ratificados dentro de 48 puente, no duplicarlos. Exclusivo #288, sin Codex/MSI, implementación, contratos, workflows, fusión, portal ni modificaciones de otros sistemas/PR. Cada bloque requiere dictamen y nueva autorización.
 
 | Bloque | Alcance | Estado |
 |---|---|---|
-| TAC-01 | Organización, autoridad y jefatura departamental | ENTREGADA, pendiente dictamen |
+| TAC-01 | Organización, autoridad y jefatura departamental | RATIFICADA Y CERRADA EN DISEÑO |
 | TAC-02 | Servicio operativo y cobertura de TÁCTICA, relevo y apoyo departamental | Pendiente |
 | TAC-03 | Disponibilidad profesional de defensas y sistemas tácticos, recursos y coordinación técnica | Pendiente |
 | TAC-04 | Evaluación de situación, alertas, misiones y coordinación de combate ficticio | Pendiente |
@@ -37,3 +37,7 @@ Consolidar organigrama, fichas, plazas únicas, rangos mínimos y reales confirm
 
 ## Restricciones transversales
 S05 personas, puestos, competencias, agendas; CoreRPG verdad y decisiones, S09 combate espacial, S18 identidad/accesos, S12 representación física/tránsito, S02 interacción LCARS, F04/F05/F11 autoridad/órdenes/carrera, LEG/S22 competencias y consecuencias; HOST/UE proyectan. No crear contratos ni controlador de sistemas nuevo. Alerta no equivale a fuego autorizado, contacto a hecho omnisciente, orden a capacidad material o resultado, rango a autoridad. ING repara/certifica estado, GDO aprovisiona, Seguridad protege interior, Táctica operación y preparación defensiva de nave, MANDO decisión legítima, PED dos comandantes propios. Preservar decisiones ratificadas. 
+
+
+### Ratificación formal TAC-01 — 12/12/2026
+[Acta del propietario y Control Maestro](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7654313482). **TAC-01 RATIFICADA Y CERRADA EN DISEÑO; hoja de ruta TAC-01–07 ratificada.** Auditoría favorable del HEAD `97c4f460155f6546e943cb73b7092019e03133cc` ([CI documental PASS](https://github.com/robdor80/Videojuego_StarTrek/actions/runs/48990920494)). A2 +1 Jefe Táctico, mínimo TC, SG/agenda propia, titular por asignar; interinidad formal desde T con competencia y origen protegido. Seis titulares TÁCTICA BR-T1-04…BR-T6-04, mínimo T, ya incluidos en puente. **7 plazas Táctica identificadas, unión parcial ratificada 1038 = 1037 + 1**; Seguridad 484 y puente 48 intactos. Se ratifican competencias, autoridad, formación lógica, vestuario y CSV final TAC-07; sin adjunto ni reservas nuevas. Cobertura plena y suficiencia pendientes TAC-02/06, instalaciones TAC-05, doce criterios futuros NOT_RUN. No implementación ni garantía efectiva. TAC-02 pendiente autorización específica. Esta resolución prevalece sobre estados históricos de propuesta o espera de dictamen, sin alterar sus evidencias. Solo #288; sin Codex/MSI, workflows, contratos, runtime, fusión ni modificación de otros sistemas o portal.
