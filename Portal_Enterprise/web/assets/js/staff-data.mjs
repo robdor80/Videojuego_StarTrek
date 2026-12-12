@@ -5,6 +5,7 @@ export const inventory=[{"num":1,"source":"https://github.com/robdor80/Videojueg
 export const sourceBase="https://github.com/robdor80/Videojuego_StarTrek/blob/76eac69d21b238a83c5a412a76ff3acc2c8a27e3/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/";
 export const people=[
  {personId:'riker',displayName:'William T. Riker',rank:'Vicealmirante',portraitUrl:'assets/portraits/william-riker.webp',assignmentIds:['cargo-capitan'],status:'Identidad aprobada en diseño; nombramiento efectivo pendiente'},
- {personId:'data',displayName:'Data',rank:'Comandante',portraitUrl:'assets/portraits/data.webp',assignmentIds:['cargo-primer-oficial','alias-data'],status:'Identidad aprobada en diseño; nombramiento efectivo pendiente'}
+ {personId:'data',displayName:'Data',rank:'Comandante',portraitUrl:'assets/portraits/data.webp',assignmentIds:['cargo-primer-oficial','alias-data'],status:'Identidad aprobada en diseño; nombramiento efectivo pendiente'},
+ {personId:'brixon',displayName:'Charles Brixon',rank:'Comandante',portraitUrl:'assets/portraits/security-chief.webp',assignmentIds:['JEFE','cargo-segundo-oficial'],status:'Identidad confirmada'}
 ];
 export const assignments={}; // Future slotId -> personId; a single person record for all views.
