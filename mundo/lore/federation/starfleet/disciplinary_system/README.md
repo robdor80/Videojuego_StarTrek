@@ -1,73 +1,8 @@
-# Sistema disciplinario
-
-## Principio
-
-Starfleet posee procedimientos disciplinarios y judiciales.
-
-El proyecto no crea una tabla rígida de "falta X = castigo Y" cuando el canon no establece una equivalencia universal.
-
-La gravedad depende de:
-- conducta,
-- intención,
-- consecuencias,
-- órdenes desobedecidas,
-- daños causados,
-- antecedentes,
-- circunstancias de misión,
-- autoridad competente.
-
-## Medidas documentadas
-
-El modelo admite, entre otras:
-- advertencia o corrección,
-- anotación negativa,
-- restricción o confinamiento,
-- reprimenda formal,
-- retirada de un puesto,
-- traslado disciplinario,
-- descenso de rango,
-- arresto/confinamiento en brig,
-- consejo de guerra,
-- pérdida de rango o comisión cuando corresponda.
-
-## Reprimenda formal
-
-Una reprimenda puede quedar en el expediente permanente y afectar:
-- ascensos,
-- destinos,
-- oportunidades de mando.
-
-## Descenso
-
-Una sanción puede reducir el rango.
-
-Ejemplo canónico retenido:
-Tom Paris fue degradado a Alférez y confinado tras desobedecer órdenes durante la misión moneana.
-
-## Consejo de guerra
-
-Las infracciones graves pueden pasar a procedimiento formal.
-
-TOS muestra a Kirk sometido a consejo de guerra por acusaciones de negligencia criminal.
-
-## Autoridad y debido proceso
-
-No toda desobediencia provoca consejo de guerra.
-
-El sistema debe distinguir:
-- corrección del superior,
-- disciplina administrativa,
-- sanción del mando,
-- procedimiento judicial.
-
-## IA
-
-Un capitán controlado por IA no podrá castigar arbitrariamente sin:
-- una conducta registrada,
-- autoridad para imponer la medida,
-- conocimiento de los hechos disponible para ese NPC,
-- coherencia con reglamentos y precedentes.
-
-## Gameplay
-
-La disciplina genera consecuencias persistentes en el expediente y puede alterar una carrera sin convertir necesariamente la partida en "game over".
+# Sistema disciplinario de Flota Estelar
+## Estado normativo
+PR #320, 12/12/2026: desarrollo documental LEG-01–06 completo para ratificación final conjunta. [Plan definitivo](HOJA_RUTA_LEGISLACION_FLOTA_ESTELAR.md) · [Control y entregables](CONTROL_LEG.md). Las reglas sustantivas, ejemplos y límites están en los seis capítulos; no se declara implementación.
+## Modelo previo conservado
+Starfleet posee procedimientos disciplinarios y judiciales. No existe tabla rígida falta→castigo: gravedad depende de conducta, intención, consecuencias, órdenes, daños, antecedentes, misión y autoridad. El [catálogo histórico](discipline_model.json) v0.1.1 contiene advertencia/corrección, anotación negativa, restricción, reprimenda formal, retirada de puesto, traslado disciplinario, descenso de rango, confinamiento, consejo de guerra y pérdida de rango o comisión.
+**Conciliación documental LEG-04/05:** nueve medidas, consejo de guerra es procedimiento judicial, no sanción. Detención provisional, relevo operativo/médico y restricciones de protección no son penas. Las competencias y límites de cada medida están en [LEG-04](LEG-04_GRAVEDAD_MEDIDAS_AUTORIDAD.md); garantías, revisión y ejecución en [LEG-05](LEG-05_INVESTIGACION_JUSTICIA.md). Se mantiene JSON inalterado por orden expresa: futura adaptación funcional autorizada, no interpretar severity 5 de court_martial como castigo.
+La reprimenda puede quedar en expediente y afectar ascensos/destinos/mando; la degradación puede reducir rango mediante autoridad competente. Precedentes retenidos: Tom Paris degradado y confinado en VOY Thirty Days (situación excepcional; no potestad ordinaria universal); Kirk sometido a consejo de guerra en TOS Court Martial. Fuentes, canon y límites en [LEG-01](LEG-01_DERECHOS_DEBERES.md).
+Un capitán NPC o jugador no puede sancionar arbitrariamente: conducta acreditada, autoridad, conocimiento legítimo, garantías, contexto y revisión. La disciplina genera consecuencias persistentes y vías de recuperación, no game over automático; [LEG-06](LEG-06_CARRERA_PERSISTENCIA_CIERRE.md). La aplicación corresponde posteriormente a Sistemas y CoreRPG, no a este directorio como motor.
