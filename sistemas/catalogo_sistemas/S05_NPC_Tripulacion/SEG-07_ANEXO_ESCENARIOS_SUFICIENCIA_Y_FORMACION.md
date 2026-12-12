@@ -12,22 +12,22 @@ Tres parejas reserva, capacidad390 cada una. Las 14 P se asignan a titulares dis
 
 | Reserva | Ventanas relativas, minutos |
 |---|---|
-| Reserva 1 | 0–160 C; 160–205 P; 205–250 P; 250–295 P; 295–340 P; 340–385 P; 385–475 O |
-| Reserva 2 | 0–45 P; 45–90 P; 90–135 P; 135–150 O; 150–310 C; 310–355 P; 355–400 P; 400–480 O |
-| Reserva 3 | 0–45 P; 45–90 P; 90–135 P; 135–180 P; 180–270 O; 300–480 C |
+| Reserva 1 | 0–160 C; 160–195 O; 195–240 P; 240–285 P; 285–330 P; 330–375 P; 375–420 P; 420–475 O |
+| Reserva 2 | 0–45 P; 45–90 P; 90–150 O; 150–310 C; 310–355 P; 355–400 P; 400–445 P; 445–480 O |
+| Reserva 3 | 0–45 P; 45–90 P; 90–125 O; 125–170 P; 170–215 P; 215–270 O; 300–480 C |
 
-Comprobación JS: carga C+P y O por reserva [[385,90],[385,95],[360,90]]; todas las ventanas dentro de jornada, sin solape individual, 14 P, unión C cubre 480min, carga total1130≤1170. O se reparte en pausas y entrega, R2 15+80; aún requiere validar pausas reales y ruta. No garantía de llegada a tiempo ni misma ubicación, si incremento de relevo a 20 por pausa carga1270>1170. Doble ausencia 2×480 +solapes+13×45≥1565, no N-2.
+Comprobación JS: carga C+P y O por reserva [[385,90],[385,95],[360,90]]; todas las ventanas dentro de jornada, sin solape individual, 14 P, unión C cubre 480min, carga total1130≤1170. O se reparte en dos ventanas de pausas/entrega por reserva, R2 60+35; aún requiere validar pausas reales y tránsito. No garantía de llegada a tiempo ni misma ubicación, si incremento de relevo a 20 por pausa carga1270>1170. Doble ausencia 2×480 +solapes+13×45≥1565, no N-2.
 
 ### RE (también testigo RI con capacidad individual 390, O distribuible)
 
-Dos equipos reserva, un equipo titular ausente y dos pausas restantes. Cubre responsabilidad ausente todo intervalo con 10 solape; 2 P, O 160 para equipo de cuatro. Para RI se conserva la misma reserva de tiempo de forma conservadora (O≥90), no inferir tareas intercambiables.
+Dos equipos reserva, un equipo titular ausente y dos pausas restantes. Cubre responsabilidad ausente todo intervalo con tres solapes de 10; 2 P, O 160 para equipo de cuatro. Para RI se conserva la misma reserva de tiempo de forma conservadora (O≥90), no inferir tareas intercambiables.
 
 | Reserva | Ventanas relativas, minutos |
 |---|---|
-| Reserva 1 | 0–245 C; 245–290 P; 290–450 O |
-| Reserva 2 | 0–160 O; 160–205 P; 235–480 C |
+| Reserva 1 | 0–125 C; 125–215 O; 235–365 C; 365–410 P; 410–480 O |
+| Reserva 2 | 0–45 P; 45–115 O; 115–245 C; 245–335 O; 355–480 C |
 
-Comprobación JS RE: [[290,160],[290,160]], C cubre480, carga580≤640; sin cuarta tarea simultánea ni ubicación. Si solo una reserva programada, 320<480. El uso del testigo no certifica que un equipo deba mantener siempre una responsabilidad de 480, es prueba de robustez. Para RG dos individuos pueden dividir C en [0,245) y [235,480), cada uno245<425 y pausas propias en tiempo libre; RD/RC mismos dos segmentos más tres P de 45 (uno puede atender 2, el otro 1; cargas335/290<425, con O55 por persona). Ejemplo RD1 P245–290,290–335, O335–390; RD2 O0–55, P55–100; C según segmentos, sin solape individual. Si un relevo no puede iniciar al minuto0 por tránsito/entrega anterior, registrar hueco y contingencia legítima; no convertir supuesto en SLA.
+Comprobación JS RE: [[300,160],[300,160]], C cubre480, carga600≤640; sin cuarta tarea simultánea ni ubicación. Si solo una reserva programada, 320<480. El uso del testigo no certifica que un equipo deba mantener siempre una responsabilidad de 480, es prueba de robustez. Para RG dos individuos pueden dividir C en [0,245) y [235,480), cada uno245<425 y pausas propias en tiempo libre; RD/RC mismos dos segmentos más tres P de 45 (uno puede atender 2, el otro 1; cargas335/290<425, con O55 por persona). Ejemplo RD1 P245–290,290–335, O335–390; RD2 O0–55, P55–100; C según segmentos, sin solape individual. Si un relevo no puede iniciar al minuto0 por tránsito/entrega anterior, registrar hueco y contingencia legítima; no convertir supuesto en SLA.
 
 ### Cola y recuperación de trabajo diferible
 
@@ -56,10 +56,10 @@ El resultado de aprendizaje se evalúa por evidencia individual y del equipo par
 | C09 | Móvil ya en atención y otro necesita relevo; no retirar ambos por rutina | CONDICIONADO | RP si disponible, no doble asignación |
 | C10 | D1–D7 vacaciones de titular R T1; D1A,D2B,D3G,D7A 32h | DÉFICIT | Usar perfil por cada franja real, no mismo relevista en tres franjas; condicionado |
 | C11 | SG RP-A1 permiso D1–D7 (5 jornadas si programadas), otra pareja titular ausente | DÉFICIT | Si mínimo3→2,780<1130, déficit350; no N-2 |
-| C12 | D5 Alpha T3, D1 Beta +30% carga territorial, ejemplo D1 Beta416>390 | DÉFICIT local | RP solo con disponibilidad y ruta, no saldo global fungible; replanificar |
+| C12 | D5 Beta T4, ámbito D1 con +30% carga territorial: 416>390 | DÉFICIT local | RP solo con disponibilidad y ruta, no saldo global fungible; replanificar |
 | C13 | SEG-03 tres casos concurrentes, cuarta solicitud diferible | CONDICIONADO/cola | RP puede ayudar si libre/habilitada, no sumar a relevo ya ocupado |
 | C14 | Atención TJ accesos Alpha +30% 442>425 | DÉFICIT17 | RC si libre y ámbito, prioridad/cola y recuperación |
-| C15 | D2 Alpha T6 custodia activa 480, una pareja fuera | DÉFICIT90 | RI testigo B1 580≤780 si dos disponibles; cuidado y entrega, condicionado |
+| C15 | D2 Alpha T6 custodia activa 480, una pareja fuera | DÉFICIT90 | RI testigo B1 600≤780 si dos disponibles; cuidado y entrega, condicionado |
 | C16 | Dos responsabilidades custodia continuas y atención adicional | DÉFICIT 960>780 base custodia | RI incrementa capacidad, no garantizar brig ni dos cuidados sin medios/relevo |
 | C17 | Custodia continua, RI reserva usada en otra tarea incompatible | DÉFICIT | no doble cuenta, escalada legítima y cese si no causa |
 | C18 | Detención urgente durante relevo: LEG <=2h, revisión antes de8, máximo inicial24 | CONDICIONADO autoridad | mismo reloj Core, revisión y derechos, no prolongar por falta de personal |
@@ -68,7 +68,7 @@ El resultado de aprendizaje se evalúa por evidencia individual y del equipo par
 | C21 | INV Beta pierde pareja, +30% carga 793 | DÉFICIT | 793>780 por13 en día de3 tras baja, registrar cola/urgencia |
 | C22 | D4 Gamma civil viernes, revisión urgente 240 min-pareja hipotéticos | DÉFICIT sin SG | 2 parejas programadas, pérdida una deja390≥240; autoridad/medios condicionados |
 | C23 | Dos INV Gamma ausentes y necesidad urgente | DÉFICIT | mínimo2→0, no N-2; SEG-04 R atiende en competencia, no juez |
-| C24 | D3 Beta T6, equipo SEG-05 ausente, dos pausas | DÉFICIT 640<690 carga base | RE testigo 580≤640 min de reserva; no prometer atención plena ni ubicación |
+| C24 | D3 Beta T6, equipo SEG-05 ausente, dos pausas | DÉFICIT 640<690 carga base | RE testigo 600≤640 min de reserva; no prometer atención plena ni ubicación |
 | C25 | RE reserva fuera, solo una completa y ausencia titular | DÉFICIT | 320<480, priorizar/solicitar apoyo legítimo, no cancelar descanso rutinariamente |
 | C26 | 3 equipos respuesta ya comprometidos y nuevas necesidades simultáneas | DÉFICIT | RE si disponibles y medios; no cobertura de número ilimitado |
 | C27 | Incidente prolongado cruza guardia, entrega no confirmada | CONDICIONADO | preservar responsabilidad, relevo efectivo y recuperación, registrar hueco |
