@@ -64,7 +64,7 @@ function departmentCensus(b,d){
  const model=buildStaffModel(branchDepartments),node=[...model.nodes.values()].find(n=>n.kind==='department'&&n.branch===b.id&&(n.label===d.label||(n.id==='dep-conn'&&d.label.startsWith('Control de vuelo'))));
  if(!node||!node.count)return '';
  const counts=new Map();for(const s of model.slots.values())if(s.departmentId===node.id)counts.set(s.service,(counts.get(s.service)||0)+1);
- return '<p><strong>'+node.count+' plazas únicas documentadas</strong> · '+escape(node.status)+'</p><dl>'+[...counts].map(([label,count])=>'<div><dt>'+escape(label)+'</dt><dd>'+count+' plazas</dd></div>').join('')+'</dl><p><a href="#dotacion/'+encodeURIComponent(node.id)+'">Consultar puestos y expedientes</a></p>';
+ return '<h3>Dotación documental</h3><p><strong>'+node.count+' plazas únicas documentadas</strong> · '+escape(node.status)+'</p><dl>'+[...counts].map(([label,count])=>'<div><dt>'+escape(label)+'</dt><dd>'+count+' plazas</dd></div>').join('')+'</dl><p><a href="#dotacion/'+encodeURIComponent(node.id)+'">Consultar puestos y expedientes</a></p>';
 }
 function departmentMarkup(b,d){
  return '<div class="department-modal-content"><header class="department-modal-header"><div><p>'+escape(b.label)+'</p><h2 id="department-title">Departamento de '+escape(d.label)+'</h2></div><button type="button" class="department-close" aria-label="Cerrar departamento">×</button></header><div class="department-modal-body">'+(d.detailPending?((d.unitChief&&b.unitChief?'<p><strong>Jefe de la unidad:</strong> '+escape(b.unitChief)+', bajo dependencia directa del Capitán de la Enterprise.</p>':'')+'<p>Servicios, especialidades y funciones pendientes de desarrollo en S05.</p>'):d.pending?'<p>Pendiente de confirmar su existencia y funciones específicas.</p>':'<h3>Servicios, especialidades y funciones</h3><ul>'+d.items.map(item=>'<li>'+escape(item)+'</li>').join('')+'</ul>'+(d.orientative?'<p class="department-note">Funciones orientativas, sujetas a revisión posterior en S05.</p>':'')) +departmentCensus(b,d)+'</div></div>';
@@ -147,7 +147,6 @@ const branchDepartments=[
       },
       {
         "label": "Seguridad",
-        "orientative": true,
         "items": [
           "Seguridad interior.",
           "Patrullas y vigilancia.",
@@ -448,7 +447,7 @@ function viewPositions(initial=''){
  const departments=[...new Set(all.map(s=>s.department))],ranks=[...new Set(all.map(s=>model.ranks[s.minRank]??s.minRank))];
  main.innerHTML='<h2>Puestos y requisitos</h2><p>'+all.length+' plazas únicas documentadas</p><div class="controls"><label>Buscar<input id="search" type="search" placeholder="Puesto, servicio o especialidad"></label><label>Departamento<select id="branch"><option value="">Todos</option>'+departments.map(d=>'<option>'+escape(d)+'</option>').join('')+'</select></label><label>Rango mínimo<select id="rank"><option value="">Todos</option>'+ranks.map(r=>'<option>'+escape(r)+'</option>').join('')+'</select></label></div><p id="results" role="status"></p><div id="position-list"></div>';
  const search=main.querySelector('#search'),dep=main.querySelector('#branch'),rank=main.querySelector('#rank'),list=main.querySelector('#position-list');let limit=50;
- if(departments.includes(initial))dep.value=initial;
+ if(departments.includes(decodeURIComponent(initial)))dep.value=decodeURIComponent(initial);
  function draw(){const q=normalize(search.value),found=all.filter(s=>(!dep.value||s.department===dep.value)&&(!rank.value||(model.ranks[s.minRank]??s.minRank)===rank.value)&&normalize([s.roleLabel,s.service,s.specialty,s.schedule].join(' ')).includes(q));main.querySelector('#results').textContent=found.length+' plazas encontradas';list.innerHTML='<div class="grid">'+found.slice(0,limit).map(s=>card(s.roleLabel,'<p>'+escape(s.department)+' · '+escape(s.service)+'</p><p>Rango mínimo: '+escape(model.ranks[s.minRank]??s.minRank)+'</p><p>'+escape(s.schedule)+'</p><a href="#dotacion/'+encodeURIComponent('slot-'+s.slotId)+'">Consultar expediente</a>')).join('')+'</div>'+(found.length>limit?'<button type="button" id="more-positions">Mostrar más</button>':'');list.querySelector('#more-positions')?.addEventListener('click',()=>{limit+=50;draw();});}
  for(const el of [search,dep,rank])el.addEventListener('input',()=>{limit=50;draw();});draw();
 }
@@ -460,9 +459,9 @@ function viewTurns(){const model=buildStaffModel(branchDepartments),slots=[...mo
  day.addEventListener('change',renderCensus);hour.addEventListener('input',renderCensus);renderCensus();
 }
 let staffCleanup;
-function viewStaff(initial){staffCleanup=mountStaff(main,branchDepartments,initial?decodeURIComponent(initial):undefined);}
+function viewStaff(initial,routeName='dotacion'){staffCleanup=mountStaff(main,branchDepartments,initial?decodeURIComponent(initial):undefined,routeName);}
 function viewDepartments(){viewBranches();}
-function viewCrew(initial){viewStaff(initial);}
+function viewCrew(initial){viewStaff(initial,'tripulacion');}
 const views={inicio:viewHome,mando:viewCommand,ramas:viewBranches,departamentos:viewDepartments,puestos:viewPositions,turnos:viewTurns,dotacion:viewStaff,tripulacion:viewCrew};
 function setMenu(open){nav.classList.toggle('is-open',open);menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');}
 menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true'));

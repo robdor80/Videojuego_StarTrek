@@ -23,5 +23,10 @@
       "rows": 484,
       "source": "https://github.com/robdor80/Videojuego_StarTrek/blob/97c4f460155f6546e943cb73b7092019e03133cc/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/SEG-08_CATALOGO_PLAZAS_SEGURIDAD.csv"
     }
+  ],
+  "closedDepartments": [
+    "Ingeniería",
+    "Gestión de Operaciones",
+    "Seguridad"
   ]
 }

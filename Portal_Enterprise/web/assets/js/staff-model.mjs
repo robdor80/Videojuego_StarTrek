@@ -1,5 +1,5 @@
 import {inventory,sourceBase,people,assignments} from './staff-data.mjs?v=2';
-import {catalogues,legacyIds,catalogueExpected} from './plaza-data.mjs?v=1';
+import {catalogues,legacyIds,catalogueExpected,closedDepartments} from './plaza-data.mjs?v=1';
 import {mergeCatalogues} from './plaza-csv.mjs?v=1';
 export const census=mergeCatalogues(catalogues);
 if(census.rows.length!==catalogueExpected.unique||census.duplicates.length!==catalogueExpected.duplicates)throw Error('Censo no conciliado');
@@ -8,7 +8,7 @@ export const normalize=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f
 export function buildStaffModel(branchCards=[],personList=people,assigned=assignments){
  const nodes=new Map(), slots=new Map(), persons=new Map(personList.map(p=>[p.personId,p]));
  const assignedBySlot={...assigned};
- for(const row of census.rows){const webId=legacyIds[row.plaza_id]??row.plaza_id;const known=assignedBySlot[webId]??assignedBySlot[row.plaza_id];if(known){assignedBySlot[webId]=known;continue;}if(row.nombre&&row.nombre!=='Por asignar'){const existing=[...persons.values()].find(p=>p.displayName===row.nombre);const id=existing?.personId??(row.plaza_id==='JEFE'&&row.departamento==='Seguridad'?'brixon':'csv-'+row.plaza_id);if(!existing)persons.set(id,{personId:id,displayName:row.nombre,rank:row.rango,history:row.historial,assignmentIds:[webId]});assignedBySlot[webId]=id;}}
+ for(const row of census.rows){const webId=legacyIds[row.plaza_id]??row.plaza_id;const known=assignedBySlot[webId]??assignedBySlot[row.plaza_id];if(known){assignedBySlot[webId]=known;continue;}if(row.nombre&&row.nombre!=='Por asignar'){const id=row.plaza_id==='JEFE'&&row.departamento==='Seguridad'?'brixon':'csv-'+row.plaza_id;const existing=persons.get(id);if(!existing)persons.set(id,{personId:id,displayName:row.nombre,rank:row.rango,history:row.historial,assignmentIds:[webId]});assignedBySlot[webId]=id;}}
  const status={known:'Ratificado en diseño',partial:'Parcial',pending:'Por crear en S05',proposal:'Por crear / propuesta',shared:'Función compartida · sin plazas adicionales',institutional:'Cargo institucional · fuera del censo parcial'};
  const src=sourceBase+'CONTROL.md';
  function add(id,parentId,kind,label,state='known',source=src,extra={}){
@@ -39,15 +39,16 @@ export function buildStaffModel(branchCards=[],personList=people,assigned=assign
   3:['dep-ing','ing-bridge','Ingeniería del puente'],4:['dep-ing','ing-sala','Ingeniería principal'],5:['dep-ing','ing-reactor','Reactor'],6:['dep-ing','ing01','Equipos móviles de reparación (ING-01)'],7:['dep-ing','ing02','Control de daños y emergencias (ING-02)'],8:['dep-ing','ing03','Mantenimiento programado (ING-03)'],9:['dep-ing','ing04b','I+D tecnológica (ING-04B)'],10:['dep-ing','ing06','Reserva ampliada (ING-06)'],11:['dep-ing','ing07','Ayudantes de jefatura (ING-07)'],
   12:['dep-gdo','gdo-ops','OPS del puente'],13:['dep-gdo','gdo-h','Dirección y control del megahangar'],14:['dep-gdo','gdo03','Operaciones de tierra'],15:['dep-gdo','gdo04','Transportadores'],16:['dep-gdo','gdo05','Aprovisionamiento, almacenes y distribución'],17:['dep-gdo','gdo-res','Reserva RO/RL'],18:['dep-tact','tact-bridge','Táctica del puente'],19:['dep-com','com-bridge','Comunicaciones del puente'],20:['dep-cien','cien-sens','Sensores del puente']
  };
- const legacyGroups=new Map(inventory.flatMap(g=>g.rows.map(r=>[r[0],g])));
+ const legacyGroups=new Map(inventory.flatMap(g=>g.rows.map(r=>[r[0],{group:g,legacySchedule:r[1]}])));
  const departmentKeys={'Mando':'dep-mando','Control de vuelo y navegación':'dep-conn','Ingeniería':'dep-ing','Gestión de Operaciones':'dep-gdo','Seguridad':'dep-seg','Táctica':'dep-tact','Comunicaciones':'dep-com','Ciencias':'dep-cien','Medicina':'dep-med','Consejería':'dep-cons'};
  const slug=s=>normalize(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
  const canonicalToWeb=new Map(census.rows.map(r=>[r.plaza_id,legacyIds[r.plaza_id]??r.plaza_id]));
  const rankCodes=Object.fromEntries(Object.entries(ranks).filter(([k])=>k!=='C exacto').map(([k,v])=>[v,k]));
  for(const r of census.rows){
-   const slotId=canonicalToWeb.get(r.plaza_id),g=legacyGroups.get(slotId);
+   const slotId=canonicalToWeb.get(r.plaza_id),legacy=legacyGroups.get(slotId),g=legacy?.group;
    let departmentId=departmentKeys[r.departamento]??('dep-'+slug(r.departamento)),serviceId=departmentId+'-'+slug(r.servicio),label=r.servicio;
-   if(!nodes.has(departmentId))dep(departmentId,slug(r.division),r.departamento,'known');
+   if(!nodes.has(departmentId)){const branchId=slug(r.division);if(!nodes.has(branchId))add(branchId,'enterprise','branch',r.division,'partial',r.source,{branch:branchId});dep(departmentId,branchId,r.departamento,closedDepartments.includes(r.departamento)?'known':'partial');}
+   if(closedDepartments.includes(r.departamento))nodes.get(departmentId).status=status.known;
    if(g){[,serviceId,label]=specs[g.num];
    if(slotId.startsWith('RM-'))[serviceId,label]=['mando-res','Reserva plena MANDO (RM)'];
    if(slotId.startsWith('RC-'))[serviceId,label]=['conn-res','Reserva plena CONN (RC)'];
@@ -55,19 +56,21 @@ export function buildStaffModel(branchCards=[],personList=people,assigned=assign
    if(slotId==='GDO-JEFE')[serviceId,label]=['gdo-chief','Jefatura de Gestión de Operaciones'];
    if(slotId.startsWith('BR-CIEN-'))[serviceId,label]=['cien-science','Ciencia del puente'];}
    const s=service(serviceId,departmentId,label,'known','',r.source);let parent=s.id;
-   const shift=r.turno||(r.franja&&r.franja!=='Variable A/B/G'?'SG '+r.franja:null);
+   const shift=legacy?legacy.legacySchedule.match(/^Turno \d|^SG (Alpha|Beta|Gamma)/)?.[0]??null:r.turno||(r.franja&&r.franja!=='Variable A/B/G'?'SG '+r.franja:null);
    if(g?.num===10||g?.num===17){const profile=slotId.match(/^ING06-([^-]+)|^GDO-(RO|RL)-/);const name=profile?.[1]||profile?.[2];if(name)parent=add(serviceId+'-'+name,parent,'group',r.puesto,'known',r.source).id;}
    if(shift)parent=add(parent+'-'+shift.replace(/ /g,'-'),parent,'shift',shift,'known',r.source).id;
-   let teamId=null;if(r.equipo_ref&&r.equipo_ref!==('BR-T'+r.turno.slice(-1))&&r.equipo_ref!==('ING-T'+r.turno.slice(-1))){teamId=parent+'-equipo-'+slug(r.equipo_ref);const teamLabel=r.equipo_ref.match(/(?:-E|[-])([0-9]+)$/)?.[1];parent=add(teamId,parent,'team',teamLabel?'Equipo '+teamLabel:'Equipo de servicio','known',r.source).id;}
+   let teamId=null;const legacyTeam=legacy?.legacySchedule.match(/(?:equipo \d+|binomio [ABC])[^|]*/i)?.[0];
+   if(legacyTeam){teamId=parent+'-'+normalize(legacyTeam).replace(/[^a-z0-9]+/g,'-');parent=add(teamId,parent,'team',legacyTeam,'known',r.source).id;}
+   else if(!legacy&&r.equipo_ref&&r.equipo_ref!==('BR-T'+r.turno.slice(-1))&&r.equipo_ref!==('ING-T'+r.turno.slice(-1))){teamId=parent+'-equipo-'+slug(r.equipo_ref);const suffix=r.equipo_ref.split('-').at(-1);const teamLabel=r.puesto.toLowerCase().includes('binomio')?'Binomio '+suffix:'Equipo '+suffix;parent=add(teamId,parent,'team',teamLabel,'known',r.source).id;}
    const personId=assignedBySlot[slotId]??null;
    if(personId&&!persons.has(personId))throw Error('Unknown person: '+personId);
    const minRank=slotId==='ING-JEFE'?'C exacto':(rankCodes[r.rango_minimo_para_su_puesto]??r.rango_minimo_para_su_puesto);
-   const slot={slotId,plazaId:r.plaza_id,departmentId,serviceId,roleLabel:r.puesto,minRank,scheduleKind:r.regimen,shiftOrBand:shift??r.regimen,teamId,personId,source:r.source,status:'Ratificado en diseño',schedule:[r.turno,r.franja].filter(Boolean).join(' / ')||r.regimen,turn:r.turno,band:r.franja,department:r.departamento,service:r.servicio,specialty:r.especialidad,restReference:r.descanso_referencia,supervisorId:r.responsable_ref?canonicalToWeb.get(r.responsable_ref):null,catalogues:r.catalogues};
+   const slot={slotId,plazaId:r.plaza_id,departmentId,serviceId,roleLabel:r.puesto,minRank,scheduleKind:r.regimen,shiftOrBand:shift??r.regimen,teamId,personId,source:r.source,status:'Ratificado en diseño',schedule:[r.turno,r.franja,legacyTeam].filter(Boolean).join(' / ')||r.regimen,turn:r.turno,band:r.franja,department:r.departamento,service:r.servicio,specialty:r.especialidad,teamLabel:teamId?nodes.get(teamId)?.label:null,restReference:r.descanso_referencia,supervisorId:r.responsable_ref?canonicalToWeb.get(r.responsable_ref):null,catalogues:r.catalogues};
    if(slots.has(slotId))throw Error('Duplicate slot '+slotId);slots.set(slotId,slot);
    const n=add('slot-'+slotId,parent,'slot',r.puesto,'known',r.source,{slotId,minRank});
    add('person-'+slotId,n.id,'person',persons.get(personId)?.displayName??'Nombre por asignar','known',r.source,{slotId,personId});
  }
- const pending=(id,labels,state='pending')=>labels.forEach((label,i)=>service(id+'-pending-'+(i+1),id,label,state));
+ const pending=(id,labels,state='pending')=>{if(closedDepartments.some(name=>departmentKeys[name]===id))return;labels.forEach((label,i)=>service(id+'-pending-'+(i+1),id,label,state));};
  pending('dep-mando',['Jefatura departamental','Dirección y coordinación ejecutiva','Planificación de misiones','Gestión de personal','Formación y coordinación']);
  pending('dep-conn',['Jefatura departamental','Pilotos de lanzaderas','Controladores de vuelo del megahangar','Preparación y entrenamiento']);
  const specialties=service('ing04a','dep-ing','Especialidades técnicas (ING-04A)','shared','Funciones de plazas existentes, no nuevas personas.',sourceBase+'ING-04A_ESPECIALISTAS_MATRIZ_COBERTURA.md');

@@ -391,3 +391,8 @@ assert.equal(new Set([...staff.slots.values()].map(s=>s.plazaId)).size,1037);
 const {census}=await import('../web/assets/js/staff-model.mjs');
 assert.deepEqual(Object.values(census.counts),[66,348,151,484]);assert.equal(census.duplicates.length,12);
 const {execFileSync}=await import('node:child_process');execFileSync(process.execPath,[new URL('../scripts/generate-plazas.mjs',import.meta.url).pathname,'--check']);
+
+assert.equal(staff.nodes.get('dep-seg').count,484);assert(staff.nodes.get('alias-seg').target==='slot-JEFE');
+assert(staffDetail(staff,staff.nodes.get('cargo-segundo-oficial')).includes('Charles Brixon'));
+assert(branchView.departmentMarkup(branchView.branchDepartments[1],branchView.branchDepartments[1].departments[2]).includes('484 plazas únicas documentadas'));
+assert.equal(staff.nodes.get('dep-seg').children.filter(id=>staff.nodes.get(id).status==='Por crear / propuesta').length,0);
