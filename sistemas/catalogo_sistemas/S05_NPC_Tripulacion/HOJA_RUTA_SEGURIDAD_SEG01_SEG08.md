@@ -19,7 +19,7 @@
 | SEG-02 | Seguridad interior, patrullas y vigilancia | RATIFICADA EN DISEÑO |
 | SEG-03 | Control de accesos y protección de instalaciones | RATIFICADA EN DISEÑO |
 | SEG-04 | Incidentes, investigación, detención y custodia | RATIFICADA EN DISEÑO |
-| SEG-05 | Equipos de intervención, emergencias y defensa interior | ENTREGADA, pendiente dictamen |
+| SEG-05 | Equipos de intervención, emergencias y defensa interior | RATIFICADA EN DISEÑO |
 | SEG-06 | Preparación profesional, medios, instalaciones y apoyo departamental | ENTREGADA, pendiente dictamen |
 | SEG-07 | Auditoría de suficiencia, relevos, reservas y dimensionamiento | Pendiente |
 | SEG-08 | Consolidación, conciliación y cierre de Seguridad | Pendiente |
