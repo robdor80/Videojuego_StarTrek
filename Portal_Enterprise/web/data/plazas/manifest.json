@@ -1,0 +1,27 @@
+{
+  "revision": "97c4f460155f6546e943cb73b7092019e03133cc",
+  "expectedUnique": 1037,
+  "expectedDuplicates": 12,
+  "files": [
+    {
+      "name": "PUENTE_CATALOGO_PLAZAS_Y_RESERVAS.csv",
+      "rows": 66,
+      "source": "https://github.com/robdor80/Videojuego_StarTrek/blob/97c4f460155f6546e943cb73b7092019e03133cc/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/PUENTE_CATALOGO_PLAZAS_Y_RESERVAS.csv"
+    },
+    {
+      "name": "ING_CATALOGO_PLAZAS_INGENIERIA.csv",
+      "rows": 348,
+      "source": "https://github.com/robdor80/Videojuego_StarTrek/blob/97c4f460155f6546e943cb73b7092019e03133cc/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/ING_CATALOGO_PLAZAS_INGENIERIA.csv"
+    },
+    {
+      "name": "GDO_CATALOGO_PLAZAS_GESTION_OPERACIONES.csv",
+      "rows": 151,
+      "source": "https://github.com/robdor80/Videojuego_StarTrek/blob/97c4f460155f6546e943cb73b7092019e03133cc/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/GDO_CATALOGO_PLAZAS_GESTION_OPERACIONES.csv"
+    },
+    {
+      "name": "SEG-08_CATALOGO_PLAZAS_SEGURIDAD.csv",
+      "rows": 484,
+      "source": "https://github.com/robdor80/Videojuego_StarTrek/blob/97c4f460155f6546e943cb73b7092019e03133cc/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/SEG-08_CATALOGO_PLAZAS_SEGURIDAD.csv"
+    }
+  ]
+}
