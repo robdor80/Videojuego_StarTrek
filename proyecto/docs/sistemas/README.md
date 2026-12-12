@@ -11,7 +11,8 @@ Este directorio es la **entrada de referencia** para los sistemas funcionales de
 3. [S19 — Audio, música y ambientación dinámica](S19_AUDIO_MUSICA_AMBIENTACION_DINAMICA_2026-11-19.md): alcance ya aprobado por el autor, efectos prioritarios y música condicionada a calidad.
 4. [S20 — Sistema de Voz de NPC y gestión dinámica de recursos](S20_SISTEMA_VOZ_NPC_Y_GESTION_DINAMICA_RECURSOS_2026-11-20.md): **nueva aprobación conceptual del 20-11-2026**, posterior a la revisión original. Revisión autoral 26-11-2026: casting de voces preentrenadas en castellano de España (sin entrenamiento propio), CPU base y conmutación dinámica CPU/GPU, presupuesto VRAM, streaming seguro y pruebas futuras; no implementación.
 5. [S21 — Generación procedural de nombres de NPC](S21_GENERACION_PROCEDURAL_NOMBRES_NPC_2026-12-09.md): **aprobación conceptual del 09-12-2026**; nacionalidades y culturas humanas, reglas extraterrestres por especie/planeta, porcentajes configurables por población y contratos propuestos CoreRPG. Sin porcentajes aprobados, sin catálogo masivo y sin implementación.
-6. [Acta de formalización](ACTA_REVISION_S01_S19_2026-11-19.md): trazabilidad A01–A16, conservación de decisiones, estados reales y decisiones que siguen abiertas.
+6. [S22 — Legislación, régimen disciplinario y justicia](S22_LEGISLACION_REGIMEN_DISCIPLINARIO_JUSTICIA_2026-12-12.md): alta ordenada el 12-12-2026; propuesta documental de Alto Mando y aplicación LEG, pendiente de evaluación.
+7. [Acta de formalización](ACTA_REVISION_S01_S19_2026-11-19.md): trazabilidad A01–A16, conservación de decisiones, estados reales y decisiones que siguen abiertas.
 
 ## Precedencia y alcance de la aprobación
 

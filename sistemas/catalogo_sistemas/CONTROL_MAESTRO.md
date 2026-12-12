@@ -48,7 +48,6 @@
 | [S19](./S19_Audio_Musica/CONTROL.md) | Audio, música y ambientación dinámica | Por verificar | Por acreditar | Por acreditar |
 | [S20](./S20_Voces_NPC/CONTROL.md) | Voz de NPC y gestión dinámica de recursos | Por verificar | Por acreditar | Por acreditar |
 | [S21](./S21_Generacion_Nombres/CONTROL.md) | Generación procedural de nombres de NPC | **CERRADO EN SISTEMAS (datos S21.01–S21.03)** | Pendiente, [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56) | Pendiente, [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56) |
-
 | [S22](./S22_Legislacion_Disciplina_Justicia/CONTROL.md) | Legislación, régimen disciplinario y justicia | Alta ordenada; diseño documental entregado para evaluación, no ratificado | No acreditada | No acreditada |
 
 ## Fuentes históricas obligatorias
@@ -85,11 +84,8 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 | 10-12-2026 | S21.02: completar lote C (12 estilos y 960 entradas base adicionales). | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas humanas](./S21_Generacion_Nombres/bibliotecas_humanas.v1.json) | A+B+C: 28/42 estilos, 3.360/4.200 entradas; D y revisión editorial pendientes. Sin integración runtime. |
 | 10-12-2026 | S21.02: completar nivel D (14 estilos, 840 entradas) con subperfiles NG/KE y cautelas de nombre paterno ET. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas humanas](./S21_Generacion_Nombres/bibliotecas_humanas.v1.json) · [PR #270](https://github.com/robdor80/Videojuego_StarTrek/pull/270) | A+B+C+D: **42/42 estilos, 4.200/4.200 entradas base** (validación estructural PASS). Datos fusionados PR #270; revisión editorial declarada opcional por decisión autoral posterior. Contrato CoreRPG pendiente; sin integración runtime. |
 | 10-12-2026 | Decisión autoral posterior de S21: retirar los bloqueos editoriales/culturales de la PR #270. Alcance SISTEMAS limitado a suministrar datos JSON utilizables; generador runtime será responsabilidad de CoreRPG. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [PR #270](https://github.com/robdor80/Videojuego_StarTrek/pull/270) (fusionada) | S21.02 aceptado para datos; integración CoreRPG y Star Trek todavía por acreditar. |
-
 | 10-12-2026 | S21.03: 200 bases vulcanas y reglas de formato/prefijos aprobadas; 1.800 combinaciones estáticas únicas. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas vulcanas](./S21_Generacion_Nombres/bibliotecas_vulcanas.v1.json) | PASS de estructura y reservas iniciales; revisión superior y traspaso a CoreRPG pendientes. Sin integración runtime. |
-
 | 10-12-2026 | Control Maestro General acepta el traspaso de S21 y cierra sus datos (S21.01–S21.03) en SISTEMAS; transfiere generador S21.04 y pruebas S21.05 a CoreRPG. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56) · PR #269/#270/#272 fusionadas | **1 sistema terminado en alcance de datos**, 0 integraciones acreditadas por este control; siguiente apertura preliminar autorizada: S05. |
-
 | 12-12-2026 | Alta S22 por orden de Control General Maestro; propuesta de Alto Mando y aplicación LEG-01–06, dependencias y aceptación. | [S22 CONTROL](./S22_Legislacion_Disciplina_Justicia/CONTROL.md) · [ficha](../../proyecto/docs/sistemas/S22_LEGISLACION_REGIMEN_DISCIPLINARIO_JUSTICIA_2026-12-12.md) | 22 sistemas conceptuales; propuesta pendiente de evaluación, sin ejecución ni implementación. S05 sigue su cauce #288. |
 
 ## Próxima coordinación
