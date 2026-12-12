@@ -1,6 +1,6 @@
 # S05 — GDO-01: organización y jefe departamental de Gestión de Operaciones
 
-**Fecha:** 11/12/2026. **Estado:** propuesta para dictamen delegado de Control Maestro General. Ingeniería 8/8 cerrada en diseño, 291 plazas ratificadas; propietario autoriza Gestión de Operaciones. **+1 plaza neta propuesta**, adscripción profesional propuesta de los seis OPS existentes (no nuevas plazas); no plantilla departamental definitiva, no implementación. Profundidad ALTA.
+**Fecha:** 11/12/2026. **Estado:** ratificado y cerrado en diseño por Control Maestro General (véase resolución final). Ingeniería 8/8 cerrada en diseño, 291 plazas ratificadas; propietario autoriza Gestión de Operaciones. **+1 plaza neta ratificada**, adscripción profesional ratificada de los seis OPS existentes (no nuevas plazas); no plantilla departamental definitiva, no implementación. Profundidad ALTA.
 **Ámbito:** USS Enterprise NCC-1701-D modernizada (Valhalla/Galaxy Refit A2).
 **Base:** [orden vigente](./ORDEN_DESARROLLO_DEPARTAMENTOS_OPERACIONES_2026-12-11.md), [ING-08](./ING-08_CONSOLIDACION_CIERRE_INGENIERIA.md), [Jefe de Ingeniería](./CARGO_ESPECIAL_JEFE_INGENIERIA.md), [OPS](./PUESTO_02_OPS.md), [megahangar obligatorio](./PENDIENTE_GESTION_OPERACIONES_MEGAHANGAR.md), [hoja de ruta propuesta](./HOJA_RUTA_GESTION_OPERACIONES_GDO01_GDO08.md). Revisión PR #274 head inicial 5ff0e81b129f64726b41d2285726e2268fb48f10.
 
@@ -123,3 +123,8 @@ Casos de aceptación de diseño (no ejecutados): jefe en despacho y OPS de guard
 ### Política de vestuario ratificada — 11/12/2026
 
 [Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Jefe y funciones administrativas/de coordinación: reglamentario mostaza. Logística física: mono mostaza y negro; incorporar política en los bloques siguientes. Esta anotación no ratifica GDO-01. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
+
+
+### Resolución oficial Control Maestro — 11/12/2026
+
+[Dictamen vigente en PR #288](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7628094203): GDO-01 y GDO-02 ratificados y cerrados en diseño, 26 GDO (6 OPS ya en 48, 20 fuera), unión Ingeniería/puente/GDO fuera puente 353; no suficiencia certificada. GDO-03 autorizado. Este dictamen prevalece sobre estados históricos de propuesta. Sin cambios de autoridad, dotaciones, geometría o contratos.

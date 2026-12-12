@@ -227,3 +227,11 @@ Gestión de Operaciones siguiente autorizada según orden de desarrollo.
 ### Política de vestuario ratificada — 11/12/2026
 
 [Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Mostaza es uniforme reglamentario; conservar mono naranja para trabajos físicos de mantenimiento y reparación, protección según actividad; 291 plazas y cierre 8/8 intactos. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
+
+
+### Auditoría complementaria posterior a cierre funcional (11/12/2026)
+[Orden oficial](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7631260153), [auditoría](./ING_AUDITORIA_COMPLEMENTARIA_COBERTURA.md) y anexos. Censo vigente 291 y 24 reservas ratificados; A3 propone +57 netos (39 reserva y 18 daños), 348 condicionado; no modifica funciones ni censo aprobado hasta dictamen. La unión parcial vigente es 496 tras ratificación puente; propuesta 553. El calendario histórico de este documento conserva trazabilidad.
+
+### Resolución final de Control Maestro — 11/12/2026
+
+[Dictamen oficial ratificado por el propietario](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7632581755). **Ingeniería CERRADA EN DISEÑO (ING-01–08 y auditoría complementaria); A3 ratificada +57 efectivos netos.** Censo vigente **348 Ingeniería (342 fuera del puente), 108 rotatorios +240 SG/agenda; mínimos 1 C/23 TC/105 T/71 TJ/148 A.** Reservas 63: R1 9, R2R 9, R2P 9, R3E 9, R3V 9, R4 9, RB 9; tres por perfil/franja SG fijo 5×8. ING-02 132 (21 equipos de seis y 6 coordinadores), cinco equipos nominales por franja/día, cuatro tras pérdida semanal de uno antes de otras ausencias. Unión parcial vigente **553 = 48 titulares puente +342 ING fuera puente +145 GDO fuera puente +18 reserva Mando**; GDO151 intacto. A4 (+8 mantenimiento) no ratificada, revisar solo si carga/ventanas lo justifican. Los censos, propuestas y estados anteriores se conservan como evidencia histórica y quedan supersedidos por este dictamen en lo relativo a dotación y cierre. Sin subsanaciones documentales pendientes de Ingeniería; permanecen pendientes habilitaciones, medios, ubicación, tiempos, carga y QA efectiva, no garantía N-2. Próximo expediente Seguridad, previa autorización específica; rango de jefe Seguridad pendiente. Sin implementación, fusión ni cambio de workflows.

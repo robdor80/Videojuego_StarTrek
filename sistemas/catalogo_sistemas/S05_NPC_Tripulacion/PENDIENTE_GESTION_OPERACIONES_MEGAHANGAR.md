@@ -39,3 +39,13 @@ Ingeniería cerrada 8/8 y Gestión de Operaciones autorizada por propietario. Es
 ### Política de vestuario ratificada — 11/12/2026
 
 [Política transversal aprobada](./POLITICA_VESTUARIO_REGLAMENTARIO_Y_TRABAJO.md). Controladores GO: reglamentario mostaza; logística física/carga/descarga: mono mostaza y negro. Control de vuelo adscrito a Mando conserva granate; colaboradores mantienen vestuario propio. Validación de activos UE5 y ejecución pendientes; sin cambios de código ni plantilla.
+
+
+### GDO-02 — dirección y control entregados en PR #288 (11/12/2026)
+
+[Desarrollo GDO-02](./GDO-02_MEGAHANGAR_DIRECCION_CONTROL_PLAZAS_TRAFICO.md): propuesta +19 GDO (1 responsable institucional +3 por guardia ×6), funciones Mando de tráfico y vuelo sin fijar plantilla; compatibilidad, plazas, autorizaciones, llegadas/salidas, contingencias y vestuario. GDO-01 y 02 pendientes de dictamen registrado en secuencia; GDO-03 (tierra, pasajeros, mercancías) pendiente, no dimensionado. Geometría, capacidad y habilitaciones pendientes. Preservar Defiant excluida. PR #288 documental; #274 integración por hitos.
+
+
+### GDO-03 — operaciones de tierra entregadas (11/12/2026)
+
+[Dictamen GDO-01/02](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7628094203) favorable, 19 megahangar aprobados. [GDO-03](./GDO-03_MEGAHANGAR_OPERACIONES_TIERRA_CARGA_PASAJEROS.md): +54 SG propuestas (9 equipos de seis, 3 por franja, 2–3 programados), 73 megahangar GDO condicionado, 15–21 programados/franja antes de ausencias/agendas; no plantilla Mando ni suficiencia certificada. Preparación, carga/descarga, pasajeros, equipaje, entrega, custodia, medios, automatización condicionada, interfaces y vestuario. Pendiente dictamen GDO-03, GDO-04/05/07/08 y geometría. Control vuelo Mando se dimensiona después de Ciencias conforme orden vigente, no Defiant. Solo #288.
