@@ -1,0 +1,28 @@
+# S22 — Legislación, régimen disciplinario y justicia · CONTROL
+
+**Fecha:** 12/12/2026 · **Orden:** Control General Maestro (alta oficial del sistema y propuesta documental). **Rama:** sistemas/s22-legislacion-justicia-20261212. PR independiente, sin fusión; enlace cruzado desde descripción de PR. Titular de control: SISTEMAS, dictamen final exclusivo de Control General Maestro.
+
+| Dimensión | Estado |
+|---|---|
+| Alta de catálogo | Ordenada expresamente, registrada en propuesta de nueva PR |
+| Diseño funcional | ENTREGADO PARA EVALUACIÓN, no ratificado |
+| Implementación | NO AUTORIZADA / NO INICIADA |
+| CoreRPG / Star Trek | Integración S22 no acreditada |
+| Pruebas | 28 escenarios NOT_RUN; sin pruebas runtime ni certificación |
+
+## Entregables
+
+- [Ficha conceptual](../../../proyecto/docs/sistemas/S22_LEGISLACION_REGIMEN_DISCIPLINARIO_JUSTICIA_2026-12-12.md).
+- [Alto Mando y solicitudes](ALTO_MANDO_Y_SOLICITUDES.md).
+- [Aplicación LEG y justicia](APLICACION_LEG_Y_JUSTICIA.md).
+- [Dependencias y aceptación](DEPENDENCIAS_Y_ACEPTACION.md).
+
+## Registro
+
+12/12/2026: se recuperan LEG-01–06 #320 (50f0ac468d6927ee4c68af56a861bb903374067d, ratificación conjunta pendiente según fuente), SEG-01–04 #288 (a7252da4a8418300b8458f0df5971be07edc6045, ratificados), referencias F04/F11, modelos de orden/conocimiento/log/acceso/evidencia/carrera y evidencia CoreRPG #13/#60 y Trek #106/#107/#109/#110. Catálogo conceptual y matriz operativa actualizados sin alterar estados históricos de S01–21. Propuestas no ratificadas: reparto funcional y coordinación transversal, reserva estratégica explícita sin doble firma, autoridad judicial sin titular inventado, ruta común de solicitudes y garantías. No código, contratos, datos JSON, workflows, UE5/MSI, Codex, fusión, nuevas fases ni nueva investigación legislativa. Se consultaron fuentes relevantes, no todos los históricos de F04/F11 ni código completo. No se altera S05 o LORE, no se autoriza SEG-05.
+
+**Siguiente actuación:** dictamen de Control General Maestro sobre la propuesta y sus pendientes. La implementación será objeto de una decisión posterior independiente.
+
+## Ratificación definitiva de Control General Maestro — 12/12/2026
+[Acta de ratificación del propietario y dictamen final](https://github.com/robdor80/Videojuego_StarTrek/pull/321#issuecomment-7652601942). El propietario ratifica expresamente S22 y las decisiones propuestas tras la auditoría del HEAD `5fd1fe68935d19c0bd4db4e2f7bd4e9b219d9658`. **S22 CERRADO EN DISEÑO DOCUMENTAL, 22 sistemas conceptuales ratificados en catálogo; implementación aplazada hasta nueva orden.** Fuente normativa LEG-01–06 ratificada en [#320](https://github.com/robdor80/Videojuego_StarTrek/pull/320#issuecomment-7652591142), versión sustantiva `50f0ac468d6927ee4c68af56a861bb903374067d`, registro de cierre `67a5c6d2d633860f675800cbf5a7fd2d810e1941`. Se aprueba Alto Mando de cinco NPC persistentes: Picard máxima autoridad ejecutiva, Janeway operaciones/exploración, Rourke seguridad/defensa, T’Vaen ciencia/tecnología, Myers personal/carrera. Picard resuelve asuntos estratégicos, nombramientos de especial relevancia expresamente reservados y conflictos de competencias, sin doble firma universal ni anular resoluciones judiciales. Myers representa autoridad de personal facultada, reutilizando F11 y su futuro emisor institucional #110; no crea ascensos, destinos o degradaciones por mero texto. Justicia independiente de cadena ejecutiva, designación y suplencia legítimas bajo marco institucional de Federación; revisión de decisiones de Picard por instancia competente independiente administrativa o judicial según materia. No inventar juez, identidad, tribunal, sucesor ni nueva burocracia: concreción de titulares, mandatos y reservas operativas exactas en implementación futura, sin poder por defecto si falta competencia. Se aprueban circuito de solicitudes, límites por cargo, aplicación LEG, dependencias y 28 escenarios NOT_RUN. CoreRPG conserva autoridad y persistencia, no segundo motor ni duplicación F04/F05/F11/SEG. Auditoría exhaustiva de código, conciliación de contratos históricos, equilibrio temporal, infraestructura y pruebas funcionales pendientes. Sin CI registrado para SHA auditado, no declarar PASS técnico. No Codex, MSI, implementación, contratos, workflows, fusión ni nueva fase. Se autoriza retomar S05 SEG-05 en #288, sin esperar implementación S22.
+Esta resolución prevalece sobre estados históricos de propuesta o espera de ratificación, sin reabrir S01–21. El diseño auditado permanece inalterado salvo la resolución de decisiones pendientes aquí registrada.

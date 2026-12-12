@@ -1,4 +1,4 @@
-# CONTROL MAESTRO — Sistemas S01–S21
+# CONTROL MAESTRO — Sistemas S01–S22
 
 **Proyecto:** Star Trek RPG / Star Trek Legends · **Inicio del control:** 10-12-2026  
 **Repositorio:** `robdor80/Videojuego_StarTrek` · **Rama inicial:** `sistemas/control-maestro-s01-s21-20261210` · **PR inicial:** [#268](https://github.com/robdor80/Videojuego_StarTrek/pull/268) (fusionada)
@@ -6,24 +6,24 @@
 ## Autoridades y propósito
 
 - **Control Maestro absoluto del videojuego (conversación de CoreRPG):** coordinación general del juego, prioridades y decisiones transversales. Este archivo sirve de informe consultable; no sustituye ese control general.
-- **Control Maestro de SISTEMAS (conversación SISTEMAS):** inventario y seguimiento de los 21 sistemas, creación independiente, evidencias, integración y avisos al control general.
+- **Control Maestro de SISTEMAS (conversación SISTEMAS):** inventario y seguimiento de los 22 sistemas, creación independiente, evidencias, integración y avisos al control general.
 - **Conversación de cada Sxx:** elaboración y ejecución de su sistema, con historial en su propio `CONTROL.md`.
 - **CoreRPG:** núcleo genérico reutilizable y autoridad sobre los datos/estado que le correspondan. **Star Trek:** reglas, contenidos y presentación propios. HOST y UE5 no se convierten en fuentes alternativas del estado autorizado.
 
-## Estado del control (actualizado 10-12-2026)
+## Estado del control (alta S22: 12-12-2026; restantes estados históricos del 10-12-2026)
 
-| Indicador | Estado actualizado 10-12-2026 |
+| Indicador | Estado registrado |
 |---|---|
-| Sistemas del catálogo conceptual | **21** (S01–S21) |
-| Carpetas independientes con `CONTROL.md` | **21** creadas en PR #268 y fusionadas |
+| Sistemas del catálogo conceptual | **22** (S01–S22; alta S22 en esta PR) |
+| Carpetas independientes con `CONTROL.md` | **21** creadas en PR #268 y fusionadas; **+1 S22** propuesta en esta PR |
 | Sistemas cerrados en su **alcance SISTEMAS** | **1: S21 (datos JSON terminados, no generador funcional)**; los otros 20 siguen por verificar. |
-| Sistemas en creación **asignados a una conversación activa** | **0** tras el cierre de S21; autorizado preparar S05 como siguiente, sin iniciar desarrollo funcional. |
+| Sistemas en creación **asignados a una conversación activa** | S05 en desarrollo documental en #288 (SEG-01–04 ratificados); S22 propuesta documental para evaluación, sin implementación. Otros estados sin reauditoría. |
 | Integraciones CoreRPG **acreditadas por este control** | **0** (pendiente de conciliación) |
 | Integraciones Star Trek **acreditadas por este control** | **0** (pendiente de conciliación) |
 
 **Importante:** «Por verificar»/«Por acreditar» no significa «no existe». Hay diseños, contratos, PR e implementaciones parciales anteriores. Se comprobarán antes de afirmar que un sistema está completo o integrado. La fusión de este control documental no certifica ningún sistema funcional.
 
-## Matriz de los 21 sistemas
+## Matriz de los 22 sistemas
 
 | Sistema | Nombre aprobado | Creación / cierre | CoreRPG | Star Trek |
 |---|---|---|---|---|
@@ -48,6 +48,7 @@
 | [S19](./S19_Audio_Musica/CONTROL.md) | Audio, música y ambientación dinámica | Por verificar | Por acreditar | Por acreditar |
 | [S20](./S20_Voces_NPC/CONTROL.md) | Voz de NPC y gestión dinámica de recursos | Por verificar | Por acreditar | Por acreditar |
 | [S21](./S21_Generacion_Nombres/CONTROL.md) | Generación procedural de nombres de NPC | **CERRADO EN SISTEMAS (datos S21.01–S21.03)** | Pendiente, [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56) | Pendiente, [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56) |
+| [S22](./S22_Legislacion_Disciplina_Justicia/CONTROL.md) | Legislación, régimen disciplinario y justicia | Alta ordenada; diseño documental entregado para evaluación, no ratificado | No acreditada | No acreditada |
 
 ## Fuentes históricas obligatorias
 
@@ -83,10 +84,9 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 | 10-12-2026 | S21.02: completar lote C (12 estilos y 960 entradas base adicionales). | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas humanas](./S21_Generacion_Nombres/bibliotecas_humanas.v1.json) | A+B+C: 28/42 estilos, 3.360/4.200 entradas; D y revisión editorial pendientes. Sin integración runtime. |
 | 10-12-2026 | S21.02: completar nivel D (14 estilos, 840 entradas) con subperfiles NG/KE y cautelas de nombre paterno ET. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas humanas](./S21_Generacion_Nombres/bibliotecas_humanas.v1.json) · [PR #270](https://github.com/robdor80/Videojuego_StarTrek/pull/270) | A+B+C+D: **42/42 estilos, 4.200/4.200 entradas base** (validación estructural PASS). Datos fusionados PR #270; revisión editorial declarada opcional por decisión autoral posterior. Contrato CoreRPG pendiente; sin integración runtime. |
 | 10-12-2026 | Decisión autoral posterior de S21: retirar los bloqueos editoriales/culturales de la PR #270. Alcance SISTEMAS limitado a suministrar datos JSON utilizables; generador runtime será responsabilidad de CoreRPG. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [PR #270](https://github.com/robdor80/Videojuego_StarTrek/pull/270) (fusionada) | S21.02 aceptado para datos; integración CoreRPG y Star Trek todavía por acreditar. |
-
 | 10-12-2026 | S21.03: 200 bases vulcanas y reglas de formato/prefijos aprobadas; 1.800 combinaciones estáticas únicas. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [bibliotecas vulcanas](./S21_Generacion_Nombres/bibliotecas_vulcanas.v1.json) | PASS de estructura y reservas iniciales; revisión superior y traspaso a CoreRPG pendientes. Sin integración runtime. |
-
 | 10-12-2026 | Control Maestro General acepta el traspaso de S21 y cierra sus datos (S21.01–S21.03) en SISTEMAS; transfiere generador S21.04 y pruebas S21.05 a CoreRPG. | [S21 CONTROL](./S21_Generacion_Nombres/CONTROL.md) · [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56) · PR #269/#270/#272 fusionadas | **1 sistema terminado en alcance de datos**, 0 integraciones acreditadas por este control; siguiente apertura preliminar autorizada: S05. |
+| 12-12-2026 | Alta S22 por orden de Control General Maestro; propuesta de Alto Mando y aplicación LEG-01–06, dependencias y aceptación. | [S22 CONTROL](./S22_Legislacion_Disciplina_Justicia/CONTROL.md) · [ficha](../../proyecto/docs/sistemas/S22_LEGISLACION_REGIMEN_DISCIPLINARIO_JUSTICIA_2026-12-12.md) | 22 sistemas conceptuales; propuesta pendiente de evaluación, sin ejecución ni implementación. S05 sigue su cauce #288. |
 
 ## Próxima coordinación
 
@@ -94,3 +94,9 @@ La documentación histórica **no se duplica ni sustituye**. Los archivos nuevos
 - **S21 CERRADO EN SISTEMAS**: las tres bibliotecas/configuraciones JSON están fusionadas y aceptadas. CoreRPG [#56](https://github.com/robdor80/CoreRPG/issues/56) recibe S21.04–S21.05 como backlog diferido; no certificar integración runtime hasta evidencias reales.
 - **Siguiente sistema autorizado para apertura acotada: S05 (NPC y tripulación)**, por su relación con el desarrollo actual de NPC. Primero inventario de diseños/contratos existentes y fronteras con CoreRPG, Fxx, INV-10, S03/S06/S16 y HOST. No comenzar implementación, duplicar personalidad o generar otra planificación enorme sin revisión de Control Maestro General.
 - Conciliar progresivamente evidencias anteriores sin repetir auditorías generales.
+
+- Alta S22 registrada el 12-12-2026: evaluar propuesta de organización y alcance, sin plan de implementación todavía. La apertura preliminar histórica de S05 no autoriza avanzar sus bloques pendientes ni modifica #288.
+
+## Ratificación definitiva de Control General Maestro — 12/12/2026
+[Acta de ratificación del propietario y dictamen final](https://github.com/robdor80/Videojuego_StarTrek/pull/321#issuecomment-7652601942). El propietario ratifica expresamente S22 y las decisiones propuestas tras la auditoría del HEAD `5fd1fe68935d19c0bd4db4e2f7bd4e9b219d9658`. **S22 CERRADO EN DISEÑO DOCUMENTAL, 22 sistemas conceptuales ratificados en catálogo; implementación aplazada hasta nueva orden.** Fuente normativa LEG-01–06 ratificada en [#320](https://github.com/robdor80/Videojuego_StarTrek/pull/320#issuecomment-7652591142), versión sustantiva `50f0ac468d6927ee4c68af56a861bb903374067d`, registro de cierre `67a5c6d2d633860f675800cbf5a7fd2d810e1941`. Se aprueba Alto Mando de cinco NPC persistentes: Picard máxima autoridad ejecutiva, Janeway operaciones/exploración, Rourke seguridad/defensa, T’Vaen ciencia/tecnología, Myers personal/carrera. Picard resuelve asuntos estratégicos, nombramientos de especial relevancia expresamente reservados y conflictos de competencias, sin doble firma universal ni anular resoluciones judiciales. Myers representa autoridad de personal facultada, reutilizando F11 y su futuro emisor institucional #110; no crea ascensos, destinos o degradaciones por mero texto. Justicia independiente de cadena ejecutiva, designación y suplencia legítimas bajo marco institucional de Federación; revisión de decisiones de Picard por instancia competente independiente administrativa o judicial según materia. No inventar juez, identidad, tribunal, sucesor ni nueva burocracia: concreción de titulares, mandatos y reservas operativas exactas en implementación futura, sin poder por defecto si falta competencia. Se aprueban circuito de solicitudes, límites por cargo, aplicación LEG, dependencias y 28 escenarios NOT_RUN. CoreRPG conserva autoridad y persistencia, no segundo motor ni duplicación F04/F05/F11/SEG. Auditoría exhaustiva de código, conciliación de contratos históricos, equilibrio temporal, infraestructura y pruebas funcionales pendientes. Sin CI registrado para SHA auditado, no declarar PASS técnico. No Codex, MSI, implementación, contratos, workflows, fusión ni nueva fase. Se autoriza retomar S05 SEG-05 en #288, sin esperar implementación S22.
+Esta resolución prevalece sobre estados históricos de propuesta o espera de ratificación, sin reabrir S01–21. El diseño auditado permanece inalterado salvo la resolución de decisiones pendientes aquí registrada.
