@@ -1,7 +1,7 @@
 {
-  "revision": "97c4f460155f6546e943cb73b7092019e03133cc",
-  "expectedUnique": 1037,
-  "expectedDuplicates": 12,
+  "revision": "3cf6b02a0faf0da12638ae79f10ed086a51b9b4c",
+  "expectedUnique": 1053,
+  "expectedDuplicates": 18,
   "files": [
     {
       "name": "PUENTE_CATALOGO_PLAZAS_Y_RESERVAS.csv",
@@ -22,11 +22,25 @@
       "name": "SEG-08_CATALOGO_PLAZAS_SEGURIDAD.csv",
       "rows": 484,
       "source": "https://github.com/robdor80/Videojuego_StarTrek/blob/97c4f460155f6546e943cb73b7092019e03133cc/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/SEG-08_CATALOGO_PLAZAS_SEGURIDAD.csv"
+    },
+    {
+      "name": "TAC-07_CATALOGO_PLAZAS_TACTICA.csv",
+      "rows": 22,
+      "source": "https://github.com/robdor80/Videojuego_StarTrek/blob/3cf6b02a0faf0da12638ae79f10ed086a51b9b4c/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/TAC-07_CATALOGO_PLAZAS_TACTICA.csv"
     }
   ],
   "closedDepartments": [
     "Ingeniería",
     "Gestión de Operaciones",
-    "Seguridad"
-  ]
+    "Seguridad",
+    "Táctica"
+  ],
+  "organicSupervisorRefs": {
+    "BR-T1-04": "TAC-JEFE",
+    "BR-T2-04": "TAC-JEFE",
+    "BR-T3-04": "TAC-JEFE",
+    "BR-T4-04": "TAC-JEFE",
+    "BR-T5-04": "TAC-JEFE",
+    "BR-T6-04": "TAC-JEFE"
+  }
 }

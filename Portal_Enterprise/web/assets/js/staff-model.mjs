@@ -1,5 +1,5 @@
 import {inventory,sourceBase,people,assignments} from './staff-data.mjs?v=2';
-import {catalogues,legacyIds,catalogueExpected,closedDepartments} from './plaza-data.mjs?v=1';
+import {catalogues,legacyIds,catalogueExpected,closedDepartments,organicSupervisorRefs} from './plaza-data.mjs?v=2';
 import {mergeCatalogues} from './plaza-csv.mjs?v=1';
 export const census=mergeCatalogues(catalogues);
 if(census.rows.length!==catalogueExpected.unique||census.duplicates.length!==catalogueExpected.duplicates)throw Error('Censo no conciliado');
@@ -65,7 +65,7 @@ export function buildStaffModel(branchCards=[],personList=people,assigned=assign
    const personId=assignedBySlot[slotId]??null;
    if(personId&&!persons.has(personId))throw Error('Unknown person: '+personId);
    const minRank=slotId==='ING-JEFE'?'C exacto':(rankCodes[r.rango_minimo_para_su_puesto]??r.rango_minimo_para_su_puesto);
-   const slot={slotId,plazaId:r.plaza_id,departmentId,serviceId,roleLabel:r.puesto,minRank,scheduleKind:r.regimen,shiftOrBand:shift??r.regimen,teamId,personId,source:r.source,status:'Ratificado en diseño',schedule:[r.turno,r.franja,legacyTeam].filter(Boolean).join(' / ')||r.regimen,turn:r.turno,band:r.franja,department:r.departamento,service:r.servicio,specialty:r.especialidad,teamLabel:teamId?nodes.get(teamId)?.label:null,restReference:r.descanso_referencia,supervisorId:r.responsable_ref?canonicalToWeb.get(r.responsable_ref):null,catalogues:r.catalogues};
+   const slot={slotId,plazaId:r.plaza_id,departmentId,serviceId,roleLabel:r.puesto,minRank,scheduleKind:r.regimen,shiftOrBand:shift??r.regimen,teamId,personId,source:r.source,status:'Ratificado en diseño',schedule:[r.turno,r.franja,legacyTeam].filter(Boolean).join(' / ')||r.regimen,turn:r.turno,band:r.franja,department:r.departamento,service:r.servicio,specialty:r.especialidad,teamLabel:teamId?nodes.get(teamId)?.label:null,restReference:r.descanso_referencia,supervisorId:canonicalToWeb.get(r.responsable_ref||organicSupervisorRefs[r.plaza_id])??null,catalogues:r.catalogues};
    if(slots.has(slotId))throw Error('Duplicate slot '+slotId);slots.set(slotId,slot);
    const n=add('slot-'+slotId,parent,'slot',r.puesto,'known',r.source,{slotId,minRank});
    add('person-'+slotId,n.id,'person',persons.get(personId)?.displayName??'Nombre por asignar','known',r.source,{slotId,personId});
@@ -94,7 +94,7 @@ export function buildStaffModel(branchCards=[],personList=people,assigned=assign
  add('bridge','enterprise','reference','Puente · vista transversal','shared',sourceBase+'DOTACION_PUENTE_Y_CRITICIDAD.md',{note:'48 referencias a plazas existentes, no un censo adicional.'});
  for(let t=1;t<=6;t++){const turn=add('bridge-t'+t,'bridge','reference','Turno '+t,'shared');for(const code of ['MANDO','OPS','CONN','TACT','COM','SENS','CIEN','ING']){const slot=slots.get('BR-'+code+'-T'+t);add(turn.id+'-'+code,turn.id,'alias',slot.roleLabel,'shared',slot.source,{target:'slot-'+slot.slotId});}}
  const reserveView=add('bridge-reserves','bridge','reference','Reservas de puente','shared',src,{note:'Referencias a reservas existentes; no añadir al censo.'});
- for(const [id,label,target] of [['rm','Reserva MANDO','mando-res'],['rc','Reserva CONN','conn-res'],['ro','Reserva OPS','gdo-res-RO'],['rb','Reserva Ingeniería','ing06-RB']])add('bridge-res-'+id,reserveView.id,'alias',label,'shared',src,{target});
+ for(const [id,label,target] of [['rm','Reserva MANDO','mando-res'],['rc','Reserva CONN','conn-res'],['ro','Reserva OPS','gdo-res-RO'],['rb','Reserva Ingeniería','ing06-RB'],['rt','Reserva Táctica','dep-tact-reservas-y-apoyo-tactico']])add('bridge-res-'+id,reserveView.id,'alias',label,'shared',src,{target});
  nodes.get('bridge').referenceCount=48;for(let t=1;t<=6;t++)nodes.get('bridge-t'+t).referenceCount=8;
  const path=id=>{const out=[];let n=nodes.get(id);while(n){out.unshift(n);n=nodes.get(n.parentId);}return out;};
  for(const n of nodes.values()){n.count=0;n.unassigned=0;}

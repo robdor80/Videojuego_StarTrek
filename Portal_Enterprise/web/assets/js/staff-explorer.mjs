@@ -1,4 +1,4 @@
-import {buildStaffModel,ranks} from './staff-model.mjs?v=2';
+import {buildStaffModel,ranks} from './staff-model.mjs?v=3';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const leaf=n=>['slot','person','role'].includes(n.kind);
 export function staffRow(n,selected,tree=false,expanded=false,level=1){
