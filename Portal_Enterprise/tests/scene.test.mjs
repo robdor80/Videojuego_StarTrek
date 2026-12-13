@@ -330,9 +330,9 @@ console.log('Main menu Dotación passed');
 const {buildStaffModel}=await import('../web/assets/js/staff-model.mjs');
 const {staffRow,staffDetail}=await import('../web/assets/js/staff-explorer.mjs');
 const staff=buildStaffModel(branchView.branchDepartments);
-assert.equal(staff.slots.size,1037);
-assert.equal(staff.nodes.get('enterprise').count,1037);
-for(const [id,count] of Object.entries({mando:30,operaciones:995,ciencias:12,'dep-mando':15,'dep-conn':15,'dep-ing':348,'dep-gdo':151,'dep-seg':484,ing02:132,ing06:63,'gdo-res':15,'gdo-res-RO':9,'gdo-res-RL':6}))assert.equal(staff.nodes.get(id).count,count,id);
+assert.equal(staff.slots.size,1053);
+assert.equal(staff.nodes.get('enterprise').count,1053);
+for(const [id,count] of Object.entries({mando:30,operaciones:1011,ciencias:12,'dep-mando':15,'dep-conn':15,'dep-ing':348,'dep-gdo':151,'dep-seg':484,'dep-tact':22,ing02:132,ing06:63,'gdo-res':15,'gdo-res-RO':9,'gdo-res-RL':6}))assert.equal(staff.nodes.get(id).count,count,id);
 const refs=[...staff.nodes.values()].filter(n=>n.kind==='alias'&&n.parentId?.startsWith('bridge-t'));
 assert.equal(refs.length,48);assert.equal(new Set(refs.map(n=>n.target)).size,48);
 for(const s of staff.slots.values()){assert.equal(staff.nodes.get('person-'+s.slotId).label,s.slotId==='JEFE'?'Charles Brixon':'Nombre por asignar');assert(staff.nodes.has(s.departmentId));assert(staff.nodes.has(s.serviceId));}
@@ -341,7 +341,7 @@ for(const id of ['ING-SALA-01-T1','ING02-G-E07-6','GDO-TR04-T3','RC-B-03']){
  assert(staff.path(person.id).some(n=>n.id===node.id));assert(staff.search(id).some(n=>n.id===node.id));assert(staffDetail(staff,person).includes('<dt>Puesto</dt>'));assert.equal(person.slotId,id);assert(staffRow(node,node.id).includes('is-selected'));
 }
 assert.equal(staff.nodes.get('ped').count,0);assert.equal(staff.nodes.get('dep-seg').status,'Ratificado en diseño');
-assert.equal(staff.search('',true).length,1036);
+assert.equal(staff.search('',true).length,1052);
 assert(staffDetail(staff,staff.nodes.get('cargo-capitan-person')).includes('William T. Riker'));
 assert(staffDetail(staff,staff.nodes.get('cargo-primer-oficial-person')).includes('Data'));
 const person={personId:'test-person',displayName:'Identidad de prueba',rank:'Teniente',assignmentIds:['BR-ING-T1'],status:'Fixture'};
@@ -349,16 +349,16 @@ const reassigned=buildStaffModel(branchView.branchDepartments,[person],{'BR-ING-
 assert.equal(reassigned.nodes.get('person-BR-ING-T1').label,person.displayName);
 const alias=reassigned.nodes.get('bridge-t1-ING');
 assert(staffDetail(reassigned,reassigned.nodes.get(alias.target)).includes(person.displayName));
-assert.equal(reassigned.search('',true).length,1035);
+assert.equal(reassigned.search('',true).length,1051);
 const staffCss=read('assets/css/staff.css'),staffUi=read('assets/js/staff-explorer.mjs');
 assert(staffCss.includes('grid-template-columns:minmax(0,25%) minmax(0,45%) minmax(0,30%)'));
 assert(staffCss.includes('flex:0 0 clamp(150px,48%,190px)'));
 assert(staffUi.includes('columns.scrollTo(')&&staffUi.includes('dialog.showModal()'));
 assert(html.includes('assets/css/staff.css?v=4'));
-console.log('Dotación: 1037 unique slots, 48 aliases, exact routes, assignment and responsive markup passed');
+console.log('Dotación: 1053 unique slots, 48 aliases, exact routes, assignment and responsive markup passed');
 
 assert.equal(staff.nodes.get('bridge').referenceCount,48);
-assert.equal(staff.nodes.get('bridge-reserves').children.length,4);
+assert.equal(staff.nodes.get('bridge-reserves').children.length,5);
 assert(staffRow(staff.nodes.get('slot-ING-SALA-01-T1'),'slot-ING-SALA-01-T1').includes('Teniente comandante'));
 
 // Wikipedia-style dossier: natural text flow around the right-aligned portrait.
@@ -387,12 +387,26 @@ console.log('Captain-facing dossier fields and personal history passed');
 
 assert.equal(staff.nodes.get('cargo-segundo-oficial').target,'slot-JEFE');
 assert(staffDetail(staff,staff.nodes.get('person-JEFE')).includes('assets/portraits/security-chief.webp'));
-assert.equal(new Set([...staff.slots.values()].map(s=>s.plazaId)).size,1037);
+assert.equal(new Set([...staff.slots.values()].map(s=>s.plazaId)).size,1053);
 const {census}=await import('../web/assets/js/staff-model.mjs');
-assert.deepEqual(Object.values(census.counts),[66,348,151,484]);assert.equal(census.duplicates.length,12);
+assert.deepEqual(Object.values(census.counts),[66,348,151,484,22]);assert.equal(census.duplicates.length,18);
 const {execFileSync}=await import('node:child_process');execFileSync(process.execPath,[new URL('../scripts/generate-plazas.mjs',import.meta.url).pathname,'--check']);
 
 assert.equal(staff.nodes.get('dep-seg').count,484);assert(staff.nodes.get('alias-seg').target==='slot-JEFE');
 assert(staffDetail(staff,staff.nodes.get('cargo-segundo-oficial')).includes('Charles Brixon'));
 assert(branchView.departmentMarkup(branchView.branchDepartments[1],branchView.branchDepartments[1].departments[2]).includes('484 plazas únicas documentadas'));
 assert.equal(staff.nodes.get('dep-seg').children.filter(id=>staff.nodes.get(id).status==='Por crear / propuesta').length,0);
+
+// TAC-07: censo y equivalencias orgánicas, sin duplicar titulares del puente.
+assert.equal(staff.nodes.get('dep-tact').status,'Ratificado en diseño');
+assert.equal(staff.nodes.get('dep-tact').count,22);
+assert.equal(staff.nodes.get('bridge-res-rt').referenceCount,15);
+assert.equal(staff.slots.get('TAC-JEFE').supervisorId,'ING-JEFE');
+for(let t=1;t<=6;t++){const s=staff.slots.get('BR-TACT-T'+t);assert.equal(s.supervisorId,'TAC-JEFE');assert.equal(s.catalogues.length,2);}
+for(const f of ['Alpha','Beta','Gamma'])assert.equal([...staff.slots.values()].filter(s=>s.department==='Táctica'&&s.band===f).length,5);
+assert.equal(staff.slots.get('RT-A4').restReference,'D/L');
+assert.equal(staff.slots.get('RT-G5').restReference,'M/X');
+assert(staffDetail(staff,staff.nodes.get('person-RT-A4')).includes('Jefe de Táctica'));
+assert(branchView.departmentMarkup(branchView.branchDepartments[1],branchView.branchDepartments[1].departments.find(d=>d.label==='Táctica')).includes('22 plazas únicas documentadas'));
+assert.equal(staff.nodes.get('dep-tact').children.filter(id=>staff.nodes.get(id).status==='Por crear en S05').length,0);
+console.log('TAC-07: 22 plazas, seis referencias compartidas, jerarquía y franjas verificadas');

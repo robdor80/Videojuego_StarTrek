@@ -1,5 +1,5 @@
-import {mountStaff} from './staff-explorer.mjs?v=3';
-import {buildStaffModel} from './staff-model.mjs?v=2';
+import {mountStaff} from './staff-explorer.mjs?v=4';
+import {buildStaffModel} from './staff-model.mjs?v=3';
 import {roster,atCivil} from './roster.mjs';
 const main=document.querySelector('#main');
 const nav=document.querySelector('#primary-nav'), menu=document.querySelector('.menu-toggle');
@@ -161,15 +161,13 @@ const branchDepartments=[
       },
       {
         "label": "Táctica",
-        "orientative": true,
         "items": [
-          "Oficiales de Táctica del puente.",
-          "Sistemas de armamento.",
-          "Sistemas defensivos y escudos.",
-          "Planificación táctica.",
-          "Preparación para el combate.",
-          "Entrenamiento táctico.",
-          "Personal de reserva."
+          "Jefatura de Táctica (1 plaza, teniente comandante mínimo).",
+          "Oficiales de Táctica del puente (6 plazas compartidas).",
+          "Relevos plenos y apoyo profesional (15 plazas, cinco por franja).",
+          "Preparación y disponibilidad profesional de defensas y sistemas tácticos.",
+          "Evaluación de situación, asesoramiento, alertas y misiones.",
+          "Formación profesional en holocubiertas compartidas."
         ]
       },
       {
@@ -455,7 +453,7 @@ function viewTurns(){const model=buildStaffModel(branchDepartments),slots=[...mo
  const day=document.querySelector('#day'),hour=document.querySelector('#hour');
  function render(){if(!hour.value){document.querySelector('#guard-result').textContent='Selecciona una hora.';return;}const [h,m]=hour.value.split(':').map(Number);const a=atCivil(Number(day.value),h*60+m);const people=roster(a.day);document.querySelector('#guard-result').innerHTML=card('Guardia teórica en ese momento','<span class="metric">'+a.guard+' · Turno '+a.team+'</span><p>Día operativo D'+(a.day===0?'0 (anterior a D1)':a.day)+'. Guardia programada.</p>')+'<div class="grid" style="margin-top:.8rem">'+people.map(t=>card('Turno '+t.team,'<p>'+t.state+(t.team===a.team?' · De guardia ahora':'')+'</p>')).join('')+'</div>';}
  const originalRender=render;
- function renderCensus(){originalRender();if(!hour.value)return;const [h,m]=hour.value.split(':').map(Number),a=atCivil(Number(day.value),h*60+m);const nominal=slots.filter(s=>s.scheduleKind==='Rotatorio 3×3'&&s.turn==='Turno '+a.team);const byDep=new Map();for(const s of nominal)byDep.set(s.department,(byDep.get(s.department)||0)+1);const bands=slots.filter(s=>s.scheduleKind!=='Rotatorio 3×3'&&s.band===a.guard);main.querySelector('#guard-result').insertAdjacentHTML('beforeend','<h3>Plazas rotatorias de la guardia nominal: '+nominal.length+'</h3>'+table(['Departamento','Plazas'],[...byDep])+'<p>Servicio General: '+bands.length+' plazas con franja '+a.guard+' (referencias documentales, no presencia efectiva ni descansos aplicados).</p><p><a href="#dotacion/bridge-t'+a.team+'">Consultar oficiales del puente</a> · <a href="#puestos">Consultar puestos y turnos</a></p>');}
+ function renderCensus(){originalRender();if(!hour.value)return;const [h,m]=hour.value.split(':').map(Number),a=atCivil(Number(day.value),h*60+m);const nominal=slots.filter(s=>s.scheduleKind==='Rotatorio 3×3'&&s.turn==='Turno '+a.team);const byDep=new Map();for(const s of nominal)byDep.set(s.department,(byDep.get(s.department)||0)+1);const bands=slots.filter(s=>s.scheduleKind!=='Rotatorio 3×3'&&s.band===a.guard);const civil='LMXJVSD'[(Number(day.value)-1)%7],tactical= bands.filter(s=>s.department==='Táctica'&&!s.restReference.split('/').includes(civil)).length;main.querySelector('#guard-result').insertAdjacentHTML('beforeend','<h3>Plazas rotatorias de la guardia nominal: '+nominal.length+'</h3>'+table(['Departamento','Plazas'],[...byDep])+'<p>Servicio General: '+bands.length+' plazas con franja '+a.guard+' (referencias documentales, no presencia efectiva ni descansos aplicados).</p><p>Táctica: '+tactical+' relevistas SG programados nominalmente (descanso civil aplicado), además del titular del puente.</p><p><a href="#dotacion/bridge-t'+a.team+'">Consultar oficiales del puente</a> · <a href="#puestos">Consultar puestos y turnos</a></p>');}
  day.addEventListener('change',renderCensus);hour.addEventListener('input',renderCensus);renderCensus();
 }
 let staffCleanup;
