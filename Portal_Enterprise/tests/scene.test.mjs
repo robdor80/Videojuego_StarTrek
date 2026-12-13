@@ -25,7 +25,7 @@ assert.equal(source.emissiveIntensity,1);
 assert.equal(source.envMapIntensity,1);
 tuneEarth({traverse(fn){const fresh={isMesh:true,material:source};fn(fresh);assert.equal(fresh.material.color.value,0.84);}});
 assert(app.includes('Tierra: nuevo modelo de prueba; autoría y licencia pendientes de documentar.'));
-assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=32'));
+assert(app.includes('./scene.mjs?v=14')&&html.includes('assets/js/app.mjs?v=33'));
 // Verify navigation isolation and the pulse without requiring WebGL.
 const navSource=scene.slice(scene.indexOf('const NAV_LIGHTS='),scene.indexOf('function tuneEarthMaterials(root)'));
 const nav=new Function(navSource+'\nreturn {NAV_LIGHTS,navigationPulse,makeNavigationMaterial};')();
@@ -277,7 +277,7 @@ assert.deepEqual(branchView.branchDepartments.map(b=>b.chief),['Comandante Data'
 assert.deepEqual(branchView.branchDepartments.map(b=>b.chiefTitle),['Primer Oficial','Jefe de Ingeniería','Jefe de Medicina','Mando directo del capitán','Mando directo del capitán']);
 for(const b of branchView.branchDepartments)assert(branchHost.innerHTML.includes('<span>'+b.chiefTitle+'</span><strong>'+b.chief+'</strong>'));
 assert(!branchHost.innerHTML.includes('Jefe de rama'));
-assert.deepEqual(branchView.branchDepartments.flatMap(b=>b.departments.map(d=>d.items.length)),[6,7,12,10,9,7,7,10,10,0,9,9,12,14,12,12,9,10,10,10,10,12]);
+assert.deepEqual(branchView.branchDepartments.flatMap(b=>b.departments.map(d=>d.items.length)),[6,7,12,10,9,6,7,10,10,0,9,9,12,14,12,12,9,10,10,10,10,12]);
 assert.equal((branchHost.innerHTML.match(/aria-haspopup="dialog"/g)||[]).length,22);
 assert(branchHost.innerHTML.includes('<dialog id="department-dialog"'));
 for(const b of branchView.branchDepartments)for(const d of b.departments){
