@@ -1,5 +1,8 @@
 # S05 — DEF-01 anexo: perfiles, dotación provisional y cobertura
 
+> **DIRECTRIZ VINCULANTE VIGENTE — 14/12/2026.** [Orden expresa del propietario](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7692040162). Defiant y su Sala de Control de Misiones son destino de élite: mínimo absoluto **Teniente**, experiencia y competencia acreditadas, selección favorable previa. No alféreces, tenientes júnior, cadetes ni recién egresados en dotación asignada. Se conservan mínimos superiores y 48 plazas (43 embarcables+5 sala; mínimos 1 C/3 TC/44 T). Prevalece sobre mínimos anteriores de actas históricas preservadas. Sin ascensos automáticos, cambio de función ni cuadrante. No se extiende automáticamente a Infantería Estelar ni personal ordinario de apoyo. PED-03 aplicará mínimos vigentes al CSV.
+
+
 14/12/2026 | [Expediente](./DEF-01_MANDO_ORGANIZACION_PLANTILLA_NAVAL.md), [PED-01 ratificada](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7689294868) | base `5bf0f4a55c53a722e01668d9a6aed714ddad748c`. Etiquetas de trabajo locales, no CSV/IDs runtime, identidad Por asignar, grado e historial reales desconocidos. No dar de alta personajes ni puestos antes del cierre.
 
 ## A. Perfiles de referencia B
@@ -10,22 +13,22 @@
 | Mando | MD-XO | 1 | Teniente comandante | Segundo al mando naval | Mando naval, organización y relevo | Agenda, continuidad y sustitución legítima | Propia; no autoridad CO Enterprise |
 | Mando | MD-G | 3 | Teniente | Oficial de guardia naval | Mando de guardia naval, Defiant y límites | Dirección de guardia y coordinación | 1 por franja de referencia |
 | Mando | MD-MED | 1 | Teniente | Médico de a bordo | Medicina, habilitación clínica efectiva | Atención, aptitud y derivación | Según necesidad; autoridad clínica independiente |
-| Mando | MD-AS | 1 | Alférez | Asistencia sanitaria | Competencia sanitaria específica vigente | Apoyo asistencial y preparación | No médico por rango |
-| CONN | NV-P | 3 | Alférez | Piloto naval | Pilotaje y navegación Defiant | Navegación autorizada y preparación | 1 por franja de referencia |
-| CONN | NV-N | 3 | Alférez | Oficial de navegación y apoyo CONN | Navegación; pilotaje solo si habilitado | Plan de navegación, comprobación y apoyo | 1 por franja en postura alta |
+| Mando | MD-AS | 1 | Teniente | Asistencia sanitaria | Competencia sanitaria específica vigente | Apoyo asistencial y preparación | No médico por rango |
+| CONN | NV-P | 3 | Teniente | Piloto naval | Pilotaje y navegación Defiant | Navegación autorizada y preparación | 1 por franja de referencia |
+| CONN | NV-N | 3 | Teniente | Oficial de navegación y apoyo CONN | Navegación; pilotaje solo si habilitado | Plan de navegación, comprobación y apoyo | 1 por franja en postura alta |
 | Planificación y Control de Misiones | PM-E | 2 | Teniente | Oficial de coordinación embarcado | Planificación, conocimiento y registro | Preparación, seguimiento e informes | 2 en bolsa embarcable; no sala simultánea |
 | Ingeniería | IN-J | 1 | Teniente comandante | Jefe de Ingeniería naval | Ingeniería Defiant y dirección | Preparación, disponibilidad, coordinación | Agenda propia |
 | Ingeniería | IN-G | 3 | Teniente | Oficial de guardia de Ingeniería | Operación de sistemas y supervisión | Disponibilidad, incidencias y relevo | 1 por franja de referencia |
-| Ingeniería | IN-T | 6 | Alférez | Oficial técnico naval | Cualificación técnica concreta | Operación, mantenimiento y apoyo | 2 por franja en postura alta |
-| Ingeniería | IN-E | 1 | Teniente júnior | Especialista energía | Energía y distribución instaladas | Diagnóstico, preparación y mantenimiento | Agenda según necesidad |
-| Ingeniería | IN-P | 1 | Teniente júnior | Especialista propulsión | Propulsión y auxiliares instalados | Diagnóstico, preparación y mantenimiento | Agenda según necesidad |
-| Ingeniería | IN-S | 1 | Teniente júnior | Especialista sistemas auxiliares | Sistemas instalados, soporte y reparación | Diagnóstico y coordinación | Agenda según necesidad |
+| Ingeniería | IN-T | 6 | Teniente | Oficial técnico naval | Cualificación técnica concreta | Operación, mantenimiento y apoyo | 2 por franja en postura alta |
+| Ingeniería | IN-E | 1 | Teniente | Especialista energía | Energía y distribución instaladas | Diagnóstico, preparación y mantenimiento | Agenda según necesidad |
+| Ingeniería | IN-P | 1 | Teniente | Especialista propulsión | Propulsión y auxiliares instalados | Diagnóstico, preparación y mantenimiento | Agenda según necesidad |
+| Ingeniería | IN-S | 1 | Teniente | Especialista sistemas auxiliares | Sistemas instalados, soporte y reparación | Diagnóstico y coordinación | Agenda según necesidad |
 | Táctica | TA-J | 1 | Teniente | Responsable táctico naval | Táctica y sistemas Defiant | Disponibilidad, supervisión y asesoramiento | Agenda propia; relevo solo habilitado |
-| Táctica | TA-O | 3 | Alférez | Oficial táctico naval | Táctica y permisos efectivos | Supervisión y acción abstracta autorizada | 1 por franja en postura alta |
-| Táctica | TA-S | 3 | Alférez | Oficial de sensores | Sensores, identificación y conocimiento | Análisis y avisos pertinentes | 1 por franja en postura alta |
-| Comunicaciones | CO-O | 3 | Alférez | Oficial de comunicaciones naval | Comunicaciones vigente y Defiant | Supervisión y excepciones pertinentes | 1 por franja nominal si se programa; no manual permanente |
+| Táctica | TA-O | 3 | Teniente | Oficial táctico naval | Táctica y permisos efectivos | Supervisión y acción abstracta autorizada | 1 por franja en postura alta |
+| Táctica | TA-S | 3 | Teniente | Oficial de sensores | Sensores, identificación y conocimiento | Análisis y avisos pertinentes | 1 por franja en postura alta |
+| Comunicaciones | CO-O | 3 | Teniente | Oficial de comunicaciones naval | Comunicaciones vigente y Defiant | Supervisión y excepciones pertinentes | 1 por franja nominal si se programa; no manual permanente |
 
-**Recuento JS:** 18 familias, 38 claves de trabajo únicas, Mando:7; CONN:6; Planificación y Control de Misiones:2; Ingeniería:13; Táctica:7; Comunicaciones:3. Rangos: Comandante:1; Teniente comandante:2; Teniente:10; Alférez:22; Teniente júnior:3. Dependencia orgánica: todos al comandante naval mediante responsable designado de su función; jefe Ingeniería y responsable Táctica supervisan su personal, segundo coordina bajo mandato, guardia tiene autoridad efectiva solo por asignación; responsabilidad clínica independiente. Planificación incluye sala futura pero no sus plazas en este testigo. No asignar superiores nominales, nombres o IDs técnicos; referencias de trabajo sirven a auditoría, no nuevo catálogo. Especialistas no son universales, perfil objetivo no licencia. Mando no adscripción ordinaria. No confundir mando naval de Defiant con MANDO Enterprise. 
+**Recuento JS:** 18 familias, 38 claves de trabajo únicas, Mando:7; CONN:6; Planificación y Control de Misiones:2; Ingeniería:13; Táctica:7; Comunicaciones:3. Rangos: Comandante:1; Teniente comandante:2; Teniente:35. Dependencia orgánica: todos al comandante naval mediante responsable designado de su función; jefe Ingeniería y responsable Táctica supervisan su personal, segundo coordina bajo mandato, guardia tiene autoridad efectiva solo por asignación; responsabilidad clínica independiente. Planificación incluye sala futura pero no sus plazas en este testigo. No asignar superiores nominales, nombres o IDs técnicos; referencias de trabajo sirven a auditoría, no nuevo catálogo. Especialistas no son universales, perfil objetivo no licencia. Mando no adscripción ordinaria. No confundir mando naval de Defiant con MANDO Enterprise. 
 
 ## B. Cobertura de contraste y supuestos
 

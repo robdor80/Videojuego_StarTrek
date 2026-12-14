@@ -1,10 +1,13 @@
 # S05 — DEF-02 anexo A: personal, agenda y dimensionamiento de sala
 
+> **DIRECTRIZ VINCULANTE VIGENTE — 14/12/2026.** [Orden expresa del propietario](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7692040162). Defiant y su Sala de Control de Misiones son destino de élite: mínimo absoluto **Teniente**, experiencia y competencia acreditadas, selección favorable previa. No alféreces, tenientes júnior, cadetes ni recién egresados en dotación asignada. Se conservan mínimos superiores y 48 plazas (43 embarcables+5 sala; mínimos 1 C/3 TC/44 T). Prevalece sobre mínimos anteriores de actas históricas preservadas. Sin ascensos automáticos, cambio de función ni cuadrante. No se extiende automáticamente a Infantería Estelar ni personal ordinario de apoyo. PED-03 aplicará mínimos vigentes al CSV.
+
+
 14/12/2026 | [Expediente](./DEF-02_SALA_CONTROL_MISIONES_SEGUIMIENTO_REMOTO.md) | [DEF-01 ratificada](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7690087572) | base `31adbeb44bef9bd8672195cbad9306cdabc422b7`. Fixture documental, no agenda aprobada, prueba runtime o certificación.
 
 ## A. Censo y alternativa recomendada
 
-38 base embarcable ratificada (Mando7, CONN6, Planificación2, ING13, TAC7, COM3), 18 familias, mínimos1 C/2 TC/10 T/3 TJ/22 A. Propuesta sala 1 TC (J),4 T (S1…4), todos en Enterprise salvo asignación posterior explícita, no reserva de embarcados. Etiquetas de trabajo J/S1…4 y PCM-S-J/C1…4 equivalentes documentales, sin IDs técnicos/CSV. 43 naval provisional, Planificación7; 1 C/3 TC/14 T/3 TJ/22 A, suma43. Infantería separada, apodo Hijos de Odín informal. 1056 ordinarias (seis CSV leídos, cabecera18 campos, claves locales únicas,1080 filas−24 duplicadas exactas), +0 ordinario, no altas ni total final. No contar PM-E dos veces ni sumarlos de nuevo a38.
+38 base embarcable ratificada (Mando7, CONN6, Planificación2, ING13, TAC7, COM3), 18 familias, mínimos1 C/2 TC/35 T. Propuesta sala 1 TC (J),4 T (S1…4), todos en Enterprise salvo asignación posterior explícita, no reserva de embarcados. Etiquetas de trabajo J/S1…4 y PCM-S-J/C1…4 equivalentes documentales, sin IDs técnicos/CSV. 43 naval provisional, Planificación7; 1 C/3 TC/39 T, suma43. Infantería separada, apodo Hijos de Odín informal. 1056 ordinarias (seis CSV leídos, cabecera18 campos, claves locales únicas,1080 filas−24 duplicadas exactas), +0 ordinario, no altas ni total final. No contar PM-E dos veces ni sumarlos de nuevo a38.
 
 | Alternativa sala | Perfiles | Total naval provisional si se adoptara | Guardias de referencia 72h con primario / apoyo independiente nominal |
 |---|---|---:|---|

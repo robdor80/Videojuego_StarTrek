@@ -1,10 +1,13 @@
 # S05 — DEF-03 anexo A: cuadrante de 42 días, relevos y carga
 
+> **DIRECTRIZ VINCULANTE VIGENTE — 14/12/2026.** [Orden expresa del propietario](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7692040162). Defiant y su Sala de Control de Misiones son destino de élite: mínimo absoluto **Teniente**, experiencia y competencia acreditadas, selección favorable previa. No alféreces, tenientes júnior, cadetes ni recién egresados en dotación asignada. Se conservan mínimos superiores y 48 plazas (43 embarcables+5 sala; mínimos 1 C/3 TC/44 T). Prevalece sobre mínimos anteriores de actas históricas preservadas. Sin ascensos automáticos, cambio de función ni cuadrante. No se extiende automáticamente a Infantería Estelar ni personal ordinario de apoyo. PED-03 aplicará mínimos vigentes al CSV.
+
+
 14/12/2026 | [Expediente](./DEF-03_DISPONIBILIDAD_INSTALACIONES_TURNOS_VIDA_COTIDIANA.md) | base `6615ef222101b1e8efe8118195bbea71a285a99f`. Prueba documental reproducible, no agenda aprobada ni simulación funcional. Horas relativas al día operativo de misión; si se elige 08:00, franja última cruza día civil; no política fija.
 
 ## A. Censo y matriz de candidatos
 
-Se parte de38 plazas embarcables B y5 sala A3 ratificadas. C añade MD-G-4/5/6 (T), MD-MED-2 (T), IN-G-4 (T); IN-E-1 e IN-P-1 pasan de TJ a T mínimo propuesto para doble competencia de guardia y especialidad. Rango real, nombre e historial desconocidos. No nuevo ID de runtime/CSV. 43 embarcables y5 sala; seis departamentos Mando:11; CONN:6; Planificación y Control de Misiones:7; Ingeniería:14; Táctica:7; Comunicaciones:3; mínimos Comandante:1; Teniente comandante:3; Teniente:21; Alférez:22; Teniente júnior:1. 48 etiquetas distintas, ninguna plaza ordinaria adicional. Seis CSV18 campos, claves locales únicas,1080−24 exactas=1056. 
+Se parte de38 plazas embarcables B y5 sala A3 ratificadas. C añade MD-G-4/5/6 (T), MD-MED-2 (T), IN-G-4 (T); IN-E-1 e IN-P-1 conservan doble competencia de guardia y especialidad como requisito; el mínimo vigente de toda plaza propia es T, salvo mínimos superiores. Rango real, nombre e historial desconocidos. No nuevo ID de runtime/CSV. 43 embarcables y5 sala; seis departamentos Mando:11; CONN:6; Planificación y Control de Misiones:7; Ingeniería:14; Táctica:7; Comunicaciones:3; mínimos Comandante:1; Teniente comandante:3; Teniente:44. 48 etiquetas distintas, ninguna plaza ordinaria adicional. Seis CSV18 campos, claves locales únicas,1080−24 exactas=1056. 
 
 | Función | Candidatos (seis distintos por función, sin doble grupo) |
 |---|---|
@@ -119,38 +122,38 @@ JS ordenó intervalos por etiqueta, incluyó 14 SG×480, 14 días misión según
 |MD-G-2|Mando|Teniente|188h25|76h25|16h00|
 |MD-G-3|Mando|Teniente|198h20|86h20|16h00|
 |MD-MED-1|Mando|Teniente|224h00|112h00|16h00|
-|MD-AS-1|Mando|Alférez|224h00|112h00|16h00|
-|NV-P-1|CONN|Alférez|188h25|76h25|16h00|
-|NV-P-2|CONN|Alférez|188h25|76h25|16h00|
-|NV-P-3|CONN|Alférez|198h20|86h20|16h00|
-|NV-N-1|CONN|Alférez|198h20|86h20|16h00|
-|NV-N-2|CONN|Alférez|188h25|76h25|16h00|
-|NV-N-3|CONN|Alférez|188h25|76h25|16h00|
+|MD-AS-1|Mando|Teniente|224h00|112h00|16h00|
+|NV-P-1|CONN|Teniente|188h25|76h25|16h00|
+|NV-P-2|CONN|Teniente|188h25|76h25|16h00|
+|NV-P-3|CONN|Teniente|198h20|86h20|16h00|
+|NV-N-1|CONN|Teniente|198h20|86h20|16h00|
+|NV-N-2|CONN|Teniente|188h25|76h25|16h00|
+|NV-N-3|CONN|Teniente|188h25|76h25|16h00|
 |PM-E-1|Planificación y Control de Misiones|Teniente|224h00|112h00|16h00|
 |PM-E-2|Planificación y Control de Misiones|Teniente|224h00|112h00|16h00|
 |IN-J-1|Ingeniería|Teniente comandante|224h00|112h00|16h00|
 |IN-G-1|Ingeniería|Teniente|198h20|86h20|16h00|
 |IN-G-2|Ingeniería|Teniente|198h20|86h20|16h00|
 |IN-G-3|Ingeniería|Teniente|198h20|86h20|16h00|
-|IN-T-1|Ingeniería|Alférez|188h25|76h25|16h00|
-|IN-T-2|Ingeniería|Alférez|188h25|76h25|16h00|
-|IN-T-3|Ingeniería|Alférez|198h20|86h20|16h00|
-|IN-T-4|Ingeniería|Alférez|198h20|86h20|16h00|
-|IN-T-5|Ingeniería|Alférez|188h25|76h25|16h00|
-|IN-T-6|Ingeniería|Alférez|188h25|76h25|16h00|
+|IN-T-1|Ingeniería|Teniente|188h25|76h25|16h00|
+|IN-T-2|Ingeniería|Teniente|188h25|76h25|16h00|
+|IN-T-3|Ingeniería|Teniente|198h20|86h20|16h00|
+|IN-T-4|Ingeniería|Teniente|198h20|86h20|16h00|
+|IN-T-5|Ingeniería|Teniente|188h25|76h25|16h00|
+|IN-T-6|Ingeniería|Teniente|188h25|76h25|16h00|
 |IN-E-1|Ingeniería|Teniente|178h30|66h30|16h00|
 |IN-P-1|Ingeniería|Teniente|178h30|66h30|16h00|
-|IN-S-1|Ingeniería|Teniente júnior|224h00|112h00|16h00|
+|IN-S-1|Ingeniería|Teniente|224h00|112h00|16h00|
 |TA-J-1|Táctica|Teniente|224h00|112h00|16h00|
-|TA-O-1|Táctica|Alférez|224h00|112h00|16h00|
-|TA-O-2|Táctica|Alférez|224h00|112h00|16h00|
-|TA-O-3|Táctica|Alférez|224h00|112h00|16h00|
-|TA-S-1|Táctica|Alférez|224h00|112h00|16h00|
-|TA-S-2|Táctica|Alférez|224h00|112h00|16h00|
-|TA-S-3|Táctica|Alférez|224h00|112h00|16h00|
-|CO-O-1|Comunicaciones|Alférez|224h00|112h00|16h00|
-|CO-O-2|Comunicaciones|Alférez|224h00|112h00|16h00|
-|CO-O-3|Comunicaciones|Alférez|224h00|112h00|16h00|
+|TA-O-1|Táctica|Teniente|224h00|112h00|16h00|
+|TA-O-2|Táctica|Teniente|224h00|112h00|16h00|
+|TA-O-3|Táctica|Teniente|224h00|112h00|16h00|
+|TA-S-1|Táctica|Teniente|224h00|112h00|16h00|
+|TA-S-2|Táctica|Teniente|224h00|112h00|16h00|
+|TA-S-3|Táctica|Teniente|224h00|112h00|16h00|
+|CO-O-1|Comunicaciones|Teniente|224h00|112h00|16h00|
+|CO-O-2|Comunicaciones|Teniente|224h00|112h00|16h00|
+|CO-O-3|Comunicaciones|Teniente|224h00|112h00|16h00|
 |MD-G-4|Mando|Teniente|198h20|86h20|16h00|
 |MD-G-5|Mando|Teniente|188h25|76h25|16h00|
 |MD-G-6|Mando|Teniente|188h25|76h25|16h00|

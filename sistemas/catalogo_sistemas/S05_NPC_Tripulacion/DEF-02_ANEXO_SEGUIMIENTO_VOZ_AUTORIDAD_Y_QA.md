@@ -1,5 +1,8 @@
 # S05 — DEF-02 anexo B: seguimiento por voz, autoridad, conocimiento y aceptación
 
+> **DIRECTRIZ VINCULANTE VIGENTE — 14/12/2026.** [Orden expresa del propietario](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7692040162). Defiant y su Sala de Control de Misiones son destino de élite: mínimo absoluto **Teniente**, experiencia y competencia acreditadas, selección favorable previa. No alféreces, tenientes júnior, cadetes ni recién egresados en dotación asignada. Se conservan mínimos superiores y 48 plazas (43 embarcables+5 sala; mínimos 1 C/3 TC/44 T). Prevalece sobre mínimos anteriores de actas históricas preservadas. Sin ascensos automáticos, cambio de función ni cuadrante. No se extiende automáticamente a Infantería Estelar ni personal ordinario de apoyo. PED-03 aplicará mínimos vigentes al CSV.
+
+
 14/12/2026 | [Expediente](./DEF-02_SALA_CONTROL_MISIONES_SEGUIMIENTO_REMOTO.md) | base `31adbeb44bef9bd8672195cbad9306cdabc422b7`. Diseño funcional de experiencia ficticia, no guion de misión fijo, simulador de operaciones reales, contrato ni implementación.
 
 ## A. Autoridad y recorrido de decisión

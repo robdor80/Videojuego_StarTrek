@@ -1,5 +1,8 @@
 # S05 — DEF-03 anexo B: instalaciones, actividad cotidiana, disponibilidad y QA
 
+> **DIRECTRIZ VINCULANTE VIGENTE — 14/12/2026.** [Orden expresa del propietario](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7692040162). Defiant y su Sala de Control de Misiones son destino de élite: mínimo absoluto **Teniente**, experiencia y competencia acreditadas, selección favorable previa. No alféreces, tenientes júnior, cadetes ni recién egresados en dotación asignada. Se conservan mínimos superiores y 48 plazas (43 embarcables+5 sala; mínimos 1 C/3 TC/44 T). Prevalece sobre mínimos anteriores de actas históricas preservadas. Sin ascensos automáticos, cambio de función ni cuadrante. No se extiende automáticamente a Infantería Estelar ni personal ordinario de apoyo. PED-03 aplicará mínimos vigentes al CSV.
+
+
 14/12/2026 | [Expediente](./DEF-03_DISPONIBILIDAD_INSTALACIONES_TURNOS_VIDA_COTIDIANA.md) | [Cuadrante](./DEF-03_ANEXO_CUADRANTE_Y_COBERTURA.md) | base `6615ef222101b1e8efe8118195bbea71a285a99f`. Diseño funcional, no plano constructivo, aforo, simulador de operación real o aprobación de recursos.
 
 ## A. Alojamiento y vida cotidiana por componente
@@ -52,7 +55,7 @@ Uniforme específico Defiant del paquete UE5 indicado, tanto tripulación como s
 |---|---|---|
 | C01 | Seis CSV ordinarios | PASS documental1056, 24 exactas, +0. |
 | C02 | 43 ratificadas +5 | PASS propuesta48, 43 embarcables+5 sala. |
-| C03 | Dos especialistas T mínimo | Sin ascenso personal ni plaza nueva; doble competencia pendiente. |
+| C03 | Todas las plazas con mínimo T o superior, dos especialistas con doble competencia | Sin ascenso personal ni plaza nueva; selección y doble competencia pendientes. |
 | C04 | Alojada sin misión | Actividad SG, no guardia crítica permanente por estética. |
 | C05 | Preparación autorizada | Mandato, recursos y agenda, no salida por diálogo. |
 | C06 | Alojamiento Enterprise | Acceso y capacidad reales, sin bloque duplicado. |
