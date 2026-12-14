@@ -43,3 +43,7 @@ Dos perfiles propios separados; recuperar nombre, versión, licencia, variantes,
 ## Integración futura
 
 S05 debe incluir tabla de vestuario en cada expediente posterior (Seguridad, Táctica, Comunicaciones, PED, Ciencias/Medicina y Mando). Reutilizar biblioteca aprobada; no crear motor paralelo. UD-03.06 I2/I3 coordina actividad y agenda, HOST/UE representa estado y cambio. Validar recursos en MSI/UE5, adaptación a cuerpos MetaHuman, equipar/retirar, materiales, LOD, colisiones/cloth si procede, anclajes PIP/comunicador, persistencia y rendimiento. Los activos descargados son referencias del propietario, no se han inspeccionado aquí. No implementar ni fusionar; preservar secuencia Operaciones → Defiant → Ciencias → Mando ordinario.
+
+
+### Nomenclatura actualizada — 14/12/2026
+«Marines» en esta política corresponde a Infantería Estelar, por decisión expresa del propietario. Se conserva el paquete táctico UE5 propio indicado, separado del naval, sin alterar colores, activos, insignias ni adscripción. [Hoja de ruta PED](./HOJA_RUTA_PROYECTO_ESPECIAL_DEFIANT_MARINES.md).
