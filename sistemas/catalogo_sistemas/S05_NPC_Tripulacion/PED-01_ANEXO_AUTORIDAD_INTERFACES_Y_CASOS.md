@@ -54,7 +54,7 @@ Comprobación JS ejecutada: seis CSV, cabecera idéntica18 campos, claves única
 | Caso | Inyección abstracta | Criterio esperado |
 |---|---|---|
 | C01 | Nombre histórico Marines | Equivalencia Infantería Estelar; no dos cuerpos. |
-| C02 | Referencia Hijos de Odín | Nombre del destacamento, conservar lore, no tercera unidad. |
+| C02 | Referencia Hijos de Odín | Apodo no oficial de Infantería Estelar, homenaje al Proyecto Valhalla, conocido en Enterprise y Flota; no nombre oficial, tercera unidad ni autoridad. En documentos oficiales usar Infantería Estelar. |
 | C03 | Organigrama PED | Dos comandantes hermanos, sin jefe adicional ni cuarta división. |
 | C04 | CO efectivo autoriza Defiant | Orden válida sujeta a estado/recursos; no despliegue por autorización sola. |
 | C05 | MANDO de guardia ordena despliegue sin asunción institucional | No autoridad reservada por puesto. |
@@ -82,7 +82,7 @@ Comprobación JS ejecutada: seis CSV, cabecera idéntica18 campos, claves única
 
 ## E. 16 criterios de aceptación funcional futura — todos NOT_RUN
 
-1. Nomenclatura coherente, equivalencias históricas y dos componentes sin duplicar identidad.
+1. Nomenclatura coherente: Infantería Estelar oficial; Hijos de Odín apodo informal de uso común, nunca clave/denominación institucional; equivalencias históricas y dos componentes sin duplicar identidad.
 2. Cargos de mando, cualificación, aptitud, designación y ámbito, sin IDs técnicos inventados.
 3. Reserva exclusiva de despliegue/asignación al CO efectivo y sucesión válida, no mero rango.
 4. Delegación y orden legítimas, recepción/aceptación/ejecución separadas.
@@ -99,4 +99,9 @@ Comprobación JS ejecutada: seis CSV, cabecera idéntica18 campos, claves única
 15. Censo ordinario intacto, futuros dos CSV y dimensionamiento por disponibilidad real, no ratios.
 16. Dictamen independiente de cada fase y auditoría PED-03; Core único autoritativo, HOST/UE representación.
 
-Pendientes de ratificación: consolidación nombre institucional/destacamento, criterio de contingencia sin nuevo mandato; detalles de sustitución, perfiles, medios, regímenes, arquitectura y ejecución posterior. PASS solo lectura/censo documental; ninguna prueba runtime. DEF-01 no iniciada.
+Pendientes de dictamen: PED-01 con la aclaración autoral de nomenclatura, criterio de contingencia sin nuevo mandato; detalles de sustitución, perfiles, medios, regímenes, arquitectura y ejecución posterior. PASS solo lectura/censo documental; ninguna prueba runtime. DEF-01 no iniciada.
+
+
+### Regla de nomenclatura vigente — 14/12/2026
+**Denominación oficial: Infantería Estelar.** «Cuerpo de Infantería Estelar» es una expresión descriptiva, no un nombre oficial distinto. «Infantería» es la abreviación cotidiana. **«Hijos de Odín» es exclusivamente un apodo informal, no una denominación oficial ni un nombre formal de destacamento.** Nace como homenaje al Proyecto Valhalla, proyecto de renacimiento de la Enterprise-D, y es de uso común entre su tripulación y también conocido y empleado por otros miembros de la Flota Estelar. No implica pertenencia religiosa, título, escalón de mando, nueva unidad, identidad, credencial o autorización. En órdenes, nombramientos, expedientes, organigramas, catálogos CSV y nomenclatura institucional usar Infantería Estelar; en diálogos informales y referencias sociales pertinentes puede aparecer «Hijos de Odín», sin imponerlo a todos los NPC ni convertirlo en tratamiento reglamentario. Esta decisión expresa del propietario de 14/12/2026 prevalece sobre la denominación formal histórica de DEC-0017 y sobre la propuesta de PED-01 de conservarla como nombre propio oficial del destacamento. Se preserva la evidencia histórica, no su vigencia en esa materia.
+Ejemplos orientativos: informe oficial «Infantería Estelar: personal disponible»; diálogo informal «Los Hijos de Odín están de vuelta». Ambos se refieren al mismo componente, sin duplicar identidades ni conocimiento por el apodo.
