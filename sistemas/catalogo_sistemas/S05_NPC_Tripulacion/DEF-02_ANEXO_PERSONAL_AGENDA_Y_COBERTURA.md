@@ -80,4 +80,4 @@ Propuesta fixture proporcional **5 plazas sala×4h=20h actividad +2,5h tránsito
 
 Recinto propio candidato cerca de mando vs cerca de recinto PED, sin cubierta/aforo aprobados. Inventario Centro Táctico 5,71×11,69×3,95m envolvente histórica, no usurpar TAC; reutilización de módulos/estilo en copia solo tras inspección. No equipamiento, número de consolas, audio o vídeo exterior instalados por documento. Ropa específica Defiant; acceso real S18, medios S15, ubicación S12, audio S19, interfaz S02. No crear plazas técnicas dedicadas por necesidad de voz. 
 
-**Pendiente:** dictamen A3 +5 sala, mantener38; DEF-03 valida jornadas, fronteras, baja/contingencia, formación, duración, presencia efectiva, PM-E/COM, recursos y alojamiento. PED-03 auditoría transversal y dos CSV. No suficiente efectivo/N-1/N-2, no runtime, no avanzar sin autorización.
+**Pendiente:** dictamen A3 +5 sala, mantener38; DEF-03 valida jornadas, fronteras, baja/contingencia, formación, duración, presencia efectiva, PM-E/COM, recursos y alojamiento. PED-03 auditoría transversal y dos CSV. No suficiencia efectiva/N-1/N-2, no runtime, no avanzar sin autorización.
