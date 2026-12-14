@@ -76,3 +76,6 @@ Alternativas: A+0 titular rotatorio también jefe, no seleccionada: obliga a con
 ## 7. Puerta CIE-02
 
 Propuesta B y mínimos de responsables/interinidad pendientes de dictamen. CIE-02 deberá desarrollar Sensores y Apoyo Científico Operativo, 12 titulares existentes, funciones y relevos completos/técnicos, SG/reserva y carga según criticidad, simultaneidad y ausencia; no modificar PUESTO06/07 ni F06. CIE-03/04, MED y cierre no iniciados. CIE-07 CSV 18 campos, identidad y filas de puente preservadas; no alta CSV aquí. Sin runtime, cambios de contratos, lore, otros sistemas, workflows, portal, Codex/MSI ni fusión #288.
+
+### Ratificación formal CIE-01 y hoja de ruta — 14/12/2026
+[Acta oficial](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7698082183). **Hoja de ruta aprobada; CIE-01 RATIFICADA, 1/15 fases.** B+1 jefe C obligatorio agenda propia; 13 Ciencia identificadas,1057 ordinarias,1147 parcial diseño, CSV1146. Dos departamentos, dos comandantes, jefe Medicina dual reservado; cuatro agrupaciones funcionales sin nuevas jefaturas. T mínimo responsables, TC mínimo interinidad, sin alta por rango. Testigo jefe240h,16/64h, déficits,26 oráculos NOT_RUN; no suficiencia. [CI PASS](https://github.com/robdor80/Videojuego_StarTrek/actions/runs/49280671608). Autorización expresa habilita CIE-02 ALTA.
