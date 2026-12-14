@@ -14,7 +14,7 @@
 | Acceso al recinto PED | Tránsito hacia Defiant exclusiva bajo deflector, no megahangar | Visita compatible según S18, no mapa de acceso ni cambio de arquitectura. |
 | Alojamiento exterior | Personas realmente asignadas, recursos/descanso/higiene/atención según capacidad | No camas por plantilla, 51/59 sólo aritmética condicionada con43 navales. |
 
-Inventario histórico holodeck Galaxy6,08×10,76×4,90m envolvente (65,4208m²), no área útil, altura superior a4m nominal de cubierta: requiere encaje multicubierta/QA; Voyager sin escala validada. Enfermería D 24,64×38,70×3,04m envolvente953,4m², no capacidad ni clínica INF. Reutilizar derivados compatibles con Galaxy Refit A2; no alterar originales, no tomar Centro Táctico o megahangar por nombre. Ubicación candidata próxima a recinto PED frente a servicios/Mando: comparar tiempo real de tránsito, accesibilidad, privacidad, convivencia, carga de recursos y recorridos con S12; sin planos, cotas o activos. No definir número de habitaciones, consolas o camas sin ocupación real. Revisión holocubiertas global S05 al cierre, no declarar espacio libre por agenda aislada.
+Inventario histórico holodeck Galaxy6,08×10,76×4,90m envolvente (65,4208m²), no área útil, altura superior a4m nominal de cubierta: requiere encaje multicubierta/QA; Voyager sin escala validada. Enfermería D 24,64×38,70×3,04m envolvente rectangular 953,568 m² (aprox. 953,6 m²), no capacidad ni clínica INF. Reutilizar derivados compatibles con Galaxy Refit A2; no alterar originales, no tomar Centro Táctico o megahangar por nombre. Ubicación candidata próxima a recinto PED frente a servicios/Mando: comparar tiempo real de tránsito, accesibilidad, privacidad, convivencia, carga de recursos y recorridos con S12; sin planos, cotas o activos. No definir número de habitaciones, consolas o camas sin ocupación real. Revisión holocubiertas global S05 al cierre, no declarar espacio libre por agenda aislada.
 
 ## B. Matriz de vestuario y actividad cotidiana
 
@@ -88,3 +88,5 @@ S15/contrato objeto persistente: tipo, instancia, propietario, ubicación, estad
 18. Auditoría PED-03, dos CSV, recursos y concurrencia global, sin suficiencia efectiva anticipada.
 
 PASS documental sólo recuento, reconstrucción de agendas y asignación nominal de grupos bajo hipótesis; no ejecución, credenciales, aforo, medios, N-1/N-2 ni integración. PED-02 no iniciada.
+
+[Acta INF-03 ratificada](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7696529099): corrección editorial de envolvente rectangular, no área útil; sin cambio de conclusiones. PED-02 [entregada](./PED-02_COORDINACION_CONJUNTA_MISIONES_AUTONOMAS.md).
