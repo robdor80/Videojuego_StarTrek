@@ -104,5 +104,6 @@ CIE y MED alumno/sala100–370, mentor85–385; CIE retirada BR95–375, no sola
 Testigos independientes, no misiones autorizadas. CIE AST-1/PLA-3/BIO-1 D3B y D4B, compañeros de equipo presentes, PLA-3 sólo especialidad compatible (atmósferas/habitabilidad). D3B Medicina3/4/3, D4B4/4/4. Retirar un actor de cada perfil reduce a2/3/2 y3/3/3 respectivamente; D4 día PED. Búsqueda en todo ciclo: 16 franjas B con tres especialistas y compañeros sin choque de actor con curso o I+D; 0 con MC≥4 y sin sesión CIE/MED en franja ni día PED; 0 con excedente conjunto4/5/4. 
 | Día candidato sólo margen médico, sin curso CIE/MED en franja ni día PED | MC/EN/DG |
 |---:|---|
+| Ninguno bajo esos filtros | — |
 
 No certificar competencia médica/especializada, riesgo, transporte, recurso, autorización ni capacidad de origen efectiva. Si misión requiere sólo médico puede estudiarse en ventana con4, si necesita los tres roles y preservar margen, modificar agenda legítima/alcance o escalar, sin usar PED ni fuera de turno automáticamente. Una misión no prevista depende de estado real y autoridad; no bloquear artificialmente el juego ni simular cobertura.
