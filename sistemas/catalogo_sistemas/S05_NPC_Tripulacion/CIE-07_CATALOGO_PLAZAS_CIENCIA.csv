@@ -11,7 +11,7 @@
 "BR-T5-07","Por asignar","","Teniente","Ciencias","Ciencias","Puente de mando","CIENCIA","","Rotatorio 3×3","Turno 5","Variable A/B/G","BR-T5","","BR-7","M/T/N/S/L/L","PUESTO_07",""
 "BR-T6-06","Por asignar","","Alférez","Ciencias","Ciencias","Puente de mando","SENSORES","","Rotatorio 3×3","Turno 6","Variable A/B/G","BR-T6","","BR-6","M/T/N/S/L/L","PUESTO_06",""
 "BR-T6-07","Por asignar","","Teniente","Ciencias","Ciencias","Puente de mando","CIENCIA","","Rotatorio 3×3","Turno 6","Variable A/B/G","BR-T6","","BR-7","M/T/N/S/L/L","PUESTO_07",""
-"CIE-JEFE","Por asignar","","Comandante","Ciencias","Ciencia","Jefatura","Jefe Científico","","Agenda propia","","","","","chief_science_officer","","CIE-01",""
+"CIE-JEFE","Por asignar","","Comandante","Ciencias","Ciencia","Jefatura","Jefe Científico","","Agenda propia","","","","MED-JEFE","chief_science_officer","","CIE-01",""
 "CIE-RS-A1","Por asignar","","Alférez","Ciencias","Ciencia","Sensores y Apoyo Científico Operativo","Relevo pleno de SENSORES y apoyo científico operativo","Sensores e instrumentación","Servicio General 5×8","","Alpha","","CIE-JEFE","RS","L/M","CIE-02",""
 "CIE-RS-A2","Por asignar","","Alférez","Ciencias","Ciencia","Sensores y Apoyo Científico Operativo","Relevo pleno de SENSORES y apoyo científico operativo","Sensores e instrumentación","Servicio General 5×8","","Alpha","","CIE-JEFE","RS","X/J","CIE-02",""
 "CIE-RS-A3","Por asignar","","Alférez","Ciencias","Ciencia","Sensores y Apoyo Científico Operativo","Relevo pleno de SENSORES y apoyo científico operativo","Sensores e instrumentación","Servicio General 5×8","","Alpha","","CIE-JEFE","RS","V/S","CIE-02",""
