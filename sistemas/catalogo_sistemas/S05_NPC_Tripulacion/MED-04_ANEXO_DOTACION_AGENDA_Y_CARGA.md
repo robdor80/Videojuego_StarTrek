@@ -88,7 +88,7 @@ Sensibilidad proporcional redondeada al minuto sobre1200, no prevalencia, frecue
 ## 4. Ausencias, formación y crisis
 
 Retiro independiente D8–14, no política anual. 
-| Plaza | Jornadas retiradas | Días sin especialista | Días sin especialista | Días retirados |
+| Plaza | Jornadas retiradas | Número de días sin especialista | Fechas sin especialista | Días retirados |
 |---|---:|---:|---|---|
 |SM-1|5|2|8, 9|8, 9, 10, 11, 12|
 |SM-2|5|2|13, 14|10, 11, 12, 13, 14|
