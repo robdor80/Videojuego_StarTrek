@@ -7,7 +7,7 @@
 | Dimensión | Estado |
 |---|---|
 | Alta de catálogo | Ordenada expresamente, registrada en propuesta de nueva PR |
-| Diseño funcional | ENTREGADO PARA EVALUACIÓN, no ratificado |
+| Diseño funcional | Bloque legislativo-disciplinario ratificado; S22 abierto para DO |
 | Implementación | NO AUTORIZADA / NO INICIADA |
 | CoreRPG / Star Trek | Integración S22 no acreditada |
 | Pruebas | 28 escenarios NOT_RUN; sin pruebas runtime ni certificación |
@@ -31,3 +31,7 @@ Esta resolución prevalece sobre estados históricos de propuesta o espera de ra
 
 ## Entrega integral de cierre — 16/12/2026
 La orden posterior concentra LEG-01–06 y S22 en #320. La ratificación del 12/12 (#320/#321) conserva su valor histórico; la revisión actual queda pendiente de nuevo dictamen conjunto. [Expediente final](EXPEDIENTE_CIERRE_S22_20261216.md) contiene matriz de cobertura, subsanaciones y aceptación, fuentes y transferencia CL-05. 6/6 LEG revisados, diseño S22 completo en alcance documental, 28 escenarios anteriores NOT_RUN y 24 revisiones de escritorio nuevas (no pruebas runtime). Se conservan 22 sistemas; no altas de tripulación, motores ni legislación adicional fuera de los seis bloques. PR #321 se mantiene como antecedente sin modificaciones; **no fusionar por separado** si #320 integra su contenido. S05 #288 y LORE #325 intactas. Pendiente auditoría, ratificación y fusión de #320 por Control Maestro; después registrar CL-05 en #325 conforme evidencia de fusión.
+
+
+## Dictamen de Control Maestro — 16/12/2026
+[Acta vinculante de auditoría y ratificación](https://github.com/robdor80/Videojuego_StarTrek/pull/320#issuecomment-7768684178). **LEG-01–06 (6/6) y bloque legislativo, disciplinario y judicial de S22 RATIFICADOS EN DISEÑO. S22 permanece ABIERTO EN DISEÑO para DO.** Prevalece sobre cualquier cierre global histórico de S22 y sobre estados de espera anteriores. 12 subsanaciones revisadas, 24 casos adicionales PASS-D, 16 casos LEG históricos y 28 oráculos S22 NOT_RUN; no certificación funcional. #320 es entrega única; #321 se sustituye tras fusión comprobada, conservando su acta histórica. CL-05 se registra cerrado en #325 exclusivamente tras confirmar la fusión. DO (Primera Directriz, reglas de enfrentamiento, protocolos de contacto, actuación diplomática y demás normas operativas de Flota) pendiente de desarrollo posterior, sin duplicar ni reabrir LEG salvo hallazgo justificado. No iniciar implementación, Codex/MSI ni nuevos contratos.
