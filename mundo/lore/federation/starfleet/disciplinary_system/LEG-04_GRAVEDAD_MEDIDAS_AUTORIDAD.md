@@ -46,7 +46,7 @@ Apartamiento provisional de servicio: revisar antes de 24 h, máximo 72 h por de
 **Jugador capitán:** recibe informes pertinentes, escucha a partes, archiva o decide dentro de matriz, escoge medida proporcionada o remite; no botones omnipotentes. Si está implicado o existe conflicto, no dirige ni resuelve su caso: autoridad externa independiente. Delegar una investigación no significa delegar veredicto. Los NPC obedecen órdenes legítimas de ejecución y pueden denunciar o recurrir abuso. La función judicial no añade miembro permanente de tripulación ni altera S05.
 ## 4. Casos de decisión
 - Un retraso de cinco minutos sin consecuencias y otro que deja un servicio crítico sin relevo no tienen la misma gravedad; corrección frente a revisión grave, según contexto.
-- Oficial que denuncia a su capitán no puede recibir anotación por la denuncia; represalia P/C20 se investiga externamente.
+- Oficial que denuncia a su capitán no puede recibir anotación por la denuncia; represalia C20 se investiga externamente.
 - Brixon investiga una agresión de Ingeniería: informa hechos, no sanciona al investigado. Si es su subordinado y Brixon investigó personalmente el asunto, otro decisor imparcial competente resuelve.
 - Capitán elige relevar a un operador de puesto interno por resolución firme, no puede bajar sus PIPs sin decisión de rango de personal.
 - Caso de violencia grave con prueba insuficiente: proteger/revisar, no escoger una sanción inferior como sustituto de prueba.
