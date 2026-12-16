@@ -18,8 +18,8 @@
 |---|---|
 | Sistemas del catálogo conceptual | **22** (S01–S22) |
 | Carpetas independientes con `CONTROL.md` | **22** (S01–S22; #268 y alta S22 integrada) |
-| Sistemas cerrados en su **alcance SISTEMAS** | **3: S21 (datos JSON), S22 (diseño documental) y S05 (diseño documental, AG-02 ratificada; integración de PR pendiente de esta validación)**. Los demás, por verificar. |
-| Sistemas en creación **asignados a una conversación activa** | S05 y S22 cerrados documentalmente; otros estados sin reauditoría. No se acredita implementación. |
+| Sistemas cerrados en su **alcance SISTEMAS** | S21 (datos JSON), S22 (diseño documental); S05 bloque militar cerrado e integrado #329, extensión civil CIV-01–06 abierta por orden del propietario. Los demás por verificar. |
+| Sistemas en creación **asignados a una conversación activa** | S05 extensión civil (CIV-01 autorizada); S22 cerrado documentalmente. Otros estados sin reauditoría. |
 | Integraciones CoreRPG **acreditadas por este control** | **0** (pendiente de conciliación) |
 | Integraciones Star Trek **acreditadas por este control** | **0** (pendiente de conciliación) |
 
@@ -33,7 +33,7 @@
 | [S02](./S02_Interaccion_LCARS/CONTROL.md) | Interacción e interfaces LCARS | Por verificar | Por acreditar | Por acreditar |
 | [S03](./S03_Universo_Vivo/CONTROL.md) | Universo Vivo | Por verificar | Por acreditar | Por acreditar |
 | [S04](./S04_Personaje_Carrera/CONTROL.md) | Protagonista y carrera | Por verificar | Por acreditar | Por acreditar |
-| [S05](./S05_NPC_Tripulacion/CONTROL.md) | NPC y tripulación | **AG-02 ratificada; cierre documental, 1.282 plazas de diseño condicionado**. [Acta](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7778431103) | Por acreditar | Por acreditar |
+| [S05](./S05_NPC_Tripulacion/CONTROL.md) | NPC y tripulación | Bloque Flota cerrado AG-02/#329, 1.282 plazas congeladas; [extensión civil CIV-01–06](./S05_NPC_Tripulacion/HOJA_RUTA_POBLACION_CIVIL_CIV01_CIV06.md), CIV-01 autorizada | Por acreditar | Por acreditar |
 | [S06](./S06_Relaciones/CONTROL.md) | Relaciones sociales | Por verificar | Por acreditar | Por acreditar |
 | [S07](./S07_Misiones_Narrativa/CONTROL.md) | Misiones y narrativa | Por verificar | Por acreditar | Por acreditar |
 | [S08](./S08_Vuelo_Navegacion/CONTROL.md) | Vuelo y navegación | Por verificar | Por acreditar | Por acreditar |
@@ -297,3 +297,7 @@ Gestión de Operaciones siguiente autorizada según orden de desarrollo.
 ## S05 — cierre documental ratificado y conciliación #274/#288/#287 (16/12/2026)
 
 [Acta AG-02](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7778431103), HEAD `42e3d71a8ef4a3eb212f11cf5dbfbb238a83b3c4`: 1.282 plazas únicas de diseño condicionado (1.192 ordinarias + 90 PED), once fuentes congeladas, catálogo derivado reproducible, 18 campos, Riker/Data/Brixon únicos. [Expediente AG-02](./S05_NPC_Tripulacion/S05_AG-02_CONSOLIDACION_GENERAL_CIERRE_DOCUMENTAL.md). S05 cerrado exclusivamente en diseño documental; conservar F01–F07, NOT_RUN, suficiencia, medios, formación, N-1/N-2, portal y conciliación CL-06 pendientes. No se modifica la ratificación S22 ni se acredita implementación CoreRPG/HOST/UE. Esta entrada prevalece sobre estados históricos de apertura y desarrollo. Integración de las tres PR sujeta a auditoría del candidato y CI de base efectiva.
+
+## S05 — ampliación civil autorizada (16/12/2026)
+
+#329 fusionada en `0c39542611d60c1c519636d87837eda19870a2fa`; cierre militar preservado. El propietario ordena completar S05 con población civil residente mediante [CIV-01–06](./S05_NPC_Tripulacion/HOJA_RUTA_POBLACION_CIVIL_CIV01_CIV06.md) en PR separada. 400 F04 referencia únicamente; CIV-01 ALTA autorizada, CIV-02–06 pendientes. PGAD por fase. No implementación ni cambio de plazas, contratos o S22. Prevalece sobre estados históricos de S05 global cerrado, exclusivamente respecto de la extensión civil.
