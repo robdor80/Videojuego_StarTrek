@@ -7,7 +7,7 @@
 | Dimensión | Estado |
 |---|---|
 | Alta de catálogo | Ordenada expresamente, registrada en propuesta de nueva PR |
-| Diseño funcional | LEG y justicia ratificados/fusionados; DO-01–10 entregados para auditoría final, S22 abierto |
+| Diseño funcional | LEG-01–06 y justicia + DO-01–10 ratificados; cierre documental efectivo con fusión #326 |
 | Implementación | NO AUTORIZADA / NO INICIADA |
 | CoreRPG / Star Trek | Integración S22 no acreditada |
 | Pruebas | 28 escenarios NOT_RUN; sin pruebas runtime ni certificación |
@@ -38,3 +38,7 @@ La orden posterior concentra LEG-01–06 y S22 en #320. La ratificación del 12/
 
 ## DO-01–10 — entrega doctrinal del 16/12/2026
 La [#320](https://github.com/robdor80/Videojuego_StarTrek/pull/320) fue fusionada en [00ff9ce18500c4342e093812671e9713cbd83b9a](https://github.com/robdor80/Videojuego_StarTrek/commit/00ff9ce18500c4342e093812671e9713cbd83b9a); LEG-01–06 y justicia ratificados, #321 sustituida. S22 continúa **ABIERTO EN DISEÑO, DO ENTREGADO PARA AUDITORÍA** en PR sucesora, conforme a orden adjunta. [Doctrina](../../../mundo/lore/federation/starfleet/protocols/DOCTRINA_OPERATIVA_FLOTA_ESTELAR_DO01_DO10.md) · [Inventario](DO_INVENTARIO_Y_PRECEDENCIA.md) · [Matriz, escenarios y expediente de cierre](DO_INTEGRACION_ACEPTACION_Y_CIERRE.md). 10/10 bloques desarrollados, 50 entradas de inventario, 12 conciliaciones, 20 casos de escritorio (12 obligatorios +8), sin pruebas funcionales. Nuevas reglas [G] pendientes de dictamen único, no se modifican LEG ni autoridades ratificadas. La [#325](https://github.com/robdor80/Videojuego_StarTrek/pull/325) mantiene CL-05 cerrado en alcance LEG; actualizar alcance DO y cierre global S22 solo tras ratificación y fusión real de la sucesora. No modificar S01–21, S05, CoreRPG, HOST, UE ni contratos; no Codex/MSI.
+
+
+## Dictamen final de Control Maestro — 16/12/2026
+[Acta vinculante de ratificación DO y cierre S22](https://github.com/robdor80/Videojuego_StarTrek/pull/326#issuecomment-7770679243). **DO-01–10 (10/10) ratificados; S22 CERRADO DEFINITIVAMENTE EN DISEÑO DOCUMENTAL al fusionarse #326 en main.** LEG-01–06 y justicia conservan ratificación y fusión #320 (`00ff9ce18500c4342e093812671e9713cbd83b9a`). Prevalece sobre estados históricos de propuesta, espera de dictamen y apertura para DO. 9 documentos, 50 fuentes recuperadas, 12 conciliaciones aceptadas, 20/20 casos PASS-D; 16 históricos LEG +24 adicionales LEG +20 DO =60 revisiones documentales, no pruebas runtime. Los 28 escenarios S22 previos y 20 DO futuros permanecen NOT_RUN. No modificar LEG, contratos, código, S05 ni otros sistemas; no nueva tipificación, sanción, plazo ni motor. Las reglas G son propias del RPG. CoreRPG única autoridad, HOST/UE proyección; pendientes de integración y aceptación funcional futuras, sin Codex/MSI. CL-05 #325 se consolida con evidencia de fusión efectiva #326, sin duplicar contenidos, reabrir LEG ni modificar otros CL.
