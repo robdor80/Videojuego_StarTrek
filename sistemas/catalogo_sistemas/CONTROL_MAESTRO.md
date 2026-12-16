@@ -50,7 +50,7 @@
 | [S19](./S19_Audio_Musica/CONTROL.md) | Audio, música y ambientación dinámica | Por verificar | Por acreditar | Por acreditar |
 | [S20](./S20_Voces_NPC/CONTROL.md) | Voz de NPC y gestión dinámica de recursos | Por verificar | Por acreditar | Por acreditar |
 | [S21](./S21_Generacion_Nombres/CONTROL.md) | Generación procedural de nombres de NPC | **CERRADO EN SISTEMAS (datos S21.01–S21.03)** | Pendiente, [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56) | Pendiente, [CoreRPG #56](https://github.com/robdor80/CoreRPG/issues/56) |
-| [S22](./S22_Legislacion_Disciplina_Justicia/CONTROL.md) | Legislación, régimen disciplinario y justicia | Ratificado 12/12; consolidación integral 16/12 entregada #320, pendiente de auditoría/ratificación final | No acreditada | No acreditada |
+| [S22](./S22_Legislacion_Disciplina_Justicia/CONTROL.md) | Legislación, régimen disciplinario y justicia | Bloque LEG-01–06 y aplicación disciplinaria/judicial ratificados 16/12 (#320); S22 abierto para DO | No acreditada | No acreditada |
 
 ## Fuentes históricas obligatorias
 
@@ -105,3 +105,7 @@ Esta resolución prevalece sobre estados históricos de propuesta o espera de ra
 
 ## Consolidación documental S22 — 16/12/2026
 Por orden posterior, [PR #320](https://github.com/robdor80/Videojuego_StarTrek/pull/320) es el expediente único final de S22/LEG; recupera sin pérdida el alta ratificada en #321. [Control S22](./S22_Legislacion_Disciplina_Justicia/CONTROL.md) y [expediente](./S22_Legislacion_Disciplina_Justicia/EXPEDIENTE_CIERRE_S22_20261216.md). 22 sistemas; no cambio de madurez S01–21. S05 AG-01 y sus 1282 plazas de diseño se consultan como dependencia, no se ratifica ni se modifica S05. Revisión S22 pendiente de auditoría/ratificación/fusión; implementación aplazada. #321 antecedente histórico, no fusionar como segunda entrega. CL-05 #325 se registrará tras fusión real de #320.
+
+
+## Dictamen de Control Maestro — 16/12/2026
+[Acta vinculante de auditoría y ratificación](https://github.com/robdor80/Videojuego_StarTrek/pull/320#issuecomment-7768684178). **LEG-01–06 (6/6) y bloque legislativo, disciplinario y judicial de S22 RATIFICADOS EN DISEÑO. S22 permanece ABIERTO EN DISEÑO para DO.** Prevalece sobre cualquier cierre global histórico de S22 y sobre estados de espera anteriores. 12 subsanaciones revisadas, 24 casos adicionales PASS-D, 16 casos LEG históricos y 28 oráculos S22 NOT_RUN; no certificación funcional. #320 es entrega única; #321 se sustituye tras fusión comprobada, conservando su acta histórica. CL-05 se registra cerrado en #325 exclusivamente tras confirmar la fusión. DO (Primera Directriz, reglas de enfrentamiento, protocolos de contacto, actuación diplomática y demás normas operativas de Flota) pendiente de desarrollo posterior, sin duplicar ni reabrir LEG salvo hallazgo justificado. No iniciar implementación, Codex/MSI ni nuevos contratos.
