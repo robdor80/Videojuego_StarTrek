@@ -28,3 +28,9 @@ Decidir a partir de identidad/destino, ventana de guardia, nombramientos formale
 ## Fronteras
 
 CoreRPG aporta checks de actor/acción/tiempo y eventos genéricos **cuando existan**; Star Trek determina puestos y la matriz normativa; UE5 muestra mando/estaciones; IA no concede permisos. **No** se define aquí una API universal ni se anticipa F05 (gestión completa de órdenes e iniciativa). Pruebas de P05 verifican cambios de rol, caducidad y denegaciones por rango solo.
+
+## Ampliación aprobada 10/12/2026: prueba de autoridad antes del relevo
+
+En Valhalla y como principio transversal de los servicios de la Flota Estelar, **una graduación mayor no suplanta al titular de un puesto de guardia**. Tampoco una cualificación, por sí sola, constituye nombramiento o delegación. La transferencia necesita origen legítimo verificable, identidad, ámbito y vigencia, requisitos del puesto y relevo efectivo. La computadora valida la autoridad desde el estado vigente; una orden verbal es válida si procede de un emisor/canal autenticado y queda registrada, no por la mera afirmación de quien dice llevarla. Capitán y primer oficial pueden asumir mando dentro de sus atribuciones; no basta con que entren en el puente. En fallo de sistemas se recurre a sucesión y protocolos de contingencia previamente válidos, registrando la causa. Referencia específica aprobada: [Verificación y relevo de autoridad](../../../../../../sistemas/gameplay/chain_of_command/VERIFICACION_Y_RELEVO_DE_AUTORIDAD_2026-12-10.md).
+
+Esta ampliación **no cambia** los rangos ni la sucesión institucional F04, ni define una API CoreRPG nueva. Permisos del jugador/NPC y transferencias reales deberán implementarse y validarse más adelante.

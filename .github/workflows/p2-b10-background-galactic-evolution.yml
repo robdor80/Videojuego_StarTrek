@@ -2,23 +2,52 @@ name: P2-B10 Background Galactic Evolution Reference
 
 on:
   push:
+    branches: [main]
     paths:
+      - "desarrollo/tools/generation/**"
+      - "desarrollo/tools/validation/*f13*.py"
+      - "desarrollo/validation/fixtures/f13/**"
+      - "sistemas/universe/generation/**"
+      - "sistemas/gameplay/careers/academy_path/**"
+      - "sistemas/gameplay/careers/service_record/**"
+      - "sistemas/gameplay/social/adult_heterosexual_relationship_canon_v0.1.json"
+      - "desarrollo/validation/fixtures/academy_life/**"
+      - "desarrollo/validation/consistency/academy_*.json"
+      - "desarrollo/tools/validation/test_academy_dynamic_frontier_bridge.py"
+      - ".github/workflows/academy-life-closure.yml"
+      - "CONTENT_STATUS.md"
       - "desarrollo/tools/generation/simulate_background_galactic_evolution.py"
       - "desarrollo/tools/generation/test_simulate_background_galactic_evolution.py"
       - "desarrollo/validation/fixtures/background_galactic_evolution/**"
       - "sistemas/universe/generation/background_galactic_evolution_reference_contract_v0.1.json"
-      - "proyecto/docs/roadmap/**"
+      - "proyecto/docs/roadmap/*"
+      - "proyecto/docs/roadmap/master/fases/F13/**"
+      - "proyecto/docs/roadmap/master/fases/F10/**"
       - "desarrollo/tools/validation/test_f13_dynamic_universe_reference.py"
       - "desarrollo/tools/validation/test_academy_dynamic_frontier_bridge.py"
       - "CONTENT_STATUS.md"
       - ".github/workflows/p2-b10-background-galactic-evolution.yml"
   pull_request:
     paths:
+      - "desarrollo/tools/generation/**"
+      - "desarrollo/tools/validation/*f13*.py"
+      - "desarrollo/validation/fixtures/f13/**"
+      - "sistemas/universe/generation/**"
+      - "sistemas/gameplay/careers/academy_path/**"
+      - "sistemas/gameplay/careers/service_record/**"
+      - "sistemas/gameplay/social/adult_heterosexual_relationship_canon_v0.1.json"
+      - "desarrollo/validation/fixtures/academy_life/**"
+      - "desarrollo/validation/consistency/academy_*.json"
+      - "desarrollo/tools/validation/test_academy_dynamic_frontier_bridge.py"
+      - ".github/workflows/academy-life-closure.yml"
+      - "CONTENT_STATUS.md"
       - "desarrollo/tools/generation/simulate_background_galactic_evolution.py"
       - "desarrollo/tools/generation/test_simulate_background_galactic_evolution.py"
       - "desarrollo/validation/fixtures/background_galactic_evolution/**"
       - "sistemas/universe/generation/background_galactic_evolution_reference_contract_v0.1.json"
-      - "proyecto/docs/roadmap/**"
+      - "proyecto/docs/roadmap/*"
+      - "proyecto/docs/roadmap/master/fases/F13/**"
+      - "proyecto/docs/roadmap/master/fases/F10/**"
       - "desarrollo/tools/validation/test_f13_dynamic_universe_reference.py"
       - "desarrollo/tools/validation/test_academy_dynamic_frontier_bridge.py"
       - "CONTENT_STATUS.md"
@@ -27,6 +56,10 @@ on:
 
 permissions:
   contents: read
+
+concurrency:
+  group: ci-p2-b10-background-galactic-evolution-${{ github.event_name }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   offline-reference:

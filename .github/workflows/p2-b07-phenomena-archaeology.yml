@@ -2,7 +2,12 @@ name: P2-B07 Phenomena and Archaeology Reference
 
 on:
   push:
+    branches: [main]
     paths:
+      - "desarrollo/tools/generation/**"
+      - "desarrollo/tools/validation/*f13*.py"
+      - "desarrollo/validation/fixtures/f13/**"
+      - "sistemas/universe/generation/**"
       - "desarrollo/tools/generation/simulate_phenomena_archaeology.py"
       - "desarrollo/tools/generation/test_simulate_phenomena_archaeology.py"
       - "desarrollo/validation/fixtures/phenomena_archaeology/**"
@@ -18,17 +23,27 @@ on:
       - ".github/workflows/p2-b07-phenomena-archaeology.yml"
   pull_request:
     paths:
+      - "desarrollo/tools/generation/**"
+      - "desarrollo/tools/validation/*f13*.py"
+      - "desarrollo/validation/fixtures/f13/**"
+      - "sistemas/universe/generation/**"
       - "desarrollo/tools/generation/simulate_phenomena_archaeology.py"
       - "desarrollo/tools/generation/test_simulate_phenomena_archaeology.py"
       - "desarrollo/validation/fixtures/phenomena_archaeology/**"
       - "sistemas/universe/generation/phenomena_anomalies_archaeology_reference_contract_v0.1.json"
-      - "proyecto/docs/roadmap/**"
+      - "proyecto/docs/roadmap/*"
+      - "proyecto/docs/roadmap/master/fases/F13/**"
+      - "proyecto/docs/roadmap/master/fases/F10/**"
       - "CONTENT_STATUS.md"
       - ".github/workflows/p2-b07-phenomena-archaeology.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: ci-p2-b07-phenomena-archaeology-${{ github.event_name }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   offline-reference:

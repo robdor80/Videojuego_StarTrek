@@ -94,7 +94,7 @@ El estilo normal del puente se mantiene como base. Los estados de alerta añadir
 ### No decidido por esta ficha
 
 - Forma exacta del puente, ventanas o pantalla principal.
-- Número y distribución de consolas y puestos.
+- Distribución física de consolas y puestos. **Actualización organizativa 10/12/2026:** S05 fija ocho puestos de guardia en diseño; véase [organización definitiva del puente](../../../../../../sistemas/catalogo_sistemas/S05_NPC_Tripulacion/DOTACION_PUENTE_Y_CRITICIDAD.md). No fija su geometría ni contabiliza capitán, primer oficial o consejero/a como puestos adicionales.
 - Geometría definitiva de los muebles, escaleras, barandillas o accesos.
 - Texturas PBR finales, mapas UV o valores físicos exactos de roughness/metallic.
 - Apariencia de los otros tres espacios de mando (puente de batalla, sala de reuniones, despacho del capitán): **se aprobarán en fichas independientes**.

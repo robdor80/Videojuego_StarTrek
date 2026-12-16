@@ -2,12 +2,28 @@ name: F04 authoritative ship operations
 on:
   pull_request:
     paths:
+      - 'desarrollo/integration/f05/**'
+      - 'desarrollo/integration/f11/**'
+      - 'mundo/lore/starships/classes/core_starship_classes.json'
+      - 'sistemas/gameplay/ship_operations/class_definition_contract.json'
+      - 'desarrollo/integration/f02/**'
+      - 'desarrollo/integration/f03/**'
+      - 'desarrollo/tools/validation/*f04*.py'
+      - 'desarrollo/tools/validation/*f03*.py'
+      - 'desarrollo/tools/validation/*f02*.py'
+      - 'desarrollo/validation/fixtures/f04/**'
+      - 'desarrollo/validation/fixtures/f03/**'
+      - 'desarrollo/validation/fixtures/f02/**'
       - 'desarrollo/integration/f04/**'
-      - 'proyecto/docs/roadmap/master/fases/F04/**'
       - '.github/workflows/f04-native-integration.yml'
   workflow_dispatch:
 permissions:
   contents: read
+
+concurrency:
+  group: ci-f04-native-integration-${{ github.event_name }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   native:
     runs-on: ubuntu-latest
