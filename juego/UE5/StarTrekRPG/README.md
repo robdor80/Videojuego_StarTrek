@@ -26,7 +26,7 @@ $env:TMPDIR = $env:TEMP
 if ($LASTEXITCODE) { throw 'Project file generation failed.' }
 & "$engine/Engine/Build/BatchFiles/Build.bat" StarTrekRPGEditor Win64 Development "-Project=$project" -WaitMutex -NoHotReload -NoUBA -NoXGE -MaxParallelActions=3 "-Log=$work/ubt-editor.log"
 if ($LASTEXITCODE) { throw 'Editor build failed.' }
-& "$engine/Engine/Binaries/Win64/UnrealEditor-Cmd.exe" $project -run=HostDiagnosticMap -nullrhi -unattended -nop4 -ddc=NoShared "-UserDir=$work/user" "-AbsLog=$work/map.log"
+& "$engine/Engine/Binaries/Win64/UnrealEditor-Cmd.exe" $project -run=HostDiagnosticMap -nullrhi -unattended -nop4 '-ddc=(InstalledProjectPak,InstalledEnginePak,ZenLocal)' "-UserDir=$work/user" "-AbsLog=$work/map.log"
 if ($LASTEXITCODE) { throw 'Diagnostic map generation failed.' }
 & "$engine/Engine/Build/BatchFiles/Build.bat" StarTrekRPG Win64 Development "-Project=$project" -WaitMutex -NoHotReload -NoUBA -NoXGE -MaxParallelActions=3 "-Log=$work/ubt-game.log"
 if ($LASTEXITCODE) { throw 'Game build failed.' }

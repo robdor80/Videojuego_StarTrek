@@ -69,7 +69,7 @@ try {
     $marker = if ($Iteration -eq 'I02') { 'MENU_EARTH_I02_GENERATED' } else { 'MENU_EARTH_GENERATED' }
     & $editor $project -run=pythonscript "-Script=$PSScriptRoot/$script" `
         '-EnablePlugins=PythonScriptPlugin,EditorScriptingUtilities' -nullrhi `
-        -unattended -nop4 -ddc=NoShared "-UserDir=$WorkDir/user" "-AbsLog=$log"
+        -unattended -nop4 '-ddc=(InstalledProjectPak,InstalledEnginePak,ZenLocal)' "-UserDir=$WorkDir/user" "-AbsLog=$log"
     $exitCode = $LASTEXITCODE
     $map = Join-Path $destination 'L_MenuEarth.umap'
     if ($exitCode -ne 0 -or !(Test-Path -LiteralPath $map) -or
