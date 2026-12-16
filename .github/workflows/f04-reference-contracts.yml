@@ -3,7 +3,7 @@ name: F04 reference contracts
 on:
   push:
     branches:
-      - 'docs/f04-*'
+      - main
     paths:
       - 'proyecto/docs/roadmap/master/fases/F04/**'
       - 'desarrollo/tools/validation/f04_reference.py'
@@ -20,8 +20,14 @@ on:
       - 'desarrollo/validation/fixtures/f04/**'
       - '.github/workflows/f04-reference-contracts.yml'
 
+  workflow_dispatch:
+
 permissions:
   contents: read
+
+concurrency:
+  group: ci-f04-reference-contracts-${{ github.event_name }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   reference-contracts:

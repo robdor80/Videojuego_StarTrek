@@ -2,6 +2,7 @@ name: LORE-05A — Reconciliación documental
 
 on:
   push:
+    branches: [main]
     paths:
       - 'proyecto/docs/decisions/**'
       - 'proyecto/docs/roadmap/lore_05_a/**'
@@ -17,6 +18,11 @@ on:
       - 'mundo/lore/**'
       - 'desarrollo/tools/validation/*lore05_a.py'
       - '.github/workflows/lore05-a-documentary.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: ci-lore05-a-documentary-${{ github.event_name }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   documentary-validation:

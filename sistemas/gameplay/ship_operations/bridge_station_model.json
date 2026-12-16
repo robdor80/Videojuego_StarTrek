@@ -93,7 +93,24 @@
         "damage_control",
         "engineering_status"
       ]
+    },
+    {
+      "station_type": "sensors",
+      "display_es": "Sensores",
+      "typical_systems": [
+        "sensors",
+        "contact_detection",
+        "contact_tracking"
+      ]
     }
   ],
-  "rule": "Station access exposes only systems and information authorized by station, role, ship state and character permissions."
+  "rule": "Station access exposes only systems and information authorized by station, role, ship state and character permissions.",
+  "individual_ship_policy_refs": [
+    {
+      "ship_id": "uss_enterprise_ncc_1701_d",
+      "configuration_intent": "galaxy_refit_a2",
+      "policy_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/enterprise_d_valhalla_bridge_watch_policy.v0.1.json",
+      "note": "Specific functional ownership overrides generic typical_systems guidance; detailed station access and runtime mapping pending."
+    }
+  ]
 }

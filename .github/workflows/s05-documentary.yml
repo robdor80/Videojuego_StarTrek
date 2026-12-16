@@ -1,0 +1,43 @@
+name: S05 - validacion documental
+on:
+  pull_request:
+    paths:
+      - 'sistemas/catalogo_sistemas/S05_NPC_Tripulacion/**'
+      - '.github/workflows/s05-documentary.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'sistemas/catalogo_sistemas/S05_NPC_Tripulacion/**'
+      - '.github/workflows/s05-documentary.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-s05-documentary-${{ github.event_name }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  documentary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate S05 document encoding and JSON syntax (not runtime)
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path("sistemas/catalogo_sistemas/S05_NPC_Tripulacion")
+          assert root.is_dir(), "Missing S05 directory"
+          paths = sorted(p for p in root.rglob("*") if p.is_file() and p.suffix.lower() in {".md", ".json"})
+          assert paths, "No S05 documents"
+          for path in paths:
+              data = path.read_text(encoding="utf-8")
+              assert data.strip(), f"Empty file: {path}"
+              assert not any(line.startswith(("<<<<<<< ", ">>>>>>> ")) for line in data.splitlines()), f"Unresolved conflict: {path}"
+              if path.suffix.lower() == ".json":
+                  json.loads(data)
+          print(f"Validated {len(paths)} S05 documents. Design approval and functional validation are separate.")
+          PY

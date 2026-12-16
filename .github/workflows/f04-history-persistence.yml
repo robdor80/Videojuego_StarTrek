@@ -1,9 +1,13 @@
 name: F04 proposed historical persistence
 on:
   pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
     paths:
+      - 'desarrollo/integration/f05/**'
+      - 'desarrollo/integration/f11/**'
+      - 'mundo/lore/starships/classes/core_starship_classes.json'
+      - 'sistemas/gameplay/ship_operations/class_definition_contract.json'
       - 'desarrollo/integration/f04/**'
-      - 'proyecto/docs/roadmap/master/fases/F04/**'
       - '.github/workflows/f04-history-persistence.yml'
   workflow_dispatch:
     inputs:
@@ -13,8 +17,14 @@ on:
         default: false
 permissions:
   contents: read
+
+concurrency:
+  group: ci-f04-history-persistence-${{ github.event_name }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   real-campaign:
+    if: github.event_name == 'workflow_dispatch' || !github.event.pull_request.draft
     runs-on: windows-latest
     timeout-minutes: ${{ inputs.regenerate_oracles && 360 || 120 }}
     env:

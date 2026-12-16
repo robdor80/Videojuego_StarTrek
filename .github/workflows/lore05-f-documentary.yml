@@ -1,6 +1,7 @@
 name: LORE-05F - Auditoria transversal A-E
 on:
   push:
+    branches: [main]
     paths:
       - 'proyecto/docs/roadmap/lore_05_f/**'
       - 'desarrollo/tools/validation/*lore05_f.py'
@@ -20,6 +21,12 @@ on:
       - 'sistemas/gameplay/languages/**'
       - 'sistemas/gameplay/diplomacy/major_faction_catalogue.json'
       - 'CONTENT_STATUS.md'
+  workflow_dispatch:
+
+concurrency:
+  group: ci-lore05-f-documentary-${{ github.event_name }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   cross-lore-documentary-validation:
     runs-on: ubuntu-latest

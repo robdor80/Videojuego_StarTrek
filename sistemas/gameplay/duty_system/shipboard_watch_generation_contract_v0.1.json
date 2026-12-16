@@ -186,5 +186,14 @@
     "Changing watch pattern requires roster regeneration and validation; the engine may warn of uncovered posts, fatigue or readiness loss but must not silently restore its preferred solution.",
     "Accepting the generated pattern unchanged can be recorded as captain_approved.",
     "If the domain is delegated_autonomous, the XO/engine may apply routine changes inside standing orders; the captain can later review or revoke the delegation."
+  ],
+  "individual_ship_policy_refs": [
+    {
+      "ship_id": "uss_enterprise_ncc_1701_d",
+      "configuration_intent": "galaxy_refit_a2",
+      "policy_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/enterprise_d_valhalla_bridge_watch_policy.v0.1.json",
+      "status": "DESIGN_APPROVED_NOT_RUNTIME",
+      "precedence": "Approved 3x3 baseline replaces generic ratio and roster guidance for this individual active refit; no change to other ships."
+    }
   ]
 }
