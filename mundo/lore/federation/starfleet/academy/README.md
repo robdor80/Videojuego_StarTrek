@@ -1,5 +1,9 @@
 # Starfleet Academy
 
+> **PRECEDENCIA AUTORAL — CL-06 · 16/12/2026 · SUBSANACIÓN REV-02 pendiente de aprobación.** Prólogo 2D de ~30 min, 2383–2387, tres ramas, graduación/Alférez/rama/Enterprise garantizados. La nota final abre cursos, superarlos acredita cualificación permanente, sin barrera de rama. La adscripción tutelada automática REV-01 fue rechazada. Consultar [matriz propuesta](CL-06_MATRIZ_CUALIFICACIONES.md), [labores y conciliación S05/F11](CL-06_LABORES_INICIALES_Y_S05_F11.md), [tutorial](CL-06_ACADEMIA_TUTORIAL_2D.md), [temario](CL-06_TEMARIO_Y_PREGUNTAS.md), [destino](CL-06_DESTINO_Y_CONCILIACION.md) y [transición](CL-06_TRANSICION_ENTERPRISE.md). La biblioteca histórica queda intacta. No certifica F10 ni modifica contratos. Las fuentes siguientes son históricas, prevalecen las decisiones autorales y la ratificación que corresponda.
+
+---
+
 Status: **IN PROGRESS**
 
 Starfleet Academy is the next active research block.
