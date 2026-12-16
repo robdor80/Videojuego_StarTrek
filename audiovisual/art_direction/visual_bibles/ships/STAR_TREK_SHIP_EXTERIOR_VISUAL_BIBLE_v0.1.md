@@ -68,6 +68,14 @@ Visual overlays may include:
 
 Every overlay requires World State cause.
 
+## Reusable Unreal presentation
+
+Ship geometry preserves the source hierarchy, attachment transforms and physical scale. Shared materials and visual components belong with ship content. The class and vessel profiles supply material defaults, registry and named attachments. Each scene supplies its own placement, lighting and any cinematic magnification.
+
+The orbital menu is the first consumer of this presentation. Playable ships should reuse the same exterior assets and presentation controls. A future adapter can apply authoritative visual state from the HOST world projection. Presentation reads that state and applies it to the relevant instance.
+
+The Enterprise-D exterior in I03 uses this policy for two independently attachable sections, named visual reference points and static material defaults. [I03 implementation and validation](../../../../proyecto/docs/architecture/menu/MENU_06_P03_I03_ENTERPRISE_D_2026-12-02.md).
+
 ## Camera
 
 Choose camera to communicate:
