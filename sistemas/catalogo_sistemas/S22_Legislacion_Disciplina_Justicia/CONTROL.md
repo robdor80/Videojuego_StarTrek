@@ -7,7 +7,7 @@
 | Dimensión | Estado |
 |---|---|
 | Alta de catálogo | Ordenada expresamente, registrada en propuesta de nueva PR |
-| Diseño funcional | Bloque legislativo-disciplinario ratificado; S22 abierto para DO |
+| Diseño funcional | LEG y justicia ratificados/fusionados; DO-01–10 entregados para auditoría final, S22 abierto |
 | Implementación | NO AUTORIZADA / NO INICIADA |
 | CoreRPG / Star Trek | Integración S22 no acreditada |
 | Pruebas | 28 escenarios NOT_RUN; sin pruebas runtime ni certificación |
@@ -35,3 +35,6 @@ La orden posterior concentra LEG-01–06 y S22 en #320. La ratificación del 12/
 
 ## Dictamen de Control Maestro — 16/12/2026
 [Acta vinculante de auditoría y ratificación](https://github.com/robdor80/Videojuego_StarTrek/pull/320#issuecomment-7768684178). **LEG-01–06 (6/6) y bloque legislativo, disciplinario y judicial de S22 RATIFICADOS EN DISEÑO. S22 permanece ABIERTO EN DISEÑO para DO.** Prevalece sobre cualquier cierre global histórico de S22 y sobre estados de espera anteriores. 12 subsanaciones revisadas, 24 casos adicionales PASS-D, 16 casos LEG históricos y 28 oráculos S22 NOT_RUN; no certificación funcional. #320 es entrega única; #321 se sustituye tras fusión comprobada, conservando su acta histórica. CL-05 se registra cerrado en #325 exclusivamente tras confirmar la fusión. DO (Primera Directriz, reglas de enfrentamiento, protocolos de contacto, actuación diplomática y demás normas operativas de Flota) pendiente de desarrollo posterior, sin duplicar ni reabrir LEG salvo hallazgo justificado. No iniciar implementación, Codex/MSI ni nuevos contratos.
+
+## DO-01–10 — entrega doctrinal del 16/12/2026
+La [#320](https://github.com/robdor80/Videojuego_StarTrek/pull/320) fue fusionada en [00ff9ce18500c4342e093812671e9713cbd83b9a](https://github.com/robdor80/Videojuego_StarTrek/commit/00ff9ce18500c4342e093812671e9713cbd83b9a); LEG-01–06 y justicia ratificados, #321 sustituida. S22 continúa **ABIERTO EN DISEÑO, DO ENTREGADO PARA AUDITORÍA** en PR sucesora, conforme a orden adjunta. [Doctrina](../../../mundo/lore/federation/starfleet/protocols/DOCTRINA_OPERATIVA_FLOTA_ESTELAR_DO01_DO10.md) · [Inventario](DO_INVENTARIO_Y_PRECEDENCIA.md) · [Matriz, escenarios y expediente de cierre](DO_INTEGRACION_ACEPTACION_Y_CIERRE.md). 10/10 bloques desarrollados, 50 entradas de inventario, 12 conciliaciones, 20 casos de escritorio (12 obligatorios +8), sin pruebas funcionales. Nuevas reglas [G] pendientes de dictamen único, no se modifican LEG ni autoridades ratificadas. La [#325](https://github.com/robdor80/Videojuego_StarTrek/pull/325) mantiene CL-05 cerrado en alcance LEG; actualizar alcance DO y cierre global S22 solo tras ratificación y fusión real de la sucesora. No modificar S01–21, S05, CoreRPG, HOST, UE ni contratos; no Codex/MSI.
