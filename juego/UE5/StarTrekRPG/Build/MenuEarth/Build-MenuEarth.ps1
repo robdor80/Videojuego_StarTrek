@@ -68,7 +68,7 @@ try {
     $script = if ($Iteration -eq 'I02') { 'BuildMenuEarthI02.py' } else { 'BuildMenuEarth.py' }
     $marker = if ($Iteration -eq 'I02') { 'MENU_EARTH_I02_GENERATED' } else { 'MENU_EARTH_GENERATED' }
     & $editor $project -run=pythonscript "-Script=$PSScriptRoot/$script" `
-        '-EnablePlugins=PythonScriptPlugin,EditorScriptingUtilities' -nullrhi `
+        '-EnablePlugins=PythonScriptPlugin,EditorScriptingUtilities,Cascade' -nullrhi `
         -unattended -nop4 '-ddc=(InstalledProjectPak,InstalledEnginePak,ZenLocal)' "-UserDir=$WorkDir/user" "-AbsLog=$log"
     $exitCode = $LASTEXITCODE
     $map = Join-Path $destination 'L_MenuEarth.umap'

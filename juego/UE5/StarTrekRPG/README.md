@@ -26,7 +26,7 @@ $env:TMPDIR = $env:TEMP
 if ($LASTEXITCODE) { throw 'Project file generation failed.' }
 & "$engine/Engine/Build/BatchFiles/Build.bat" StarTrekRPGEditor Win64 Development "-Project=$project" -WaitMutex -NoHotReload -NoUBA -NoXGE -MaxParallelActions=3 "-Log=$work/ubt-editor.log"
 if ($LASTEXITCODE) { throw 'Editor build failed.' }
-& "$engine/Engine/Binaries/Win64/UnrealEditor-Cmd.exe" $project -run=HostDiagnosticMap -nullrhi -unattended -nop4 '-ddc=(InstalledProjectPak,InstalledEnginePak,ZenLocal)' "-UserDir=$work/user" "-AbsLog=$work/map.log"
+& "$engine/Engine/Binaries/Win64/UnrealEditor-Cmd.exe" $project -run=HostDiagnosticMap -nullrhi -unattended -nop4 '-EnablePlugins=Cascade' '-ddc=(InstalledProjectPak,InstalledEnginePak,ZenLocal)' "-UserDir=$work/user" "-AbsLog=$work/map.log"
 if ($LASTEXITCODE) { throw 'Diagnostic map generation failed.' }
 & "$engine/Engine/Build/BatchFiles/Build.bat" StarTrekRPG Win64 Development "-Project=$project" -WaitMutex -NoHotReload -NoUBA -NoXGE -MaxParallelActions=3 "-Log=$work/ubt-game.log"
 if ($LASTEXITCODE) { throw 'Game build failed.' }
@@ -34,7 +34,7 @@ if ($LASTEXITCODE) { throw 'Game build failed.' }
 
 Antes de UBT deben existir `host_abi.h`, `academy_abi.h` e `institutional_abi.h` en `Binaries/Host/include/trek/host/`, además de `Binaries/Host/TrekHost.dll` y `Binaries/Host/TrekF04Bridge.dll` en **el mismo proyecto que se va a abrir**. Una copia creada por la conversión de Unreal puede omitir `Binaries`; volver a ejecutar la preparación con `-ProjectDir` dirigido a esa copia. No copiar DLLs sueltas de procedencia desconocida. Las cabeceras y las DLL deben corresponder a la misma composición Release x64. La ABI base requerida es v1 y el producto actual ofrece la extensión Academy v2. Las herramientas existentes `desarrollo/integration/host/tests/inspect_product.py` e `inspect_abi.py` validan la salida nativa con tests OFF.
 
-El commandlet crea `Content/Diagnostics/HostDiagnostic.umap` si falta, sin sobrescribir uno existente. El mapa tiene un punto de entrada y usa el GameMode configurado. El mapa se regenera con Unreal y queda cubierto por la exclusión general de `*.umap`. UBT prepara las DLLs en `Binaries/Win64`; el empaquetado las conserva como NonUFS. La instalación del motor y las fuentes Core siguen fuera del proyecto.
+En UE 5.9, el commandlet habilita Cascade durante la ejecución para registrar las variables de render que usa el motor al arrancar. Crea `Content/Diagnostics/HostDiagnostic.umap` si falta, sin sobrescribir uno existente. El mapa tiene un punto de entrada y usa el GameMode configurado. El mapa se regenera con Unreal y queda cubierto por la exclusión general de `*.umap`. UBT prepara las DLLs en `Binaries/Win64`; el empaquetado las conserva como NonUFS. La instalación del motor y las fuentes Core siguen fuera del proyecto.
 
 ## Abrir el editor para crear contenido
 
