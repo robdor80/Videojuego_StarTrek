@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [string] $EngineRoot = 'C:/Program Files/Epic Games/UE_5.8',
+    [string] $EngineRoot = 'C:/Program Files/Epic Games/UE_5.9',
     [string] $WorkDir,
     [ValidateSet('I01', 'I02')][string] $Iteration = 'I01'
 )
@@ -23,8 +23,8 @@ if ($Iteration -eq 'I02' -and $hasEarth) {
 }
 
 $version = Get-Content -Raw -LiteralPath (Join-Path $EngineRoot 'Engine/Build/Build.version') | ConvertFrom-Json
-if (($version.MajorVersion, $version.MinorVersion, $version.PatchVersion -join '.') -ne '5.8.4') {
-    throw 'Select Unreal Engine 5.8.4.'
+if (($version.MajorVersion, $version.MinorVersion, $version.PatchVersion -join '.') -ne '5.9.0') {
+    throw 'Select Unreal Engine 5.9.0.'
 }
 
 if (-not $WorkDir) {
@@ -68,8 +68,8 @@ try {
     $script = if ($Iteration -eq 'I02') { 'BuildMenuEarthI02.py' } else { 'BuildMenuEarth.py' }
     $marker = if ($Iteration -eq 'I02') { 'MENU_EARTH_I02_GENERATED' } else { 'MENU_EARTH_GENERATED' }
     & $editor $project -run=pythonscript "-Script=$PSScriptRoot/$script" `
-        '-EnablePlugins=PythonScriptPlugin,EditorScriptingUtilities' -nullrhi `
-        -unattended -nop4 -NoZenAutoLaunch -ddc=NoZenLocalFallback "-UserDir=$WorkDir/user" "-AbsLog=$log"
+        '-EnablePlugins=PythonScriptPlugin,EditorScriptingUtilities,Cascade' -nullrhi `
+        -unattended -nop4 '-ddc=(InstalledProjectPak,InstalledEnginePak,ZenLocal)' "-UserDir=$WorkDir/user" "-AbsLog=$log"
     $exitCode = $LASTEXITCODE
     $map = Join-Path $destination 'L_MenuEarth.umap'
     if ($exitCode -ne 0 -or !(Test-Path -LiteralPath $map) -or
