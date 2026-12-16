@@ -19,7 +19,7 @@
 | Sistemas del catálogo conceptual | **22** (S01–S22) |
 | Carpetas independientes con `CONTROL.md` | **22** (S01–S22; #268 y alta S22 integrada) |
 | Sistemas cerrados en su **alcance SISTEMAS** | S21 (datos JSON), S22 (diseño documental); S05 bloque militar cerrado e integrado #329, extensión civil CIV-01–06 abierta por orden del propietario. Los demás por verificar. |
-| Sistemas en creación **asignados a una conversación activa** | S05 extensión civil (CIV-01 autorizada); S22 cerrado documentalmente. Otros estados sin reauditoría. |
+| Sistemas en creación **asignados a una conversación activa** | S05 extensión civil (CIV-01 entregada, pendiente de auditoría/ratificación); S22 cerrado documentalmente. Otros estados sin reauditoría. |
 | Integraciones CoreRPG **acreditadas por este control** | **0** (pendiente de conciliación) |
 | Integraciones Star Trek **acreditadas por este control** | **0** (pendiente de conciliación) |
 
@@ -33,7 +33,7 @@
 | [S02](./S02_Interaccion_LCARS/CONTROL.md) | Interacción e interfaces LCARS | Por verificar | Por acreditar | Por acreditar |
 | [S03](./S03_Universo_Vivo/CONTROL.md) | Universo Vivo | Por verificar | Por acreditar | Por acreditar |
 | [S04](./S04_Personaje_Carrera/CONTROL.md) | Protagonista y carrera | Por verificar | Por acreditar | Por acreditar |
-| [S05](./S05_NPC_Tripulacion/CONTROL.md) | NPC y tripulación | Bloque Flota cerrado AG-02/#329, 1.282 plazas congeladas; [extensión civil CIV-01–06](./S05_NPC_Tripulacion/HOJA_RUTA_POBLACION_CIVIL_CIV01_CIV06.md), CIV-01 autorizada | Por acreditar | Por acreditar |
+| [S05](./S05_NPC_Tripulacion/CONTROL.md) | NPC y tripulación | Bloque Flota cerrado AG-02/#329, 1.282 plazas congeladas; [extensión civil CIV-01–06](./S05_NPC_Tripulacion/HOJA_RUTA_POBLACION_CIVIL_CIV01_CIV06.md), CIV-01 entregada, pendiente dictamen | Por acreditar | Por acreditar |
 | [S06](./S06_Relaciones/CONTROL.md) | Relaciones sociales | Por verificar | Por acreditar | Por acreditar |
 | [S07](./S07_Misiones_Narrativa/CONTROL.md) | Misiones y narrativa | Por verificar | Por acreditar | Por acreditar |
 | [S08](./S08_Vuelo_Navegacion/CONTROL.md) | Vuelo y navegación | Por verificar | Por acreditar | Por acreditar |
@@ -301,3 +301,7 @@ Gestión de Operaciones siguiente autorizada según orden de desarrollo.
 ## S05 — ampliación civil autorizada (16/12/2026)
 
 #329 fusionada en `0c39542611d60c1c519636d87837eda19870a2fa`; cierre militar preservado. El propietario ordena completar S05 con población civil residente mediante [CIV-01–06](./S05_NPC_Tripulacion/HOJA_RUTA_POBLACION_CIVIL_CIV01_CIV06.md) en PR separada. 400 F04 referencia únicamente; CIV-01 ALTA autorizada, CIV-02–06 pendientes. PGAD por fase. No implementación ni cambio de plazas, contratos o S22. Prevalece sobre estados históricos de S05 global cerrado, exclusivamente respecto de la extensión civil.
+
+
+### S05 — CIV-01 entregada (16/12/2026)
+[PR #330](https://github.com/robdor80/Videojuego_StarTrek/pull/330) · [expediente](./S05_NPC_Tripulacion/CIV-01_MODELO_POBLACION_CIVIL_RESIDENCIA.md) · [anexo](./S05_NPC_Tripulacion/CIV-01_ANEXO_MATRIZ_FUENTES_Y_ACEPTACION.md). Una identidad por persona; residencia, ocupación, vínculos y estancia independientes; régimen civil propuesto sujeto a competencia acreditada. 1.282 plazas congeladas, 400 referencia histórica, sin cifra civil fijada. 28 casos NOT_RUN. Pendiente Data y ratificación Control Maestro; CIV-02–06 no iniciadas. Sin cambios de contratos ni implementación.
