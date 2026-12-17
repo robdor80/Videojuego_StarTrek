@@ -20,7 +20,7 @@ El elenco está limitado a **doce personajes** definidos uno por uno:
 9. **Siete de Nueve / Annika Hansen** (VOY) — capitana y directora de Operaciones Especiales y Tecnología Borg en la etapa de su encuentro con el jugador; nacimiento e infancia Borg adaptados.
 10. **Tuvok** (VOY) — capitán en 2383; Contrainteligencia y Análisis Estratégico.
 11. **Benjamin Sisko** (DS9) — regreso de los Profetas previsto entre 2388 y 2392; tras reincorporarse vicealmirante y responsable de Cuadrante Gamma y Bajor.
-12. **Guinan** (TNG) — **civil el-auriana**; regente permanente de Ten Forward en la Enterprise-D reconstruida, con equipo propio.
+12. **Guinan** (TNG) — **civil el-auriana**; regente permanente de Ten Forward en la Enterprise-D reconstruida, única residente civil fuera de las 1.282 plazas militares, con equipo de Flota Estelar.
 
 Las fichas individuales prevalecen sobre este resumen si una frase abrevia una condición temporal o institucional.
 
@@ -43,3 +43,7 @@ Las fichas individuales prevalecen sobre este resumen si una frase abrevia una c
 - `mundo/lore/characters/README.md`
 - `proyecto/docs/decisions/enterprise_d_proyecto_valhalla_2380_2387_2026-11-13.md`
 - PR #126: `lore/lore-05b-personajes-20261113`
+
+
+## Complemento VAL-COR-02 — 17/12/2026
+Prevalece el [registro VAL-COR-01](https://github.com/robdor80/Videojuego_StarTrek/blob/0c793ecb71980098e5df14384e63c5d7fd47306f/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/VAL-COR-01_PRECEDENCIA_Y_CUSTODIA.md), ratificado en [Control Maestro](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7810983616). Alcance exclusivo Enterprise-D Galaxy refit A2: 1282 plazas militares de diseño condicionado y Guinan única residente civil fuera de plazas, regente de Ten Forward con equipo de Flota; sin comunidad civil general. Diplomacia abstracta y acogida temporal sin alta censal; preservar historia, otras instancias y capacidades genéricas. No implica alta efectiva ni implementación; F04/VAL-COR-03 y 04–06 pendientes.
