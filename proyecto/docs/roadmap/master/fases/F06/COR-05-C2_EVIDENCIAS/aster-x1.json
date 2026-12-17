@@ -1,0 +1,226 @@
+{
+  "status": "PASS",
+  "mode": "native_ticks_not_MSI_realtime",
+  "tests": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08 plumbing",
+    "T09 fresh process",
+    "T10 protocol negatives",
+    "T12",
+    "T13",
+    "T14"
+  ],
+  "commands": [
+    {
+      "command": "STEP 59",
+      "ok": true,
+      "elapsed_s": 0.30007853500001147
+    },
+    {
+      "command": "STEP 1",
+      "ok": true,
+      "elapsed_s": 0.007497435999994195
+    },
+    {
+      "command": "STEP 90",
+      "ok": true,
+      "elapsed_s": 0.5093593670000018
+    },
+    {
+      "command": "STEP 60",
+      "ok": true,
+      "elapsed_s": 0.36082461999995985
+    },
+    {
+      "command": "STATUS",
+      "ok": true,
+      "elapsed_s": 0.002407570000002579
+    },
+    {
+      "command": "STEP 30",
+      "ok": true,
+      "elapsed_s": 0.20397455299996636
+    },
+    {
+      "command": "REPORT 95602451034119",
+      "ok": true,
+      "elapsed_s": 0.004575513000020237
+    },
+    {
+      "command": "REPORT 95602451034119",
+      "ok": true,
+      "elapsed_s": 0.0026613070000394146
+    },
+    {
+      "command": "TACTICAL_SEND 95602451034119",
+      "ok": true,
+      "elapsed_s": 0.004058664000012868
+    },
+    {
+      "command": "TACTICAL_SEND 95602451034119",
+      "ok": true,
+      "elapsed_s": 0.0024741259999814247
+    },
+    {
+      "command": "SCIENCE_SEND 95602451034119",
+      "ok": true,
+      "elapsed_s": 0.0035115490000521277
+    },
+    {
+      "command": "SCIENCE_SEND 95602451034119",
+      "ok": true,
+      "elapsed_s": 0.0022862670000449725
+    },
+    {
+      "command": "SAVEFILE checkpoint.aster",
+      "ok": true,
+      "elapsed_s": 0.0052397819999896456
+    },
+    {
+      "command": "LOADFILE checkpoint.aster",
+      "ok": true,
+      "elapsed_s": 0.005447747000005165
+    },
+    {
+      "command": "TACTICAL_SEND 95602451034119",
+      "ok": true,
+      "elapsed_s": 0.002769826000019293
+    },
+    {
+      "command": "STATUS",
+      "ok": true,
+      "elapsed_s": 0.002324379000015142
+    },
+    {
+      "command": "SCIENCE_SEND 999999999",
+      "ok": false,
+      "elapsed_s": 0.0003712669999913487
+    },
+    {
+      "command": "STEP malformed",
+      "ok": false,
+      "elapsed_s": 0.00012015199996540105
+    },
+    {
+      "command": "STEP 10junk",
+      "ok": false,
+      "elapsed_s": 1.670800003239492e-05
+    },
+    {
+      "command": "RESTART 4junk",
+      "ok": false,
+      "elapsed_s": 1.3652999996338622e-05
+    },
+    {
+      "command": "RESTART 9",
+      "ok": false,
+      "elapsed_s": 1.534099999389582e-05
+    },
+    {
+      "command": "STATUS",
+      "ok": true,
+      "elapsed_s": 0.002778239000008398
+    },
+    {
+      "command": "STEP 60",
+      "ok": true,
+      "elapsed_s": 0.40973951499995565
+    },
+    {
+      "command": "STEP 60",
+      "ok": true,
+      "elapsed_s": 0.32371392200002447
+    },
+    {
+      "command": "STEP 30",
+      "ok": true,
+      "elapsed_s": 0.20565090099995587
+    },
+    {
+      "command": "STEP 60",
+      "ok": true,
+      "elapsed_s": 0.45414059400002316
+    },
+    {
+      "command": "STEP 15",
+      "ok": true,
+      "elapsed_s": 0.14056849399997873
+    },
+    {
+      "command": "STEP 75",
+      "ok": true,
+      "elapsed_s": 0.8824942399999713
+    },
+    {
+      "command": "STEP 60",
+      "ok": true,
+      "elapsed_s": 0.31876473599999144
+    },
+    {
+      "command": "TACTICAL_SEND 45157984130131",
+      "ok": true,
+      "elapsed_s": 0.003966370000000552
+    },
+    {
+      "command": "STEP 150",
+      "ok": true,
+      "elapsed_s": 1.007420830000001
+    },
+    {
+      "command": "TACTICAL_SEND 45157984130131",
+      "ok": true,
+      "elapsed_s": 0.003984811000009358
+    },
+    {
+      "command": "TACTICAL_SEND 45157984130131",
+      "ok": true,
+      "elapsed_s": 0.0022177650000116955
+    },
+    {
+      "command": "SEED 42",
+      "ok": true,
+      "elapsed_s": 0.027582284999994044
+    },
+    {
+      "command": "STEP 240",
+      "ok": true,
+      "elapsed_s": 0.908895847999986
+    },
+    {
+      "command": "SEED 42",
+      "ok": true,
+      "elapsed_s": 0.024890325000001212
+    },
+    {
+      "command": "STEP 240",
+      "ok": true,
+      "elapsed_s": 0.8800192550000361
+    },
+    {
+      "command": "SEED 7",
+      "ok": true,
+      "elapsed_s": 0.04287234200000967
+    },
+    {
+      "command": "STEP 240",
+      "ok": true,
+      "elapsed_s": 0.8649079369999981
+    },
+    {
+      "command": "SEED 11",
+      "ok": true,
+      "elapsed_s": 0.02756652799996573
+    },
+    {
+      "command": "STEP 240",
+      "ok": true,
+      "elapsed_s": 0.8507637939999881
+    }
+  ]
+}

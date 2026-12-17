@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="45"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="27"
+	timestamp="2026-12-17T11:54:57"
+	>
+	<testcase name="f06.aster_runner_protocol" classname="f06.aster_runner_protocol" time="1.34036" status="run">
+		<properties/>
+		<system-out>PASS native Aster GUI protocol: baseline/repeat, save/load, field, outage/recovery
+</system-out>
+	</testcase>
+	<testcase name="f06.quiet" classname="f06.quiet" time="0.00769791" status="run">
+		<properties/>
+		<system-out>PASS quiet
+</system-out>
+	</testcase>
+	<testcase name="f06.detection" classname="f06.detection" time="0.00836655" status="run">
+		<properties/>
+		<system-out>PASS detection
+</system-out>
+	</testcase>
+	<testcase name="f06.partial" classname="f06.partial" time="0.00798175" status="run">
+		<properties/>
+		<system-out>PASS partial
+</system-out>
+	</testcase>
+	<testcase name="f06.loss" classname="f06.loss" time="0.00346911" status="run">
+		<properties/>
+		<system-out>PASS loss
+</system-out>
+	</testcase>
+	<testcase name="f06.reacquire" classname="f06.reacquire" time="0.00664048" status="run">
+		<properties/>
+		<system-out>PASS reacquire
+</system-out>
+	</testcase>
+	<testcase name="f06.focused" classname="f06.focused" time="0.0113856" status="run">
+		<properties/>
+		<system-out>PASS focused
+</system-out>
+	</testcase>
+	<testcase name="f06.stale" classname="f06.stale" time="0.00826045" status="run">
+		<properties/>
+		<system-out>PASS stale
+</system-out>
+	</testcase>
+	<testcase name="f06.unauthorized" classname="f06.unauthorized" time="0.011915" status="run">
+		<properties/>
+		<system-out>PASS unauthorized
+</system-out>
+	</testcase>
+	<testcase name="f06.save_load" classname="f06.save_load" time="0.00603656" status="run">
+		<properties/>
+		<system-out>PASS save_load
+</system-out>
+	</testcase>
+	<testcase name="f06.eight_hours" classname="f06.eight_hours" time="0.00572129" status="run">
+		<properties/>
+		<system-out>PASS eight_hours
+</system-out>
+	</testcase>
+	<testcase name="f06.degraded" classname="f06.degraded" time="0.00682675" status="run">
+		<properties/>
+		<system-out>PASS degraded
+</system-out>
+	</testcase>
+	<testcase name="f06.science_queue" classname="f06.science_queue" time="0.00684428" status="run">
+		<properties/>
+		<system-out>PASS science_queue
+</system-out>
+	</testcase>
+	<testcase name="f06.tracking" classname="f06.tracking" time="0.0104161" status="run">
+		<properties/>
+		<system-out>PASS tracking
+</system-out>
+	</testcase>
+	<testcase name="f06.tracking_capacity_recovery" classname="f06.tracking_capacity_recovery" time="0.0130054" status="run">
+		<properties/>
+		<system-out>PASS tracking_capacity_recovery
+</system-out>
+	</testcase>
+	<testcase name="f06.area_scan" classname="f06.area_scan" time="0.00719233" status="run">
+		<properties/>
+		<system-out>PASS area_scan
+</system-out>
+	</testcase>
+	<testcase name="f06.notices_cursor" classname="f06.notices_cursor" time="0.00500157" status="run">
+		<properties/>
+		<system-out>PASS notices_cursor
+</system-out>
+	</testcase>
+	<testcase name="f06.power_queue" classname="f06.power_queue" time="0.00776393" status="run">
+		<properties/>
+		<system-out>PASS power_queue
+</system-out>
+	</testcase>
+	<testcase name="f06.f05_order" classname="f06.f05_order" time="0.0135844" status="run">
+		<properties/>
+		<system-out>PASS f05_order
+</system-out>
+	</testcase>
+	<testcase name="f06.world_feed" classname="f06.world_feed" time="0.0109991" status="run">
+		<properties/>
+		<system-out>PASS world_feed
+</system-out>
+	</testcase>
+	<testcase name="f06.profiles" classname="f06.profiles" time="0.0077414" status="run">
+		<properties/>
+		<system-out>PASS profiles
+</system-out>
+	</testcase>
+	<testcase name="f06.configuration" classname="f06.configuration" time="0.00602135" status="run">
+		<properties/>
+		<system-out>PASS configuration
+</system-out>
+	</testcase>
+	<testcase name="f06.config_live" classname="f06.config_live" time="0.0073746" status="run">
+		<properties/>
+		<system-out>PASS config_live
+</system-out>
+	</testcase>
+	<testcase name="f06.search" classname="f06.search" time="0.00530316" status="run">
+		<properties/>
+		<system-out>PASS search
+</system-out>
+	</testcase>
+	<testcase name="f06.diagnostics" classname="f06.diagnostics" time="0.0241744" status="run">
+		<properties/>
+		<system-out>PASS diagnostics
+</system-out>
+	</testcase>
+	<testcase name="f06.results_compare" classname="f06.results_compare" time="0.0277479" status="run">
+		<properties/>
+		<system-out>PASS results_compare
+</system-out>
+	</testcase>
+	<testcase name="f06.categories" classname="f06.categories" time="0.00734964" status="run">
+		<properties/>
+		<system-out>PASS categories
+</system-out>
+	</testcase>
+	<testcase name="f06.mini_system" classname="f06.mini_system" time="0.0266047" status="run">
+		<properties/>
+		<system-out>PASS mini_system
+</system-out>
+	</testcase>
+	<testcase name="f06.bis_science" classname="f06.bis_science" time="0.010992" status="run">
+		<properties/>
+		<system-out>PASS bis_science
+</system-out>
+	</testcase>
+	<testcase name="f06.bis_science_corrob" classname="f06.bis_science_corrob" time="0.00639883" status="run">
+		<properties/>
+		<system-out>PASS bis_science_corrob
+</system-out>
+	</testcase>
+	<testcase name="f06.bis_timed" classname="f06.bis_timed" time="0.00946138" status="run">
+		<properties/>
+		<system-out>PASS bis_timed
+</system-out>
+	</testcase>
+	<testcase name="f06.bis_timed_interrupt" classname="f06.bis_timed_interrupt" time="0.00881018" status="run">
+		<properties/>
+		<system-out>PASS bis_timed_interrupt
+</system-out>
+	</testcase>
+	<testcase name="f06.bis_environment" classname="f06.bis_environment" time="0.00666265" status="run">
+		<properties/>
+		<system-out>PASS bis_environment
+</system-out>
+	</testcase>
+	<testcase name="f06.bis_power" classname="f06.bis_power" time="0.00809204" status="run">
+		<properties/>
+		<system-out>PASS bis_power
+</system-out>
+	</testcase>
+	<testcase name="f06.bis_sections" classname="f06.bis_sections" time="0.00744282" status="run">
+		<properties/>
+		<system-out>PASS bis_sections
+</system-out>
+	</testcase>
+	<testcase name="f06.bis_sections_modes" classname="f06.bis_sections_modes" time="0.00684037" status="run">
+		<properties/>
+		<system-out>PASS bis_sections_modes
+</system-out>
+	</testcase>
+	<testcase name="f06.computer_empty" classname="f06.computer_empty" time="0.00545674" status="run">
+		<properties/>
+		<system-out>PASS computer_empty
+</system-out>
+	</testcase>
+	<testcase name="f06.computer_focus" classname="f06.computer_focus" time="0.00899034" status="run">
+		<properties/>
+		<system-out>PASS computer_focus
+</system-out>
+	</testcase>
+	<testcase name="f06.computer_interference" classname="f06.computer_interference" time="0.00625709" status="run">
+		<properties/>
+		<system-out>PASS computer_interference
+</system-out>
+	</testcase>
+	<testcase name="f06.computer_failure" classname="f06.computer_failure" time="0.00823686" status="run">
+		<properties/>
+		<system-out>PASS computer_failure
+</system-out>
+	</testcase>
+	<testcase name="f06.equipment_contract" classname="f06.equipment_contract" time="0.045552" status="run">
+		<properties/>
+		<system-out>PASS physical equipment, knowledge, roles, replay, revisions, persistence, hardware
+</system-out>
+	</testcase>
+	<testcase name="f06.aster_x1_acceptance" classname="f06.aster_x1_acceptance" time="9.31226" status="run">
+		<properties/>
+		<system-out>PASS ASTER_X1: autonomous equipment, cloak, fresh-process save/load, receipts, determinism
+</system-out>
+	</testcase>
+	<testcase name="f06.aster_eight_hours_separate" classname="f06.aster_eight_hours_separate" time="27.4239" status="run">
+		<properties/>
+		<system-out>PASS separate eight-hour Core regressions: ×15 / ×30 / ×60 cadence; not ×1 latency evidence
+</system-out>
+	</testcase>
+	<testcase name="f06.aster_ux_contract" classname="f06.aster_ux_contract" time="4.81079" status="run">
+		<properties/>
+		<system-out>PASS full Aster, immediate physical analysis, Science queue, continuous Tactical, fresh process, updates
+</system-out>
+	</testcase>
+	<testcase name="f06.equipment_catalog_integrity" classname="f06.equipment_catalog_integrity" time="0.108468" status="run">
+		<properties/>
+		<system-out>PASS equipment catalog integrity: canonical labeling, version, semantic slots, IDs, types and ranges
+</system-out>
+	</testcase>
+</testsuite>
