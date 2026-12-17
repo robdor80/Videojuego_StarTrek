@@ -1,0 +1,4140 @@
+{
+  "delivery": "VAL-COR-03B",
+  "recorded_at_utc": "2026-12-17T20:16:07+00:00",
+  "base_sha": "873adbc7adf1b08df197c0501238ec81accaed94",
+  "functional_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+  "inventory_sha": "1b06c7409e19229ac41df9405a10b726a73a69cf",
+  "pull_request": "https://github.com/robdor80/Videojuego_StarTrek/pull/343",
+  "ag02_git_blob": "b3f49431fcc70bd3448cc2a700593a0bd0164d89",
+  "oracles": [
+    {
+      "id": "T01",
+      "status": "PASS",
+      "result": "Blob ratificado, determinismo, 1282 plazas únicas, 1192+90, Defiant 43+5 e INF 42.",
+      "evidence": [
+        "A2-FOCAL"
+      ]
+    },
+    {
+      "id": "T02",
+      "status": "PASS",
+      "result": "Sólo identidad y estado operativo explícitos. Clase, cifras y generador procedural preservados.",
+      "evidence": [
+        "A2-FOCAL"
+      ]
+    },
+    {
+      "id": "T03",
+      "status": "PASS",
+      "result": "1282 plazas, dos identidades de prueba presentes, 1282 vacantes y cero asignaciones inferidas. Con roster vacío, sólo Guinan.",
+      "evidence": [
+        "A2-FOCAL",
+        "A2-EMPTY"
+      ]
+    },
+    {
+      "id": "T04",
+      "status": "PASS",
+      "result": "Guinan singular, sin rango/autoridad, seed reproducible y segundo residente rechazado.",
+      "evidence": [
+        "A2-FOCAL"
+      ]
+    },
+    {
+      "id": "T05",
+      "status": "BLOCKED",
+      "result": "Reserva civil y responsabilidad de Guinan verificadas. AG-02 no identifica el equipo de Flota de Ten Forward.",
+      "evidence": [
+        "A2-FOCAL"
+      ]
+    },
+    {
+      "id": "T06",
+      "status": "BLOCKED",
+      "result": "Subcuentas PED verificadas y auxiliar sin instalación. Faltan vínculos/destinos efectivos para despliegue, separación y reunión.",
+      "evidence": [
+        "A2-FOCAL"
+      ]
+    },
+    {
+      "id": "T07",
+      "status": "BLOCKED",
+      "result": "Cuadrante de seis equipos y cuatro carencias críticas verificados. Correspondencia de cualificación, ausencia y autoridad efectiva pendientes.",
+      "evidence": [
+        "A2-FOCAL"
+      ]
+    },
+    {
+      "id": "T08",
+      "status": "PASS",
+      "result": "Residente singular, área común vigente y pasajeros temporales independientes. Capacidades genéricas conservadas; flujos 05 fuera de alcance.",
+      "evidence": [
+        "A2-FOCAL"
+      ]
+    },
+    {
+      "id": "T09",
+      "status": "PASS",
+      "result": "Save/load en procesos distintos con estado, RNG, tiempo, identidades, vacantes, agenda y continuación byte a byte.",
+      "evidence": [
+        "A2-FOCAL",
+        "A2-HISTORY-HEAD"
+      ]
+    },
+    {
+      "id": "T10",
+      "status": "PASS",
+      "result": "Corrupción binaria y semántica rechazada atómicamente. Esquemas 1–4 históricos, archivo anterior y continuación.",
+      "evidence": [
+        "A2-FOCAL",
+        "F04-LEGACY-HEAD",
+        "ABI1-A2-READ-BASE"
+      ]
+    },
+    {
+      "id": "T11",
+      "status": "PASS",
+      "result": "Template 5 histórico: 1800+400, 2200 únicos, 90 secciones, 7 departamentos y contratos congelados.",
+      "evidence": [
+        "F04-LEGACY-HEAD",
+        "ABI1-BASE-SAVE",
+        "ABI1-A2-READ-BASE"
+      ]
+    },
+    {
+      "id": "T12",
+      "status": "PASS",
+      "result": "Miranda, Intrepid, Sovereign y Odyssey conservados con presupuesto 5000.",
+      "evidence": [
+        "F04-LEGACY-HEAD"
+      ]
+    },
+    {
+      "id": "T13",
+      "status": "PASS",
+      "result": "Oráculos históricos preservados, campañas de historia y nuevo caso de continuidad A2.",
+      "evidence": [
+        "HIST-CONTRACT",
+        "HIST-LINUX-CAMPAIGNS",
+        "HISTORY-VALHALLA-730",
+        "A2-HISTORY-HEAD",
+        "HIST-AUTH-HOST",
+        "HIST-COMPAT-WIN64-CI"
+      ]
+    },
+    {
+      "id": "T14",
+      "status": "BLOCKED",
+      "result": "Agregado. HOST, F05/F06, F11, cliente ABI1 y rechazo atómico tienen resultados independientes. Falta Unreal.",
+      "evidence": [
+        "HOST-A2-CLOUD",
+        "F05-F06-CLOUD",
+        "F11-A2-CLOUD",
+        "T14-E"
+      ]
+    },
+    {
+      "id": "T14-A",
+      "status": "PASS",
+      "result": "Creación, player binding, origen, propuesta, snapshot y recuperación en HOST nativo.",
+      "evidence": [
+        "HOST-A2-CLOUD"
+      ]
+    },
+    {
+      "id": "T14-B",
+      "status": "NOT_RUN",
+      "result": "Unreal Win64 no ejecutable en Cloud Linux. El proveedor ABI1 headless acredita estadísticas y paginación.",
+      "evidence": [
+        "A2-FOCAL",
+        "T14-E"
+      ]
+    },
+    {
+      "id": "T14-C",
+      "status": "PASS",
+      "result": "Composición nativa F05/F06, overlay intacto y límites del perfil A2 comprobados.",
+      "evidence": [
+        "F05-F06-CLOUD",
+        "F05-PROCESS-RETRY",
+        "F05-STANDALONE"
+      ]
+    },
+    {
+      "id": "T14-D",
+      "status": "PASS",
+      "result": "F11 nativo exige comisión para la ficha institucional. Alta A2 no concede esa comisión.",
+      "evidence": [
+        "F11-A2-CLOUD",
+        "HOST-A2-CLOUD",
+        "HOST-LEGACY-FINAL"
+      ]
+    },
+    {
+      "id": "T14-E",
+      "status": "PASS",
+      "result": "Cliente binario ABI1 compilado y enlazado sobre BASE lee A2 con biblioteca ampliada.",
+      "evidence": [
+        "T14E-COMPILE",
+        "T14-E",
+        "A2-ARCHIVE-ORIGINAL-READER",
+        "ABI1-A2-READ-BASE"
+      ]
+    },
+    {
+      "id": "T14-F",
+      "status": "PASS",
+      "result": "Construcción, identidad/refit incorrectos, duplicado, cap y agenda inválida rechazados sin modificar la campaña.",
+      "evidence": [
+        "A2-FOCAL",
+        "HOST-A2-CLOUD"
+      ]
+    },
+    {
+      "id": "T15",
+      "status": "PASS",
+      "result": "Originales, hashes, contratos y AG-02 verificados. HOF-02 separado y HOF-10 intacto.",
+      "evidence": [
+        "T15",
+        "T15-PRESERVATION",
+        "LORE-HANDOFF",
+        "HIST-AUTH-HOST"
+      ]
+    }
+  ],
+  "evidence": {
+    "A2-FOCAL": {
+      "command": "/workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-a2 --output-on-failure --output-junit laboratorios/F04/val-cor-03b/a2-focal.xml -R \\^f04.a2.",
+      "expected": "Los 13 casos focales deben terminar sin fallos.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "b3d590180c1970fe0e0744393e382de8682cce1faab52e45e118620099f29eb9",
+      "result_excerpt": "      Start 10: f04.a2.T09-save\n10/13 Test #10: f04.a2.T09-save ..................   Passed    0.28 sec\n      Start 11: f04.a2.T09-load\n11/13 Test #11: f04.a2.T09-load ..................   Passed    0.32 sec\n      Start 12: f04.a2.T01\n12/13 Test #12: f04.a2.T01 .......................   Passed    1.16 sec\n      Start 13: f04.a2.T15\n13/13 Test #13: f04.a2.T15 .......................   Passed    0.44 sec\n\n100% tests passed, 0 tests failed out of 13\n\nTotal Test time (real) =   4.12 sec\n\nEXIT 0",
+      "passed_test_count": 13,
+      "test_cases": [
+        {
+          "id": "f04.a2.T02",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T03",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T04",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T05",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T06",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T07",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T08",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T10",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T14-F",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T09-save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T09-load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T01",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T15",
+          "status": "PASS",
+          "exit_code": 0
+        }
+      ]
+    },
+    "F04-LEGACY-HEAD": {
+      "command": "/workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-a2 -j1 --output-on-failure --output-junit laboratorios/F04/val-cor-03b/legacy-head.xml -R f04\\[.\\]\\(organization_legacy\\|guardias_\\[12\\]_\\(migration\\|legacy_alpha\\)\\|schema\\|corrupt\\|valhalla\\|population_\\)",
+      "expected": "Consulta ABI1 y restauración histórica de esquemas 1–4, plantilla Valhalla y otras clases.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "0f2c3097aef4adb2501694eea3c4887e320fd8c82f80b0e959035b5bae23c815",
+      "result_excerpt": "      Start 248: f04.guardias_1_migration\n35/38 Test #248: f04.guardias_1_migration ...........   Passed   14.37 sec\n      Start 250: f04.guardias_1_legacy_alpha\n36/38 Test #250: f04.guardias_1_legacy_alpha ........   Passed    0.91 sec\n      Start 276: f04.guardias_2_migration\n37/38 Test #276: f04.guardias_2_migration ...........   Passed   12.44 sec\n      Start 278: f04.guardias_2_legacy_alpha\n38/38 Test #278: f04.guardias_2_legacy_alpha ........   Passed    0.88 sec\n\n100% tests passed, 0 tests failed out of 38\n\nTotal Test time (real) = 427.18 sec\n\nEXIT 0",
+      "passed_test_count": 38,
+      "test_cases": [
+        {
+          "id": "f04.organization_legacy",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_miranda",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_process_miranda",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_intrepid",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_process_intrepid",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_sovereign",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_process_sovereign",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_odyssey",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_process_odyssey",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_valhalla",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_process_valhalla",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_dynamic",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_budget",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.schema",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_structure",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_reference",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_7",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_14",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_28",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_specialists",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_civilians",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_authority",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_absence",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_deficit",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_rest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_partial",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_roundtrip",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_limits",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_buffers",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_process_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_contracts",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_migration",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_legacy_alpha",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_migration",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_legacy_alpha",
+          "status": "PASS",
+          "exit_code": 0
+        }
+      ]
+    },
+    "F04-CLOUD": {
+      "command": "/workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-a2 -j1 --output-on-failure --output-junit laboratorios/F04/val-cor-03b/a2-regression.xml",
+      "expected": "Regresión completa del build estable A2, con campañas de capacidad y reanudaciones.",
+      "evaluated_sha": "2e09261e0456dc208f27f13f9ae5aab0de45466f",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "06e9d59a91e5b4d16a3eff80b6404f0582407bd2e497731c9cf77609b0dd6aa3",
+      "result_excerpt": "        Start 280: f04.guardias_2_corrupt\n280/283 Test #280: f04.guardias_2_corrupt ..................   Passed    0.03 sec\n        Start 281: f04.guardias_2_invalid\n281/283 Test #281: f04.guardias_2_invalid ..................   Passed    0.06 sec\n        Start 282: f04.guardias_2_process_save\n282/283 Test #282: f04.guardias_2_process_save .............   Passed    0.26 sec\n        Start 283: f04.guardias_2_process_load\n283/283 Test #283: f04.guardias_2_process_load .............   Passed    0.18 sec\n\n100% tests passed, 0 tests failed out of 283\n\nTotal Test time (real) = 1041.69 sec\n\nEXIT 0",
+      "passed_test_count": 283,
+      "test_cases": [
+        {
+          "id": "f04.a2.T02",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T03",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T04",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T05",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T06",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T07",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T08",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T10",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T14-F",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T09-save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T09-load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T01",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.a2.T15",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_structure",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_profile",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_vacant",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_partial",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_assignment",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_qualifications",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_alpha",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_authority",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_watch_fallback",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_functions",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_deficit_relief",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_transfer",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_lifecycle",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_rest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_beta_gamma",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_patterns",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_roundtrip",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_core_boundary",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_1_1",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_1_7",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_1_28",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_baseline_1_365",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_resume_1",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_2_1",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_2_7",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_2_28",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_baseline_2_365",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_resume_2",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_3_1",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_3_7",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_3_28",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_baseline_3_365",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_resume_3",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_4_1",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_4_7",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_4_28",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_baseline_4_365",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_resume_4",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_5_1",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_5_7",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_measure_5_28",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_baseline_5_365",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_resume_5",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.persistence_baseline_valhalla_730",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.intrepid_process_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_structure",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_vacant",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_profile",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_bootstrap",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_assignment",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_qualifications",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_authority",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_authority_boundary",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_alpha",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_alpha_deficit",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_functions",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_beta_gamma",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_transfer",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_relief",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_lifecycle",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_rest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_roundtrip",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_determinism",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_legacy",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_buffers",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.organization_process_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_miranda",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_process_miranda",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_intrepid",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_process_intrepid",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_sovereign",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_process_sovereign",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_odyssey",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_process_odyssey",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_valhalla",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_process_valhalla",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_dynamic",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.population_budget",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.identity",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.class",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.vacancy",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.manifest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.qualification",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.assignment",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.overlap",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.adjacent",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.rest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.oncall",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.absence",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.relief",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.coverage",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.policy",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.roles",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.watch",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.appointment",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.succession",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.medical",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.delegation",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.revoke",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.expiry",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.origin",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.technical",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.safety",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.contact",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.superior",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.ai",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.stale",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.queued",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.offscreen",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.roundtrip",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.determinism",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.schema",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.thread",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.scope",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.buffers",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.bounded",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.backwards",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.integrated",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.recall",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.rotation",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.credential_expiry",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.succession_boundaries",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.context_review",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.order_expiry",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.origin_reappointment",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.pending_credential",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.authorized_posts",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.process_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_structure",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_reference",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_7",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_14",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_28",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_temporal",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_authority",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_absence",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_leave",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_cover",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_deficit",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_partial",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_rest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_fatigue",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_medical",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_lifecycle",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_mid_absence",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_migration",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_roundtrip",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_buffers",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_transfer",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_cancel",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_debt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_expiry",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_invalid",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_benchmark",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.sovereign_process_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_structure",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_reference",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_7",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_14",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_28",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_temporal",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_authority",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_absence",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_leave",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_cover",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_deficit",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_engineering",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_partial",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_rest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_fatigue",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_medical",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_lifecycle",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_mid_absence",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_migration",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_roundtrip",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_buffers",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_transfer",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_cancel",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_debt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_expiry",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_invalid",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_limits",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_benchmark",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_process_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.odyssey_contracts",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_structure",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_reference",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_7",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_14",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_28",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_specialists",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_civilians",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_authority",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_absence",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_deficit",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_rest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_partial",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_roundtrip",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_limits",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_buffers",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_process_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.valhalla_contracts",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_reference",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_7",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_14",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_28",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_unseeded",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_authority",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_absence",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_cancel",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_mid_cancel",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_revoked_cancel",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_cover",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_deficit",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_command_rest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_command_shortage",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_medical",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_rest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_leave",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_debt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_partial",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_expiry",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_migration",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_roundtrip",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_legacy_alpha",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_continuation",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_invalid",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_1_process_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_reference",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_7",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_14",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_28",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_unseeded",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_authority",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_absence",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_cancel",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_mid_cancel",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_revoked_cancel",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_cover",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_deficit",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_command_rest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_command_shortage",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_medical",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_rest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_leave",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_debt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_partial",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_expiry",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_migration",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_roundtrip",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_legacy_alpha",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_continuation",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_invalid",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.guardias_2_process_load",
+          "status": "PASS",
+          "exit_code": 0
+        }
+      ]
+    },
+    "F05-F06-CLOUD": {
+      "command": "/workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-f06 -j1 --output-on-failure --output-junit laboratorios/F04/val-cor-03b/f05-f06.xml -R \\^f0\\[56\\]\\[._\\]",
+      "expected": "Pruebas nativas F05 y F06, composición A2 y fixtures de equipos y sensores.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "eafa8b9b5d2e5ca3b14f20de0860830c482683c248cf9a075d982b7821c7d943",
+      "result_excerpt": "        Start 178: f05.p05a_archive_ttl\n178/181 Test #178: f05.p05a_archive_ttl ..............   Passed    0.03 sec\n        Start 179: f05.p05a_archive_causality\n179/181 Test #179: f05.p05a_archive_causality ........   Passed    0.08 sec\n        Start 180: f05.p05a_I_process_save\n180/181 Test #180: f05.p05a_I_process_save ...........   Passed    0.11 sec\n        Start 181: f05.p05a_I_process_load\n181/181 Test #181: f05.p05a_I_process_load ...........   Passed    0.04 sec\n\n100% tests passed, 0 tests failed out of 181\n\nTotal Test time (real) = 306.03 sec\n\nEXIT 0",
+      "passed_test_count": 181,
+      "test_cases": [
+        {
+          "id": "f06.aster_runner_protocol",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.quiet",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.detection",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.partial",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.loss",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.reacquire",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.focused",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.stale",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.unauthorized",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.save_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.eight_hours",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.degraded",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.science_queue",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.tracking",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.tracking_capacity_recovery",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.area_scan",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.notices_cursor",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.power_queue",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.f05_order",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.world_feed",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.profiles",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.configuration",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.config_live",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.search",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.diagnostics",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.results_compare",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.categories",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.mini_system",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.bis_science",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.bis_science_corrob",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.bis_timed",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.bis_timed_interrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.bis_environment",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.bis_power",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.bis_sections",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.bis_sections_modes",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.computer_empty",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.computer_focus",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.computer_interference",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.computer_failure",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.equipment_contract",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.aster_x1_acceptance",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.aster_eight_hours_separate",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.aster_ux_contract",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06.equipment_catalog_integrity",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f06_a2_native",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05_a2_in_f06",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.scenario",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.authority",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.recipient",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.unsupported",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.scope",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.stale",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.reception",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.duplicate",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.revalidate",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.expired",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.cancel",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.transition",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.determinism",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.buffers",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.population",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.history",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.history_fault",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.process_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_valid",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_scope",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_authority",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_revoke",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_suspend",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_expiry",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_relief",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_origin",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_medical",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_subdelegate",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_modes",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_mode_change",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_idempotency",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_causal",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_history",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_population",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_restore_and_access",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_roster_relief",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p02_process_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_scenario",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_authority",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_delegation",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_revoked",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_relief",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_medical",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_watch_end",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_player",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_player_captain",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_knowledge",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_bounded",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_determinism",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_idempotency",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_history",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_history_fault",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_population",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_population_relief",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_preissue_relief",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_selection",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_requirement",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_communication",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_scope",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_atomic",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p03_process_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_valid",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_ambiguous",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_insufficient",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_advice",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_privacy",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_hidden",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_binding",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_malformed",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_parameters",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_injection",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_authority",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_delegation",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_revoked",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_approval",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_player",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_stale",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_late",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_out_of_order",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_accept_stale",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_offline",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_timeout",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_quota",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_http",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_network",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_empty",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_deterministic",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_pending",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_duplicate",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_recovery",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_history",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_scope",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_provider_valid",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_provider_malformed",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_provider_exception",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_routing",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p04_process_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_A_captain",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_B_command",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_B_cancel_successor",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_C_revoked",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_C_suspended",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_C_expired",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_C_mode",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_D_player",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_E_player_captain",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_F_officers",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_F_contradictions",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_G_timeout",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_G_quota",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_G_corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_G_injection",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_G_exception",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_H_offscreen",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_J_time",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_limits",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_capacity_ai",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_capacity_orders",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_capacity_delegations",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_capacity_decisions",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_cancel_revoked_issuer",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_availability",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_key_collision",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_archive_ttl",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_archive_causality",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_I_process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_I_process_load",
+          "status": "PASS",
+          "exit_code": 0
+        }
+      ]
+    },
+    "F05-F06-HEAD": {
+      "command": "/workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-f06 -j1 --output-on-failure --output-junit laboratorios/F04/val-cor-03b/f05-f06-head.xml -R \\^f0\\[56\\]\\[._\\]",
+      "expected": "Repetición de la suite anterior en el mismo directorio. El caso F05 P05A exige una ruta de salida nueva.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "FAIL",
+      "exit_code": 8,
+      "log_sha256": "4e73f397b90abb66f1fac2531a60ac69bed3384056b534f9afe62239ce61b0ff",
+      "result_excerpt": "        Start 181: f05.p05a_I_process_load\nFailed test dependencies: f05.p05a_I_process_save\n181/181 Test #181: f05.p05a_I_process_load ...........***Not Run   0.00 sec\n\n99% tests passed, 2 tests failed out of 181\n\nTotal Test time (real) = 286.28 sec\n\nThe following tests FAILED:\n\t180 - f05.p05a_I_process_save (Failed)\n\t181 - f05.p05a_I_process_load (Not Run)\nErrors while running CTest\n\nEXIT 8",
+      "passed_test_count": 179,
+      "test_cases": []
+    },
+    "F05-PROCESS-RETRY": {
+      "command": "/workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-f06 --output-on-failure -R \\^f05.p05a_I_process_\\(save\\|load\\)\\$",
+      "expected": "Repetir guardado y reanudación P05A en una ruta de salida limpia.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "3dfcc243732ef4432a1f077821cbd96f4fd79759c07754294170912db798ee84",
+      "result_excerpt": "SHA df737959e7b7de35581ebfb2374588c15117a064\nCOMMAND /workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-f06 --output-on-failure -R \\^f05.p05a_I_process_\\(save\\|load\\)\\$\nInternal ctest changing into directory: /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-f06\nTest project /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-f06\n    Start 180: f05.p05a_I_process_save\n1/2 Test #180: f05.p05a_I_process_save ..........   Passed    0.02 sec\n    Start 181: f05.p05a_I_process_load\n2/2 Test #181: f05.p05a_I_process_load ..........   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 2\n\nTotal Test time (real) =   0.04 sec\n\nEXIT 0",
+      "passed_test_count": 2,
+      "test_cases": [
+        {
+          "id": "f05.p05a_I_process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f05.p05a_I_process_load",
+          "status": "PASS",
+          "exit_code": 0
+        }
+      ]
+    },
+    "F05-STANDALONE": {
+      "command": "/workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-f05-a2 --output-on-failure -R \\^f05_a2_native\\$",
+      "expected": "Producto F05 A2 independiente de F06, binding válido y restauración.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "1a2a256e4c31f1e86de402c325f66f6b927c3e04955e834a28276d1c7b116dc8",
+      "result_excerpt": "SHA df737959e7b7de35581ebfb2374588c15117a064\nCOMMAND /workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-f05-a2 --output-on-failure -R \\^f05_a2_native\\$\nInternal ctest changing into directory: /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-f05-a2\nTest project /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-f05-a2\n    Start 1: f05_a2_native\n1/1 Test #1: f05_a2_native ....................   Passed    0.08 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.10 sec\n\nEXIT 0",
+      "passed_test_count": 1,
+      "test_cases": [
+        {
+          "id": "f05_a2_native",
+          "status": "PASS",
+          "exit_code": 0
+        }
+      ]
+    },
+    "F11-A2-CLOUD": {
+      "command": "/workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-f11-a2 --output-on-failure --output-junit laboratorios/F04/val-cor-03b/f11-a2.xml -R \\^f11\\[._\\]",
+      "expected": "Pruebas nativas F11 y frontera A2, sin comisionar por alta poblacional.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "65798a9285c75dc9f95d2f23eea1cfd31b184f039ae4d33521598fdf2679e0aa",
+      "result_excerpt": "      Start 11: f11.abi\n11/14 Test #11: f11.abi ..........................   Passed    0.01 sec\n      Start 12: f11.process_save\n12/14 Test #12: f11.process_save .................   Passed    0.02 sec\n      Start 13: f11.process_load\n13/14 Test #13: f11.process_load .................   Passed    0.02 sec\n      Start 14: f11.product_bridge\n14/14 Test #14: f11.product_bridge ...............   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 14\n\nTotal Test time (real) =   0.81 sec\n\nEXIT 0",
+      "passed_test_count": 14,
+      "test_cases": [
+        {
+          "id": "f11_a2_native",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f11.promotion",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f11.negatives",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f11.authority",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f11.identity",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f11.idempotency",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f11.atomic",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f11.corrupt",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f11.legacy",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f11.history",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f11.abi",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f11.process_save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f11.process_load",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f11.product_bridge",
+          "status": "PASS",
+          "exit_code": 0
+        }
+      ]
+    },
+    "HOST-A2-CLOUD": {
+      "command": "/workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-host-a2 -j1 --output-on-failure --output-junit laboratorios/F04/val-cor-03b/host-a2.xml -R \\^host.\\(navigation\\|valhalla_a2\\)",
+      "expected": "Navegación nativa HOST, selección A2, autorización, ruta, snapshot, restore y consulta al F11 de sólo lectura.",
+      "evaluated_sha": "5610817d58f8de187a099eca4c1fa742bde4e1b9",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "e7ad07481a2e1a124412fc3621f5287cc56a36572c4972be746b3b9f64b868a7",
+      "result_excerpt": "14/15 Test #234: host.navigation.CN2-13 ...........   Passed    0.04 sec\n      Start 235: host.navigation.CN2-14\n15/15 Test #235: host.navigation.CN2-14 ...........   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 15\n\nLabel Time Summary:\nh09-p03-c02    =   0.29 sec*proc (14 tests)\nnative         =   0.43 sec*proc (15 tests)\nval-cor-03b    =   0.14 sec*proc (1 test)\n\nTotal Test time (real) =   0.45 sec\n\nEXIT 0",
+      "passed_test_count": 15,
+      "test_cases": [
+        {
+          "id": "host.valhalla_a2.T14-A",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-01",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-02",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-03",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-04",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-05",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-06",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-07",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-08",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-09",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-10",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-11",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-12",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-13",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-14",
+          "status": "PASS",
+          "exit_code": 0
+        }
+      ]
+    },
+    "HOST-LEGACY-CLOUD": {
+      "command": "/workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-host --output-on-failure --output-junit laboratorios/F04/val-cor-03b/host-legacy.xml -R \\^host.\\(abi\\|navigation\\|persistence\\|h07\\)",
+      "expected": "Primer intento de la regresión HOST estándar. Los casos H07 requieren un fixture externo de F11.",
+      "evaluated_sha": "5610817d58f8de187a099eca4c1fa742bde4e1b9",
+      "status": "FAIL",
+      "exit_code": 8,
+      "log_sha256": "28a56c94398b3dfb23bdce2ae62fefecdb8521939486f396b36e1e385b39a3a5",
+      "result_excerpt": "\t172 - host.h07.p03.career (Failed)                      h07 native p03\n\t173 - host.h07.p03.promotion (Failed)                   h07 native p03\n\t174 - host.h07.p03.uncommissioned (Failed)              h07 native p03\n\t175 - host.h07.p03.foreign (Failed)                     h07 native p03\n\t176 - host.h07.p03.scope (Failed)                       h07 native p03\n\t177 - host.h07.p03.closed (Failed)                      h07 native p03\n\t178 - host.h07.p03.repeated (Failed)                    h07 native p03\n\t179 - host.h07.p03.save (Failed)                        h07 native p03\n\t180 - host.h07.p03.restore (Not Run)                    h07 native p03\n\t181 - host.h07.p03.import (Not Run)                     h07 native p03\n\t182 - host.h07.p05.abi (Not Run)                        abi h07 p05\nErrors while running CTest\n\nEXIT 8",
+      "passed_test_count": 48,
+      "test_cases": [
+        {
+          "id": "host.persistence.roundtrip",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.reader",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.history_rng",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.paths",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.failures",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.io",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.queue",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.double",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.late",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.renewal_failure",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.busy",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.save_close",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.load_close",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.manifest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.incompatible",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.identity",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.import",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.truncated",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.altered",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.incomplete",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.absent_binding",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.wrong_binding",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.foreign_core",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.process",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p02.unbound",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p02.repeated",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p02.expired",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p02.restore",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p02.closed",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.capability",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.academy",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.abi.lifecycle",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.abi.roundtrip",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.abi.unsupported_academy_open",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-01",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-02",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-03",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-04",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-05",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-06",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-07",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-08",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-09",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-10",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-11",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-12",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-13",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-14",
+          "status": "PASS",
+          "exit_code": 0
+        }
+      ]
+    },
+    "HOST-H07-RETRY": {
+      "command": "env TREK_HOST_H07_FIXTURE=/workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-f11-a2/legacy/process /workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-host --output-on-failure --output-junit laboratorios/F04/val-cor-03b/host-h07.xml -R \\^host.h07.\\(p03\\|p05\\)",
+      "expected": "Repetir H07 con el fixture de guardado F11 producido por su proceso nativo.",
+      "evaluated_sha": "5610817d58f8de187a099eca4c1fa742bde4e1b9",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "0dd9f304250ac4e42cfec1f45383a12f4a7cd764bd2aa468c7ea821027889d22",
+      "result_excerpt": "13/13 Test #182: host.h07.p05.abi .................   Passed    0.09 sec\n\n100% tests passed, 0 tests failed out of 13\n\nLabel Time Summary:\nabi       =   0.09 sec*proc (1 test)\nh07       =   0.35 sec*proc (13 tests)\nnative    =   0.26 sec*proc (12 tests)\np03       =   0.26 sec*proc (12 tests)\np05       =   0.09 sec*proc (1 test)\n\nTotal Test time (real) =   0.40 sec\n\nEXIT 0",
+      "passed_test_count": 13,
+      "test_cases": [
+        {
+          "id": "host.h07.p03.capability",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.academy",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.career",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.promotion",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.uncommissioned",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.foreign",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.scope",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.closed",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.repeated",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.restore",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.import",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p05.abi",
+          "status": "PASS",
+          "exit_code": 0
+        }
+      ]
+    },
+    "HOST-LEGACY-FINAL": {
+      "command": "env TREK_HOST_H07_FIXTURE=/workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-f11-a2/legacy/process /workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-host --output-on-failure --output-junit laboratorios/F04/val-cor-03b/host-legacy-final.xml -R \\^host.\\(abi\\|navigation\\|persistence\\|h07\\)",
+      "expected": "Regresión HOST estándar de ABI, persistencia, navegación y H07 con la entrada F11.",
+      "evaluated_sha": "5610817d58f8de187a099eca4c1fa742bde4e1b9",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "28f4b67005df42af5fd97570e81d86b6d6f1e4af1a5b146c697e00d8e89f8be3",
+      "result_excerpt": "h04                =  21.81 sec*proc (24 tests)\nh06                =   0.91 sec*proc (2 tests)\nh06-p06            =   0.04 sec*proc (1 test)\nh07                =   1.06 sec*proc (18 tests)\nh09-p03-c02        =   0.69 sec*proc (14 tests)\nnative             =   7.08 sec*proc (57 tests)\np02                =   0.57 sec*proc (5 tests)\np03                =   0.35 sec*proc (12 tests)\np05                =   0.15 sec*proc (1 test)\nprocess            =  17.27 sec*proc (1 test)\n\nTotal Test time (real) =  24.52 sec\n\nEXIT 0",
+      "passed_test_count": 59,
+      "test_cases": [
+        {
+          "id": "host.persistence.roundtrip",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.reader",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.history_rng",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.paths",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.failures",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.io",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.queue",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.double",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.late",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.renewal_failure",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.busy",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.save_close",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.load_close",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.manifest",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.incompatible",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.identity",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.import",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.truncated",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.altered",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.incomplete",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.absent_binding",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.wrong_binding",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.foreign_core",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.persistence.process",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p02.unbound",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p02.repeated",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p02.expired",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p02.restore",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p02.closed",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.capability",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.academy",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.career",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.promotion",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.uncommissioned",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.foreign",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.scope",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.closed",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.repeated",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.save",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.restore",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p03.import",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.h07.p05.abi",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.abi.lifecycle",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.abi.roundtrip",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.abi.unsupported_academy_open",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-01",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-02",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-03",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-04",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-05",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-06",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-07",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-08",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-09",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-10",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-11",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-12",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-13",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "host.navigation.CN2-14",
+          "status": "PASS",
+          "exit_code": 0
+        }
+      ]
+    },
+    "A2-EMPTY": {
+      "command": "python3 laboratorios/F04/val-cor-03b/minimal_a2.py laboratorios/F04/val-cor-03b/build-a2/legacy/libTrekF04Bridge.so",
+      "expected": "Alta explícita con 1282 plazas vacantes y Guinan como única persona en ausencia de plantilla importada.",
+      "evaluated_sha": "5610817d58f8de187a099eca4c1fa742bde4e1b9",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "130956c7cac021dc308a635cc2e7df44e708bdb64d8521aa55f465a593628919",
+      "result_excerpt": "SHA 5610817d58f8de187a099eca4c1fa742bde4e1b9\nCOMMAND python3 laboratorios/F04/val-cor-03b/minimal_a2.py laboratorios/F04/val-cor-03b/build-a2/legacy/libTrekF04Bridge.so\nA2 operativo explícito, 1282 plazas vacantes, Guinan como única persona sin plantilla importada\n\nEXIT 0",
+      "passed_test_count": 0,
+      "test_cases": [],
+      "disposable_driver": "import ctypes as C\nfrom pathlib import Path\nimport sys\n\nU = C.c_uint64\nclass Config(C.Structure):\n    _fields_ = [\n        (\"size\", C.c_uint32), (\"operational_state\", C.c_uint32),\n        (\"instance_id\", C.c_char_p), (\"configuration_id\", C.c_char_p),\n        (\"seed\", U), (\"temporary_passengers\", U), (\"maximum\", U), (\"crew_count\", U),\n        (\"crew_identity_ids\", C.POINTER(U)),\n    ]\n\nclass Population(C.Structure):\n    _fields_ = [(name, U) for name in (\n        \"profile\", \"ship_identity\", \"guinan\", \"nominal\", \"filled\", \"vacant\", \"crew_aboard\",\n        \"ordinary\", \"defiant_embarkable\", \"defiant_control\", \"infantry\", \"deployed\",\n    )]\n\nbridge = C.CDLL(str(Path(sys.argv[1]).resolve()))\nbridge.f04_a2_create.argtypes = [C.c_uint32, C.POINTER(Config), C.POINTER(C.c_void_p)]\nbridge.f04_a2_population.argtypes = [C.c_void_p, C.POINTER(Population)]\nbridge.f04_destroy.argtypes = [C.c_void_p]\nconfig = Config(C.sizeof(Config), 1, b\"uss_enterprise_ncc_1701_d\", b\"galaxy_refit_a2\",\n                404, 0, 0, 0, None)\nsession = C.c_void_p()\nassert bridge.f04_a2_create(1, C.byref(config), C.byref(session)) == 0\ntry:\n    population = Population()\n    assert bridge.f04_a2_population(session, C.byref(population)) == 0\n    assert population.guinan and population.nominal == 1282 and population.vacant == 1282\n    assert population.filled == population.crew_aboard == population.deployed == 0\n    print(\"A2 operativo explícito, 1282 plazas vacantes, Guinan como única persona sin plantilla importada\")\nfinally:\n    assert bridge.f04_destroy(session) == 0\n"
+    },
+    "HISTORY-VALHALLA-730": {
+      "command": "python3 desarrollo/integration/f04/tests/run_history_campaign.py --bin /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-history --root /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/history-730-separate --profile 5 --days 730 --reference-fixtures /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/verified-oracles --oracle-timeout 3300",
+      "expected": "Campaña histórica original Valhalla 730 en Linux, proceso nuevo y auditoría con el oráculo publicado.",
+      "evaluated_sha": "5610817d58f8de187a099eca4c1fa742bde4e1b9",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "f7faf2a969aba8fa7fc08f61fc5af7f391ea524049dd87a99d3258b2bf09ea61",
+      "result_excerpt": "SHA 5610817d58f8de187a099eca4c1fa742bde4e1b9\nCOMMAND python3 desarrollo/integration/f04/tests/run_history_campaign.py --bin /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-history --root /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/history-730-separate --profile 5 --days 730 --reference-fixtures /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/verified-oracles --oracle-timeout 3300\ncampaign: profile=5 days=730 evidence=/workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/history-730-separate/20261217-200158-176c7eab\nresume: profile=5 days=730 evidence=/workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/history-730-separate/20261217-200158-176c7eab\naudit: profile=5 days=730 evidence=/workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/history-730-separate/20261217-200158-176c7eab\n{\"kind\": \"acceptance\", \"profile\": 5, \"days\": 730, \"completed\": 730, \"maximum_resident\": 21218, \"maximum_active_bytes\": 6662421, \"elapsed_ms\": 654729, \"real_watches\": true, \"all_blocks_equal_complete_history\": true, \"storage_bytes_retaining_previous_generations\": 719423208, \"phases_elapsed_seconds\": 827.9575341609998, \"core_revision\": \"89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98\", \"reference_fixture_sha256\": \"4f5b5b096e07e4e9fc2b504cb8b4e86d898655d60e99a678b567ded58140f204\", \"reference_core_revision\": \"63d2401edaf85960b4baaf6b537ae571ba52a439\", \"reference_origin\": \"Audited complete-original-world oracle, original per-block canonical CRPGTIME hashes and final 7-day future; MSI acceptance at 19aaf9746927cac1e0596f7f828497a8b39eac3f\", \"reference_evidence_commit\": \"19aaf9746927cac1e0596f7f828497a8b39eac3f\", \"reference_manifest_schema\": 1, \"reference_manifest_version\": 2, \"reference_manifest_sha256\": \"1d5a8faf6915c8e710de564818b713d654f30b0b1faecc1b6c3efd788ea5acb7\", \"reference_profile\": 5, \"reference_days\": 730, \"reference_contract_verified\": true, \"reference_mode\": \"verified_fixture\", \"phase_seconds\": {\"campaign\": 655.4914224619997, \"resume\": 6.936045788999763, \"audit\": 165.45675148500004}}\n\nEXIT 0",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "LORE-HANDOFF": {
+      "command": "python3 -m unittest discover -s desarrollo/tools/validation -p test_lore05_f.py",
+      "expected": "Validación de los documentos LORE-05F que contienen la separación de criterios HOF-02.",
+      "evaluated_sha": "5610817d58f8de187a099eca4c1fa742bde4e1b9",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "d437562ccf8a08aaec1ddfc87efcb5e1ebde08e87b6739fdf2c836ff75eb4177",
+      "result_excerpt": "SHA 5610817d58f8de187a099eca4c1fa742bde4e1b9\nCOMMAND python3 -m unittest discover -s desarrollo/tools/validation -p test_lore05_f.py\n.............................\n----------------------------------------------------------------------\nRan 29 tests in 0.114s\n\nOK\n\nEXIT 0",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "T15-PRESERVATION": {
+      "command": "bash -c git\\ diff\\ --exit-code\\ 873adbc7adf1b08df197c0501238ec81accaed94..HEAD\\ --\\ desarrollo/tools/generation/generate_starship_instance.py\\ desarrollo/tools/generation/test_generate_starship_instance.py\\ desarrollo/integration/f04/CMakeLists.txt\\ desarrollo/integration/f04/tests/fixtures\\ desarrollo/integration/f04/src/\\{f04_bridge.cpp\\,f04_organization.inc\\,f04_templates.h\\,f04_valhalla.h\\,f04_valhalla_state.inc\\}\\ desarrollo/integration/f04/include/f04_bridge.h\\ desarrollo/integration/f04/core-revision.txt\\ desarrollo/integration/f04/core-history-revision.txt\\ desarrollo/integration/f05/CMakeLists.txt\\ desarrollo/integration/f11/CMakeLists.txt\\ desarrollo/integration/host/CMakeLists.txt\\ .github/workflows\\ sistemas/catalogo_sistemas/S05_NPC_Tripulacion/exportaciones/S05_CATALOGO_GENERAL_PLAZAS.csv\\ \\&\\&\\ diff\\ \\<\\(git\\ show\\ 873adbc7adf1b08df197c0501238ec81accaed94:proyecto/docs/roadmap/lore_05_f/MATRIZ_DE_HANDOFF_Y_DEUDAS.md\\ \\|\\ rg\\ \\\"\\^\\\\\\\\\\|\\ HOF-10\\ \\\\\\\\\\|\\\"\\)\\ \\<\\(rg\\ \\\"\\^\\\\\\\\\\|\\ HOF-10\\ \\\\\\\\\\|\\\"\\ proyecto/docs/roadmap/lore_05_f/MATRIZ_DE_HANDOFF_Y_DEUDAS.md\\)\\ \\&\\&\\ git\\ hash-object\\ sistemas/catalogo_sistemas/S05_NPC_Tripulacion/exportaciones/S05_CATALOGO_GENERAL_PLAZAS.csv",
+      "expected": "Diff protegido intacto, blob AG-02 ratificado y fila HOF-10 exacta.",
+      "evaluated_sha": "5610817d58f8de187a099eca4c1fa742bde4e1b9",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "66a111226522f2a651a27c184bc6f0e52e8c7d1e6ccacdd4d403037b298a5ce5",
+      "result_excerpt": "SHA 5610817d58f8de187a099eca4c1fa742bde4e1b9\nCOMMAND bash -c git\\ diff\\ --exit-code\\ 873adbc7adf1b08df197c0501238ec81accaed94..HEAD\\ --\\ desarrollo/tools/generation/generate_starship_instance.py\\ desarrollo/tools/generation/test_generate_starship_instance.py\\ desarrollo/integration/f04/CMakeLists.txt\\ desarrollo/integration/f04/tests/fixtures\\ desarrollo/integration/f04/src/\\{f04_bridge.cpp\\,f04_organization.inc\\,f04_templates.h\\,f04_valhalla.h\\,f04_valhalla_state.inc\\}\\ desarrollo/integration/f04/include/f04_bridge.h\\ desarrollo/integration/f04/core-revision.txt\\ desarrollo/integration/f04/core-history-revision.txt\\ desarrollo/integration/f05/CMakeLists.txt\\ desarrollo/integration/f11/CMakeLists.txt\\ desarrollo/integration/host/CMakeLists.txt\\ .github/workflows\\ sistemas/catalogo_sistemas/S05_NPC_Tripulacion/exportaciones/S05_CATALOGO_GENERAL_PLAZAS.csv\\ \\&\\&\\ diff\\ \\<\\(git\\ show\\ 873adbc7adf1b08df197c0501238ec81accaed94:proyecto/docs/roadmap/lore_05_f/MATRIZ_DE_HANDOFF_Y_DEUDAS.md\\ \\|\\ rg\\ \\\"\\^\\\\\\\\\\|\\ HOF-10\\ \\\\\\\\\\|\\\"\\)\\ \\<\\(rg\\ \\\"\\^\\\\\\\\\\|\\ HOF-10\\ \\\\\\\\\\|\\\"\\ proyecto/docs/roadmap/lore_05_f/MATRIZ_DE_HANDOFF_Y_DEUDAS.md\\)\\ \\&\\&\\ git\\ hash-object\\ sistemas/catalogo_sistemas/S05_NPC_Tripulacion/exportaciones/S05_CATALOGO_GENERAL_PLAZAS.csv\nb3f49431fcc70bd3448cc2a700593a0bd0164d89\n\nEXIT 0",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "A2-HISTORY-HEAD": {
+      "command": "/workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-a2-history --output-on-failure -R \\^f04.a2.T13\\$",
+      "expected": "Campaña A2 segmentada, publicación, restauración y agenda coherente al continuar.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "cf6e142e77f27120de82bb1da642e79785959c31ac2a44826cc5058b13513772",
+      "result_excerpt": "SHA df737959e7b7de35581ebfb2374588c15117a064\nCOMMAND /workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-a2-history --output-on-failure -R \\^f04.a2.T13\\$\nInternal ctest changing into directory: /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-a2-history\nTest project /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-a2-history\n    Start 12: f04.a2.T13\n1/1 Test #12: f04.a2.T13 .......................   Passed    0.53 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.61 sec\n\nEXIT 0",
+      "passed_test_count": 1,
+      "test_cases": [
+        {
+          "id": "f04.a2.T13",
+          "status": "PASS",
+          "exit_code": 0
+        }
+      ]
+    },
+    "HIST-CONTRACT": {
+      "command": "/workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-history --output-on-failure -R history_reference_contract\\|history_faults",
+      "expected": "Reapertura histórica con fallos inyectados e integridad de los oráculos.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "adcf34bb06c61024ce13778997222c26076f5bfc2236ec625bdbbfa3a6cf010a",
+      "result_excerpt": "SHA df737959e7b7de35581ebfb2374588c15117a064\nCOMMAND /workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-history --output-on-failure -R history_reference_contract\\|history_faults\nInternal ctest changing into directory: /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-history\nTest project /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-history\n    Start   1: f04.history_faults\n1/2 Test   #1: f04.history_faults ...............   Passed    8.35 sec\n    Start 216: f04.history_reference_contract\n2/2 Test #216: f04.history_reference_contract ...   Passed   10.38 sec\n\n100% tests passed, 0 tests failed out of 2\n\nTotal Test time (real) =  18.75 sec\n\nEXIT 0",
+      "passed_test_count": 2,
+      "test_cases": [
+        {
+          "id": "f04.history_faults",
+          "status": "PASS",
+          "exit_code": 0
+        },
+        {
+          "id": "f04.history_reference_contract",
+          "status": "PASS",
+          "exit_code": 0
+        }
+      ]
+    },
+    "HIST-AUTH-HOST": {
+      "command": "env PYTHONPATH=desarrollo/integration/f04/tests python3 -c from\\ history_compatibility\\ import\\ MANIFEST\\,\\ REPO\\,\\ REGISTRY\\,\\ authorize\\;\\ import\\ json\\;\\ rows=json.loads\\(\\(REPO/REGISTRY\\).read_bytes\\(\\)\\)\\[\\\"authorizations\\\"\\]\\;\\ manifest=\\(REPO/MANIFEST\\).read_bytes\\(\\)\\;\\ \\[print\\(authorize\\(REPO\\,\\ x\\[\\\"id\\\"\\]\\,\\ x\\[\\\"candidate_core_revision\\\"\\]\\,\\ manifest\\,\\ None\\)\\[0\\].metadata\\(\\)\\[\\\"compatibility_authorization\\\"\\]\\)\\ for\\ x\\ in\\ rows\\]",
+      "expected": "Validar el contrato HOST de las cinco autorizaciones históricas, no ejecutar sus campañas Win64.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "a54d89aaea9af76987e2f8244a9d58d06c2bcab57174566c22d743c30a50b09f",
+      "result_excerpt": "SHA df737959e7b7de35581ebfb2374588c15117a064\nCOMMAND env PYTHONPATH=desarrollo/integration/f04/tests python3 -c from\\ history_compatibility\\ import\\ MANIFEST\\,\\ REPO\\,\\ REGISTRY\\,\\ authorize\\;\\ import\\ json\\;\\ rows=json.loads\\(\\(REPO/REGISTRY\\).read_bytes\\(\\)\\)\\[\\\"authorizations\\\"\\]\\;\\ manifest=\\(REPO/MANIFEST\\).read_bytes\\(\\)\\;\\ \\[print\\(authorize\\(REPO\\,\\ x\\[\\\"id\\\"\\]\\,\\ x\\[\\\"candidate_core_revision\\\"\\]\\,\\ manifest\\,\\ None\\)\\[0\\].metadata\\(\\)\\[\\\"compatibility_authorization\\\"\\]\\)\\ for\\ x\\ in\\ rows\\]\nHOST-COMPAT-UD-03.02-I2-001\nHOST-COMPAT-UD-03.02-I3-001\nHOST-COMPAT-UD-03.02-I3-002\nHOST-COMPAT-UD-03.03-I4-001\nHOST-COMPAT-UD-03.03-I4-002\n\nEXIT 0",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "GEN-BASE": {
+      "command": "python3 -m unittest discover -s laboratorios/F04/val-cor-03b/generator-base/desarrollo/tools/generation -p test_generate_starship_instance.py",
+      "expected": "La suite histórica debería pasar en BASE. Reproducción del fallo de catálogo registrado.",
+      "evaluated_sha": "873adbc7adf1b08df197c0501238ec81accaed94",
+      "status": "FAIL",
+      "exit_code": 1,
+      "log_sha256": "0625cafa4b7029458d0a5316df11713306cdda04561963cdc7f5bef20259d3df",
+      "result_excerpt": "Traceback (most recent call last):\n  File \"/workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/generator-base/desarrollo/tools/generation/test_generate_starship_instance.py\", line 71, in test_operator_sample_matrix\n    payload = shipgen.generate(\n              ^^^^^^^^^^^^^^^^^\n  File \"/workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/generator-base/desarrollo/tools/generation/generate_starship_instance.py\", line 368, in generate\n    raise ValueError(f\"No shipboard life profile for {class_ref}\")\nValueError: No shipboard life profile for valhalla\n\n----------------------------------------------------------------------\nRan 10 tests in 0.291s\n\nFAILED (errors=1)\n\nEXIT 1",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "GEN-HEAD": {
+      "command": "python3 -m unittest discover -s desarrollo/tools/generation -p test_generate_starship_instance.py",
+      "expected": "La suite histórica debería pasar en HEAD. Comparar contra BASE.",
+      "evaluated_sha": "2e09261e0456dc208f27f13f9ae5aab0de45466f",
+      "status": "FAIL",
+      "exit_code": 1,
+      "log_sha256": "1ef150864a07524c835e780b91eb64cfb08cb625e85e071f1c912777ec45e5c4",
+      "result_excerpt": "Traceback (most recent call last):\n  File \"/workspace/Videojuego_StarTrek/desarrollo/tools/generation/test_generate_starship_instance.py\", line 71, in test_operator_sample_matrix\n    payload = shipgen.generate(\n              ^^^^^^^^^^^^^^^^^\n  File \"/workspace/Videojuego_StarTrek/desarrollo/tools/generation/generate_starship_instance.py\", line 368, in generate\n    raise ValueError(f\"No shipboard life profile for {class_ref}\")\nValueError: No shipboard life profile for valhalla\n\n----------------------------------------------------------------------\nRan 10 tests in 0.145s\n\nFAILED (errors=1)\n\nEXIT 1",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "F04-REFERENCE": {
+      "command": "python3 -m unittest discover -s desarrollo/tools/validation -p test_f04_reference.py",
+      "expected": "Autoridad y calendario Python de referencia sin regresión.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "cbad0f28661b354825ddc4589905e82662e7b0af59de10e293e2cdb921f0abdb",
+      "result_excerpt": "SHA df737959e7b7de35581ebfb2374588c15117a064\nCOMMAND python3 -m unittest discover -s desarrollo/tools/validation -p test_f04_reference.py\n......................\n----------------------------------------------------------------------\nRan 22 tests in 0.013s\n\nOK\n\nEXIT 0",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "CROSS-REFERENCE": {
+      "command": "python3 -m unittest discover -s desarrollo/tools/simulation -p test_f04_f05_f06_cross_phase.py",
+      "expected": "Adaptadores Python de referencia entre F04/F05/F06; sin afirmación de ejecución nativa.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "a8a96a537c329f8ad864795eae05602786b06848ffa8008f3fa8da4dd533bfab",
+      "result_excerpt": "SHA df737959e7b7de35581ebfb2374588c15117a064\nCOMMAND python3 -m unittest discover -s desarrollo/tools/simulation -p test_f04_f05_f06_cross_phase.py\n...\n----------------------------------------------------------------------\nRan 3 tests in 0.029s\n\nOK\n\nEXIT 0",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "T14E-COMPILE": {
+      "command": "c++ -std=c++20 -Ilaboratorios/F04/val-cor-03b/abi1-include desarrollo/integration/f04/a2/tests/abi1_client.cpp -Llaboratorios/F04/val-cor-03b/build-stable -lTrekF04Bridge -ldl -o laboratorios/F04/val-cor-03b/abi1-client",
+      "expected": "Compilar y enlazar el cliente contra el header y la biblioteca ABI1 de BASE.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "7f8afd100d6e316f184e5e37edc37bf8d7b2e7431645333f698581b2eb7959d1",
+      "result_excerpt": "SHA df737959e7b7de35581ebfb2374588c15117a064\nCOMMAND c++ -std=c++20 -Ilaboratorios/F04/val-cor-03b/abi1-include desarrollo/integration/f04/a2/tests/abi1_client.cpp -Llaboratorios/F04/val-cor-03b/build-stable -lTrekF04Bridge -ldl -o laboratorios/F04/val-cor-03b/abi1-client\n\nEXIT 0",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "T14-E": {
+      "command": "env LD_LIBRARY_PATH=/workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-a2/legacy laboratorios/F04/val-cor-03b/abi1-client /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-a2/a2.f04 /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-a2/legacy/libTrekF04Bridge.so",
+      "expected": "El mismo binario ABI1 lee A2 con la biblioteca nueva.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "8a8613641cfa7d45bbef5329451d9d0ecb5f14a809950f829468e4bd92b94ac1",
+      "result_excerpt": "SHA df737959e7b7de35581ebfb2374588c15117a064\nCOMMAND env LD_LIBRARY_PATH=/workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-a2/legacy laboratorios/F04/val-cor-03b/abi1-client /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-a2/a2.f04 /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-a2/legacy/libTrekF04Bridge.so\nT14-E PASS: ABI1 load, population, resident and position pages\n\nEXIT 0",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "A2-ARCHIVE-ORIGINAL-READER": {
+      "command": "env LD_LIBRARY_PATH=/workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-stable laboratorios/F04/val-cor-03b/abi1-client /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-a2/a2.f04 /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-stable/libTrekF04Bridge.so",
+      "expected": "El lector de BASE debe rechazar el nuevo discriminante. El cliente retorna 6 al rechazar carga.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 6,
+      "log_sha256": "60bb71245746bb249054290cbdd604a44e4c5ece89dfa79a9b0ed99cd0cc23b6",
+      "result_excerpt": "SHA df737959e7b7de35581ebfb2374588c15117a064\nCOMMAND env LD_LIBRARY_PATH=/workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-stable laboratorios/F04/val-cor-03b/abi1-client /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-a2/a2.f04 /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-stable/libTrekF04Bridge.so\n\nEXIT 6",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "ABI1-BASE-SAVE": {
+      "command": "laboratorios/F04/val-cor-03b/build-stable/f04_valhalla_tests process_save /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/base-valhalla.f04",
+      "expected": "La biblioteca de BASE produce el guardado histórico Valhalla y su continuidad.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "9c264f7d697c982770cadaf898c744f2a94bc35be22678f32c85c4774bec95c6",
+      "result_excerpt": "SHA df737959e7b7de35581ebfb2374588c15117a064\nCOMMAND laboratorios/F04/val-cor-03b/build-stable/f04_valhalla_tests process_save /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/base-valhalla.f04\nprocess_save: PASS\n\nEXIT 0",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "ABI1-A2-READ-BASE": {
+      "command": "laboratorios/F04/val-cor-03b/build-a2/legacy/f04_valhalla_tests process_load /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/base-valhalla.f04",
+      "expected": "El producto A2 lee el guardado Valhalla de BASE y reproduce su continuidad.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "e5d82b6efaccca647fc4758eb5056898bcc572c3f4624dde92bd64182bd40676",
+      "result_excerpt": "SHA df737959e7b7de35581ebfb2374588c15117a064\nCOMMAND laboratorios/F04/val-cor-03b/build-a2/legacy/f04_valhalla_tests process_load /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/base-valhalla.f04\nprocess_load: PASS\n\nEXIT 0",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "T15": {
+      "command": "python3 desarrollo/integration/f04/a2/tests/test_integrity.py",
+      "expected": "Todos los hashes de contrato, procedencia y campañas originales coinciden. HOF-02 separa las dos aceptaciones.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "log_sha256": "60bebd79cd9fe87d3b8463627b2e4547ac222d95872352a063b9d8c666b5653f",
+      "result_excerpt": "SHA df737959e7b7de35581ebfb2374588c15117a064\nCOMMAND python3 desarrollo/integration/f04/a2/tests/test_integrity.py\nT15 PASS: frozen F04 contract, original campaign oracles and distinct HOF-02 checks\n\nEXIT 0",
+      "passed_test_count": 0,
+      "test_cases": []
+    },
+    "HIST-LINUX-CAMPAIGNS": {
+      "command": "/workspace/.corerpg/venv/bin/ctest --test-dir laboratorios/F04/val-cor-03b/build-history -j1 --output-on-failure -L history_acceptance",
+      "status": "PASS",
+      "exit_code": null,
+      "evaluated_sha": "1b06c7409e19229ac41df9405a10b726a73a69cf",
+      "expected": "Seis campañas con oráculos originales y fases completas de continuar y auditar.",
+      "result_excerpt": "Internal ctest changing into directory: /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-history\nTest project /workspace/Videojuego_StarTrek/laboratorios/F04/val-cor-03b/build-history\n    Start 217: f04.history_campaign_1_365\n1/6 Test #217: f04.history_campaign_1_365 ..........   Passed   69.36 sec\n    Start 218: f04.history_campaign_2_365\n2/6 Test #218: f04.history_campaign_2_365 ..........   Passed   76.83 sec\n    Start 219: f04.history_campaign_3_365\n3/6 Test #219: f04.history_campaign_3_365 ..........   Passed  435.17 sec\n    Start 220: f04.history_campaign_4_365\n4/6 Test #220: f04.history_campaign_4_365 ..........   Passed  519.46 sec\n    Start 221: f04.history_campaign_5_365\n5/6 Test #221: f04.history_campaign_5_365 ..........   Passed  393.41 sec\n    Start 222: f04.history_campaign_valhalla_730\n\nLa repetición de 730 días se detuvo al estar en curso el mismo caso en el directorio independiente.\n",
+      "suite_note": "La variante de 730 días también se ejecutó en un directorio dedicado. Su resultado individual cubre el sexto caso de la matriz.",
+      "campaigns": [
+        {
+          "status": "PASS",
+          "exit_code": 0,
+          "profile": 1,
+          "days": 365,
+          "completed": 365,
+          "real_watches": true,
+          "all_blocks_equal_complete_history": true,
+          "core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_fixture_sha256": "34a44c16e952e2fae17ecee11a6306ec30c6d9ba47a3c691f580e215725a395c",
+          "reference_mode": "verified_fixture",
+          "maximum_resident": 1926,
+          "maximum_active_bytes": 551836,
+          "storage_bytes_retaining_previous_generations": 30208059,
+          "phase_seconds": {
+            "campaign": 58.03471406400013,
+            "resume": 1.0096036920001552,
+            "audit": 9.895743034999896
+          }
+        },
+        {
+          "status": "PASS",
+          "exit_code": 0,
+          "profile": 2,
+          "days": 365,
+          "completed": 365,
+          "real_watches": true,
+          "all_blocks_equal_complete_history": true,
+          "core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_fixture_sha256": "8685f8d7d14720baab626f849c62b0bc14bf3b99412e9ec35222c4def319b66d",
+          "reference_mode": "verified_fixture",
+          "maximum_resident": 2234,
+          "maximum_active_bytes": 646257,
+          "storage_bytes_retaining_previous_generations": 35381483,
+          "phase_seconds": {
+            "campaign": 70.37791655199999,
+            "resume": 1.5473804779999227,
+            "audit": 4.7547357920000195
+          }
+        },
+        {
+          "status": "PASS",
+          "exit_code": 0,
+          "profile": 3,
+          "days": 365,
+          "completed": 365,
+          "real_watches": true,
+          "all_blocks_equal_complete_history": true,
+          "core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_fixture_sha256": "9aa4997e13ff8150096f51ea6e7d89d21091c1705496241d68e93361a3e2e9c5",
+          "reference_mode": "verified_fixture",
+          "maximum_resident": 8492,
+          "maximum_active_bytes": 2587327,
+          "storage_bytes_retaining_previous_generations": 140155276,
+          "phase_seconds": {
+            "campaign": 302.21872808600006,
+            "resume": 11.499249350000127,
+            "audit": 121.20574979000003
+          }
+        },
+        {
+          "status": "PASS",
+          "exit_code": 0,
+          "profile": 4,
+          "days": 365,
+          "completed": 365,
+          "real_watches": true,
+          "all_blocks_equal_complete_history": true,
+          "core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_fixture_sha256": "d6eebd51656986858908dc08a5d55562b48989240223094e75ce88d12055487e",
+          "reference_mode": "verified_fixture",
+          "maximum_resident": 18348,
+          "maximum_active_bytes": 5649296,
+          "storage_bytes_retaining_previous_generations": 306161850,
+          "phase_seconds": {
+            "campaign": 441.0063413040002,
+            "resume": 3.983681519000129,
+            "audit": 74.14750059700009
+          }
+        },
+        {
+          "status": "PASS",
+          "exit_code": 0,
+          "profile": 5,
+          "days": 365,
+          "completed": 365,
+          "real_watches": true,
+          "all_blocks_equal_complete_history": true,
+          "core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_fixture_sha256": "1bfa6650632c31f4e235fdad06a25402f5d698050cb1fc199b9cd9ff03480d65",
+          "reference_mode": "verified_fixture",
+          "maximum_resident": 21218,
+          "maximum_active_bytes": 6662421,
+          "storage_bytes_retaining_previous_generations": 360642331,
+          "phase_seconds": {
+            "campaign": 298.0915269060001,
+            "resume": 5.696049311000024,
+            "audit": 89.52967264500012
+          }
+        },
+        {
+          "status": "PASS",
+          "exit_code": 0,
+          "profile": 5,
+          "days": 730,
+          "completed": 730,
+          "real_watches": true,
+          "all_blocks_equal_complete_history": true,
+          "core_revision": "89a0e4fe4c10fb86a03086f09f034fdd0b3d3d98",
+          "reference_fixture_sha256": "4f5b5b096e07e4e9fc2b504cb8b4e86d898655d60e99a678b567ded58140f204",
+          "reference_mode": "verified_fixture",
+          "maximum_resident": 21218,
+          "maximum_active_bytes": 6662421,
+          "storage_bytes_retaining_previous_generations": 719423208,
+          "phase_seconds": {
+            "campaign": 655.4914224619997,
+            "resume": 6.936045788999763,
+            "audit": 165.45675148500004
+          }
+        }
+      ]
+    },
+    "HIST-COMPAT-WIN64-CI": {
+      "command": "python desarrollo/integration/f04/tests/run_history_campaign.py --compatibility-authorization HOST-COMPAT-UD-03.03-I4-002 --core-source laboratorios/ci-f04-candidate --root $env:F04_COMPAT_OUTPUT --all --jobs 2",
+      "expected": "Seis campañas autorizadas de candidato, restauración en proceso nuevo y auditoría.",
+      "result_excerpt": "GitHub Actions candidate: campañas y auditoría success; autorización, procedencia, divergencia nativa y fronteras success.",
+      "evaluated_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "status": "PASS",
+      "exit_code": 0,
+      "url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/50142500183/job/154618288783"
+    }
+  },
+  "automatic_ci_functional_revision": [
+    {
+      "conclusion": "success",
+      "head_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "html_url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/50142507444",
+      "id": 50142507444,
+      "name": "Roadmap governance — F00-F15",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "head_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "html_url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/50142500100",
+      "id": 50142500100,
+      "name": "F11 A02-01 native promotions",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "head_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "html_url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/50142500102",
+      "id": 50142500102,
+      "name": "LORE-05F - Auditoria transversal A-E",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "head_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "html_url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/50142500019",
+      "id": 50142500019,
+      "name": "HOST H07 — frontera institucional y matriz estática",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "head_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "html_url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/50142500301",
+      "id": 50142500301,
+      "name": "F04 reference contracts",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "head_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "html_url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/50142500018",
+      "id": 50142500018,
+      "name": "HOST native H02-H06",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "head_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "html_url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/50142500144",
+      "id": 50142500144,
+      "name": "F06 native sensor watch (CoreRPG campaign)",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "head_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "html_url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/50142500148",
+      "id": 50142500148,
+      "name": "F04 authoritative ship operations",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "head_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "html_url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/50142500183",
+      "id": 50142500183,
+      "name": "F04 authorized historical compatibility",
+      "status": "completed"
+    },
+    {
+      "conclusion": null,
+      "head_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "html_url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/50142500192",
+      "id": 50142500192,
+      "name": "F05 P05A integration audit",
+      "status": "in_progress"
+    },
+    {
+      "conclusion": "success",
+      "head_sha": "df737959e7b7de35581ebfb2374588c15117a064",
+      "html_url": "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/50142500122",
+      "id": 50142500122,
+      "name": "F04 proposed historical persistence",
+      "status": "completed"
+    }
+  ],
+  "not_run": [
+    {
+      "id": "T14-B-UE",
+      "platform": "Win64",
+      "test": "F04.Core.EnterpriseDA2Population",
+      "status": "NOT_RUN",
+      "command": null,
+      "reason": "Cloud Linux sin Unreal Win64.",
+      "exit_code": null,
+      "evaluated_sha": null
+    },
+    {
+      "id": "T13-AUTH-WIN64-LOCAL",
+      "status": "NOT_RUN",
+      "command": null,
+      "exit_code": null,
+      "evaluated_sha": null,
+      "reason": "El ejecutor oficial de seis campañas de compatibilidad requiere Windows. Consultar la CI automática."
+    }
+  ]
+}
