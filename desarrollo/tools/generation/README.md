@@ -1,5 +1,11 @@
 # Generation tools
 
+## Física del banco Aster F06
+
+`enrich_aster_f06_v1.py` consume `astro_physics_v1.py` durante la compilación
+del banco F06 para preparar los datos privados de su instrumento de prueba.
+`test_astro_physics_v1.py` verifica la física del modelo y el enriquecimiento.
+
 ## v0.0.1 observable-system generator
 
 `generate_v0_0_1_system.py` is the reference deterministic generator for the first sensor vertical slice.
