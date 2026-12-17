@@ -10,6 +10,9 @@ f04_attach_a2(TrekF04Bridge
               "${CMAKE_CURRENT_BINARY_DIR}/generated/f04_navigation_bridge_a2.inc")
 add_dependencies(TrekF04Bridge_a2 host_nav_bridge)
 if(TREK_HOST_TESTS)
+  if(TREK_HOST_F11_READS)
+    target_compile_definitions(host_navigation_tests PRIVATE TREK_HOST_A2_TEST_F11_READS=1)
+  endif()
   add_test(NAME host.valhalla_a2.T14-A COMMAND host_navigation_tests a2
     "${CMAKE_CURRENT_BINARY_DIR}/nav/a2")
   set_tests_properties(host.valhalla_a2.T14-A PROPERTIES TIMEOUT 60 LABELS "native;val-cor-03b")

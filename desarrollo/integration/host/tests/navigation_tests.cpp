@@ -2,6 +2,9 @@
 #include "f04_host_navigation.h"
 #include "f04_enterprise_d_a2.h"
 #include "gateway_test_access.h"
+#ifdef TREK_HOST_A2_TEST_F11_READS
+#include "institutional_queries.h"
+#endif
 #include "navigation/route_solver.h"
 #include "player_bootstrap.h"
 #include "slot_store.h"
@@ -322,7 +325,7 @@ void run(std::string name, Fixture& f) {
         config.enterprise_d_a2 = EnterpriseDA2Commissioning{
             F04_A2_INSTANCE_ID, F04_A2_CONFIGURATION_ID, F04_A2_UNDER_CONSTRUCTION, {51001, 51002}
         };
-        expect(f.owner.open_naval(config, chart()).get(), Error::ACCESS_DENIED);
+        expect(f.owner.open_naval(config, chart()).get(), Error::DOMAIN_REJECTED);
         config.enterprise_d_a2->operational_state = F04_A2_OPERATIONAL;
         auto invalid_nav = chart();
         invalid_nav.observers[0].crew_ordinal = 2;
@@ -345,6 +348,11 @@ void run(std::string name, Fixture& f) {
         require(PlayerBootstrap::bind(f.owner, f.generation, *selected.selection, selected.revision)
                     .get().error == Error::OK, "A2 authenticated binding");
         require(f.view().location->id == "bajor" && f.proposal("trill").reference, "A2 native navigation");
+#ifdef TREK_HOST_A2_TEST_F11_READS
+        const auto career = detail::InstitutionalQueries::career(f.owner, f.generation, 1).get();
+        require(career.error == Error::DOMAIN_REJECTED && !career.view,
+                "A2 roster admission is not F11 military commission");
+#endif
         const auto slot = f.save();
         f.restore(slot);
         require(f.view().location->id == "bajor", "A2 location survives HOST snapshot/recovery");
