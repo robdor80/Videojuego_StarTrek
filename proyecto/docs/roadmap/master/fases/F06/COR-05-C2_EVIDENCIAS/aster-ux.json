@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "measurements": [
+    {
+      "command": "REPORT",
+      "elapsed_s": 0.00422798499999999
+    },
+    {
+      "command": "REPORT",
+      "elapsed_s": 0.003081672999996954
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.003091858000004777
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.0017819640000311665
+    },
+    {
+      "command": "SCAN",
+      "elapsed_s": 0.0030558050000308867
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.003317466999988028
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.0012405379999904653
+    },
+    {
+      "command": "SCAN",
+      "elapsed_s": 0.03484349600000769
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.0034859140000094158
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.0018643039999801658
+    },
+    {
+      "command": "SCAN",
+      "elapsed_s": 0.004812221999998201
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.003289665000011155
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.0025397530000077495
+    },
+    {
+      "command": "SCAN",
+      "elapsed_s": 0.0035412549999591647
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.0038394560000369893
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.002144937000025493
+    },
+    {
+      "command": "SCAN",
+      "elapsed_s": 0.004291482000041924
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.0035255619999929877
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.0024505750000116677
+    },
+    {
+      "command": "SCAN",
+      "elapsed_s": 0.003574432000050365
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.0037022200000365046
+    },
+    {
+      "command": "SCIENCE_SEND",
+      "elapsed_s": 0.0026284369999984847
+    },
+    {
+      "command": "STEP",
+      "elapsed_s": 1.0005260330000283
+    },
+    {
+      "command": "PRIORITY",
+      "elapsed_s": 0.007527463000030821
+    },
+    {
+      "command": "REPORT",
+      "elapsed_s": 0.006366000000014083
+    },
+    {
+      "command": "STEP",
+      "elapsed_s": 0.08375177199997097
+    },
+    {
+      "command": "REPORT",
+      "elapsed_s": 0.004662324999969769
+    },
+    {
+      "command": "REPORT",
+      "elapsed_s": 0.00289602800000921
+    },
+    {
+      "command": "SAVEFILE",
+      "elapsed_s": 0.011343018999980359
+    },
+    {
+      "command": "LOADFILE",
+      "elapsed_s": 0.006556693999982599
+    },
+    {
+      "command": "STEP",
+      "elapsed_s": 1.3938396739999916
+    },
+    {
+      "command": "REPORT",
+      "elapsed_s": 0.007543098000041937
+    },
+    {
+      "command": "STEP",
+      "elapsed_s": 1.664356214999998
+    },
+    {
+      "command": "REPORT",
+      "elapsed_s": 0.010688817000016115
+    },
+    {
+      "command": "REPORT",
+      "elapsed_s": 0.004760427000007894
+    },
+    {
+      "command": "UNFOLLOW",
+      "elapsed_s": 0.009687100000007831
+    },
+    {
+      "command": "STEP",
+      "elapsed_s": 0.26887153799998487
+    },
+    {
+      "command": "SCAN",
+      "elapsed_s": 0.003576250000037362
+    },
+    {
+      "command": "STATUS",
+      "elapsed_s": 0.007232397999985096
+    }
+  ]
+}

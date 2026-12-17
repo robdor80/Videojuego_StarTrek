@@ -1,0 +1,172 @@
+Internal ctest changing into directory: <LAB>/f06-linux
+Test project <LAB>/f06-linux
+      Start  1: f06.aster_runner_protocol
+      Start  2: f06.quiet
+      Start  3: f06.detection
+ 1/45 Test  #2: f06.quiet .........................   Passed    0.01 sec
+      Start  4: f06.partial
+ 2/45 Test  #3: f06.detection .....................   Passed    0.01 sec
+      Start  5: f06.loss
+ 3/45 Test  #5: f06.loss ..........................   Passed    0.00 sec
+      Start  6: f06.reacquire
+ 4/45 Test  #4: f06.partial .......................   Passed    0.01 sec
+      Start  7: f06.focused
+ 5/45 Test  #6: f06.reacquire .....................   Passed    0.01 sec
+      Start  8: f06.stale
+ 6/45 Test  #7: f06.focused .......................   Passed    0.01 sec
+ 7/45 Test  #8: f06.stale .........................   Passed    0.01 sec
+      Start  9: f06.unauthorized
+      Start 10: f06.save_load
+ 8/45 Test #10: f06.save_load .....................   Passed    0.01 sec
+      Start 11: f06.eight_hours
+ 9/45 Test  #9: f06.unauthorized ..................   Passed    0.01 sec
+      Start 12: f06.degraded
+10/45 Test #11: f06.eight_hours ...................   Passed    0.01 sec
+      Start 13: f06.science_queue
+11/45 Test #12: f06.degraded ......................   Passed    0.01 sec
+      Start 14: f06.tracking
+12/45 Test #13: f06.science_queue .................   Passed    0.01 sec
+      Start 15: f06.tracking_capacity_recovery
+13/45 Test #14: f06.tracking ......................   Passed    0.01 sec
+      Start 16: f06.area_scan
+14/45 Test #15: f06.tracking_capacity_recovery ....   Passed    0.01 sec
+      Start 17: f06.notices_cursor
+15/45 Test #16: f06.area_scan .....................   Passed    0.01 sec
+      Start 18: f06.power_queue
+16/45 Test #17: f06.notices_cursor ................   Passed    0.01 sec
+      Start 19: f06.f05_order
+17/45 Test #18: f06.power_queue ...................   Passed    0.01 sec
+      Start 20: f06.world_feed
+18/45 Test #19: f06.f05_order .....................   Passed    0.01 sec
+      Start 21: f06.profiles
+19/45 Test #20: f06.world_feed ....................   Passed    0.01 sec
+      Start 22: f06.configuration
+20/45 Test #21: f06.profiles ......................   Passed    0.01 sec
+      Start 23: f06.config_live
+21/45 Test #22: f06.configuration .................   Passed    0.01 sec
+      Start 24: f06.search
+22/45 Test #23: f06.config_live ...................   Passed    0.01 sec
+23/45 Test #24: f06.search ........................   Passed    0.01 sec
+      Start 25: f06.diagnostics
+      Start 26: f06.results_compare
+24/45 Test #25: f06.diagnostics ...................   Passed    0.02 sec
+      Start 27: f06.categories
+25/45 Test #26: f06.results_compare ...............   Passed    0.03 sec
+      Start 28: f06.mini_system
+26/45 Test #27: f06.categories ....................   Passed    0.01 sec
+      Start 29: f06.bis_science
+27/45 Test #29: f06.bis_science ...................   Passed    0.01 sec
+      Start 30: f06.bis_science_corrob
+28/45 Test #30: f06.bis_science_corrob ............   Passed    0.01 sec
+      Start 31: f06.bis_timed
+29/45 Test #28: f06.mini_system ...................   Passed    0.03 sec
+      Start 32: f06.bis_timed_interrupt
+30/45 Test #31: f06.bis_timed .....................   Passed    0.01 sec
+      Start 33: f06.bis_environment
+31/45 Test #32: f06.bis_timed_interrupt ...........   Passed    0.01 sec
+      Start 34: f06.bis_power
+32/45 Test #33: f06.bis_environment ...............   Passed    0.01 sec
+      Start 35: f06.bis_sections
+33/45 Test #34: f06.bis_power .....................   Passed    0.01 sec
+      Start 36: f06.bis_sections_modes
+34/45 Test #35: f06.bis_sections ..................   Passed    0.01 sec
+      Start 37: f06.computer_empty
+35/45 Test #36: f06.bis_sections_modes ............   Passed    0.01 sec
+36/45 Test #37: f06.computer_empty ................   Passed    0.01 sec
+      Start 38: f06.computer_focus
+      Start 39: f06.computer_interference
+37/45 Test #39: f06.computer_interference .........   Passed    0.01 sec
+      Start 40: f06.computer_failure
+38/45 Test #38: f06.computer_focus ................   Passed    0.01 sec
+      Start 41: f06.equipment_contract
+39/45 Test #40: f06.computer_failure ..............   Passed    0.01 sec
+      Start 42: f06.aster_x1_acceptance
+40/45 Test #41: f06.equipment_contract ............   Passed    0.05 sec
+      Start 43: f06.aster_eight_hours_separate
+41/45 Test  #1: f06.aster_runner_protocol .........   Passed    1.34 sec
+      Start 44: f06.aster_ux_contract
+42/45 Test #44: f06.aster_ux_contract .............   Passed    4.81 sec
+      Start 45: f06.equipment_catalog_integrity
+43/45 Test #45: f06.equipment_catalog_integrity ...   Passed    0.11 sec
+44/45 Test #42: f06.aster_x1_acceptance ...........   Passed    9.31 sec
+45/45 Test #43: f06.aster_eight_hours_separate ....   Passed   27.42 sec
+
+100% tests passed, 0 tests failed out of 45
+
+Total Test time (real) =  27.67 sec
+Internal ctest changing into directory: <LAB>/f06-linux
+Test project <LAB>/f06-linux
+      Start  64: f05.process_save
+      Start  84: f05.p02_process_save
+ 1/16 Test  #64: f05.process_save .................   Passed    0.04 sec
+      Start 178: f05.p05a_I_process_save
+ 2/16 Test  #84: f05.p02_process_save .............   Passed    0.07 sec
+      Start 313: f04.process_save
+ 3/16 Test #313: f04.process_save .................   Passed    0.02 sec
+      Start  47: f05.authority
+ 4/16 Test  #47: f05.authority ....................   Passed    0.02 sec
+      Start  65: f05.process_load
+ 5/16 Test #178: f05.p05a_I_process_save ..........   Passed    0.14 sec
+      Start  85: f05.p02_process_load
+ 6/16 Test  #65: f05.process_load .................   Passed    0.06 sec
+      Start 179: f05.p05a_I_process_load
+ 7/16 Test  #85: f05.p02_process_load .............   Passed    0.05 sec
+      Start 180: f04.history_faults
+ 8/16 Test #179: f05.p05a_I_process_load ..........   Passed    0.08 sec
+      Start 263: f04.identity
+ 9/16 Test #263: f04.identity .....................   Passed    0.01 sec
+      Start 264: f04.class
+10/16 Test #264: f04.class ........................   Passed    0.01 sec
+      Start 295: f04.determinism
+11/16 Test #295: f04.determinism ..................   Passed    0.02 sec
+      Start 298: f04.thread
+12/16 Test #298: f04.thread .......................   Passed    0.05 sec
+      Start 299: f04.scope
+13/16 Test #299: f04.scope ........................   Passed    0.02 sec
+      Start 300: f04.buffers
+14/16 Test #300: f04.buffers ......................   Passed    0.02 sec
+      Start 314: f04.process_load
+15/16 Test #314: f04.process_load .................   Passed    0.05 sec
+16/16 Test #180: f04.history_faults ...............   Passed    4.67 sec
+
+100% tests passed, 0 tests failed out of 16
+
+Total Test time (real) =   4.92 sec
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+test_aster_six_planets_and_host_only_truth (__main__.AstroV1Tests.test_aster_six_planets_and_host_only_truth) ... ok
+test_determinism_without_global_rng (__main__.AstroV1Tests.test_determinism_without_global_rng) ... ok
+test_forced_star_spectra (__main__.AstroV1Tests.test_forced_star_spectra) ... ok
+test_many_seeds_and_both_scopes (__main__.AstroV1Tests.test_many_seeds_and_both_scopes) ... ok
+test_no_canonical_overwrite (__main__.AstroV1Tests.test_no_canonical_overwrite) ... ok
+test_planet_physical_orbital_constraints (__main__.AstroV1Tests.test_planet_physical_orbital_constraints) ... ok
+test_reject_forest_on_giant_and_unmotivated_life (__main__.AstroV1Tests.test_reject_forest_on_giant_and_unmotivated_life) ... ok
+test_remnants_are_not_stars_with_habitable_planets (__main__.AstroV1Tests.test_remnants_are_not_stars_with_habitable_planets) ... ok
+test_sensor_projection_does_not_expose_life_atmosphere (__main__.AstroV1Tests.test_sensor_projection_does_not_expose_life_atmosphere) ... ok
+test_very_cold_rocky_atmospheres_collapse (__main__.AstroV1Tests.test_very_cold_rocky_atmospheres_collapse) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.471s
+
+OK
+test_cases_unique_and_documented (__main__.ContractDesignTests.test_cases_unique_and_documented) ... ok
+test_common_messages_and_error_catalogue (__main__.ContractDesignTests.test_common_messages_and_error_catalogue) ... ok
+test_documents_are_explicitly_design_only (__main__.ContractDesignTests.test_documents_are_explicitly_design_only) ... ok
+test_existing_api_references_are_real_symbols (__main__.ContractDesignTests.test_existing_api_references_are_real_symbols) ... ok
+test_f05_f11_cmake_boundary (__main__.ContractDesignTests.test_f05_f11_cmake_boundary) ... ok
+test_f11_is_private_and_unavailable (__main__.ContractDesignTests.test_f11_is_private_and_unavailable) ... ok
+test_no_mislabelled_executable_proof (__main__.ContractDesignTests.test_no_mislabelled_executable_proof) ... ok
+test_one_session_generation_and_provenance (__main__.ContractDesignTests.test_one_session_generation_and_provenance) ... ok
+test_operations_unique_complete_and_owners (__main__.ContractDesignTests.test_operations_unique_complete_and_owners) ... ok
+test_pins_match_checked_in_files (__main__.ContractDesignTests.test_pins_match_checked_in_files) ... ok
+test_version_scope_and_maturity (__main__.ContractDesignTests.test_version_scope_and_maturity) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.016s
+
+OK
+F06 catalog verified: 25 models
+{"result": "PASS", "tests": 17, "compiler": "GNU"}

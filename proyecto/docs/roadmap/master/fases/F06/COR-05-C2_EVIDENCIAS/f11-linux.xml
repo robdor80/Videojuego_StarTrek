@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="17"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="0"
+	timestamp="2026-12-17T11:57:10"
+	>
+	<testcase name="f11.host_before" classname="f11.host_before" time="0.00433973" status="run">
+		<properties/>
+		<system-out>PASS f11.host.before product projection without issuer
+</system-out>
+	</testcase>
+	<testcase name="f11.host_after" classname="f11.host_after" time="0.00474025" status="run">
+		<properties/>
+		<system-out>PASS f11.host.after product projection without issuer
+</system-out>
+	</testcase>
+	<testcase name="f11.host_access" classname="f11.host_access" time="0.00382283" status="run">
+		<properties/>
+		<system-out>PASS f11.host.access product projection without issuer
+</system-out>
+	</testcase>
+	<testcase name="f11.host_legacy" classname="f11.host_legacy" time="0.00346726" status="run">
+		<properties/>
+		<system-out>PASS f11.host.legacy product projection without issuer
+</system-out>
+	</testcase>
+	<testcase name="f11.promotion" classname="f11.promotion" time="0.00824672" status="run">
+		<properties/>
+		<system-out>PASS promotion
+</system-out>
+	</testcase>
+	<testcase name="f11.negatives" classname="f11.negatives" time="0.0427554" status="run">
+		<properties/>
+		<system-out>PASS negatives
+</system-out>
+	</testcase>
+	<testcase name="f11.authority" classname="f11.authority" time="0.0728361" status="run">
+		<properties/>
+		<system-out>PASS authority
+</system-out>
+	</testcase>
+	<testcase name="f11.identity" classname="f11.identity" time="0.0110287" status="run">
+		<properties/>
+		<system-out>PASS identity
+</system-out>
+	</testcase>
+	<testcase name="f11.idempotency" classname="f11.idempotency" time="0.0231426" status="run">
+		<properties/>
+		<system-out>PASS idempotency
+</system-out>
+	</testcase>
+	<testcase name="f11.atomic" classname="f11.atomic" time="0.0266382" status="run">
+		<properties/>
+		<system-out>PASS atomic
+</system-out>
+	</testcase>
+	<testcase name="f11.corrupt" classname="f11.corrupt" time="0.0280255" status="run">
+		<properties/>
+		<system-out>PASS corrupt
+</system-out>
+	</testcase>
+	<testcase name="f11.legacy" classname="f11.legacy" time="0.00995531" status="run">
+		<properties/>
+		<system-out>PASS legacy
+</system-out>
+	</testcase>
+	<testcase name="f11.history" classname="f11.history" time="0.0362212" status="run">
+		<properties/>
+		<system-out>PASS history
+</system-out>
+	</testcase>
+	<testcase name="f11.abi" classname="f11.abi" time="0.00340069" status="run">
+		<properties/>
+		<system-out>PASS abi
+</system-out>
+	</testcase>
+	<testcase name="f11.process_save" classname="f11.process_save" time="0.00701941" status="run">
+		<properties/>
+		<system-out>PASS process_save
+</system-out>
+	</testcase>
+	<testcase name="f11.process_load" classname="f11.process_load" time="0.00890332" status="run">
+		<properties/>
+		<system-out>PASS process_load
+</system-out>
+	</testcase>
+	<testcase name="f11.product_bridge" classname="f11.product_bridge" time="0.00664658" status="run">
+		<properties/>
+		<system-out>PASS product commit/load/replay without test bootstrap symbols
+</system-out>
+	</testcase>
+</testsuite>
