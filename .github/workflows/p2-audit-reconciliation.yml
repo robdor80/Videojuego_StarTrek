@@ -62,20 +62,107 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
+      - name: Conservative scope and lightweight validation
+        id: scope
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+
+          # Exact administrative files only; contracts, fixtures and unknown paths
+          # always retain the original full matrix.
+          allowed = {
+              b"proyecto/docs/auditorias/REGISTRO_AUDITOR_MAESTRO.md",
+              b"proyecto/docs/auditorias/AIP-00/DICTAMEN_AUDITOR_MAESTRO.md",
+              b"proyecto/docs/auditorias/AIP-00/AIP-00_Informe.md",
+          }
+
+          def docs_only(raw):
+              fields = raw.split(b"\0")
+              if not raw or fields.pop() != b"" or len(fields) % 2:
+                  return False
+              return all(status == b"M" and path in allowed
+                         for status, path in zip(fields[::2], fields[1::2]))
+
+          def git(*args):
+              return subprocess.check_output(["git", *args])
+
+          # Executable regression cases, including unknown, mixed and deletion.
+          a = b"proyecto/docs/auditorias/REGISTRO_AUDITOR_MAESTRO.md"
+          b = b"proyecto/docs/auditorias/AIP-00/DICTAMEN_AUDITOR_MAESTRO.md"
+          for raw, expected in [
+              (b"M\0" + a + b"\0", True),
+              (b"M\0" + a + b"\0M\0" + b + b"\0", True),
+              (b"M\0src/core.cpp\0", False),
+              (b"M\0" + a + b"\0M\0src/core.cpp\0", False),
+              (b"M\0.github/workflows/ci.yml\0", False),
+              (b"M\0docs/contracts/example.md\0", False),
+              (b"D\0" + a + b"\0", False),
+              (b"A\0" + a + b"\0", False),
+              (b"", False), (b"M\0", False),
+          ]:
+              assert docs_only(raw) == expected
+
+          event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+          result = False
+          try:
+              if os.environ["GITHUB_EVENT_NAME"] == "pull_request":
+                  # Checkout is the actual synthetic merge; compare its first parent.
+                  parents = git("rev-list", "--parents", "-n", "1", "HEAD").split()
+                  if event["pull_request"]["base"]["ref"] != "main" or len(parents) != 3 or parents[1].decode() != event["pull_request"]["base"]["sha"]:
+                      raise ValueError("unexpected PR merge base")
+                  before = parents[1].decode()
+              elif os.environ["GITHUB_EVENT_NAME"] == "push":
+                  before = event["before"]
+                  if not before or set(before) == {"0"} or event.get("forced"):
+                      raise ValueError("new or forced branch")
+              else:
+                  raise ValueError("unknown event")
+              raw = git("diff", "--no-renames", "--name-status", "-z", before, "HEAD")
+              result = docs_only(raw)
+              if result and os.environ["GITHUB_EVENT_NAME"] == "push" and event["ref"] != "refs/heads/main":
+                  ancestor = git("merge-base", "HEAD", "refs/remotes/origin/main").decode().strip()
+                  result = docs_only(git("diff", "--no-renames", "--name-status", "-z", ancestor, "HEAD"))
+              if result:
+                  for path in raw.split(b"\0")[1:-1:2]:
+                      name = path.decode()
+                      # A mode change or symlink is not a documentary edit.
+                      old = git("ls-tree", before, "--", name).split()
+                      new = git("ls-tree", "HEAD", "--", name).split()
+                      if not old or not new or old[0] != b"100644" or new[0] != b"100644":
+                          result = False
+                          break
+                      data = Path(name).read_text(encoding="utf-8")
+                      if not data.strip() or any(line.startswith(("<<<<<<< ", ">>>>>>> ")) for line in data.splitlines()):
+                          raise AssertionError("invalid administrative Markdown: " + name)
+          except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as exc:
+              print("Full CI fallback:", exc)
+              result = False
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print("docs_only=" + str(result).lower(), file=out)
+          print("Administrative-only:", result)
+          PY
       - uses: actions/setup-python@v5
+        if: steps.scope.outputs.docs_only != 'true'
         with:
           python-version: "3.12"
       - name: Syntax and synthetic ledger fixture
+        if: steps.scope.outputs.docs_only != 'true'
         run: |
           python -m compileall -q desarrollo/tools/generation
           python -m json.tool desarrollo/validation/fixtures/p2_reconciliation/causal_bridge_v1.json > /dev/null
           python -m json.tool proyecto/docs/roadmap/P2_B01_B10_MADUREZ_NORMALIZADA_20261119.json > /dev/null
       - name: B01-B10 adversarial reference and transversal tests
+        if: steps.scope.outputs.docs_only != 'true'
         run: python -m unittest discover -s desarrollo/tools/generation -p 'test_simulate_*.py' -v
       - name: F13 / Academy integration-boundary regression (offline)
+        if: steps.scope.outputs.docs_only != 'true'
         run: |
           python -m unittest discover -s desarrollo/tools/validation -p 'test_f13_*.py' -v
           python -m unittest discover -s desarrollo/tools/validation -p 'test_academy_dynamic_frontier_bridge.py' -v
       - name: CLI B10 proposal-only smoke
+        if: steps.scope.outputs.docs_only != 'true'
         run: |
           python desarrollo/tools/generation/simulate_background_galactic_evolution.py --fixture desarrollo/validation/fixtures/background_galactic_evolution/verified_npc_offscreen_catchup_v0.1.json
