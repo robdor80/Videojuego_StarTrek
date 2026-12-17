@@ -3,11 +3,6 @@ project(TrekF05 LANGUAGES CXX)
 set(F05_ENABLE_ORDERS ON CACHE BOOL "Explicit P01 integration" FORCE)
 # F04 owns the one session, library and Core link. No second bridge/world.
 add_subdirectory(../f04 "${CMAKE_CURRENT_BINARY_DIR}/f04")
-if(NOT F04_A2_EXTERNAL_COMPOSITION)
- include(../f04/a2/attach.cmake)
- f04_attach_a2(TrekF04Bridge "${CMAKE_CURRENT_SOURCE_DIR}/../f04/src/f04_bridge.cpp"
-               "${CMAKE_CURRENT_BINARY_DIR}/generated/f04_bridge_a2.cpp")
-endif()
 # Reuse Core's audited JSON library/revision, without enabling its content backend.
 include(FetchContent)
 set(JSONCONS_BUILD_TESTS OFF CACHE BOOL "" FORCE)
@@ -88,6 +83,3 @@ add_test(NAME f05.p05a_I_process_save COMMAND f05_integration_audit_tests I_proc
 set_tests_properties(f05.p05a_I_process_save PROPERTIES FIXTURES_SETUP integration_audit)
 add_test(NAME f05.p05a_I_process_load COMMAND f05_integration_audit_tests I_process_load "${CMAKE_CURRENT_BINARY_DIR}/p05a-process")
 set_tests_properties(f05.p05a_I_process_load PROPERTIES FIXTURES_REQUIRED integration_audit)
-
-include(../f04/a2/tests/attach_tests.cmake)
-f04_a2_composition_test(f05_a2_native TrekF04Bridge "${CMAKE_CURRENT_BINARY_DIR}/f04" F05)

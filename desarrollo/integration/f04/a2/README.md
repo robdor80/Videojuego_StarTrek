@@ -1,6 +1,6 @@
 # Enterprise-D Valhalla A2 en F04
 
-La composición A2 amplía el puente ABI1 en la misma campaña Core. El proyecto CMake de esta carpeta ofrece una compilación nativa del perfil con los pines existentes de F04. F05, F06, HOST y la composición de producto F11 integran esta variante. Los proyectos, fuentes y campañas del oráculo histórico de F04 conservan sus rutas congeladas. La capa A2 se aplica después de las composiciones certificadas de F06 y navegación de HOST.
+La composición A2 amplía el puente ABI1 en la misma campaña Core. El proyecto CMake de esta carpeta ofrece una compilación nativa del perfil con los pines existentes de F04. Los proyectos `f05/a2`, `host/a2` y `f11/a2` integran la variante con los productos nativos existentes. El proyecto F06 la incorpora después de su overlay. Las entradas de compilación congeladas de F05, HOST y F11 conservan su compatibilidad histórica autorizada. Los proyectos, fuentes y campañas del oráculo histórico de F04 conservan sus rutas congeladas. La capa A2 se aplica después de las composiciones certificadas de F06 y navegación de HOST.
 
 ```sh
 cmake -S desarrollo/integration/f04/a2 -B "$build_dir" -DCORERPG_SOURCE_DIR="$pinned_core" -DCMAKE_BUILD_TYPE=Release

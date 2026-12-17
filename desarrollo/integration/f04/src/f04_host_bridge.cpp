@@ -1,6 +1,6 @@
 // HOST-only product composition: compile the bridge exactly once,
 // then add native persistence/read APIs in the same private translation unit.
-// Other F04/F05/F11 compositions retain their frozen historical sources.
+// A2 extends the same build-local source when the product composition selects it.
 #include "f04_host_persistence.h"
 #include "f04_host_navigation.h"
 #include "nav_chart_data.h"
@@ -16,7 +16,11 @@
 // F11_HOST_READ_ONLY excludes the commit entry point and its write helpers.
 #define F11_ENABLE_PROMOTIONS 1
 #endif
+#ifdef TREK_HOST_A2
+#include "f04_navigation_bridge_a2.inc"
+#else
 #include "f04_navigation_bridge.inc"
+#endif
 #include "f04_host_snapshot.inc"
 #include "../../f05/src/f05_player_binding.inc"
 #include "f04_host_navigation.inc"

@@ -315,6 +315,7 @@ void run(std::string name, Fixture& f) {
         const auto route = f.proposal("trill");
         require(route.revision.tick == view.revision.tick && f.view().location->id == view.location->id &&
                 f.view().revision == view.revision && f.bytes() == before, "Proposal moved ship or advanced time");
+#ifdef TREK_HOST_A2
     } else if (name == "a2") {
         PopulationConfig config{};
         config.seed = 404;
@@ -354,6 +355,7 @@ void run(std::string name, Fixture& f) {
                     f04_a2_person(session, 51001, &crew) == F04_OK && crew.id == f.person,
                     "A2 profile and crew survive HOST snapshot/recovery");
         });
+#endif
     } else throw std::runtime_error("Unknown CN2 case");
 }
 }

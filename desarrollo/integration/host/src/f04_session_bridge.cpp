@@ -62,6 +62,7 @@ std::uint32_t create(const PopulationConfig& config, const NavalBootstrap& boots
     if (!session) return F04_ARGUMENT;
     *session = nullptr;
     if (config.enterprise_d_a2) {
+#ifdef TREK_HOST_A2
         const auto& selection = *config.enterprise_d_a2;
         if ((!config.class_id.empty() && config.class_id != "galaxy") ||
             config.ship_identity || config.crew || config.residents ||
@@ -77,6 +78,9 @@ std::uint32_t create(const PopulationConfig& config, const NavalBootstrap& boots
         auto code = f04_a2_create(F04_A2_ABI, &profile, session);
         if (code != F04_OK) return code;
         return nav_bridge::initialize(bootstrap, profile.crew_count, session);
+#else
+        return F04_REVIEW;
+#endif
     }
     const F04PopulationConfig population{
         config.ship_identity, config.seed, config.crew,

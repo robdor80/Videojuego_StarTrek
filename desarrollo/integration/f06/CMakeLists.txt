@@ -2,7 +2,6 @@ cmake_minimum_required(VERSION 3.25)
 project(TrekF06 LANGUAGES CXX)
 # The existing F04 bridge owns the ONLY session, Core WorldState, clock,
 # version pin, save/load and F05 order pipeline. No separate sensor world.
-set(F04_A2_EXTERNAL_COMPOSITION ON)
 add_subdirectory(../f05 "${CMAKE_CURRENT_BINARY_DIR}/f05")
 # F04 and its CMakeLists are frozen by a historical SHA-256 oracle.
 # Build F06 through an audited-source overlay in the ignored build tree, never
@@ -99,3 +98,4 @@ add_test(NAME f06.equipment_catalog_integrity COMMAND "${Python3_EXECUTABLE}"
 
 include(../f04/a2/tests/attach_tests.cmake)
 f04_a2_composition_test(f06_a2_native TrekF04Bridge "${CMAKE_CURRENT_BINARY_DIR}/f05/f04" F06)
+f04_a2_composition_test(f05_a2_in_f06 TrekF04Bridge "${CMAKE_CURRENT_BINARY_DIR}/f05/f04" F05)
