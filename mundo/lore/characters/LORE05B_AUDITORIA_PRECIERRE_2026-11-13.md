@@ -74,3 +74,7 @@ Estos puntos quedan derivados a las fases propietarias y no requieren ampliar el
 - `mundo/lore/characters/lore05b_elenco_cerrado_2026-11-13.md`
 - `proyecto/docs/decisions/enterprise_d_proyecto_valhalla_2380_2387_2026-11-13.md`
 - PR #126 del repositorio `robdor80/Videojuego_StarTrek`.
+
+
+## Nota de precedencia posterior — VAL-COR-02 (17/12/2026)
+Acta histórica conservada íntegra: sus cifras, estados y resultados corresponden al corte original. Para Guinan y Ten Forward prevalece [VAL-COR-01](https://github.com/robdor80/Videojuego_StarTrek/blob/0c793ecb71980098e5df14384e63c5d7fd47306f/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/VAL-COR-01_PRECEDENCIA_Y_CUSTODIA.md): única residente civil fuera de 1282 plazas militares, regente con equipo de Flota, no plantilla civil general. C12 conserva precedencia en los demás arcos. No se reejecutan las 84 verificaciones ni se cambia el elenco.

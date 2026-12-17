@@ -14,7 +14,7 @@
 
 ## Cinco decisiones aprobadas por el autor
 1. **Regreso a bordo:** Guinan vuelve a la USS Enterprise NCC-1701-D **con su reincorporación al servicio prevista hacia 2387**. La fecha real depende de que la reconstrucción y alta de la nave ocurran efectivamente en la campaña; no se la sitúa a bordo de una nave inoperativa en 2383.
-2. **Cargo y equipo:** **regente civil permanente de Ten Forward**, con **equipo propio** y responsabilidades de gestión cotidiana. El equipo se compondrá de NPC originales adecuados a la instalación, sin añadir nuevas celebridades ni atribuirles identidades no aprobadas. La regencia no equivale automáticamente a propiedad del local o cargo de oficial.
+2. **Cargo y equipo:** **regente civil permanente de Ten Forward**, con responsabilidades de gestión cotidiana y **equipo integrado exclusivamente por personal de Flota Estelar**, dentro de las 1.282 plazas existentes, sin altas ni duplicaciones. Guinan es la única residente civil autorizada, fuera de esas plazas; no se añaden celebridades ni identidades no aprobadas. La regencia no equivale automáticamente a propiedad del local o cargo de oficial.
 3. **Relación con el jugador:** **confidente y amiga cercana con confianza progresiva**. Su intimidad, memoria y comprensión del protagonista nacen de encuentros reales y de información que este haya compartido o que ella conozca legítimamente.
 4. **Jean-Luc Picard:** **conservan su profunda amistad y se visitan ocasionalmente**; los encuentros requieren disponibilidad y continuidad espacial/temporal, no se fuerzan por agenda narrativa.
 5. **Ten Forward jugable:** **local dinámico** con conversaciones, actividades, celebraciones y **NPC con rutinas propias**. Entre tramas puede funcionar como espacio cotidiano de descanso, socialización, sucesos emergentes y convivencia, sin monopolizar el juego ni revelar secretos de campaña.
@@ -31,16 +31,20 @@
 - **Confidencialidad:** las conversaciones mantenidas con Guinan no se divulgan a terceros automáticamente. La IA representa su capacidad para escuchar e interpretar, pero solo conoce lo permitido por WorldState.
 
 ## Producción y gobierno de sistemas
-- **Modelo 3D:** no confirmado. Guinan puede estar registrada en el lore y figurar en comunicaciones, registros e indicaciones de su negocio; su presentación presencial requiere recurso legal y técnicamente validado.
+- **Modelo 3D:** no confirmado. Guinan puede estar registrada en el lore y figurar en comunicaciones, registros e indicaciones de su negocio; se requiere crear cuerpo, rostro y vestuario 3D adecuados; su presentación presencial queda pendiente de validación técnica.
 - **CoreRPG:** controla estado efectivo, fechas, localización, acceso, agenda del establecimiento, memoria, relaciones, información y consecuencias.
 - **HOST/IA/UE5:** representación y diálogos situacionales; no inventar servicios, recuerdos, confesiones o eventos no autorizados por CoreRPG.
 - **Distinción de canon:** su regreso al Ten Forward de la Enterprise-D reconstruida hacia 2387 es una decisión **del videojuego**, no un hecho ocurrido en la continuidad televisiva en esa fecha.
 
 ## Pendientes no bloqueantes
-Fecha real de alta y apertura, contrato civil y competencias de la regencia, organización del equipo original, catálogo de actividades, horario y economía, ubicación arquitectónica definitiva y modelo 3D.
+Fecha real de alta y apertura, contrato civil y competencias de la regencia, organización del equipo de Flota sin nuevas plazas, catálogo de actividades, horario y economía, ubicación arquitectónica definitiva y modelo 3D.
 
 ## Trazabilidad
 - Cinco elecciones aprobadas expresamente por el autor en LORE-05B, 13-11-2026.
 - `mundo/lore/characters/lore05b_elenco_cerrado_2026-11-13.md` (últimas incorporaciones: Sisko y Guinan).
 - `proyecto/docs/decisions/enterprise_d_proyecto_valhalla_2380_2387_2026-11-13.md` (DEC-0020).
 - `mundo/lore/characters/README.md` (identidad persistente y límites CoreRPG/IA).
+
+
+## Complemento VAL-COR-02 — 17/12/2026
+Prevalece el [registro VAL-COR-01](https://github.com/robdor80/Videojuego_StarTrek/blob/0c793ecb71980098e5df14384e63c5d7fd47306f/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/VAL-COR-01_PRECEDENCIA_Y_CUSTODIA.md), ratificado en [Control Maestro](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7810983616). Alcance exclusivo Enterprise-D Galaxy refit A2: 1282 plazas militares de diseño condicionado y Guinan única residente civil fuera de plazas, regente de Ten Forward con equipo de Flota; sin comunidad civil general. Diplomacia abstracta y acogida temporal sin alta censal; preservar historia, otras instancias y capacidades genéricas. No implica alta efectiva ni implementación; F04/VAL-COR-03 y 04–06 pendientes.

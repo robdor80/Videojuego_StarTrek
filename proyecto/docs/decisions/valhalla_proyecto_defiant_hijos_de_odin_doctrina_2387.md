@@ -30,10 +30,10 @@ Esta doctrina **no renombra automáticamente otras naves de Flota como barcos de
 
 ## DEC-0019 — Integración de personas, organización, Defiant y Valhalla
 
-- **Dotación nominal de Valhalla permanece INVARIABLE: 1.800 miembros de Flota + 400 residentes civiles** (total 2.200), con siete departamentos organizativos salvo decisión posterior expresa.
-- Los **Marines Hijos de Odín** son una parte de los 1.800 efectivos, claramente identificada como suborganización militar. El personal de la Defiant también procede de esos 1.800; **no duplicar personas** como miembros simultáneos de dos plantillas independientes. Crear destinos y comisiones embarcadas con identidad persistente.
-- **HIPÓTESIS DE REPARTO ANTERIOR, TODAVÍA NO RATIFICADA NUMÉRICAMENTE POR EL AUTOR:** 60 Hijos de Odín y 40 tripulantes navales especializados de la Defiant (100 plazas dentro de los 1.800). **No fijar todavía estos números como mínimos de operación ni dogma de F04.** Conservarlos como punto de partida para diseñar y verificar las dotaciones y descansos, capacidad de la Defiant y misiones. Su clasificación y distribución entre los siete departamentos se cerrarán en F04-VALHALLA-01.
-- Una misión embarca únicamente el **equipo militar necesario y físicamente admitido**, no todo el destacamento de 60 por defecto; una nave de clase Defiant no puede suponerse operativa indefinidamente con solo tres o cuatro Marines.
+- **Para la Enterprise-D Galaxy refit A2: 1.282 plazas militares de diseño condicionado (1.192 ordinarias + 90 PED), más Guinan como única residente civil fuera de plazas.** La cifra 1.800+400 (2.200) es antecedente histórico del diseño de clase Valhalla, no dotación vigente de esta instancia.
+- Los **Marines Hijos de Odín** son una parte de las 1.282 plazas militares, claramente identificada como suborganización militar. El personal de la Defiant también procede de esas 1.282 plazas; **no duplicar personas** como miembros simultáneos de dos plantillas independientes. Crear destinos y comisiones embarcadas con identidad persistente.
+- **HIPÓTESIS HISTÓRICA SUPERADA PARA ESTA INSTANCIA POR AG-02 (48 Defiant: 43 embarcables + 5 sala; 42 INF):** 60 Hijos de Odín y 40 tripulantes navales especializados de la Defiant (100 plazas dentro de los 1.800). **No fijar todavía estos números como mínimos de operación ni dogma de F04.** Conservarlos únicamente como antecedente; verificar suficiencia, descansos, capacidad y misiones sobre el diseño AG-02. Su clasificación y distribución entre los siete departamentos se cerrarán en F04-VALHALLA-01.
+- Una misión embarca únicamente el **equipo militar necesario y físicamente admitido**, no todo el destacamento por defecto; una nave de clase Defiant no puede suponerse operativa indefinidamente con solo tres o cuatro Marines.
 - **Valhalla sigue funcionando**, con sus tres guardias críticas, aunque Defiant y equipo estén lejos. El sistema detectará ausencias, vacantes, reemplazos y carencias reales. Defiant tendrá sus guardias, necesidades y autonomía propias conforme se especifiquen; no copiar directamente las demandas 3×8 de un buque capital si no encajan.
 - La Defiant es nave **clase Defiant** de identidad individual pendiente (no asumir USS Defiant NX-74205), con **camuflaje romulano aprobado para esa unidad**: disponible/operable según tecnología, mantenimiento, energía, detección y autorización; nunca infalible. No transferir por defecto el armamento transfásico o el blindaje ablativo desplegable de Valhalla.
 - Mantener el **atraque/acceso virtual simulado** ya aprobado: puente de Valhalla → turboascensor → escena de la Defiant; el acceso solo existe si está acoplada, con estado seguro y autorización. Sin conexión o teletransporte mágico cuando está lejos.
@@ -52,7 +52,7 @@ Programa Valhalla después de *Nemesis* (2379); construcción/desarrollo 2380–
 4. Relación entre soldados, Seguridad/Táctica y otros departamentos sin homogeneizarlos ni crear personas extras.
 5. Capacidad real de embarque de Defiant y tamaño de equipos, equipo y vehículos especiales; escenarios 3D por verificar.
 6. Misiones e implicaciones de la doctrina militar: inteligencia, riesgos, reglas de enfrentamiento, escalada y consecuencias narrativas.
-7. Retención/compactación de historial: el límite encontrado en Odyssey (56 días de historial acumulado) debe resolverse antes de campañas prolongadas con 2.200 ocupantes Valhalla.
+7. Retención/compactación de historial: el límite encontrado en Odyssey (56 días de historial acumulado) debe resolverse antes de campañas prolongadas con la población efectiva de la nave (2.200 era la hipótesis histórica).
 
 ### Autoridad y referencias
 
@@ -63,3 +63,7 @@ Programa Valhalla después de *Nemesis* (2379); construcción/desarrollo 2380–
 - Registro maestro: `proyecto/docs/roadmap/master/DECISIONES_Y_RIESGOS.md`.
 
 **Prioridad:** decisión de autor de 31-10-2026, más reciente en asuntos de doctrina, identidad del destacamento y tripulaciones; preservar los demás acuerdos anteriores. **Solo documento de diseño: no implica cambios de runtime ni aprobación de cifras técnicas o daño.**
+
+
+## Complemento VAL-COR-02 — 17/12/2026
+Prevalece el [registro VAL-COR-01](https://github.com/robdor80/Videojuego_StarTrek/blob/0c793ecb71980098e5df14384e63c5d7fd47306f/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/VAL-COR-01_PRECEDENCIA_Y_CUSTODIA.md), ratificado en [Control Maestro](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7810983616). Alcance exclusivo Enterprise-D Galaxy refit A2: 1282 plazas militares de diseño condicionado y Guinan única residente civil fuera de plazas, regente de Ten Forward con equipo de Flota; sin comunidad civil general. Diplomacia abstracta y acogida temporal sin alta censal; preservar historia, otras instancias y capacidades genéricas. No implica alta efectiva ni implementación; F04/VAL-COR-03 y 04–06 pendientes.
