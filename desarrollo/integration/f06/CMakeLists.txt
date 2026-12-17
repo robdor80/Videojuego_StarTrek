@@ -2,6 +2,7 @@ cmake_minimum_required(VERSION 3.25)
 project(TrekF06 LANGUAGES CXX)
 # The existing F04 bridge owns the ONLY session, Core WorldState, clock,
 # version pin, save/load and F05 order pipeline. No separate sensor world.
+set(F04_A2_EXTERNAL_COMPOSITION ON)
 add_subdirectory(../f05 "${CMAKE_CURRENT_BINARY_DIR}/f05")
 # F04 and its CMakeLists are frozen by a historical SHA-256 oracle.
 # Build F06 through an audited-source overlay in the ignored build tree, never
@@ -14,7 +15,9 @@ execute_process(
   --out "${F06_BRIDGE_SOURCE}"
  COMMAND_ERROR_IS_FATAL ANY
 )
-set_property(TARGET TrekF04Bridge PROPERTY SOURCES "${F06_BRIDGE_SOURCE}")
+include(../f04/a2/attach.cmake)
+f04_attach_a2(TrekF04Bridge "${F06_BRIDGE_SOURCE}"
+              "${CMAKE_CURRENT_BINARY_DIR}/generated/f04_bridge_f06_a2.cpp")
 target_compile_definitions(TrekF04Bridge PRIVATE F06_ENABLE_SENSORS=1)
 execute_process(
  COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/generate_sensor_profiles.py"
@@ -93,3 +96,6 @@ add_test(NAME f06.aster_ux_contract COMMAND "${Python3_EXECUTABLE}"
 add_test(NAME f06.equipment_catalog_integrity COMMAND "${Python3_EXECUTABLE}"
  "${CMAKE_CURRENT_SOURCE_DIR}/qa/test_equipment_catalog.py"
  --output-dir "${CMAKE_CURRENT_BINARY_DIR}/catalog-negatives")
+
+include(../f04/a2/tests/attach_tests.cmake)
+f04_a2_composition_test(f06_a2_native TrekF04Bridge "${CMAKE_CURRENT_BINARY_DIR}/f05/f04" F06)

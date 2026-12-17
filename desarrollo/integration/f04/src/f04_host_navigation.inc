@@ -2,14 +2,19 @@ namespace trek::host::nav_bridge {
 
 std::uint32_t create(const char* cls, const F04PopulationConfig& config,
                      const NavalBootstrap& bootstrap, F04Session** out) noexcept {
-    auto result = f04_create_population(1, cls, &config, out);
-    if (result != F04_OK) return result;
+    const auto result = f04_create_population(1, cls, &config, out);
+    return result == F04_OK ? initialize(bootstrap, config.crew, out) : result;
+}
+
+std::uint32_t initialize(const NavalBootstrap& bootstrap, std::uint64_t crew_count,
+                         F04Session** out) noexcept {
+    if (!out || !*out) return F04_ARGUMENT;
     auto* session = *out;
     F04Handles handles{};
-    result = f04_handles(session, &handles);
+    auto result = f04_handles(session, &handles);
     if (result == F04_OK) {
         result = call(session, [&] {
-            nav_bootstrap(*session->c, *session->content.catalog(), handles.ship.id, config.crew, bootstrap);
+            nav_bootstrap(*session->c, *session->content.catalog(), handles.ship.id, crew_count, bootstrap);
             need(schema(*session->c), F04_INTERNAL);
             return F04_OK;
         });

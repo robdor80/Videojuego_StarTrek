@@ -35,3 +35,6 @@ target_compile_features(f11_product_tests PRIVATE cxx_std_20)
 set_target_properties(f11_product_tests PROPERTIES RUNTIME_OUTPUT_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/f05/f04")
 add_test(NAME f11.product_bridge COMMAND f11_product_tests "${CMAKE_CURRENT_BINARY_DIR}/process")
 set_tests_properties(f11.product_bridge PROPERTIES FIXTURES_REQUIRED f11_process)
+
+include(../f04/a2/tests/attach_tests.cmake)
+f04_a2_composition_test(f11_a2_native TrekF04Bridge "${CMAKE_CURRENT_BINARY_DIR}/f05/f04" F11)

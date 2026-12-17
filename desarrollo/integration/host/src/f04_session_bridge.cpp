@@ -3,6 +3,7 @@
 #include "f05_player_binding.h"
 #include "f04_host_persistence.h"
 #include "f04_host_navigation.h"
+#include "f04_enterprise_d_a2.h"
 #ifdef F11_HOST_READ_ONLY
 #include "f11_host_reader.h"
 #endif
@@ -58,6 +59,25 @@ const char* core_sha() noexcept
 
 std::uint32_t create(const PopulationConfig& config, const NavalBootstrap& bootstrap, F04Session** session) noexcept
 {
+    if (!session) return F04_ARGUMENT;
+    *session = nullptr;
+    if (config.enterprise_d_a2) {
+        const auto& selection = *config.enterprise_d_a2;
+        if ((!config.class_id.empty() && config.class_id != "galaxy") ||
+            config.ship_identity || config.crew || config.residents ||
+            selection.instance_id.find('\0') != std::string::npos ||
+            selection.configuration_id.find('\0') != std::string::npos) {
+            return F04_ARGUMENT;
+        }
+        const F04A2Config profile{
+            sizeof(F04A2Config), selection.operational_state, selection.instance_id.c_str(),
+            selection.configuration_id.c_str(), config.seed, config.passengers, config.maximum,
+            selection.crew_identity_ids.size(), selection.crew_identity_ids.data()
+        };
+        auto code = f04_a2_create(F04_A2_ABI, &profile, session);
+        if (code != F04_OK) return code;
+        return nav_bridge::initialize(bootstrap, profile.crew_count, session);
+    }
     const F04PopulationConfig population{
         config.ship_identity, config.seed, config.crew,
         config.residents, config.passengers, config.maximum
@@ -96,7 +116,8 @@ std::uint32_t resolve_person(F04Session* session, std::uint64_t person_id,
         return code;
     }
     F04Person view{};
-    if (const auto code = f04_person(session, handles.captain, person_id, &view); code != F04_OK) {
+    const auto principal = handles.captain.id ? handles.captain : handles.ship;
+    if (const auto code = f04_person(session, principal, person_id, &view); code != F04_OK) {
         return code;
     }
     F04Stats stats{};

@@ -261,4 +261,31 @@ bool FF04HistoricalSegments::RunTest(const FString&){
  return true;
 }
 #endif
+#if F04_A2_ENABLED
+IMPLEMENT_SIMPLE_AUTOMATION_TEST(FF04EnterpriseDA2,"F04.Core.EnterpriseDA2Population",Flags)
+bool FF04EnterpriseDA2::RunTest(const FString&){
+ Lab L;
+ F04A2Config Config{sizeof(F04A2Config),F04_A2_OPERATIONAL,F04_A2_INSTANCE_ID,
+  F04_A2_CONFIGURATION_ID,404,2,5000,0,nullptr};
+ if(!TestTrue(TEXT("Explicit active instance"),L.Host->OpenEnterpriseDA2(Config)))return false;
+ F04PopulationStats Population{};
+ TestTrue(TEXT("ABI1 population statistics"),L.Host->Population(Population));
+ TestEqual(TEXT("AG-02 nominal positions"),Population.nominal_crew,uint64(1282));
+ TestEqual(TEXT("One civil resident"),Population.residents,uint64(1));
+ TestEqual(TEXT("Temporary passengers"),Population.passengers,uint64(2));
+ TArray<F04Resident> Residents;
+ if(!TestTrue(TEXT("ABI1 resident paging"),L.Host->Residents(Residents)) ||
+    !TestEqual(TEXT("One resident in page"),Residents.Num(),1))return false;
+ TestEqual(TEXT("Guinan is the only resident"),Residents[0].residence,uint64(F04_A2_GUINAN_ID));
+ TArray<F04Position> Positions;
+ TestTrue(TEXT("ABI1 position paging"),L.Host->Positions(Positions));
+ TestEqual(TEXT("Positions outside the civil page"),Positions.Num(),1282);
+ TArray<uint8> Before,After;
+ TestTrue(TEXT("Save before failed opening"),L.Host->Save(Before));
+ Config.operational_state=F04_A2_UNDER_CONSTRUCTION;
+ TestFalse(TEXT("Reject a ship under construction"),L.Host->OpenEnterpriseDA2(Config));
+ TestTrue(TEXT("Preserve active session"),L.Host->Save(After) && Before==After);
+ return true;
+}
+#endif
 #endif

@@ -10,6 +10,17 @@ bool UF04CampaignSubsystem::OpenPopulation(const char* ClassId,const F04Populati
  if(!IsInGameThread() || !F04BridgeReady())return false;
  CloseLab();return f04_create_population(1,ClassId,&Config,&Session)==F04_OK && f04_handles(Session,&Handles)==F04_OK;
 }
+bool UF04CampaignSubsystem::OpenEnterpriseDA2(const F04A2Config& Config){
+ if(!IsInGameThread() || !F04BridgeReady())return false;
+ F04Session* Candidate=nullptr;
+ if(F04CreateEnterpriseDA2(Config,&Candidate)!=F04_OK)return false;
+ F04Handles CandidateHandles{};
+ if(f04_handles(Candidate,&CandidateHandles)!=F04_OK){f04_destroy(Candidate);return false;}
+ CloseLab();Session=Candidate;Handles=CandidateHandles;return true;
+}
+bool UF04CampaignSubsystem::Population(F04PopulationStats& Out)const{
+ return IsInGameThread() && Session && f04_population_stats(Session,&Out)==F04_OK;
+}
 bool UF04CampaignSubsystem::InstallOrganization(uint32 TemplateId,uint64 InstalledEquipment){
  return Intent(static_cast<uint32>(Handles.captain.id),F04_INSTALL_TEMPLATE,0,InstalledEquipment,0,0,TemplateId)==F04_OK;
 }
@@ -23,17 +34,17 @@ bool UF04CampaignSubsystem::ServiceCoverage(uint64 Start,uint64 End,TArray<F04Se
  if(f04_service_coverage(Session,Handles.captain,Start,End,nullptr,0,&Count)!=F04_CAPACITY || Count>MAX_int32)return false;
  Out.SetNumUninitialized(static_cast<int32>(Count));return f04_service_coverage(Session,Handles.captain,Start,End,Out.GetData(),Count,&Count)==F04_OK;
 }
-bool UF04CampaignSubsystem::Organization(F04OrganizationStats& Out)const{return IsInGameThread() && Session && f04_organization_stats(Session,Handles.captain,&Out)==F04_OK;}
+bool UF04CampaignSubsystem::Organization(F04OrganizationStats& Out)const{return IsInGameThread() && Session && f04_organization_stats(Session,PopulationReader(),&Out)==F04_OK;}
 bool UF04CampaignSubsystem::Positions(TArray<F04Position>& Out)const{
  Out.Empty();if(!IsInGameThread() || !Session)return false;uint64 Written=0,Total=0;
- if(f04_positions_page(Session,Handles.captain,0,nullptr,0,&Written,&Total)!=F04_OK || Total>MAX_int32)return false;
- Out.SetNumUninitialized(static_cast<int32>(Total));return f04_positions_page(Session,Handles.captain,0,Out.GetData(),Total,&Written,&Total)==F04_OK;
+ if(f04_positions_page(Session,PopulationReader(),0,nullptr,0,&Written,&Total)!=F04_OK || Total>MAX_int32)return false;
+ Out.SetNumUninitialized(static_cast<int32>(Total));return f04_positions_page(Session,PopulationReader(),0,Out.GetData(),Total,&Written,&Total)==F04_OK;
 }
 void UF04CampaignSubsystem::ClearVisuals(){for(auto V:Visuals)if(V.IsValid())V->Destroy();Visuals.Empty();}
 bool UF04CampaignSubsystem::Residents(TArray<F04Resident>& Out)const{
  Out.Empty();if(!IsInGameThread() || !Session)return false;uint64 Written=0,Total=0;
- if(f04_residents_page(Session,Handles.captain,0,nullptr,0,&Written,&Total)!=F04_OK || Total>MAX_int32)return false;
- Out.SetNumUninitialized(static_cast<int32>(Total));return f04_residents_page(Session,Handles.captain,0,Out.GetData(),Total,&Written,&Total)==F04_OK;
+ if(f04_residents_page(Session,PopulationReader(),0,nullptr,0,&Written,&Total)!=F04_OK || Total>MAX_int32)return false;
+ Out.SetNumUninitialized(static_cast<int32>(Total));return f04_residents_page(Session,PopulationReader(),0,Out.GetData(),Total,&Written,&Total)==F04_OK;
 }
 bool UF04CampaignSubsystem::Specialists(TArray<F04Specialist>& Out)const{
  Out.Empty();if(!IsInGameThread() || !Session)return false;uint64 Written=0,Total=0;

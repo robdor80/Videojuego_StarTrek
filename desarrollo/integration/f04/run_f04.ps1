@@ -6,6 +6,7 @@ param(
  [Parameter(Mandatory=$true)][string]$F03NativeBuild,
  [Parameter(Mandatory=$true)][string]$F02CoreSource,
  [switch]$History,
+ [switch]$EnterpriseDA2,
  [string]$F04NativeBuild,
  [string]$EngineRoot='C:/Program Files/Epic Games/UE_5.8'
 )
@@ -27,7 +28,8 @@ $Native=Join-Path $BuildRoot 'native'
 if($F04NativeBuild){$Native=[IO.Path]::GetFullPath($F04NativeBuild)}
 if($Stage -in @('Native','All')){
  $HistoryOption=if($History){'ON'}else{'OFF'}
- Logged 'configure' 'cmake' @('-S',$PSScriptRoot,'-B',$Native,'-G','Visual Studio 18 2026','-A','x64',"-DCORERPG_SOURCE_DIR=$CoreSource","-DF04_ENABLE_HISTORY=$HistoryOption")
+ $BuildSource=if($EnterpriseDA2){Join-Path $PSScriptRoot 'a2'}else{$PSScriptRoot}
+ Logged 'configure' 'cmake' @('-S',$BuildSource,'-B',$Native,'-G','Visual Studio 18 2026','-A','x64',"-DCORERPG_SOURCE_DIR=$CoreSource","-DF04_ENABLE_HISTORY=$HistoryOption")
  Logged 'build' 'cmake' @('--build',$Native,'--config','Release','--parallel','4')
  Logged 'tests' 'ctest' @('--test-dir',$Native,'-C','Release','--no-tests=error','--output-on-failure','--output-junit',(Join-Path $BuildRoot ($Run+'-native.xml')))
 }
@@ -45,11 +47,18 @@ if($Stage -in @('Stage','All')){
  foreach($Phase in @('f03','f04')){
   $Source=Join-Path $Repo "desarrollo/integration/$Phase"
   Copy-Item -LiteralPath (Join-Path $Source "include/${Phase}_bridge.h") -Destination (Join-Path $Lab 'ThirdParty/include') -Force
+  if($Phase -eq 'f04'){
+   Copy-Item -LiteralPath (Join-Path $Source 'include/f04_enterprise_d_a2.h') -Destination (Join-Path $Lab 'ThirdParty/include') -Force
+  }
   $Pin=(Get-Content -LiteralPath (Join-Path $Source 'core-revision.txt') -Raw).Trim()
   if($Phase -eq 'f04' -and $History){$Pin=(Get-Content -LiteralPath (Join-Path $Source 'core-history-revision.txt') -Raw).Trim()}
   Set-Content -LiteralPath (Join-Path $Lab "ThirdParty/include/${Phase}_core_revision.h") -Encoding ascii -Value ('#define '+$Phase.ToUpper()+'_EXPECTED_CORE_SHA "'+$Pin+'"')
-  if($Phase -eq 'f04'){$Enabled=if($History){1}else{0};Add-Content -LiteralPath (Join-Path $Lab 'ThirdParty/include/f04_core_revision.h') -Encoding ascii -Value "#define F04_HISTORY_ENABLED $Enabled"}
-  $Binary=if($Phase -eq 'f03'){$F03NativeBuild}else{$Native}
+  if($Phase -eq 'f04'){
+   $Enabled=if($History){1}else{0}
+   $A2Enabled=if($EnterpriseDA2){1}else{0}
+   Add-Content -LiteralPath (Join-Path $Lab 'ThirdParty/include/f04_core_revision.h') -Encoding ascii -Value @("#define F04_HISTORY_ENABLED $Enabled","#define F04_A2_ENABLED $A2Enabled")
+  }
+  $Binary=if($Phase -eq 'f03'){$F03NativeBuild}elseif($EnterpriseDA2){Join-Path $Native 'legacy'}else{$Native}
   $Bridge=if($Phase -eq 'f03'){'TrekF03Bridge'}else{'TrekF04Bridge'}
   foreach($Ext in @('lib','dll')){Copy-Item -LiteralPath (Join-Path $Binary "Release/$Bridge.$Ext") -Destination (Join-Path $Lab 'ThirdParty/Win64') -Force}
   Copy-Item -LiteralPath (Join-Path $Binary "Release/$Bridge.dll") -Destination (Join-Path $Lab 'Binaries/Win64') -Force
@@ -62,5 +71,6 @@ if($Stage -in @('TestUnreal','All')){
  Logged 'ue-tests' (Join-Path $EngineRoot 'Engine/Binaries/Win64/UnrealEditor-Cmd.exe') @($Project,'-unattended','-nop4','-nosplash','-NullRHI','-nosound','-NoLiveCoding','-ExecCmds=Automation RunTests F0','-TestExit=Automation Test Queue Empty',"-ReportExportPath=$Report",'-stdout','-FullStdOutLogOutput')
  $Result=Get-Content -LiteralPath (Join-Path $Report 'index.json') -Raw | ConvertFrom-Json
  $Expected=if($History){26}else{25}
+ if($EnterpriseDA2){$Expected++}
  if($Result.failed -gt 0 -or $Result.notRun -gt 0 -or ($Result.succeeded+$Result.succeededWithWarnings) -ne $Expected){throw "Expected $Expected passing F02/F03/F04 Actor and UWorld tests"}
 }

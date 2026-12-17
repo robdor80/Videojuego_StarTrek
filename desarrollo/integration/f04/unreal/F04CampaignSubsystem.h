@@ -2,7 +2,7 @@
 #include "CoreMinimal.h"
 #include "Subsystems/GameInstanceSubsystem.h"
 #include "GameFramework/Actor.h"
-#include "f04_bridge.h"
+#include "f04_enterprise_d_a2.h"
 #include "F04CampaignSubsystem.generated.h"
 
 UCLASS()
@@ -23,6 +23,8 @@ public:
  virtual void BeginDestroy() override;
  bool OpenLab();
  bool OpenPopulation(const char* ClassId,const F04PopulationConfig& Config);
+ bool OpenEnterpriseDA2(const F04A2Config& Config);
+ bool Population(F04PopulationStats&) const;
  bool InstallOrganization(uint32 TemplateId,uint64 InstalledEquipment);
  bool BootstrapOrganizationFixture();
  bool PlanAlpha(uint64 Start,bool FirstOfficerWatch=true);
@@ -53,7 +55,9 @@ private:
  F04Session* Session=nullptr;
  F04Handles Handles{};
  TArray<TWeakObjectPtr<AF04CrewMarker>> Visuals;
+ F04Ref PopulationReader() const { return Handles.captain.id ? Handles.captain : Handles.ship; }
  void Refresh();
  void ClearVisuals();
 };
 bool F04BridgeReady();
+uint32 F04CreateEnterpriseDA2(const F04A2Config& Config,F04Session** Out);
