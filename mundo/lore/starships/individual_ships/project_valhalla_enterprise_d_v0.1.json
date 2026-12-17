@@ -203,5 +203,23 @@
       "not_preassigned_in_lore": true,
       "nomination_requires_real_qualified_available_character_and_authority": true
     }
+  },
+  "author_decision_2026_12_16_population": {
+    "status": "OWNER_APPROVED_DESIGN_NOT_RUNTIME",
+    "scope": "uss_enterprise_ncc_1701_d active galaxy_refit_a2 only",
+    "military_design_slots": 1282,
+    "ordinary_slots": 1192,
+    "ped_slots": 90,
+    "general_civilian_residence_allowed": false,
+    "sole_authorized_civilian_resident": "Guinan",
+    "guinan_outside_military_slots": true,
+    "ten_forward_other_staff": "Starfleet",
+    "civilian_program_civ_01_to_06_revoked": true,
+    "diplomacy": "abstract_no_3d_meetings",
+    "temporary_rescue_and_custody_allowed": true,
+    "temporary_presence_is_not_residence_or_crew": true,
+    "legacy_presets_unchanged": true,
+    "decision_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/VAL-COR-01_PRECEDENCIA_Y_CUSTODIA.md",
+    "functional_contract_changes_deferred_to": "VAL-COR-03"
   }
 }
