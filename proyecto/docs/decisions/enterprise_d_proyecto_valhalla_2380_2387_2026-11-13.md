@@ -31,7 +31,7 @@
 Esta acta **sustituye exclusivamente la identidad y el propósito** de DEC-0001/DEC-0015 y sus derivados donde consideraban que la **nueva clase Valhalla** sería la nave protagonista de la campaña. **No revoca** por defecto el calendario 2379–2387, Odyssey 2383, investigación cuántica, la filosofía de seguridad, la distribución de tripulación o las ideas aprobadas: cada subsistema se migrará o revisará en su fase propietaria.
 
 La clase histórica `valhalla` del catálogo y el registro `valhalla_tech_decisions_v0.1.json` permanecen por compatibilidad y trazabilidad. **No seleccionarlos como identidad del buque objetivo** y **no eliminar ni renombrar IDs** hasta una migración explícita, con pruebas de consumidores y guardados. La entidad `uss_enterprise_ncc_1701_d` y `class_id=galaxy` son las referencias presentes de esta decisión.  
-La plantilla F04 «1.800 Flota + 400 civiles» continúa registrada como **herencia del diseño anterior**, no como dotación ratificada para la Enterprise-D modernizada sin auditoría de capacidad y convivencia.
+La plantilla F04 «1.800 Flota + 400 civiles» continúa registrada como **herencia del diseño anterior**, no como dotación aplicable a la Enterprise-D modernizada. VAL-COR-01 fija 1.282 plazas militares de diseño condicionado y Guinan única residente civil fuera de plazas; la suficiencia e integración siguen pendientes.
 
 ## Autoridades y puertas
 
@@ -46,3 +46,7 @@ La plantilla F04 «1.800 Flota + 400 civiles» continúa registrada como **heren
 ## Complemento posterior — 17-11-2026, DEC-0021
 
 La identidad y cronología de DEC-0020 siguen vigentes. La decisión [DEC-0021](enterprise_d_valhalla_superioridad_sensores_reputacion_2026-11-17.md) aprueba el objetivo de supremacía sensorial y notoriedad pública de la Enterprise-D modernizada. El conocimiento del proyecto durante las obras no constituye comisión efectiva; el perfil sensorial reforzado solo se activa cuando la configuración de la nave existe y está operativa en WorldState. Torpedos transfásicos, blindaje ablativo y Defiant siguen sujetos a integración y prueba. Ninguna tecnología se instala solo por escribir este complemento.
+
+
+## Complemento VAL-COR-02 — 17/12/2026
+Prevalece el [registro VAL-COR-01](https://github.com/robdor80/Videojuego_StarTrek/blob/0c793ecb71980098e5df14384e63c5d7fd47306f/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/VAL-COR-01_PRECEDENCIA_Y_CUSTODIA.md), ratificado en [Control Maestro](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7810983616). Alcance exclusivo Enterprise-D Galaxy refit A2: 1282 plazas militares de diseño condicionado y Guinan única residente civil fuera de plazas, regente de Ten Forward con equipo de Flota; sin comunidad civil general. Diplomacia abstracta y acogida temporal sin alta censal; preservar historia, otras instancias y capacidades genéricas. No implica alta efectiva ni implementación; F04/VAL-COR-03 y 04–06 pendientes.
