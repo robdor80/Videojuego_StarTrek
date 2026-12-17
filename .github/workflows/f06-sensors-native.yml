@@ -96,7 +96,7 @@ jobs:
         run: |
           python desarrollo/integration/f06/qa/test_aster_spatial.py
           command -v xvfb-run || (sudo apt-get update -qq && sudo apt-get install -y xvfb)
-          xvfb-run -a -s '-screen 0 2560x1600x24' python desarrollo/integration/f06/qa/test_aster_gui_layout.py --without-art \
+          xvfb-run -a -s '-screen 0 2560x1600x24' python desarrollo/integration/f06/qa/test_aster_gui_layout.py \
             --runner "laboratorios/f06/ci/build/f05/f04/f06_aster_runner"
           xvfb-run -a python desarrollo/integration/f06/qa/test_aster_x1_gui.py \
             --runner "laboratorios/f06/ci/build/f05/f04/f06_aster_runner" \
@@ -111,7 +111,7 @@ jobs:
           python desarrollo/integration/f06/qa/test_aster_spatial.py
           if ($LASTEXITCODE) { throw "Angular projection failed" }
           $runner = "laboratorios/f06/ci/build/f05/f04/Release/f06_aster_runner.exe"
-          python desarrollo/integration/f06/qa/test_aster_gui_layout.py --without-art --runner $runner
+          python desarrollo/integration/f06/qa/test_aster_gui_layout.py --runner $runner
           if ($LASTEXITCODE) { throw "Tk layout failed" }
           python desarrollo/integration/f06/qa/test_aster_x1_gui.py --runner $runner --output-dir "laboratorios/f06/ci/build/gui-x1"
           if ($LASTEXITCODE) { throw "Tk UX failed" }
@@ -140,7 +140,7 @@ jobs:
               "event_sha": os.environ["GITHUB_SHA"],
               "core_pin": Path("desarrollo/integration/f05/core-revision.txt").read_text().strip(),
               "core_checkout": subprocess.check_output(["git", "-C", "laboratorios/f06/ci/CoreRPG", "rev-parse", "HEAD"], text=True).strip(),
-              "artwork_layout": "NOT_RUN_LICENSE_PENDING",
+              "artwork_layout": "NOT_CERTIFIED_OWNER_ACCEPTANCE",
               "platform": platform.platform(),
               "historical_fixture_sha256": hashlib.sha256(Path("desarrollo/integration/f06/fixtures/aster_f06_qa.json").read_bytes()).hexdigest(),
               "catalog_sha256": hashlib.sha256(Path("sistemas/gameplay/ship_operations/consoles/sensors/equipment_catalog_qa_v1.json").read_bytes()).hexdigest(),
