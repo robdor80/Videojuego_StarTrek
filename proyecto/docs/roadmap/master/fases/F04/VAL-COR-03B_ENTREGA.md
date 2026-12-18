@@ -1,3 +1,63 @@
+# VAL-COR-03B — Subsanación final y expediente para Corrector Maestro
+
+[PR #343](https://github.com/robdor80/Videojuego_StarTrek/pull/343) · Rama `codex/val-cor-03b` · BASE `873adbc7adf1b08df197c0501238ec81accaed94` · Entrada REV-01 `5f56fcdbd8de75abe5ed0fd1118ee5e946ad51e7`.
+
+La implementación se evaluó en `9021013ceb5a547e6c3c0ad860febaaf8a1830e2`. El oráculo documental T15 se reprodujo además en `a46a052be24454878fbd434971f3ca6d7df3e9c7`, que elimina la dependencia de un clon Git con historial completo para ese test. El relevo coordinado de mando y OPS se evaluó en `780b111b433ee8f4ca045cf619ad925cb61415d9`. El comentario de entrega fija el SHA completo del HEAD publicado del expediente y la lectura de CI para ese mismo corte. [Cambio funcional](https://github.com/robdor80/Videojuego_StarTrek/commit/9021013ceb5a547e6c3c0ad860febaaf8a1830e2) · [Ajuste de T15](https://github.com/robdor80/Videojuego_StarTrek/commit/a46a052be24454878fbd434971f3ca6d7df3e9c7) · [Relevo coordinado](https://github.com/robdor80/Videojuego_StarTrek/commit/780b111b433ee8f4ca045cf619ad925cb61415d9)
+
+[Orden REV-01](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7836399029) · [Propuesta](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7836746735) · [Ratificación](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7836928082) · [PGAD](../../../../PROTOCOLO_GENERAL_AUDITORIA_DOT.md) · [Matriz de impacto, credenciales y destinos](VAL-COR-03B_MATRIZ_V.md) · [Registro individual de pruebas](VAL-COR-03B_EVIDENCIA.json)
+
+## Resultado y límites
+
+| Criterio | Resultado | Evidencia y frontera |
+|---|---|---|
+| T04 | PASS lógico y headless | 20 civiles autorizados y 1.282 plazas intactas. Guinan conserva identidad. La creación se reproduce byte a byte; los IDs civiles reservados no se admiten como militares. |
+| T05 | PASS lógico y headless | 42 días y 126 guardias. Semana nominal de 336 h de servicio humano, 504 h programadas, 168 h de apoyo y 28 h de media por profesional rotatorio. Se verificaron N-1 con apoyo, N-2 con sustitución autorizada y N-2 con degradación lógica automatizada. Se registran carencias, permisos, ausencias y retorno tras clearance. Los sistemas físicos de ambos establecimientos, sus automatismos y el suministro automatizado de restricciones desde seguridad, medicina y S22 quedan pendientes de integración. |
+| T06 | PASS de fixture aislada · BLOCKED de producto | Despliegue de 43 DEF, cinco en sala, 42 INF independientes, misión conjunta de 85, retornos, separación y reunión. Persisten los itinerarios, ubicaciones lógicas y el censo. Los destinos operativos de HOST carecen de un contrato de traslado y de manifiestos militares A2 habilitados. El bridge de producto rechaza la orden y los archivos con evidencias sintéticas. |
+| T07 | PASS de fixture aislada · BLOCKED de producto | Seis grupos y ocho puestos. Relevos con designación, aptitud y ventana, credencial revocada, falta de habilitación, conflicto, descanso, baja persistente y carencias protegidas contextuales. El relevo técnico OPS conserva la autoridad de mando separada. Faltan emisores productivos de credenciales, designaciones, disponibilidad y evidencias F11 para Ciencia e Ingeniería. La ruta de producto informa las carencias reales sin acreditar suficiencia. La fixture ejecuta el relevo encadenado OPS→MANDO con cobertura simultánea de la consola y conserva la unicidad de mando durante el retorno. |
+| T08 | PASS lógico y headless | Permisos locales, restricciones y rechazo civil; prueba separada de visita, rescate y custodia, con alta y salida temporal. La lógica genérica se conserva. Los flujos físicos y las integraciones futuras de VAL-COR-04/05/06 conservan su puerta propia. |
+| T09 | PASS lógico y headless | Carga en otro proceso, conservación exacta de bytes, tiempo, continuación, identidad, agendas, ausencias y vacantes. |
+| T10 | PASS en pruebas de compatibilidad ejecutadas | Corrupción estructural y semántica rechazada sin mutar. Guardados históricos con los oráculos congelados y archivo REV-01 A2 en perfil 6 con una residente. |
+| T14-A | PASS | HOST A2, alta explícita, navegación y recuperación. |
+| T14-B | NOT_RUN | Unreal Win64 diferido a la puerta física. La automatización actualiza las expectativas de lectura ABI1 del perfil y queda sin ejecutar en Cloud. |
+| T14-C | PASS | Proyectos nativos F05/F06 y composición de sus overlays. La prueba transversal Python se registra como referencia. |
+| T14-D | PASS | F11 nativo y frontera de comisión. El catálogo STL no da de alta credenciales ni certifica la experiencia. |
+| T14-E | PASS headless | Cliente ABI1 enlazado con BASE abre el perfil vigente y pagina las 20 identidades. El cliente anterior abre el archivo REV-01 y mantiene su semántica. El proveedor BASE rechaza el discriminante nuevo con código 6 del arnés. |
+| T14-F | PASS headless | Configuración inválida y rechazos de operación/carga preservan el guardado anterior. |
+| T15 | PASS | Integridad AG-02, fixtures, vectores y contratos congelados. Actualización focal de VAL-COR-01/02, LORE, HOF-02/HOF-10 y perfil. |
+
+T14 queda **parcial** por la puerta Unreal. T06 y T07 alcanzan verificación lógica aislada. El expediente queda **candidato a revisión técnica parcial**, con integraciones productivas pendientes. La prueba de autoridad con fixture es local al proyecto F04 y los binarios productivos rechazan su evidencia sintética.
+
+Las altas nuevas usan el discriminante 7. El discriminante 6 mantiene intacta la antigua excepción de Guinan, y el template 5 conserva 1.800+400. El censo nominal continúa separado de asignaciones, presentes y desplegados. La validación y el commit transaccionales usan el grafo existente de Core. Se preservó el blob AG-02 `b3f49431fcc70bd3448cc2a700593a0bd0164d89` y no se modificó CoreRPG.
+
+## Regresiones y CI
+
+| Suite | Resultado Cloud |
+|---|---|
+| F04 estable más fixture aislada | PASS 283/283 |
+| F04 A2 de producto | PASS 13/13 |
+| Focales de la fixture con relevo coordinado | PASS 13/13 |
+| F05/F06 nativo | PASS 181/181 |
+| Composición F05/F06 en el corte final | PASS 2/2 |
+| F05 A2 independiente | PASS 1/1 |
+| F11 nativo | PASS 14/14 |
+| HOST A2 | PASS 15/15 |
+| HOST histórico | PASS 59/59 |
+| Campañas históricas Linux | PASS 6/6 |
+| Continuidad A2 con historia | PASS 1/1 |
+| Controles negativos de historia | PASS 2/2 |
+
+El fallo `test_operator_sample_matrix` retornó 1 en BASE y en HEAD con `No shipboard life profile for valhalla`. Las dos suites conservaron los demás casos. El JSON contiene comandos reproducibles, códigos de salida e identificadores individuales del JUnit, además de los resultados de referencia y los negativos esperados.
+
+CI automática de la revisión funcional más reciente al corte de este expediente. 11 de 13 workflows terminaron con éxito y 11 habían concluido. El JSON conserva el estado de ambos SHA funcionales. [Checks de la PR](https://github.com/robdor80/Videojuego_StarTrek/pull/343/checks)
+
+## Entrega a Corrector Maestro
+
+La PR se mantiene abierta. Este expediente queda disponible para que Corrector Maestro tramite la auditoría independiente Data REV-02 conforme al PGAD. Identificador previsto `[AUDITORIA][STL][CONTROL][PR-343][VAL-COR-03B][REV-02][SOLICITUD]`. La aceptación de producto y la ratificación permanecen en Control Maestro. [PR y conversación de entrega](https://github.com/robdor80/Videojuego_StarTrek/pull/343)
+
+---
+
+## Expediente original de REV-01 preservado
+
 # VAL-COR-03B — Expediente de entrega a Corrector Maestro
 
 PR #343 · Rama `codex/val-cor-03b` · BASE `873adbc7adf1b08df197c0501238ec81accaed94`. El commit funcional evaluado es `df737959e7b7de35581ebfb2374588c15117a064`. La prueba de admisión y frontera F11 de HOST se amplió en `5610817d58f8de187a099eca4c1fa742bde4e1b9`. La revisión de entrega incorpora el expediente y sus resultados. El HEAD íntegro publicado y el estado de CI se registran en la conversación de la PR. [PR](https://github.com/robdor80/Videojuego_StarTrek/pull/343) · [Orden](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7811525999) · [Acta y reservas de Data](https://github.com/robdor80/Videojuego_StarTrek/pull/342#issuecomment-7811519037).
