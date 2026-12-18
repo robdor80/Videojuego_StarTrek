@@ -47,3 +47,5 @@ Las fichas individuales prevalecen sobre este resumen si una frase abrevia una c
 
 ## Complemento VAL-COR-02 — 17/12/2026
 Prevalece el [registro VAL-COR-01](https://github.com/robdor80/Videojuego_StarTrek/blob/0c793ecb71980098e5df14384e63c5d7fd47306f/sistemas/catalogo_sistemas/S05_NPC_Tripulacion/VAL-COR-01_PRECEDENCIA_Y_CUSTODIA.md), ratificado en [Control Maestro](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7810983616). Alcance exclusivo Enterprise-D Galaxy refit A2: 1282 plazas militares de diseño condicionado y Guinan única residente civil fuera de plazas, regente de Ten Forward con equipo de Flota; sin comunidad civil general. Diplomacia abstracta y acogida temporal sin alta censal; preservar historia, otras instancias y capacidades genéricas. No implica alta efectiva ni implementación; F04/VAL-COR-03 y 04–06 pendientes.
+
+La ampliación civil ratificada para la A2 operativa conserva a Guinan y autoriza otras 19 identidades funcionales de restauración. El elenco histórico se conserva como registro de su cierre. [Ratificación de Control Maestro](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7836928082)

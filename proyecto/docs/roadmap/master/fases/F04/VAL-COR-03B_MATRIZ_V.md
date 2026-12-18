@@ -74,3 +74,48 @@ git grep -n -I -E 'f04_create_population|f04_population_stats|f04_residents_page
 ```
 
 La puerta de inventario se cierra con su publicación previa. La falta de correspondencias técnicas aprobadas se eleva para guardias/cobertura efectiva y la falta de destinos identificados para el equipo de Ten Forward. Los oráculos T14-A–F se registrarán independientemente y T14 conservará el agregado.
+
+## Subsanación de REV-01
+
+Los números de línea se anclan en la revisión funcional de la subsanación. R/W indica lectura y escritura. La matriz previa conserva el inventario histórico publicado antes de intervenir en F04. [Ratificación de subsanación](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7836928082)
+
+| Ruta y línea | Función o dato | Acceso | Clase | Impacto y acción |
+|---|---|---|---|---|
+| `desarrollo/integration/f04/a2/f04_a2_state.inc:20,58,146` | `a2_world`, alta y schema | R/W | Producto nativo | Discriminante 7 para nuevo censo, 6 para A2 archivada. Guinan conserva ID e índice relativo al manifiesto. Validar censo autorizado y no rescatar por inferencia. |
+| `desarrollo/integration/f04/a2/compose_bridge.py:31,37,77` | Composición y lectura ABI1 | R/W | Producto nativo | Incorporar las clases de registro propias de A2, verificar anclas y conservar el código fuente del oráculo. Las variantes F05/F06/F11 mantienen sus validadores condicionales. |
+| `desarrollo/integration/f04/include/f04_enterprise_d_a2_operations.h:31,73` | ABI aditiva, catálogos y comandos | R/W | Producto nativo | Las operaciones de restauración y censo temporal usan referencias acotadas y un control de revisión. Los emisores de pruebas se exponen solo en compilación explícita de fixtures. |
+| `desarrollo/integration/f04/a2/f04_a2_operations_state.inc:10,59,115` | Tipos, cobertura y schema | R | Producto nativo | Validar ausencias, ámbito funcional y exclusividad. Los intervalos conservan pruebas de alta y clearance, reconstruyen déficits y modo automatizado. La biblioteca de producto rechaza registros sintéticos. |
+| `desarrollo/integration/f04/a2/f04_a2_operations_api.inc:78,93,136,155,172,239` | Agendas, ausencias, permisos, altas temporales y movimiento | R/W | Producto nativo | Conservar el acceso acotado y devolver revisión requerida cuando no existe ruta militar autorizada. S22, medicina y seguridad se evalúan como restricciones aportadas a F04. Vinculación automática de estos emisores a sus servicios y operación física siguen pendientes. |
+| `desarrollo/integration/f04/a2/f04_a2_military_fixture.inc:37,75,105,145` | Cualificaciones y trayectorias | R/W | Fixture nativa aislada | Prueba permisos, 43+5 DEF, 42 INF, destino, órdenes y relevos bajo evidencias sintéticas. La ubicación es una proyección lógica del itinerario persistido. |
+| `desarrollo/integration/host/tests/navigation_tests.cpp:322` | Alta, navegación y snapshot HEADLESS | R/W | Prueba nativa HOST | Verificar discriminante 7, censo 1.282+20, navegación y supervivencia de identidades. Bajor y Trill siguen siendo navegación, no pruebas de traslado de personal DEF/INF. |
+| `desarrollo/integration/f04/unreal/F04Automation.cpp:265` | `F04.Core.EnterpriseDA2Population` | R | Prueba Unreal | Ajustar las expectativas de censo y paginación al perfil vigente. T14-B queda diferido, con estado NOT_RUN. |
+| `desarrollo/integration/f11/include/f11_promotions.h:6,21,32,38` | Comisión, rangos, promoción y evaluación | R/W | Frontera nativa F11 | El resultado de promociones existente no acredita por sí mismo experiencia operacional de Ciencia o Ingeniería ni habilitación vigente de consola. La carga de A2 no concede credenciales. |
+| `sistemas/gameplay/navigation/operational_destinations.json:4,139,243` | Catálogo de destinos y navegación | R | Producto | Bajor, Trill y el catálogo de puertos y ubicaciones respaldan navegación. No se hallaron destinos o contratos habilitados para embarque, tránsito, sala, operación INF o separación en A2. Se preserva el catálogo. |
+| `desarrollo/integration/f04/a2/tests/rev02_oracles.inc:1,102,192,286` | T04–T09 y aislamientos | R/W | Pruebas nativas | Censo, ventana de 42 días, N-1/N-2, persistencia, destinos, relevos, huecos, revocación y ausencia de mutación. |
+| `desarrollo/integration/f04/a2/tests/abi1_client.cpp:16` | Cliente ABI1 enlazable con BASE | R | Prueba nativa | Paginación de 1 y 20 residentes y 1.282 puestos con la biblioteca de subsanación. |
+| VAL-COR-01, decisión VAL-COR-02, LORE de Guinan y elenco, perfil de instancia, HOF-02/HOF-10 | Precedencia y alcance | R | Contratos y lore | Registrar 20 profesionales para el alta vigente, conservar la decisión singular histórica y las puertas físicas. |
+| CSV AG-02, template 5, fuentes CoreRPG y oráculos congelados | Datos ratificados y legado | R | Autoridades preservadas | Sin cambios. Contrastar blob, manifiesto histórico, fixtures, vectores y selección genérica. |
+
+### Inventario de credenciales para los puestos de puente
+
+La política ratificada determina el mínimo, la división donde procede y las condiciones de designación, aptitud y relevo. Los identificadores nuevos expresan requisitos técnicos STL. Su presencia en el catálogo, rango, plaza, capacitación cruzada y comisión F11 carecen por sí solos de efecto habilitante. El emisor aislado solo concede evidencias sintéticas con procedencia, vigencia y revocación en las pruebas. [Política de puente](../../../../../../sistemas/catalogo_sistemas/S05_NPC_Tripulacion/enterprise_d_valhalla_bridge_watch_policy.v0.1.json)
+
+| Puesto | Requisito y procedencia | Regla y deuda de producto |
+|---|---|---|
+| 01 MANDO | `command_qualified` definido en `mundo/lore/federation/starfleet/qualifications/command_qualification.json`. Alias STL `F04_A2_C_COMMAND` con alcance equivalente. | Teniente comandante; designación efectiva aparte de la credencial. Sin asociación productiva de credenciales o nombramientos A2. |
+| 02 OPS | `F04_A2_C_OPS` nuevo. Mando temporal por `command_qualified` para el titular ordinario. | Teniente para titular. La habilitación técnica y el relevo de consola por sí solos no confieren mando. |
+| 03 CONN | `F04_Q_HELM` existente más `F04_A2_C_NAVIGATION`, navegación como evidencia específica. | Alférez de Mando. El rango por sí solo no habilita. |
+| 04 TÁCTICA | `F04_Q_TACTICAL` y `F04_Q_INTERIOR_SECURITY` existentes. | Teniente de Operaciones. Ambas competencias y el nombramiento son necesarios. |
+| 05 COMUNICACIONES | `F04_Q_COMMUNICATIONS` existente. | Alférez de Operaciones. Su criticidad puede elevarse por contexto. |
+| 06 SENSORES | `F04_A2_C_SENSORS` nuevo. `F04_SENSORS` identifica un dominio/departamento; la competencia DEF se limita a su propia adscripción. | Alférez de Ciencias. El nombre del departamento no acredita competencia profesional. |
+| 07 CIENCIA | `F04_A2_C_SCIENCE`, `F04_A2_C_SCIENCE_EXPERIENCE`, `F04_A2_C_F11_SCIENCE_REVIEW` nuevos. | Teniente de Ciencias. Competencia, experiencia y evaluación F11 real requeridas en producto. |
+| 08 INGENIERÍA DE PUENTE | `F04_A2_C_ENGINEERING`, `F04_A2_C_ENGINEERING_EXPERIENCE`, `F04_A2_C_F11_ENGINEERING_REVIEW` nuevos. Las competencias F04 de propulsión y energía son parciales respecto al puesto. | Teniente de Operaciones con especialidad Ingeniería. Competencia, experiencia y evaluación F11 real requeridas en producto. |
+
+### Destinos y evidencia de composición
+
+| Origen | Entrada comprobada | Estado |
+|---|---|---|
+| Navegación HOST | Bajor, Trill y destinos del catálogo operativo. | Rutas productivas de navegación. |
+| Defiant e Infantería | Enterprise de origen, sala de control, Defiant embarcada y desplegada, destino de misión INF. | Identificadores de fixture en `f04_enterprise_d_a2_operations.h`; sin adscripción espacial definitiva. |
+| Separación y reunión | Módulo aislado y manifiesto explícito de fixture, origen Enterprise. | Evidencia lógica aislada; falta contrato de módulos y destinos productivos. |
+| Contratos recolectores | `collect_persistence_audit.py`, `test_f04_f05_f06_cross_phase.py`. | Herramientas de referencia. La composición nativa se mide por separado. |

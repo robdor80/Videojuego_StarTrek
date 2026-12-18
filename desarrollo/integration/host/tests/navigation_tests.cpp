@@ -335,9 +335,12 @@ void run(std::string name, Fixture& f) {
         f.generation = opened.generation;
         f.visit([&](F04Session* session) {
             F04A2Population population{};
+            F04PopulationStats abi1{};
             F04Ref crew{};
             require(f04_a2_population(session, &population) == F04_OK && population.nominal == 1282 &&
-                    population.crew_aboard == 2 && population.vacant == 1282, "A2 native population");
+                    population.profile == F04_A2_PROFILE_CURRENT && population.crew_aboard == 2 &&
+                    population.vacant == 1282 && f04_population_stats(session, &abi1) == F04_OK &&
+                    abi1.nominal_residents == 20 && abi1.residents == 20, "A2 native population");
             require(f04_a2_person(session, 51001, &crew) == F04_OK, "A2 explicit crew identity");
             f.person = crew.id;
         });

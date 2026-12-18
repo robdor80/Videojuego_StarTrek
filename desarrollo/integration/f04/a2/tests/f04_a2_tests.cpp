@@ -1,6 +1,7 @@
-#include "f04_enterprise_d_a2.h"
+#include "f04_enterprise_d_a2_operations.h"
 
 #include <corerpg/campaign_persistence.hpp>
+#include <algorithm>
 #include <array>
 #include <filesystem>
 #include <fstream>
@@ -90,25 +91,25 @@ void tick(F04Session* session, U time) {
     check(f04_advance(session, time, 4096, &processed) == F04_OK, "advance");
 }
 
-F04Resident guinan(F04Session* session) {
+F04Resident guinan(F04Session* session, U residents=20) {
     F04Resident result{};
     U count{}, total{};
     // This is the captain handle an existing ABI1 client receives and uses.
     const auto observer = handles(session).captain;
     check(f04_residents_page(session, observer, 0, nullptr, 0, &count, &total) == F04_OK &&
-          count == 0 && total == 1, "resident count");
+          count == 0 && total == residents, "resident count");
     check(f04_residents_page(session, observer, 0, &result, 1, &count, &total) == F04_OK &&
-          count == 1 && total == 1, "resident page");
+          count == 1 && total == residents, "resident page");
     F04Resident extra{};
-    check(f04_residents_page(session, observer, 1, &extra, 1, &count, &total) == F04_OK &&
-          count == 0 && total == 1, "resident end page");
+    check(f04_residents_page(session, observer, residents, &extra, 1, &count, &total) == F04_OK &&
+          count == 0 && total == residents, "resident end page");
     return result;
 }
 
 void selection() {
     const auto config = configuration();
     auto with_a2 = a2(config);
-    check(population(with_a2.get()).profile == F04_A2_PROFILE, "A2 selected");
+    check(population(with_a2.get()).profile == F04_A2_PROFILE_CURRENT, "A2 selected");
     F04Session* generic_population = nullptr;
     check(f04_create(1, "galaxy", &generic_population) == F04_OK, "generic Galaxy diagnosis");
     Session generic(generic_population, &f04_destroy);
@@ -163,7 +164,7 @@ void vacancies() {
           old.assigned == 0 && old.nominal_vacancies == 1282, "ABI1 counts");
     F04OrganizationStats org{};
     check(f04_organization_stats(session.get(), handles(session.get()).ship, &org) == F04_OK &&
-          org.template_id == F04_A2_PROFILE && org.positions == 1282 && org.vacant == 1282 &&
+          org.template_id == F04_A2_PROFILE_CURRENT && org.positions == 1282 && org.vacant == 1282 &&
           org.departments > 0 && org.sections > org.departments, "ABI1 organization projection");
 
     std::set<std::string_view> names;
@@ -196,7 +197,7 @@ void resident() {
     const auto view = guinan(session.get());
     const auto ref = person(session.get(), F04_A2_GUINAN_ID);
     check(view.person == ref.id && view.present && view.category == F04_A2_GUINAN &&
-          view.related_person == 0 && stats(session.get()).commander == 0, "single resident without authority");
+          view.related_person == 0 && stats(session.get()).commander == 0, "Guinan uniquely retained without authority");
     F04Person record{};
     check(f04_person(session.get(), handles(session.get()).ship, ref.id, &record) == F04_OK &&
           record.rank == 0 && record.category == 2, "civilian record");
@@ -210,6 +211,15 @@ void resident() {
     request.op = F04_BOOTSTRAP_TEMPLATE;
     check(f04_execute(session.get(), &request, &result) == F04_DENIED && save(session.get()) == before,
           "no repeat seed and no double resident");
+}
+
+void save_legacy_a2(const char* path) {
+    auto session=legacy();
+    std::ifstream input(path,std::ios::binary);
+    const Bytes bytes(std::istreambuf_iterator<char>(input),{});
+    check(!bytes.empty() && f04_load(session.get(),bytes.data(),bytes.size())==F04_OK,"open REV-01 A2");
+    check(population(session.get()).profile==F04_A2_PROFILE && stats(session.get()).civilians==1 &&
+          guinan(session.get(),1).agenda_active && save(session.get())==bytes,"REV-01 semantics and bytes");
 }
 
 void agenda() {
@@ -259,7 +269,7 @@ void watches() {
 void visitors() {
     auto session = a2();
     const auto view = stats(session.get());
-    check(view.crew == 2 && view.civilians == 1 && view.passengers == 2, "transient passengers distinct");
+    check(view.crew == 2 && view.civilians == 20 && view.passengers == 2, "transient passengers distinct");
     const auto resident_view = guinan(session.get());
     check(resident_view.area == F04_A2_COMMON_SERVICES && !resident_view.related_person,
           "no family or civil community placement");
@@ -270,11 +280,19 @@ void visitors() {
     check(stats(old.get()).civilians == 2 && stats(old.get()).passengers == 3, "generic residence retained");
 }
 
+#include "rev02_oracles.inc"
+
 void process_save(const char* path) {
     auto session = a2();
     check(f04_a2_guinan_agenda(session.get(), stats(session.get()).revision, 500, 700) == F04_OK,
           "agenda for save");
     tick(session.get(), 600);
+    const auto civils=civil_roster(session.get());
+    const auto report=civil_watch(session.get(),600);
+    F04Ref supporter{handles(session.get()).ship.scope,report.support};
+    const F04Ref incumbent{supporter.scope,report.ten_forward};
+    hold(session.get(),incumbent,600,700,501,F04_A2_MEDICAL_HOLD);
+    civil_relief(session.get(),civils[0].person,supporter.id,600,700,502,F04_A2_TEN_FORWARD,F04_OK);
     const auto bytes = save(session.get());
     std::ofstream file(path, std::ios::binary);
     file.write(reinterpret_cast<const char*>(bytes.data()), static_cast<std::streamsize>(bytes.size()));
@@ -300,6 +318,8 @@ void process_load(const char* path) {
     check(stats(session.get()).now == 600 && guinan(session.get()).agenda_active &&
           population(session.get()).vacant == 1282 && person(session.get(), crew_ids[0]).id == 3,
           "restore clock, identity, agenda and vacancy state");
+    check(civil_watch(session.get(),600).support==0 && !civil_watch(session.get(),600).human_gap_mask &&
+          civil_roster(session.get()).size()==20,"persisted civil assignment and absence");
     tick(session.get(), 3 * 86400);
     check(save(session.get()) == read(std::string(path) + ".future"), "identical continuation");
 }
@@ -318,7 +338,7 @@ void corrupt() {
     bool changed = false;
     for (auto& relation : decoded.snapshot->campaign.relations) {
         const U prefix = UINT64_C(0xF000 + 28) << 48; // TEMPLATE as fixed by ABI1 schema.
-        if (relation.source == EntityId{1} && relation.kind.value() == (prefix | F04_A2_PROFILE)) {
+        if (relation.source == EntityId{1} && relation.kind.value() == (prefix | F04_A2_PROFILE_CURRENT)) {
             relation.kind = RelationKind{prefix | 5};
             changed = true;
         }
@@ -383,14 +403,32 @@ int main(int argc, char** argv) {
     try {
         if (test == "T02") selection();
         else if (test == "T03") vacancies();
-        else if (test == "T04") resident();
-        else if (test == "T05") agenda();
-        else if (test == "T06") ped();
-        else if (test == "T07") watches();
-        else if (test == "T08") visitors();
+        else if (test == "T04") { resident(); civil_identity(); }
+        else if (test == "T05") { agenda(); civil_cycle(); civil_incidents(); }
+        else if (test == "T06") {
+            ped();
+#ifdef F04_A2_ENABLE_FIXTURES
+            deployments();
+#else
+            production_fence();
+#endif
+        }
+        else if (test == "T07") {
+            watches();
+#ifdef F04_A2_ENABLE_FIXTURES
+            bridge_reliefs();
+#endif
+        }
+        else if (test == "T08") { visitors(); transient_intake(); }
         else if (test == "T09-save" && argc == 3) process_save(argv[2]);
         else if (test == "T09-load" && argc == 3) process_load(argv[2]);
         else if (test == "T10") corrupt();
+        else if (test == "T10-rev01" && argc == 3) save_legacy_a2(argv[2]);
+#ifdef F04_A2_ENABLE_FIXTURES
+        else if (test == "T06-fixture-save" && argc == 3) fixture_save(argv[2]);
+#else
+        else if (test == "T06-fixture-denied" && argc == 3) fixture_denied(argv[2]);
+#endif
         else if (test == "T13" && argc == 3) history(argv[2]);
         else if (test == "T14-F") rejected();
 #if defined(A2_TEST_F05) || defined(A2_TEST_F06) || defined(A2_TEST_F11)

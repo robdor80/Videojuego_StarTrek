@@ -221,5 +221,22 @@
     "legacy_presets_unchanged": true,
     "decision_ref": "sistemas/catalogo_sistemas/S05_NPC_Tripulacion/VAL-COR-01_PRECEDENCIA_Y_CUSTODIA.md",
     "functional_contract_changes_deferred_to": "VAL-COR-03"
+  },
+  "current_a2_population_policy": {
+    "scope": "uss_enterprise_ncc_1701_d active galaxy_refit_a2 only",
+    "decision_ref": "https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7836928082",
+    "supersedes_for_new_commissioning": "author_decision_2026_12_16_population",
+    "military_design_slots": 1282,
+    "authorized_civilian_professionals": 20,
+    "nominal_individuals": 1302,
+    "ten_forward_head": "Guinan",
+    "second_establishment_heads": 1,
+    "rotating_professionals": 18,
+    "rotating_team_sizes": [3, 3, 3, 3, 3, 3],
+    "daily_watch_hours": ["08:00–16:00", "16:00–00:00", "00:00–08:00"],
+    "general_civilian_residence_allowed": false,
+    "civilian_military_authority": false,
+    "physical_establishment_acceptance": "pending",
+    "previous_campaigns_preserve_population_policy": true
   }
 }

@@ -13,6 +13,10 @@ Exclusivamente USS Enterprise NCC-1701-D reconstruida, configuración Galaxy ref
 
 Diplomacia abstracta incluso como capitán: decisiones, duración, consecuencias, informes y voz cuando proceda; sin delegaciones residentes ni reuniones 3D. Heridos a Medicina, detenidos a celdas según proceda, supervivientes y rehenes liberados a atención o acogida protegida temporal; transferencia/desembarco cuando operativamente posible. No alta de residencia ni dotación. Tres niveles: evento abstracto, agregado funcional, NPC físico solo con valor jugable y recursos compatibles. Rehenes humanos pueden representarse; alienígenas sin cuerpo compatible permanecen abstractos, sin sustitución por humanos ni obligación de nuevos assets. S18/S22 conservan competencias y garantías.
 
+## Actualización vigente para A2 operativa
+
+La decisión de subsanación autoriza 20 profesionales civiles fuera de AG-02. Guinan conserva su identidad y dirige Ten Forward. Se añaden la jefatura del segundo establecimiento y 18 profesionales rotatorios, en seis equipos de tres. La dotación nominal conjunta es 1.302. Se mantiene la exclusión de familias, menores y residencia civil general. La decisión original queda registrada arriba y conserva su semántica en el perfil archivado. [Ratificación de Control Maestro](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7836928082)
+
 ## Custodia
 CIV-01 ratificada históricamente con reservas, revocada para Valhalla; CIV-02 no ratificada; CIV-03–06 no autorizadas. PR #330 no fusionar; preservar rama sistemas/s05-poblacion-civil-civ01-civ06-20261216 y HEAD da392dea7650c792a2e0d239593ec678436abc87, siete Markdown, actas, informe e inventario Data TOTAL REV-01 custodiados en circuito PGAD, referencias en COR-05-D. 28 y 40 oráculos NOT_RUN respectivamente; CI 49906286525 success documental histórico, no prueba funcional. Cierre administrativo solo tras ratificación e integración efectiva de este registro y decisión de Control Maestro; no borrar rama.
 

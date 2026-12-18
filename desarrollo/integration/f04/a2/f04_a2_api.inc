@@ -3,17 +3,27 @@ namespace {
 uint32_t a2_residents_page(F04Session* session, F04Ref principal, U offset,
                             F04Resident* out, U capacity, U* written, U* total) {
     need(a2_read_principal(session, principal), F04_DENIED);
-    need(offset <= 1);
-    *total = 1;
-    if (offset == 1 || !capacity) return F04_OK;
     const auto& campaign = *session->c;
     const auto& world = campaign.world;
-    const U person = a2_identity(world, F04_A2_GUINAN_ID);
-    const U start = val(world, person, AGENDA_START), end = val(world, person, AGENDA_END);
-    const U tick = campaign.time.now() % a2_day;
-    *out = {person, F04_A2_GUINAN, F04_A2_GUINAN_ID, F04_A2_COMMON_SERVICES, 0,
-            end ? U(F04_A2_GUINAN) : 0, start, end, 1, uint32_t(start <= tick && tick < end)};
-    *written = 1;
+    *total = val(world, 1, NOMINAL_RESIDENTS);
+    need(offset <= *total);
+    *written = std::min(capacity, *total - offset);
+    const U now = campaign.time.now(), tick = now % a2_day;
+    const auto watch = a2_current(world) ? a2_civil_coverage(world,now) : F04A2CivilWatch{};
+    for (U index = 0; index < *written; ++index) {
+        const U ordinal = offset + index;
+        const U identity = a2_civil_identity(ordinal);
+        const U person = a2_identity(world, identity);
+        U start = val(world, person, AGENDA_START), end = val(world, person, AGENDA_END);
+        if (ordinal >= 2 && (watch.ten_forward == person || watch.second_bar == person ||
+                             watch.support == person)) {
+            start = watch.start % a2_day;
+            end = start + a2_watch;
+        }
+        const U category = ordinal ? U(F04_A2_RESTORATION_PROFESSIONAL) : U(F04_A2_GUINAN);
+        out[index] = {person, category, identity, F04_A2_COMMON_SERVICES, 0,
+                      end ? category : 0, start, end, 1, uint32_t(start <= tick && tick < end)};
+    }
     return F04_OK;
 }
 }
@@ -55,9 +65,12 @@ uint32_t f04_a2_population(F04Session* session, F04A2Population* out) {
         out->guinan = a2_identity(world, F04_A2_GUINAN_ID);
         out->nominal = val(world, 1, NOMINAL_CREW);
         for (U person : all(world, "person"))
-            if (member(world, person) && val(world, person, CATEGORY) == 1) ++out->crew_aboard;
+            if (member(world, person) && val(world, person, CATEGORY) == 1) {
+                if (a2_is_deployed(world, person, session->c->time.now())) ++out->deployed;
+                else ++out->crew_aboard;
+            }
         for (U slot : all(world, "slot"))
-            if (ref(world, slot, PERSON)) ++out->filled;
+            if (a2_slot_occupant(world, slot)) ++out->filled;
         out->vacant = out->nominal - out->filled;
         for (const auto& spec : a2_positions) {
             switch (spec.group) {
@@ -110,12 +123,14 @@ uint32_t f04_a2_person(F04Session* session, U identity, F04Ref* out) {
 }
 
 uint32_t f04_a2_guinan_agenda(F04Session* session, U revision, U start, U end) {
-    return call(session, [&] {
+    return call(session, [&]() -> uint32_t {
         const auto& current = session->c->world;
         need(a2_world(current), F04_SCOPE);
         need(revision == current.revision(), F04_STALE);
         need(a2_daily_agenda(start, end));
         const U person = a2_identity(current, F04_A2_GUINAN_ID);
+        if (a2_current(current))
+            return f04_a2_civil_agenda(session, {session->scope,person}, revision, start, end);
         if (val(current, person, AGENDA_START) == start && val(current, person, AGENDA_END) == end)
             return F04_OK;
         auto candidate = std::make_unique<Campaign>(*session->c);
@@ -134,8 +149,6 @@ uint32_t f04_a2_ten_forward(F04Session* session, F04A2TenForward* out) {
         const auto& world = session->c->world;
         need(a2_world(world), F04_SCOPE);
         out->resident = a2_identity(world, F04_A2_GUINAN_ID);
-        // AG-02 supplies no approved Ten Forward posting. Do not select
-        // arbitrary enlisted personnel or open a second civilian position.
         return F04_OK;
     });
 }
@@ -146,19 +159,18 @@ uint32_t f04_a2_watch(F04Session* session, U tick, F04A2Watch* out) {
     return call(session, [&] {
         need(a2_world(session->c->world), F04_SCOPE);
         need(tick <= FOREVER - a2_watch);
-        const U civil_day = tick / a2_day;
-        const U civil_window = (tick % a2_day) / a2_watch;
-        const U operational_day_mod = (civil_day + (civil_window ? 0 : 5)) % 6;
-        const U phase = (civil_window + 2) % 3;
         out->start = tick - tick % a2_watch;
         out->end = out->start + a2_watch;
-        out->team = static_cast<uint32_t>(1 + (phase + 6 - operational_day_mod) % 6);
+        out->team = a2_team(tick);
         for (const auto& position : a2_positions) {
             if (position.team != out->team) continue;
             ++out->nominal_stations;
             if (position.critical) ++out->protected_stations;
         }
         out->protected_gaps = out->protected_stations;
+        if (a2_current(session->c->world)) a2_watch_coverage(session->c->world, tick, *out);
         return F04_OK;
     });
 }
+
+#include "f04_a2_operations_api.inc"

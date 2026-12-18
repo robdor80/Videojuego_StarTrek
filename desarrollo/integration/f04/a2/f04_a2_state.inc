@@ -11,11 +11,37 @@ struct A2Position {
 
 constexpr U a2_nominal = std::size(a2_positions);
 constexpr Field a2_person_id = static_cast<Field>(192);
+constexpr Field a2_transient_kind = static_cast<Field>(196);
+constexpr Field a2_intake = static_cast<Field>(197);
+constexpr Field a2_release = static_cast<Field>(198);
 constexpr U a2_day = 86400;
 constexpr U a2_watch = 28800;
 
 bool a2_world(const WorldState& world) {
-    return val(world, 1, TEMPLATE) == F04_A2_PROFILE;
+    return val(world, 1, TEMPLATE) == F04_A2_PROFILE_CURRENT ||
+           val(world, 1, TEMPLATE) == F04_A2_PROFILE;
+}
+
+bool a2_current(const WorldState& world) {
+    return val(world, 1, TEMPLATE) == F04_A2_PROFILE_CURRENT;
+}
+
+constexpr U a2_civil_count = 20;
+constexpr U a2_civil_base = 0x413243495600;
+
+U a2_civil_identity(U index) {
+    return index == 0 ? F04_A2_GUINAN_ID : a2_civil_base + index;
+}
+
+bool a2_reserved_civil(U identity) {
+    return identity == F04_A2_GUINAN_ID ||
+           (identity > a2_civil_base && identity < a2_civil_base + a2_civil_count);
+}
+
+uint32_t a2_team(U tick) {
+    const U window = (tick % a2_day) / a2_watch;
+    const U operational_day = (tick / a2_day + (window ? 0 : 5)) % 6;
+    return static_cast<uint32_t>(1 + ((window + 2) % 3 + 6 - operational_day) % 6);
 }
 
 bool a2_daily_agenda(U start, U end) {
@@ -37,12 +63,12 @@ void a2_initialize(Campaign& campaign, const ContentCatalog& catalog, const F04A
     need(!config.crew_count || config.crew_identity_ids);
     need(config.crew_count <= a2_nominal && config.temporary_passengers < 8192 &&
          config.maximum <= 8192, F04_CAPACITY);
-    const U count = 1 + config.crew_count + config.temporary_passengers;
+    const U count = a2_civil_count + config.crew_count + config.temporary_passengers;
     need(count <= 8192 && (!config.maximum || count <= config.maximum), F04_CAPACITY);
     std::set<U> identities{F04_A2_GUINAN_ID};
     for (U index = 0; index < config.crew_count; ++index) {
         const U identity = config.crew_identity_ids[index];
-        need(identity && identity <= FOREVER && identities.insert(identity).second, F04_SCOPE);
+        need(identity && identity <= FOREVER && !a2_reserved_civil(identity) && identities.insert(identity).second, F04_SCOPE);
     }
 
     campaign.random = RandomStreams{config.seed};
@@ -52,10 +78,10 @@ void a2_initialize(Campaign& campaign, const ContentCatalog& catalog, const F04A
     set(campaign, 1, ALERT, 1);
     set(campaign, 1, SHIP_ID, F04_A2_SHIP_ID);
     set(campaign, 1, NOMINAL_CREW, a2_nominal);
-    set(campaign, 1, NOMINAL_RESIDENTS, 1);
+    set(campaign, 1, NOMINAL_RESIDENTS, a2_civil_count);
     set(campaign, 1, MAXIMUM, config.maximum);
     set(campaign, 1, INITIAL, count);
-    set(campaign, 1, TEMPLATE, F04_A2_PROFILE);
+    set(campaign, 1, TEMPLATE, F04_A2_PROFILE_CURRENT);
     set(campaign, 1, EQUIPMENT, 0);
     set(campaign, 1, SEEDED, 1);
     set(campaign, 1, ALPHA_START, 0);
@@ -70,18 +96,20 @@ void a2_initialize(Campaign& campaign, const ContentCatalog& catalog, const F04A
         const U person = index + 3;
         const bool crew = index < config.crew_count;
         const bool guinan = index == config.crew_count;
+        const U civilian_boundary = config.crew_count + config.temporary_passengers;
+        const bool civil = guinan || index > civilian_boundary;
         need(campaign.world.bind_definition(EntityId{person}, catalog, person_type) ==
              DefinitionBindingChange::applied, F04_INTERNAL);
         link(campaign, person, SHIP, 1);
         set(campaign, person, MEMBER, 1);
-        set(campaign, person, CATEGORY, crew ? 1 : guinan ? 2 : 3);
+        set(campaign, person, CATEGORY, crew ? 1 : civil ? 2 : 3);
         set(campaign, person, RANK, 0);
         set(campaign, person, DEPT, 0);
         set(campaign, person, QUAL, 0);
         set(campaign, person, UNTIL, 0);
         if (crew) set(campaign, person, a2_person_id, config.crew_identity_ids[index]);
-        if (guinan) {
-            set(campaign, person, a2_person_id, F04_A2_GUINAN_ID);
+        if (civil) {
+            set(campaign, person, a2_person_id, a2_civil_identity(guinan ? 0 : index - civilian_boundary));
             set(campaign, person, AGENDA_START, 0);
             set(campaign, person, AGENDA_END, 0);
         }
@@ -113,38 +141,61 @@ void a2_initialize(Campaign& campaign, const ContentCatalog& catalog, const F04A
     }
 }
 
-bool a2_schema(const WorldState& world) {
+#include "f04_a2_operations_state.inc"
+
+bool a2_schema(const WorldState& world, U now) {
+    const bool current = a2_current(world);
+    const U civil_count = current ? a2_civil_count : 1;
     if (val(world, 1, SCHEMA) != 3 || !type(world, 1, "class_galaxy") ||
         val(world, 1, SHIP_ID) != F04_A2_SHIP_ID || val(world, 1, NOMINAL_CREW) != a2_nominal ||
-        val(world, 1, NOMINAL_RESIDENTS) != 1 || val(world, 1, PATTERN) != 3 ||
+        val(world, 1, NOMINAL_RESIDENTS) != civil_count || val(world, 1, PATTERN) != 3 ||
         val(world, 1, SEEDED) != 1 || val(world, 1, EQUIPMENT) ||
         val(world, 1, ALPHA_START) || val(world, 1, ALPHA_END)) return false;
 
     std::set<U> people;
-    U resident = 0;
-    for (U person : all(world, "person")) {
+    std::set<U> residents;
+    const auto persons = all(world,"person");
+    U next_rotator = 1;
+    for (U person : persons) {
         const U category = val(world, person, CATEGORY);
         const U identity = val(world, person, a2_person_id);
-        if (!member(world, person) || world.container_of(EntityId{person}).container != EntityId{1} ||
+        const bool aboard = member(world, person);
+        const U contained = world.container_of(EntityId{person}).container.value();
+        const U transient = val(world, person, a2_transient_kind);
+        const bool recorded = has(world,person,a2_transient_kind) || has(world,person,a2_intake);
+        const bool released = has(world,person,a2_release);
+        const bool commissioned = bool(world.population_origin(EntityId{person}));
+        if (((recorded || released) && (!current || category != 3)) ||
             val(world, person, RANK) || val(world, person, DEPT) ||
             val(world, person, QUAL) || val(world, person, UNTIL)) return false;
         if (category == 3) {
-            if (has(world, person, a2_person_id)) return false;
-        } else if (!identity || !people.insert(identity).second) {
+            if (has(world, person, a2_person_id) || ref(world,person,SHIP)!=1 ||
+                (aboard ? contained!=1 : contained!=0) ||
+                (aboard == released) || (released && !val(world,person,a2_release)) ||
+                (recorded && (!transient || transient>F04_A2_IN_CUSTODY ||
+                              !val(world,person,a2_intake))) ||
+                (current && commissioned == recorded)) return false;
+        } else if (!aboard || contained!=1 || !identity || !people.insert(identity).second ||
+                   !world.population_origin(EntityId{person})) {
             return false;
         }
         if (category == 2) {
-            if (resident || identity != F04_A2_GUINAN_ID ||
+            if (!(current ? a2_reserved_civil(identity) : identity == F04_A2_GUINAN_ID) ||
                 !has(world, person, AGENDA_START) || !has(world, person, AGENDA_END) ||
                 !a2_daily_agenda(val(world, person, AGENDA_START), val(world, person, AGENDA_END))) return false;
-            resident = person;
-        } else if (identity == F04_A2_GUINAN_ID || has(world, person, AGENDA_START) ||
+            if (identity != F04_A2_GUINAN_ID &&
+                (identity != a2_civil_identity(next_rotator++) ||
+                 (identity != a2_civil_identity(1) &&
+                  (val(world,person,AGENDA_START) || val(world,person,AGENDA_END))))) return false;
+            residents.insert(identity);
+        } else if ((current ? a2_reserved_civil(identity) : identity == F04_A2_GUINAN_ID) ||
+                   has(world, person, AGENDA_START) ||
                    has(world, person, AGENDA_END)) {
             return false;
         }
     }
-    if (!resident || people.size() > a2_nominal + 1 ||
-        all(world, "person").size() != val(world, 1, INITIAL)) return false;
+    if (residents.size() != civil_count || people.size() > a2_nominal + civil_count ||
+        (!current && persons.size() != val(world, 1, INITIAL))) return false;
 
     // Nominal posts carry no effective authority, appointment or duty.
     for (const char* kind : {"appointment", "activity", "delegation", "mandate", "order", "function", "task"})
@@ -168,7 +219,7 @@ bool a2_schema(const WorldState& world) {
         if (departments.try_emplace(spec.department, department).first->second != department ||
             sections.try_emplace(spec.section, section).first->second != section) return false;
     }
-    return true;
+    return !current || a2_operations_schema(world, now);
 }
 
 U a2_critical_stations() {

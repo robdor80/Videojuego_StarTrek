@@ -271,12 +271,12 @@ bool FF04EnterpriseDA2::RunTest(const FString&){
  F04PopulationStats Population{};
  TestTrue(TEXT("ABI1 population statistics"),L.Host->Population(Population));
  TestEqual(TEXT("AG-02 nominal positions"),Population.nominal_crew,uint64(1282));
- TestEqual(TEXT("One civil resident"),Population.residents,uint64(1));
+ TestEqual(TEXT("20 civil professionals"),Population.residents,uint64(20));
  TestEqual(TEXT("Temporary passengers"),Population.passengers,uint64(2));
  TArray<F04Resident> Residents;
  if(!TestTrue(TEXT("ABI1 resident paging"),L.Host->Residents(Residents)) ||
-    !TestEqual(TEXT("One resident in page"),Residents.Num(),1))return false;
- TestEqual(TEXT("Guinan is the only resident"),Residents[0].residence,uint64(F04_A2_GUINAN_ID));
+    !TestEqual(TEXT("Professionals in resident pages"),Residents.Num(),20))return false;
+ TestEqual(TEXT("Guinan retains her existing identity"),Residents[0].residence,uint64(F04_A2_GUINAN_ID));
  TArray<F04Position> Positions;
  TestTrue(TEXT("ABI1 position paging"),L.Host->Positions(Positions));
  TestEqual(TEXT("Positions outside the civil page"),Positions.Num(),1282);

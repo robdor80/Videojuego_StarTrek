@@ -6,6 +6,11 @@ include(attach.cmake)
 f04_attach_a2(TrekF04Bridge "${CMAKE_CURRENT_SOURCE_DIR}/../src/f04_bridge.cpp"
               "${CMAKE_CURRENT_BINARY_DIR}/generated/f04_bridge_a2.cpp")
 
+option(F04_A2_ENABLE_FIXTURES "Build isolated A2 military logic fixtures" OFF)
+if(F04_A2_ENABLE_FIXTURES)
+  target_compile_definitions(TrekF04Bridge PUBLIC F04_A2_ENABLE_FIXTURES)
+endif()
+
 add_executable(f04_a2_tests tests/f04_a2_tests.cpp)
 target_link_libraries(f04_a2_tests PRIVATE TrekF04Bridge CoreRPG::CoreRPG)
 target_compile_features(f04_a2_tests PRIVATE cxx_std_20)

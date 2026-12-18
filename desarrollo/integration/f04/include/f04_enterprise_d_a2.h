@@ -10,6 +10,7 @@ enum {
     F04_A2_OPERATIONAL = 1,
     F04_A2_UNDER_CONSTRUCTION = 2,
     F04_A2_PROFILE = 6,
+    F04_A2_PROFILE_CURRENT = 7,
     F04_A2_ORDINARY = 1,
     F04_A2_DEFIANT_EMBARKABLE = 2,
     F04_A2_DEFIANT_CONTROL = 3,
@@ -52,8 +53,8 @@ typedef struct {
     uint64_t resident, fleet_positions_assigned;
 } F04A2TenForward;
 
-/* Logical civil responsibility. Staffing requires existing AG-02 positions
- * with a verified posting. The result carries no activation or physical status. */
+/* ABI projection of Guinan and any verified Fleet postings. Civil staffing
+ * uses the additive operations interface. */
 F04_API uint32_t f04_a2_ten_forward(F04Session*, F04A2TenForward*);
 
 typedef struct {
