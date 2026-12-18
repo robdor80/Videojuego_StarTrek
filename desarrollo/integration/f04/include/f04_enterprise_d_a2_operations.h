@@ -100,9 +100,15 @@ typedef struct {
     uint32_t rank, division, authority, reserved;
 } F04A2FixturePosting;
 
+typedef struct {
+    F04Ref issuer, ops, technical_relief;
+    uint64_t revision, start, end, ops_arrived, technical_arrived, evidence;
+} F04A2FixtureCommandRelay;
+
 F04_API uint32_t f04_a2_fixture_post(F04Session*, const F04A2FixturePosting*);
 F04_API uint32_t f04_a2_fixture_revoke(F04Session*, F04Ref, uint64_t revision, uint64_t evidence);
 F04_API uint32_t f04_a2_fixture_relief(F04Session*, const F04A2Relief*);
+F04_API uint32_t f04_a2_fixture_command_relay(F04Session*, const F04A2FixtureCommandRelay*);
 F04_API uint32_t f04_a2_fixture_critical(F04Session*, F04Ref, uint64_t revision,
                                         uint64_t start, uint64_t end, uint32_t mask, uint64_t evidence);
 #endif

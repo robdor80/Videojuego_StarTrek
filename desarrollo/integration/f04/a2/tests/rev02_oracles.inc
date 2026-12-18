@@ -337,6 +337,33 @@ void bridge_reliefs() {
     check(view.gap_mask==0 && view.commander==people[0].id &&
           stats(a).commander==people[0].id,"all eight mapped, one active commander");
     for (size_t i=0;i<8;++i) check(view.occupants[i]==people[i].id,"station mapping");
+    {
+        auto relay_session=legacy();
+        const auto snapshot=save(a);
+        auto* relay=relay_session.get();
+        check(f04_load(relay,snapshot.data(),snapshot.size())==F04_OK,"restore relay roster");
+        F04A2FixtureCommandRelay command{scoped(relay,people[8].id),scoped(relay,people[1].id),
+            scoped(relay,people[10].id),stats(relay).revision,start,start+4,start,start,8101};
+        check(f04_a2_fixture_command_relay(relay,&command)==F04_OVERLAP && save(relay)==snapshot,
+              "occupied command prevents simultaneous relay");
+        hold(relay,scoped(relay,people[0].id),start,start+4,8102,F04_A2_ABSENT);
+        command.revision=stats(relay).revision;
+        command.technical_relief=scoped(relay,people[9].id);
+        const auto before=save(relay);
+        check(f04_a2_fixture_command_relay(relay,&command)==F04_QUALIFICATION && save(relay)==before,
+              "no partial handoff with an unqualified OPS reserve");
+        command.technical_relief=scoped(relay,people[10].id);
+        check(f04_a2_fixture_command_relay(relay,&command)==F04_OK,"coordinated temporary command order");
+        const auto temporary=bridge(relay,start);
+        check(temporary.commander==people[1].id && temporary.occupants[1]==people[10].id &&
+              temporary.gap_mask==0,"OPS assumes command and technical coverage keeps four posts protected");
+        const auto persisted=save(relay);
+        check(f04_load(relay,persisted.data(),persisted.size())==F04_OK &&
+              bridge(relay,start).commander==people[1].id,"coordinated relay is persistent");
+        tick(relay,start+4);
+        check(bridge(relay,start+4).commander==people[0].id &&
+              bridge(relay,start+4).occupants[1]==people[1].id,"command returns at the effective handoff");
+    }
     hold(a,people[0],start,start+10,1001,F04_A2_ABSENT);
     hold(a,people[1],start,end,1002,F04_A2_MEDICAL_HOLD);
     hold(a,people[2],start,max_time,1003,F04_A2_MEDICAL_HOLD);
@@ -377,6 +404,6 @@ void bridge_reliefs() {
     tick(a,6*day+start);
     check(!bridge(a,6*day+start).occupants[2] && bridge(a,6*day+start).restricted_mask==4,
           "long medical leave reappears only on the next nominal watch");
-    std::cout << "T07 fixture eight stations; command/OPS separation, revocation, agenda, critical gaps, persistence\n";
+    std::cout << "T07 fixture eight stations; coordinated OPS/command relay, revocation, agenda, critical gaps, persistence\n";
 }
 #endif

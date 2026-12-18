@@ -354,4 +354,40 @@ uint32_t f04_a2_fixture_critical(F04Session* session,F04Ref handle,U revision,U 
         return F04_OK;
     });
 }
+
+uint32_t f04_a2_fixture_command_relay(F04Session* session,const F04A2FixtureCommandRelay* input) {
+    if (!input) return F04_ARGUMENT;
+    return call(session,[&] {
+        const auto& world=a2_edit(session,input->revision);
+        const U issuer=a2_scoped_person(session,input->issuer), ops=a2_scoped_person(session,input->ops),
+                technical=a2_scoped_person(session,input->technical_relief);
+        const U start=input->start, end=input->end, now=session->c->time.now();
+        a2_new_window(session,start,end,input->evidence);
+        need(start/a2_watch==(end-1)/a2_watch && input->ops_arrived<=now &&
+             input->technical_arrived<=now);
+        need(a2_can_order(world,issuer,F04_A2_FIXTURE_BRIDGE_ORDERS,start,end),F04_DENIED);
+        need(a2_relay_qualified(world,ops,technical,start),F04_QUALIFICATION);
+        need(a2_fitness(world,a2_posting(world,ops),start,end) &&
+             a2_fitness(world,a2_posting(world,technical),start,end) &&
+             !a2_is_deployed(world,technical,start) && !a2_is_deployed(world,technical,end-1),
+             F04_UNAVAILABLE);
+        const auto bridge=a2_bridge_at(world,start);
+        need(!bridge.occupants[0] && bridge.occupants[1]==ops,F04_OVERLAP);
+        const auto* donor=std::find(std::begin(bridge.occupants),std::end(bridge.occupants),technical);
+        if (donor!=std::end(bridge.occupants)) {
+            const U station=donor-bridge.occupants;
+            need(!(bridge.protected_mask&(1U<<station)),F04_SAFETY);
+            for (U id : all(world,"a2_critical"))
+                if ((val(world,id,VALUE)&(1U<<station)) &&
+                    overlaps(start,end,val(world,id,START),val(world,id,END))) throw Denial{F04_SAFETY};
+        }
+        auto candidate=std::make_unique<Campaign>(*session->c);
+        const U id=a2_record(session,*candidate,"a2_command_relay",start,end,input->evidence,ops,issuer);
+        link(*candidate,id,TARGET,technical);
+        set(*candidate,id,a2_arrived,input->ops_arrived);
+        set(*candidate,id,a2_secondary_arrival,input->technical_arrived);
+        a2_commit(session,std::move(candidate),F04_OVERLAP);
+        return F04_OK;
+    });
+}
 #endif

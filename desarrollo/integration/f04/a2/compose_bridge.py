@@ -33,6 +33,9 @@ def patch(source: Path) -> str:
 
     before(' for(const char* t:class_ids)', ''' for(const char* t:{"a2_absence","a2_civil_relief","a2_military_fixture","a2_route","a2_bridge_relief","a2_critical"})
   defs.emplace_back(ResourceDefinition{*DefinitionId::parse(std::string("trek.f04:")+t),*ResourceKind::parse("structural")});
+#ifdef F04_A2_ENABLE_FIXTURES
+ defs.emplace_back(ResourceDefinition{*DefinitionId::parse("trek.f04:a2_command_relay"),*ResourceKind::parse("structural")});
+#endif
 ''')
     before('  else if(type(w,id,"function") && org)', '''  else if(a2_current(w) && a2_operation_shape(w,id,allowed,required,ar,rr)) {}
 ''')

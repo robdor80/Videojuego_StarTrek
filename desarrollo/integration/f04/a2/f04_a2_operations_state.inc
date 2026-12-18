@@ -6,6 +6,7 @@ constexpr Field a2_division = static_cast<Field>(195);
 
 constexpr Field a2_clear_at = static_cast<Field>(199);
 constexpr Field a2_clear_evidence = static_cast<Field>(200);
+constexpr Field a2_secondary_arrival = static_cast<Field>(201);
 
 bool a2_operation_shape(const WorldState& w, U id, std::set<U>& fields,
                         std::set<U>& required, std::set<U>& refs, std::set<U>& needed) {
@@ -27,6 +28,9 @@ bool a2_operation_shape(const WorldState& w, U id, std::set<U>& fields,
         fields = {START,END,STATE,CAUSE,VALUE,a2_arrived}; refs = {SHIP,PERSON,ISSUER};
     } else if (type(w,id,"a2_critical")) {
         fields = {START,END,STATE,CAUSE,VALUE}; refs = {SHIP,ISSUER};
+    } else if (type(w,id,"a2_command_relay")) {
+        fields = {START,END,STATE,CAUSE,a2_arrived,a2_secondary_arrival};
+        refs = {SHIP,PERSON,ISSUER,TARGET};
 #endif
     } else {
         return false;

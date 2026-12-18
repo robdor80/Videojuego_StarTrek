@@ -102,12 +102,12 @@ La política ratificada determina el mínimo, la división donde procede y las c
 
 | Puesto | Requisito y procedencia | Regla y deuda de producto |
 |---|---|---|
-| 01 MANDO | `command_qualified` definido en `mundo/lore/federation/starfleet/qualifications/command_qualification.json`. Alias STL `F04_A2_C_COMMAND` con alcance equivalente. | Teniente comandante; designación efectiva aparte de la credencial. Sin asociación productiva de credenciales o nombramientos A2. |
-| 02 OPS | `F04_A2_C_OPS` nuevo. Mando temporal por `command_qualified` para el titular ordinario. | Teniente para titular. La habilitación técnica y el relevo de consola por sí solos no confieren mando. |
+| 01 MANDO | `command_qualified` definido en `mundo/lore/federation/starfleet/qualifications/command_qualification.json`. Alias STL `F04_A2_C_COMMAND` con alcance equivalente. | Teniente comandante con designación efectiva independiente de la credencial. Sin asociación productiva de credenciales o nombramientos A2. |
+| 02 OPS | `F04_A2_C_OPS` nuevo. Mando temporal por `command_qualified` para el titular ordinario. | Teniente para titular. La habilitación técnica de consola tiene alcance propio. La fixture comprueba la designación temporal de un titular OPS y el relevo de la consola en una sola operación. |
 | 03 CONN | `F04_Q_HELM` existente más `F04_A2_C_NAVIGATION`, navegación como evidencia específica. | Alférez de Mando. El rango por sí solo no habilita. |
 | 04 TÁCTICA | `F04_Q_TACTICAL` y `F04_Q_INTERIOR_SECURITY` existentes. | Teniente de Operaciones. Ambas competencias y el nombramiento son necesarios. |
 | 05 COMUNICACIONES | `F04_Q_COMMUNICATIONS` existente. | Alférez de Operaciones. Su criticidad puede elevarse por contexto. |
-| 06 SENSORES | `F04_A2_C_SENSORS` nuevo. `F04_SENSORS` identifica un dominio/departamento; la competencia DEF se limita a su propia adscripción. | Alférez de Ciencias. El nombre del departamento no acredita competencia profesional. |
+| 06 SENSORES | `F04_A2_C_SENSORS` nuevo. `F04_SENSORS` identifica un dominio/departamento. La competencia DEF se limita a su propia adscripción. | Alférez de Ciencias. El nombre del departamento no acredita competencia profesional. |
 | 07 CIENCIA | `F04_A2_C_SCIENCE`, `F04_A2_C_SCIENCE_EXPERIENCE`, `F04_A2_C_F11_SCIENCE_REVIEW` nuevos. | Teniente de Ciencias. Competencia, experiencia y evaluación F11 real requeridas en producto. |
 | 08 INGENIERÍA DE PUENTE | `F04_A2_C_ENGINEERING`, `F04_A2_C_ENGINEERING_EXPERIENCE`, `F04_A2_C_F11_ENGINEERING_REVIEW` nuevos. Las competencias F04 de propulsión y energía son parciales respecto al puesto. | Teniente de Operaciones con especialidad Ingeniería. Competencia, experiencia y evaluación F11 real requeridas en producto. |
 
@@ -116,6 +116,6 @@ La política ratificada determina el mínimo, la división donde procede y las c
 | Origen | Entrada comprobada | Estado |
 |---|---|---|
 | Navegación HOST | Bajor, Trill y destinos del catálogo operativo. | Rutas productivas de navegación. |
-| Defiant e Infantería | Enterprise de origen, sala de control, Defiant embarcada y desplegada, destino de misión INF. | Identificadores de fixture en `f04_enterprise_d_a2_operations.h`; sin adscripción espacial definitiva. |
-| Separación y reunión | Módulo aislado y manifiesto explícito de fixture, origen Enterprise. | Evidencia lógica aislada; falta contrato de módulos y destinos productivos. |
+| Defiant e Infantería | Enterprise de origen, sala de control, Defiant embarcada y desplegada, destino de misión INF. | Identificadores de fixture en `f04_enterprise_d_a2_operations.h`. La adscripción espacial definitiva sigue pendiente. |
+| Separación y reunión | Módulo aislado y manifiesto explícito de fixture, origen Enterprise. | Evidencia lógica aislada. Falta el contrato de módulos y destinos productivos. |
 | Contratos recolectores | `collect_persistence_audit.py`, `test_f04_f05_f06_cross_phase.py`. | Herramientas de referencia. La composición nativa se mide por separado. |

@@ -65,6 +65,19 @@ bool a2_can_order(const WorldState& w,U person,U kind,U start,U end) {
            (val(w,p,a2_authority) & kind);
 }
 
+bool a2_relay_qualified(const WorldState& w,U ops,U technical,U start) {
+    if (ops==technical || !type(w,technical,"person")) return false;
+    const U ops_post=a2_posting(w,ops), technical_post=a2_posting(w,technical);
+    const auto* ops_slot=a2_slot_spec(w,ref(w,ops_post,SLOT));
+    const auto* technical_slot=a2_slot_spec(w,ref(w,technical_post,SLOT));
+    const U team=a2_team(start);
+    return ops_slot && ops_slot->team==team && a2_station(*ops_slot)==1 &&
+           a2_bridge_qualified(w,ops_post,1,false) &&
+           a2_bridge_qualified(w,technical_post,1,true) &&
+           (!technical_slot || !technical_slot->team ||
+            (technical_slot->team==team && a2_station(*technical_slot)>=4));
+}
+
 constexpr std::array<U,9> a2_route_mask{0,1,2,3,1,2,3,4,4};
 constexpr std::array<U,9> a2_route_target{
     0,F04_A2_DEFIANT_MISSION,F04_A2_INFANTRY_MISSION,F04_A2_DEFIANT_MISSION,
@@ -138,6 +151,20 @@ void a2_fixture_bridge_at(const WorldState& w,U tick,F04A2BridgeCoverage& view) 
                 std::end(view.occupants)) continue;
         view.occupants[station] = person;
     }
+    for (U record : all(w,"a2_command_relay")) {
+        if (!window(w,record,tick) || view.occupants[0]) continue;
+        const U ops=ref(w,record,PERSON), technical=ref(w,record,TARGET);
+        if (view.occupants[1]!=ops || !a2_fitness(w,a2_posting(w,technical),tick,tick+1) ||
+            a2_is_deployed(w,technical,tick)) continue;
+        auto* donor=std::find(std::begin(view.occupants),std::end(view.occupants),technical);
+        if (donor!=std::end(view.occupants)) {
+            const U station=donor-view.occupants;
+            if (view.protected_mask&(1U<<station)) continue;
+            *donor=0;
+        }
+        view.occupants[0]=ops;
+        view.occupants[1]=technical;
+    }
     for (U i=0;i<8;++i) if (view.occupants[i]) view.gap_mask &= ~(1U<<i);
     view.commander = view.occupants[0];
 }
@@ -207,6 +234,16 @@ bool a2_fixture_schema(const WorldState& w,U now) {
             !(val(w,issuer,a2_authority)&F04_A2_FIXTURE_BRIDGE_ORDERS)) return false;
         assignments[person].emplace_back(start,end);
         assignments[FOREVER-station].emplace_back(start,end);
+    }
+    for (U id : all(w,"a2_command_relay")) {
+        const U start=val(w,id,START), end=val(w,id,END), ops=ref(w,id,PERSON),
+                technical=ref(w,id,TARGET), issuer=a2_posting(w,ref(w,id,ISSUER));
+        if (val(w,id,STATE)!=ACTIVE || !val(w,id,CAUSE) || val(w,id,a2_arrived)>start ||
+            val(w,id,a2_secondary_arrival)>start || start/a2_watch!=(end-1)/a2_watch ||
+            !a2_relay_qualified(w,ops,technical,start) || !a2_bridge_qualified(w,issuer,0,false) ||
+            !(val(w,issuer,a2_authority)&F04_A2_FIXTURE_BRIDGE_ORDERS)) return false;
+        for (U participant : {ops,technical,FOREVER,FOREVER-1})
+            assignments[participant].emplace_back(start,end);
     }
     for (auto& [key,intervals] : assignments) {
         std::sort(intervals.begin(),intervals.end());
