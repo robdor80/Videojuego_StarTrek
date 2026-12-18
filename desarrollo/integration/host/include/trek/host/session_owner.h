@@ -55,6 +55,13 @@ private:
     std::uint64_t value_ = 0;
 };
 
+struct EnterpriseDA2Commissioning {
+    std::string instance_id;
+    std::string configuration_id;
+    std::uint32_t operational_state = 0;
+    std::vector<std::uint64_t> crew_identity_ids;
+};
+
 struct PopulationConfig {
     std::string class_id;
     std::uint64_t ship_identity = 0;
@@ -63,6 +70,7 @@ struct PopulationConfig {
     std::uint64_t residents = 0;
     std::uint64_t passengers = 0;
     std::uint64_t maximum = 0;
+    std::optional<EnterpriseDA2Commissioning> enterprise_d_a2;
 };
 
 struct Result {

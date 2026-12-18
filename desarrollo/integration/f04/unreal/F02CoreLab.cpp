@@ -8,6 +8,12 @@
 #include "Misc/Paths.h"
 namespace { void* H2=nullptr;void* H3=nullptr;void* H4=nullptr;bool R2=false,R3=false,R4=false; }
 bool F02BridgeReady(){return R2;}bool F03BridgeReady(){return R3;}bool F04BridgeReady(){return R4;}
+uint32 F04CreateEnterpriseDA2(const F04A2Config& Config,F04Session** Out){
+ if(!R4 || !H4)return F04_REVIEW;
+ const auto Create=reinterpret_cast<decltype(&f04_a2_create)>(
+  FPlatformProcess::GetDllExport(H4,TEXT("f04_a2_create")));
+ return Create ? Create(F04_A2_ABI,&Config,Out) : F04_REVIEW;
+}
 class FF02CoreLabModule:public FDefaultGameModuleImpl {
  virtual void StartupModule()override{
   auto Load=[](const TCHAR* Name){return FPlatformProcess::GetDllHandle(*FPaths::Combine(FPaths::ProjectDir(),TEXT("Binaries/Win64"),Name));};

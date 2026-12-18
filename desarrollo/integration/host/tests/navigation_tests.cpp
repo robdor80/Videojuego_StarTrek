@@ -1,6 +1,10 @@
 #include "test_support.h"
 #include "f04_host_navigation.h"
+#include "f04_enterprise_d_a2.h"
 #include "gateway_test_access.h"
+#ifdef TREK_HOST_A2_TEST_F11_READS
+#include "institutional_queries.h"
+#endif
 #include "navigation/route_solver.h"
 #include "player_bootstrap.h"
 #include "slot_store.h"
@@ -314,6 +318,55 @@ void run(std::string name, Fixture& f) {
         const auto route = f.proposal("trill");
         require(route.revision.tick == view.revision.tick && f.view().location->id == view.location->id &&
                 f.view().revision == view.revision && f.bytes() == before, "Proposal moved ship or advanced time");
+#ifdef TREK_HOST_A2
+    } else if (name == "a2") {
+        PopulationConfig config{};
+        config.seed = 404;
+        config.enterprise_d_a2 = EnterpriseDA2Commissioning{
+            F04_A2_INSTANCE_ID, F04_A2_CONFIGURATION_ID, F04_A2_UNDER_CONSTRUCTION, {51001, 51002}
+        };
+        expect(f.owner.open_naval(config, chart()).get(), Error::DOMAIN_REJECTED);
+        config.enterprise_d_a2->operational_state = F04_A2_OPERATIONAL;
+        auto invalid_nav = chart();
+        invalid_nav.observers[0].crew_ordinal = 2;
+        expect(f.owner.open_naval(config, std::move(invalid_nav)).get(), Error::INVALID_ARGUMENT);
+        auto opened = f.owner.open_naval(config, chart()).get();
+        expect(opened, Error::OK);
+        f.generation = opened.generation;
+        f.visit([&](F04Session* session) {
+            F04A2Population population{};
+            F04PopulationStats abi1{};
+            F04Ref crew{};
+            require(f04_a2_population(session, &population) == F04_OK && population.nominal == 1282 &&
+                    population.profile == F04_A2_PROFILE_CURRENT && population.crew_aboard == 2 &&
+                    population.vacant == 1282 && f04_population_stats(session, &abi1) == F04_OK &&
+                    abi1.nominal_residents == 20 && abi1.residents == 20, "A2 native population");
+            require(f04_a2_person(session, 51001, &crew) == F04_OK, "A2 explicit crew identity");
+            f.person = crew.id;
+        });
+        require(f.owner.query_navigation(f.generation).get().error == Error::PRINCIPAL_UNBOUND,
+                "A2 creation cannot bypass the player boundary");
+        const auto selected = PlayerBootstrap::prepare(f.owner, f.generation, f.person).get();
+        require(selected.error == Error::OK && selected.selection, "A2 player selection");
+        require(PlayerBootstrap::bind(f.owner, f.generation, *selected.selection, selected.revision)
+                    .get().error == Error::OK, "A2 authenticated binding");
+        require(f.view().location->id == "bajor" && f.proposal("trill").reference, "A2 native navigation");
+#ifdef TREK_HOST_A2_TEST_F11_READS
+        const auto career = detail::InstitutionalQueries::career(f.owner, f.generation, 1).get();
+        require(career.error == Error::DOMAIN_REJECTED && !career.view,
+                "A2 roster admission is not F11 military commission");
+#endif
+        const auto slot = f.save();
+        f.restore(slot);
+        require(f.view().location->id == "bajor", "A2 location survives HOST snapshot/recovery");
+        f.visit([&](F04Session* session) {
+            F04A2Population population{};
+            F04Ref crew{};
+            require(f04_a2_population(session, &population) == F04_OK && population.nominal == 1282 &&
+                    f04_a2_person(session, 51001, &crew) == F04_OK && crew.id == f.person,
+                    "A2 profile and crew survive HOST snapshot/recovery");
+        });
+#endif
     } else throw std::runtime_error("Unknown CN2 case");
 }
 }

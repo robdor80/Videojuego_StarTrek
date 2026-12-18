@@ -1283,7 +1283,8 @@ std::future<Result> SessionOwner::open_naval(PopulationConfig config, NavalBoots
     if (impl_->state != State::CLOSED) {
         return ready(Error::BUSY_STATE);
     }
-    if (config.class_id.empty() || config.class_id.find('\0') != std::string::npos) {
+    if ((!config.enterprise_d_a2 && config.class_id.empty()) ||
+        config.class_id.find('\0') != std::string::npos) {
         return ready(Error::INVALID_ARGUMENT);
     }
     impl_->biography_activation.reset();
