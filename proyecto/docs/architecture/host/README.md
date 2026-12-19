@@ -8,7 +8,7 @@ Fecha de creación: 2026-11-11. **Estado revisado: 2026-11-23**. **M1 CERTIFICAD
 
 HOST coordina una campaña local entre Unreal Engine 5, F04/F05/F11 y CoreRPG, que conserva la autoridad sobre el universo. **El hito mínimo M1 está CERTIFICADO CON LIMITACIÓN**, no el HOST integral. H00–H05 están fusionadas en sus respectivos alcances; H06 C-01…C-05 se han cerrado para la integración mínima UE 5.8.4. La presentación Slate a **2560×1600 en modo ventana presenta un defecto de escalado/centrado y NO está certificada**; a esa resolución el menú y «Continuar» fueron aceptados tras Alt+Intro a pantalla completa. Se conserva el límite en el [acta M1](H06_IA03C05_ACTA_CERTIFICACION_M1_2026-11-23.md). Las capacidades institucionales F11 y las fases H07–H13 siguen fuera de este certificado.
 
-> **Nota de vigencia:** el [Plan Maestro v1.2](PLAN_MAESTRO_HOST_v1.2_2026-11-11.md) y muchas actas describen el estado histórico **en su fecha**. No deben utilizarse como estado actual de ramas, PR o módulos. Consultar también la [auditoría H00–H13 del 20/11, PR Draft #183](https://github.com/robdor80/Videojuego_StarTrek/pull/183) en su rama/PR Draft #183 mientras no se fusione.
+> **Nota de vigencia:** el [Plan Maestro v1.2](PLAN_MAESTRO_HOST_v1.2_2026-11-11.md) y muchas actas describen el estado histórico **en su fecha**. No deben utilizarse como estado actual de ramas, PR o módulos. La [auditoría H00–H13 del 20/11 (#183)](https://github.com/robdor80/Videojuego_StarTrek/pull/183) es histórica y cerró sin fusión. La [conciliación #262](https://github.com/robdor80/Videojuego_StarTrek/pull/262) registra el estado de sus hallazgos y su hoja de ruta.
 
 ## Documentos de gobierno
 

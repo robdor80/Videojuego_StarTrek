@@ -6,7 +6,7 @@
 #include "Subsystems/GameInstanceSubsystem.h"
 #include "Subsystems/WorldSubsystem.h"
 #include "trek/host/academy_abi.h"
-#include "trek/host/institutional_abi.h"
+#include "HostInstitutionalRead.h"
 #include "HostSessionSubsystem.generated.h"
 
 struct FHostAcademyCandidate
@@ -126,7 +126,6 @@ public:
     TSharedRef<FHostAcademyMenu> GetAcademyMenu();
 
     TrekHostCode QueryInstitutional(UHostWorldProjection& World, uint32 Operation, uint64 Event = 0);
-    bool IsInstitutionalCurrent(const TrekHostInstitutionalCompletion& Result) const;
     TrekHostCode Open(UHostWorldProjection& World);
     TrekHostCode Close(UHostWorldProjection& World, TSharedPtr<FHostRequestReceipt>* Receipt = nullptr);
     TrekHostCode Query(UHostWorldProjection& World);
@@ -166,10 +165,11 @@ private:
 
     struct FInstitutionalObservation
     {
-        uint64 Ticket, Correlation;
-        uint32 Operation;
+        FHostInstitutionalRead Read;
         TWeakObjectPtr<UHostWorldProjection> World;
     };
+    TrekHostCode InstitutionalCurrent(const TrekHostInstitutionalCompletion& Result) const;
+    void DiscardInstitutional(FInstitutionalObservation& Entry);
     void InvalidateInstitutional();
     void PollInstitutional();
     TArray<FInstitutionalObservation> InstitutionalPending;

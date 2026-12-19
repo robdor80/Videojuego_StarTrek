@@ -295,7 +295,7 @@ void UHostSessionSubsystem::Detach(UHostWorldProjection& World)
     {
         if (InstitutionalPending[Index].World.Get() == &World)
         {
-            Api->Discard(Client, InstitutionalPending[Index].Ticket);
+            DiscardInstitutional(InstitutionalPending[Index]);
             InstitutionalPending.RemoveAt(Index);
         }
     }
@@ -849,20 +849,25 @@ TOptional<TrekHostInstitutionalCompletion> UHostWorldProjection::GetInstitutiona
     const auto& Result = Institutional[Operation - 1];
     if (!Result.IsSet()) return {};
     const auto* Host = Session.Get();
-    if (Result->code == TREK_HOST_OK && (!Host || !Host->IsInstitutionalCurrent(*Result))) return {};
+    if (Result->code == TREK_HOST_OK && (!Host || Host->InstitutionalCurrent(*Result) != TREK_HOST_OK)) return {};
     return Result;
 }
 
-bool UHostSessionSubsystem::IsInstitutionalCurrent(const TrekHostInstitutionalCompletion& Result) const
+TrekHostCode UHostSessionSubsystem::InstitutionalCurrent(const TrekHostInstitutionalCompletion& Result) const
 {
     check(IsInGameThread());
-    return Client && Api->InstitutionalAvailability == TREK_HOST_OK && Result.code == TREK_HOST_OK &&
-        Api->InstitutionalCurrent(Client, Result.generation, Result.epoch) == TREK_HOST_OK;
+    if (!Client || Api->InstitutionalAvailability != TREK_HOST_OK) return TREK_HOST_GENERATION_EXPIRED;
+    return Api->InstitutionalCurrent(Client, Result.generation, Result.epoch);
+}
+
+void UHostSessionSubsystem::DiscardInstitutional(FInstitutionalObservation& Entry)
+{
+    Entry.Read.Abandon([this](uint64 Ticket) { Api->Discard(Client, Ticket); });
 }
 
 void UHostSessionSubsystem::InvalidateInstitutional()
 {
-    for (const auto& Entry : InstitutionalPending) Api->Discard(Client, Entry.Ticket);
+    for (auto& Entry : InstitutionalPending) DiscardInstitutional(Entry);
     InstitutionalPending.Reset();
     for (const auto& World : Worlds)
         if (auto* Projection = World.Get())
@@ -878,7 +883,7 @@ TrekHostCode UHostSessionSubsystem::QueryInstitutional(UHostWorldProjection& Wor
     TrekHostCode Code = CheckAdmission(World, false);
     if (Code == TREK_HOST_OK) Code = Api->InstitutionalAvailability;
     if (Code == TREK_HOST_OK && InstitutionalPending.ContainsByPredicate([&](const FInstitutionalObservation& Entry)
-        { return Entry.World.Get() == &World && Entry.Operation == Operation; })) Code = TREK_HOST_BUSY_STATE;
+        { return Entry.World.Get() == &World && Entry.Read.GetOperation() == Operation; })) Code = TREK_HOST_BUSY_STATE;
     if (Code == TREK_HOST_OK && InstitutionalCorrelation == MAX_uint64) Code = TREK_HOST_CAPACITY_LIMIT;
     uint64 Ticket = 0;
     const uint64 Correlation = Code == TREK_HOST_OK ? ++InstitutionalCorrelation : 0;
@@ -888,7 +893,7 @@ TrekHostCode UHostSessionSubsystem::QueryInstitutional(UHostWorldProjection& Wor
             Status.generation, Correlation, Event};
         Code = Api->InstitutionalSubmit(Client, &Command, &Ticket);
     }
-    if (Code == TREK_HOST_OK) InstitutionalPending.Add({Ticket, Correlation, Operation, &World});
+    if (Code == TREK_HOST_OK) InstitutionalPending.Add({{Ticket, Correlation, Operation}, &World});
     else
     {
         TrekHostInstitutionalCompletion Rejected{};
@@ -903,27 +908,33 @@ TrekHostCode UHostSessionSubsystem::QueryInstitutional(UHostWorldProjection& Wor
 
 void UHostSessionSubsystem::PollInstitutional()
 {
+    const auto DiscardTicket = [this](uint64 Ticket) { Api->Discard(Client, Ticket); };
     for (int32 Index = 0; Index < InstitutionalPending.Num();)
     {
-        const auto Entry = InstitutionalPending[Index];
-        TrekHostInstitutionalCompletion Result{};
-        Result.size = sizeof(Result);
-        const auto Code = Api->InstitutionalPoll(Client, Entry.Ticket, &Result);
-        if (Code == TREK_HOST_PENDING || Code == TREK_HOST_RETRY) { ++Index; continue; }
-        if (Code != TREK_HOST_OK || Result.size != sizeof(Result) || Result.ticket != Entry.Ticket ||
-            Result.operation != Entry.Operation || Result.correlation != Entry.Correlation ||
-            (Result.code == TREK_HOST_OK && !IsInstitutionalCurrent(Result)))
+        auto& Entry = InstitutionalPending[Index];
+        auto* World = Entry.World.Get();
+        if (!World || World->Session.Get() != this)
         {
-            Api->Discard(Client, Entry.Ticket);
-            Result = {};
-            Result.size = sizeof(Result);
-            Result.ticket = Entry.Ticket;
-            Result.operation = Entry.Operation;
-            Result.correlation = Entry.Correlation;
-            Result.code = Code == TREK_HOST_OK ? TREK_HOST_GENERATION_EXPIRED : Code;
+            DiscardInstitutional(Entry);
+            InstitutionalPending.RemoveAt(Index);
+            continue;
         }
-        if (auto* World = Entry.World.Get(); World && World->Session.Get() == this)
-            World->Institutional[Entry.Operation - 1] = Result;
+
+        TrekHostInstitutionalCompletion Result{};
+        if (!Entry.Read.Advance(
+            [this](uint64 Ticket, TrekHostInstitutionalCompletion* Out)
+            { return Api->InstitutionalPoll(Client, Ticket, Out); },
+            [this](const TrekHostInstitutionalCompletion& Completion)
+            {
+                return Completion.generation == Status.generation
+                    ? InstitutionalCurrent(Completion) : TREK_HOST_GENERATION_EXPIRED;
+            },
+            DiscardTicket, Result))
+        {
+            ++Index;
+            continue;
+        }
+        World->Institutional[Entry.Read.GetOperation() - 1] = Result;
         InstitutionalPending.RemoveAt(Index);
     }
 }

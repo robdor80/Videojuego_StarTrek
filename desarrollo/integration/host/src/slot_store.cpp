@@ -495,7 +495,16 @@ SlotPage SlotStore::inspect_page(const SlotPosition& after,
             if(campaign_id<after.campaign || (campaign_id==after.campaign && after.slot.empty()))continue;
             if(moves++==128){page.next=std::move(position);return page;}
             PinnedDirectory campaign(campaigns.path()/campaign_id);
-            PinnedDirectory slots(campaign.path()/"slots");
+            const auto slots_path=campaign.path()/"slots";
+            std::error_code status_error;
+            const auto status=fs::symlink_status(slots_path,status_error);
+            if(status.type()==fs::file_type::not_found &&
+               (!status_error || status_error==std::errc::no_such_file_or_directory)) {
+                // SAVE can stop after creating the campaign but before creating slots.
+                position={campaign_id,{},0};
+                continue;
+            }
+            PinnedDirectory slots(slots_path);
             for(const auto& name:catalog_names(slots.path(),false)) {
                 const bool same_campaign=campaign_id==after.campaign;
                 if(same_campaign && (name<after.slot || (name==after.slot && !after.version)))continue;

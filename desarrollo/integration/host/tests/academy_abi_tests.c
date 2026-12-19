@@ -289,6 +289,8 @@ int main(int argc,char** argv)
         deny_naval(c,out.generation);save(c,out.generation);print_candidate(&out);
     } else if(!strcmp(argv[1],"catalog")) {
         catalog(c);
+    } else if(!strcmp(argv[1],"reject_catalog")) {
+        run(c,page_req(0,0),TREK_HOST_PATH_REJECTED);
     } else if(!strcmp(argv[1],"history") || !strcmp(argv[1],"add_slot")) {
         const int adding=!strcmp(argv[1],"add_slot");
         check(argc==5 || argc==6,"campaign/version/slot");

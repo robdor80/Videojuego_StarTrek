@@ -15,12 +15,16 @@ def run(executable, *args):
 
 
 def main():
-    pagination = sys.argv[1] == "pagination"
-    consumer, naval_fixture, output = map(Path, sys.argv[2:] if pagination else sys.argv[1:])
+    mode = sys.argv[1]
+    consumer, naval_fixture, output = map(
+        Path, sys.argv[2:] if mode in ("pagination", "incomplete") else sys.argv[1:])
     output.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=output, prefix="c02-") as directory:
-        if pagination:
+        if mode == "pagination":
             check_pagination(consumer, naval_fixture, Path(directory))
+            return
+        if mode == "incomplete":
+            check_incomplete(consumer, naval_fixture, Path(directory))
             return
         root = Path(directory) / "slots"
         root.mkdir(mode=0o700)
@@ -105,6 +109,54 @@ def check_pagination(consumer, naval_fixture, base):
     run(consumer, "empty_walk", empty)
     print("C02 paging PASS: 145 H04 versions in four campaigns, deterministic complete order, "
           "historical restores, later-page corruption, cursor replay/discard/expiry and empty traversal")
+
+
+def check_incomplete(consumer, naval_fixture, base):
+    root = base / "slots"
+    root.mkdir(mode=0o700)
+    campaigns = [run(consumer, "write_many", root, 65)]
+    single_campaign = run(consumer, "catalog", root)
+    before = root / "campaigns" / ("0" * 31 + "1")
+    before.mkdir(mode=0o700)
+    assert len(single_campaign) == 65 and run(consumer, "catalog", root) == single_campaign
+    campaigns.append(run(consumer, "write_many", root, 66))
+    naval = run(naval_fixture, "naval", root)[0]
+    expected = run(consumer, "catalog", root)
+    assert len(expected) == 132 and len(set(expected)) == 132
+
+    # Force cursor-only pages before a valid campaign and between valid campaigns.
+    valid = sorted(int(campaign, 16) for campaign in (campaigns[0][0], campaigns[1][0], naval))
+    for lower, upper in zip((0, *valid), (*valid, 1 << 128)):
+        step = (upper - lower) // 141
+        assert step > 1
+        for i in range(1, 141):
+            (root / "campaigns" / f"{lower + step * i:032x}").mkdir(mode=0o700)
+    assert run(consumer, "catalog", root) == expected
+    for campaign, version in zip(campaigns, (65, 66)):
+        restored = run(consumer, "history", root, campaign[0], version)
+        assert restored[0] == campaign[0] and restored[2:] == campaign[2:]
+        assert restored[1] != campaign[1]
+    assert before.is_dir() and not (before / "slots").exists()
+
+    # A non-directory named slots is damage, even in an unpublished campaign.
+    (before / "slots").touch()
+    run(consumer, "reject_catalog", root)
+    (before / "slots").unlink()
+    (root / "campaigns" / "invalid-campaign").mkdir()
+    run(consumer, "reject_catalog", root)
+    (root / "campaigns" / "invalid-campaign").rmdir()
+
+    # Invalid records remain visible only as non-recoverable rows.
+    record = root / "registry" / campaigns[0][0]
+    record.write_text("invalid", encoding="ascii")
+    rows = [row.split() for row in run(consumer, "catalog", root)]
+    rejected = [row for row in rows if row[0] == campaigns[0][0]]
+    accepted = [row for row in rows if row[0] != campaigns[0][0]]
+    assert len(rejected) == 65 and all(row[3] == "19" and row[5] == "0" for row in rejected)
+    assert [" ".join(row) for row in accepted] == [
+        row for row in expected if not row.startswith(campaigns[0][0])]
+    run(consumer, "reject", root, campaigns[0][0], 19)
+    print("C02 incomplete campaigns: exact paginated catalog, restores and validation PASS")
 
 
 if __name__ == "__main__":
