@@ -4,6 +4,7 @@ param(
     [switch]$Apply,
     [switch]$LocalReviewComplete,
     [string[]]$AdditionalCheckout = @(),
+    [hashtable]$KeepBranch = @{},
     [string]$LogPath
 )
 
@@ -220,6 +221,11 @@ try {
     if ($Apply -and (!$IsWindows -or !$LocalReviewComplete)) {
         throw 'La aplicacion requiere Windows y confirmacion explicita de la revision de dependencias locales y externas'
     }
+    foreach ($branch in $KeepBranch.Keys) {
+        if ($branch -cnotin $rows.Branch -or [string]::IsNullOrWhiteSpace($KeepBranch[$branch])) {
+            throw 'KeepBranch requiere una candidata del manifiesto y un motivo de conservacion'
+        }
+    }
     $checkouts = @($root) + @($AdditionalCheckout | ForEach-Object { (Resolve-Path -LiteralPath $_).Path })
     Assert-Repository $root
     $repo = Get-GitHubJson $api
@@ -247,6 +253,9 @@ try {
     foreach ($row in $rows) {
         try {
             if (!$row.Before) { throw 'Referencia ausente al iniciar; borrado no atribuible a esta ejecucion' }
+            if ($KeepBranch.ContainsKey($row.Branch)) {
+                throw "Conservacion indicada por el propietario: $($KeepBranch[$row.Branch])"
+            }
             if ($row.Before -cne $row.Expected) { throw 'SHA remoto distinto del auditado' }
             $tracking = "refs/remotes/origin/$($row.Branch)"
             $trackingSha = (Invoke-Git $root @('rev-parse', '--verify', $tracking)).Output
