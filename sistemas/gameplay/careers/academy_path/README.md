@@ -1,5 +1,8 @@
 # Ruta jugable de la Academia
 
+> **ESTADO VIGENTE LORE-03/05:** La decisión CL-06 garantiza graduación, Alférez, rama elegida y destino Enterprise; **no** garantiza plaza, consola, cualificación ni mando. P-CL06-02A/02B aprobadas por autor en #325, pero **conciliación S05/F11 y ratificación/integración REV-02 pendientes**. M1 del anexo narrativo S04 está integrado en su alcance; no equiparar esto a formularios, HOST, UE ni aceptación física.
+
+
 Starfleet Academy is the first full playable career hub.
 
 ## Player journey
