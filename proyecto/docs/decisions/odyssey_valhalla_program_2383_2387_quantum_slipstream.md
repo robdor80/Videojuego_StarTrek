@@ -1,5 +1,8 @@
 # DEC-0013–0016 — Programa Odyssey → Valhalla y flujo cuántico
 
+> **PRECEDENCIA LORE-02:** La Enterprise vigente es **NCC-1701-D clase Galaxy modernizada**, no una primera unidad de clase nueva. La propuesta histórica de nueva clase/NCC-1701-G se conserva solo como antecedente. **Odyssey operativa en 2383; flujo cuántico no instalado en Enterprise-D al alta de 2387.** No trasladar capacidades de la clase histórica a la nave.
+
+
 **Aprobación expresa del autor:** 30 de octubre de 2026. **Estado:** APROBADO EN DISEÑO / GAME_ADDITION; aún no implantado en CoreRPG ni UE5. **Ámbito transversal:** LORE-03 (historia), F01 (visión), F04 (naves y tripulaciones), sistemas de tecnología, F11 (carrera) y futuros arcos de misiones. Este documento **prevalece en cronología y flujo cuántico** sobre las propuestas de 21 y 23 de octubre que no fijaban año o proponían Valhalla en 2383. No revoca otras decisiones técnicas o artísticas de Valhalla.
 
 ## 1. Calendario autoral vigente
