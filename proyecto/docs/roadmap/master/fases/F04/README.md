@@ -1,5 +1,8 @@
 # F04 — Naves, dotaciones, turnos y cadena de mando
 
+> **PLAN-03 · Precedencia y reservas:** DEC-0020/AG-02/#343 fijan Galaxy NCC-1701-D y **1.282 plazas militares (1.192+90 PED) +20 civiles de restauración incluida Guinan**. El perfil 5 de 1.800+400 es histórico y se conserva junto con el perfil 6, ABI y guardados. #343 integración **técnica parcial**: T05 lógico no físico, T06/T07 fixtures no acreditan producción, T14-B Unreal NOT_RUN y fallo procedural heredado no PASS. No declarar suficiencia 3D.
+
+
 > **R0 · 19-11-2026:** F04 cerrada exclusivamente como referencia probada. La plantilla heredada de «Clase Valhalla» y dotación de hasta 2.200 no define la USS Enterprise NCC-1701-D refit (DEC-0020). Identidad, capacidades, censo, secciones y guardados legacy requieren adaptación específica sin reabrir el cierre histórico F04-INTEGRACION-04.
 
 
@@ -22,7 +25,7 @@ GUARDIAS-02. La auditoría/fusión de la PR sigue pendiente.
 
 - [F04-VALHALLA-01 — plantilla de 1.800 Flota, 400 civiles y 90 secciones, 550/380/255/615 en día de referencia](F04-VALHALLA-01_PLANTILLA_1800_Y_CIVILES_400.md). La dotación de Defiant (40 especialistas navales) y Marines Hijos de Odín (60 soldados, no pilotos) se cuenta dentro de los 1.800. Fuente de diseño; implementación enlazada arriba, pendiente de auditoría.
 - [Secuencia de cinco entregas para cerrar F04](PLAN_CIERRE_F04_2026-10-31.md): Valhalla, Guardia Miranda/Intrepid, Historial largo, Integración secciones/Defiant y Auditoría final. Cada subfase precisa PR Draft y auditoría independiente.
-- Decisiones de autor vinculantes: [DEC-0017–0019](../../../decisions/valhalla_proyecto_defiant_hijos_de_odin_doctrina_2387.md). F04 **EN_CURSO** hasta pruebas, auditoría y acta real.
+- Decisiones de autor vinculantes: [DEC-0017–0019](../../../../decisions/valhalla_proyecto_defiant_hijos_de_odin_doctrina_2387.md). F04 **EN_CURSO** hasta pruebas, auditoría y acta real.
 
 
 **Actualización 2026-10-30: F04 EN_CURSO.**

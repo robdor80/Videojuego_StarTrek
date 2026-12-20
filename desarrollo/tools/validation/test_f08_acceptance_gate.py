@@ -205,5 +205,49 @@ class F08GateTests(unittest.TestCase):
         self.assertEqual(gate.validate_capture(None)["verdict"], "BLOCKED")
 
 
+    def test_21_malformed_order_subject_fails_closed(self):
+        self.example["events"][0]["subject_refs"] = ["invalid"]
+        result = self.check_has("ORDER_REFERENCE_MISMATCH")
+        self.assertEqual(result["verdict"], "INCONSISTENT")
+
+    def test_22_malformed_causal_refs_fails_closed(self):
+        self.example["events"][1]["causal_refs"] = {"bad": "shape"}
+        result = self.check_has("EVENT_CAUSAL_REFS_MALFORMED")
+        self.assertEqual(result["verdict"], "INCONSISTENT")
+
+    def test_23_non_string_evidence_ref_fails_closed(self):
+        self.example["cases"]["event_chain"]["evidence_ids"] = [{"invalid": "ref"}]
+        result = self.check_has("ACCEPTANCE_CASE_INVALID:event_chain")
+        self.assertEqual(result["verdict"], "INCONSISTENT")
+
+    def test_24_extra_referenced_artifact_verified(self):
+        data = b"EXTRA SYNTHETIC F08 ARTIFACT"
+        (self.base / "extra.test").write_bytes(data)
+        self.example["artifacts"]["extra"] = {
+            "path": "extra.test", "sha256": hashlib.sha256(data).hexdigest(),
+        }
+        self.example["cases"]["event_chain"]["evidence_ids"] = ["extra"]
+        valid = gate.validate_capture(self.example, artifact_dir=self.base, fixture=FIXTURE)
+        self.assertEqual(valid["verdict"], "READY_FOR_MANUAL_REVIEW")
+        self.assertFalse(valid["runtime_certified"])
+        (self.base / "extra.test").write_bytes(b"TAMPERED")
+        result = self.check_has("ARTIFACT_INTEGRITY_FAILURE:extra")
+        self.assertEqual(result["verdict"], "INCONSISTENT")
+
+    def test_26_non_scalar_case_status_fails_closed(self):
+        for invalid in ([], {}, 1, None):
+            with self.subTest(status=repr(invalid)):
+                record = copy.deepcopy(self.example)
+                record["cases"]["event_chain"]["status"] = invalid
+                result = gate.validate_capture(record, artifact_dir=self.base, fixture=FIXTURE)
+                self.assertEqual(result["verdict"], "INCONSISTENT")
+                self.assertIn("ACCEPTANCE_CASE_INVALID:event_chain", result["problems"])
+                self.assertFalse(result["runtime_certified"])
+
+    def test_25_non_string_extra_artifact_key_fails_closed(self):
+        self.example["artifacts"][3] = {"path": "extra.test", "sha256": "0" * 64}
+        result = self.check_has("ARTIFACT_KEY_INVALID")
+        self.assertEqual(result["verdict"], "INCONSISTENT")
+
 if __name__ == "__main__":
     unittest.main()

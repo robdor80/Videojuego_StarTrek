@@ -1,5 +1,8 @@
 # PLAN MAESTRO — Star Trek Legends · Planificación 1 (F00–F15)
 
+> **PLAN-01 · Concordancia 20-12-2026:** F06 #91/#96/#97 **cerradas sin merge directo**; #338 consolida referencia/QA, #339 PNG. F06 sigue **EN_REVISION**, manual P01 y H09-P02 física pendientes. F11 #110 **cerrada sin merge directo** con custodia #335 y 33 NOT_RUN; F11 sigue **EN_REVISION** sin emisor productivo. No volver a preparar la cadena ASTER retirada ni elevar madurez por esta corrección administrativa. **PLAN-03:** Enterprise-D Galaxy NCC-1701-D, Odyssey 2383, alta objetivo 2387, 1.282 militares +20 restauración; conservar perfil 5/6 y reservas #343. M1 integrado en su alcance, F10/CL-06 pendientes de integración y conciliación.
+
+
 **Fotografía de gobierno R0: 19-11-2026.** Fuente estructurada: [ESTADO_GLOBAL.json](ESTADO_GLOBAL.json). Diagnóstico: [auditoría independiente F00–F15](../../auditorias/AUDITORIA_PLANIFICACION_1_F00_F15_2026-11-19.md), PR #174 fusionada. Esta versión sustituye las frases administrativas del 03-11, **no** sus actas, pruebas ni contratos históricos, que siguen accesibles en el historial Git.
 
 **Dictamen:** Planificación 1 **NO está terminada**. Conserva **16 fases y 80 pasos**. F00–F04 están cerradas solo en sus **alcances originales diferentes**; F05 tiene pruebas técnicas MSI pero falta acta; F06 y F07 necesitan integrar borradores y UE5; F11 tiene un primer ascenso real; F13/P2 está terminada solo como **referencia**. No existe una guardia F08 E2E aceptada en Unreal. PR fusionada ≠ fase cerrada; PR Draft ≠ main; simulador ≠ juego.
@@ -36,6 +39,9 @@
 **Interpretación:** F00 (documentación), F01 (diseño), F02 (contrato de laboratorio), F03 (corte Core) y F04 (referencia operativa) no tienen idéntico significado de CERRADA. Los 29 pasos marcados CERRADA en la fotografía anterior no eran 29 experiencias jugables; los 51 restantes contienen trabajo real todavía no actualizado por aceptación. Los 80 pasos permanecen en el JSON y sus estados no se traducen a un porcentaje de finalización de juego. No se conoce un número de horas o semanas restante fiable.
 
 ## Progreso y puertas no resueltas
+
+> **NOTA DE PRECEDENCIA 20-12-2026:** los párrafos inferiores de F06 y F10–F11 y las filas R2/R5 conservan la **fotografía histórica R0 (19-11-2026)**, no el estado vigente de las PR. Para el estado actual prevalecen PLAN-01 al inicio de este documento y `ESTADO_GLOBAL.json` (gates.R2/R5): #91/#96/#97 cerradas sin merge directo y consolidadas en #338/#339; #110 cerrada sin merge directo y custodiada en #335. Las puertas MSI/UE y el emisor productivo continúan pendientes.
+
 
 **F00–F04.** F02 #60 prueba Core↔UE solo de laboratorio; F03 #62/Core #12 certifica persistencia de un corte sintético; F04 #76/Core #13 conserva cinco perfiles/guardias/campañas de referencia. **No rehacer** esas bases. F04-INTEGRACION-04, independencia de secciones y plantilla autoral de Enterprise-D siguen fuera del corte cerrado.
 

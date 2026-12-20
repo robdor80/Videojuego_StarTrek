@@ -1,5 +1,8 @@
 # F06 — Consola de Sensores
 
+> **PLAN-01 · Estado reconciliado 20-12-2026:** #91/#96/#97 **cerradas sin fusión directa** tras consolidación de referencia y QA en **#338**; PNG y presentación de referencia en **#339**. Las frases históricas «Draft encadenadas» inferiores quedan superadas. **F06 continúa EN_REVISION / REFERENCIA_PROBADA**, sin sensores productivos acreditados, manual P01 y puerta física H09-P02 pendientes. ASTER es QA, no consola de producto.
+
+
 > **R0 · 19-11-2026:** fase EN_REVISION. En main hay referencias #7/#92/#93/#94, pero #91→#96→#97 son **Draft encadenadas** y están fuera de main. #91 propone puerto espacial sin productor de mundo runtime; Aster sirve a QA y no es consola final. Pendientes visual manual, fuente autoritativa, Ciencia, permisos, guardado, HOST y UE5. Las referencias temporales de 13-10 inferiores son históricas.
 
 

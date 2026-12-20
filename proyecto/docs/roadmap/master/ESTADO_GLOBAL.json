@@ -4,7 +4,7 @@
   "repo": "robdor80/Videojuego_StarTrek",
   "baseline_commit": "0800322d4321cc781f0d9603f9a900dcb2f2bc27",
   "source_inventory": "INVENTARIO_BASELINE_2026-10-11.json",
-  "management": "R0: estado de planificación y madurez probada son ejes independientes. Un paso CERRADA puede ser solo referencia histórica; las capacidades parciales se declaran por subhitos. Estado F08 y UE5_JUGABLE requieren acta MSI propia. El corte 03-11 queda preservado en el historial Git; PR #174 y R0 documentan la reconciliación.",
+  "management": "R0: estado de planificación y madurez probada son ejes independientes. Un paso CERRADA puede ser solo referencia histórica; las capacidades parciales se declaran por subhitos. Estado F08 y UE5_JUGABLE requieren acta MSI propia. El corte 03-11 queda preservado en el historial Git; PR #174 y R0 documentan la reconciliación. PLAN-01 20-12-2026: #338/#339 resuelven cadena F06 de referencia y #335 custodia #110 F11; sin elevar madurez ni cerrar puertas físicas.",
   "current_global_phase": "F05",
   "completed_management_phase": "F04",
   "phase_count": 16,
@@ -276,7 +276,7 @@
         "P04": "BLOQUEADA",
         "P05": "CERRADA"
       },
-      "note": "Referencias en main #7/#92/#93/#94; PR #91→#96→#97 DRAFT, NO fusionadas. Puerto snapshot espacial en #91 sin productor de universo runtime; QA Aster no es ordenador de nave; manual P01 pendiente, Core/HOST/Unreal/guardado operativos no certificados. Bloqueo parcial F05 no prohíbe trabajos independientes.",
+      "note": "PLAN-01 20-12-2026: #91/#96/#97 cerradas sin merge directo; consolidación referencia/QA #338, PNG #339. F06 EN_REVISION, REFERENCIA_PROBADA; ASTER solo QA, manual P01 y puerta física H09-P02 pendientes, sin consola de producto ni aceptación UE.",
       "file": "fases/F06/README.md",
       "achieved_maturity": "REFERENCIA_PROBADA",
       "step_evidence_maturity": {
@@ -290,8 +290,10 @@
         "PR #7 (merge dfe2ef57458056a130b49a0b87dc41e90726bfff)",
         "fases/F06/PRUEBAS_UE5_Y_CIERRE_P05.md",
         "https://github.com/robdor80/Videojuego_StarTrek/actions/runs/38321712021",
-        "PR #91 / #96 / #97 (Draft, fuera de main)",
-        "PR #92 / #93 / #94 (referencias fusionadas)"
+        "PR #92 / #93 / #94 (referencias fusionadas)",
+        "PR #91/#96/#97 cerradas sin merge directo; custodia #338",
+        "PR #338 referencia/QA consolidada",
+        "PR #339 PNG de referencia"
       ]
     },
     {
@@ -405,7 +407,7 @@
         "P04": "PLANIFICADA",
         "P05": "PLANIFICADA"
       },
-      "note": "F11 P01–P04 referencia offline; PR #106/#107 primer ascenso Core 1101→1102 nativo y persistente, #109 lector HOST solo lectura FUSIONADAS. PR #110 DRAFT: emisor institucional solo diseñado, 33 NOT_RUN. Carrera restante y ceremonias P05-C/D/E pendientes (issue #104). Ninguna capitanía o UE5 jugable certificada.",
+      "note": "PLAN-01 20-12-2026: #106/#107/#109 integradas en su alcance de ascenso 1101→1102 y lector HOST solo lectura; #110 cerrada sin merge directo, custodia #335 y 33 NOT_RUN. F11 EN_REVISION; sin emisor institucional productivo, carrera completa ni UE jugable.",
       "file": "fases/F11/README.md",
       "achieved_maturity": "REFERENCIA_PROBADA",
       "step_evidence_maturity": {
@@ -417,8 +419,8 @@
       },
       "evidence_refs": [
         "Star Trek PR #106/#107/#109 (fusionadas)",
-        "PR #110 (Draft, sin emisor)",
-        "fases/F11/PLAN_F11_ACTUALIZADO_2026-11-11.md"
+        "fases/F11/PLAN_F11_ACTUALIZADO_2026-11-11.md",
+        "PR #110 cerrada sin merge directo; custodia PR #335; 33 NOT_RUN"
       ],
       "partial_capabilities": [
         "Ascenso 1101→1102 con autorización, expediente, idempotencia y persistencia Core",
@@ -693,10 +695,10 @@
   "gates": {
     "R0": "CERRADO_ADMINISTRATIVO: PR #176 fusionada, 37/37 PASS",
     "R1": "REVISADO_DOCUMENTALMENTE: PR #177 fusionada, 19/19 PASS; F05 acta, hashes y excepción Unreal pendientes",
-    "R2": "F06 #91→#96→#97, #206/#212/#213/#215 Draft y aceptación visual MSI pendientes",
+    "R2": "F06 #91/#96/#97 cerradas sin merge directo, referencia/QA consolidada #338 y PNG #339; #206/#213/#215 cerradas sin merge directo; #212 fusionada en la rama histórica, no en main. Manual P01, H09-P02 y aceptación visual MSI NO acreditados; F06 EN_REVISION.",
     "R3": "F07 #95 Draft; asiento Sutherland sin aceptación MSI",
     "R4": "F08 E2E MSI no ejecutado/certificado",
-    "R5": "F10 protagonista fijo sin migración; F11 emisor #110 Draft",
+    "R5": "F10 protagonista fijo: M1 integrado solo en su alcance, migración productiva F10/HOST/UE pendiente; F11 #110 cerrada sin merge directo y custodiada en #335 (33 NOT_RUN), sin emisor institucional productivo ni carrera UE jugable.",
     "R6": "F09/F12/F13/F14 sin certificación UE5; P2 B01–B10 solo referencia",
     "R7": "PR #179 fusionada; F15 privada sin ejecución MSI"
   }
