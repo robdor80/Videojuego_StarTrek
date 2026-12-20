@@ -91,7 +91,7 @@ def _validate_events(record: dict, errors: list[str]) -> None:
     oid = order.get("order_id") if isinstance(order, dict) else None
     expected_order = (CHAIN[0], CHAIN[1], CHAIN[4])
     for name in expected_order:
-        if named[name].get("subject_refs", {}).get("order_id") != oid or not nonempty(oid):
+        if not isinstance(named[name].get("subject_refs"), dict) or named[name]["subject_refs"].get("order_id") != oid or not nonempty(oid):
             _issue(errors, "ORDER_REFERENCE_MISMATCH")
     action = named["ACTION_STARTED"].get("subject_refs", {})
     result = named["RESULT_CREATED"].get("subject_refs", {})
@@ -105,6 +105,9 @@ def _validate_events(record: dict, errors: list[str]) -> None:
     if (not nonempty(result.get("result_id"))
             or report.get("result_id") != result.get("result_id")):
         _issue(errors, "RESULT_REFERENCE_MISMATCH")
+    if any(not isinstance(named[name].get("causal_refs", []), list) for name in CHAIN):
+        _issue(errors, "EVENT_CAUSAL_REFS_MALFORMED")
+        return
     if (named["ORDER_ISSUED"]["event_id"]
             not in named["ORDER_ACKNOWLEDGED"].get("causal_refs", [])):
         _issue(errors, "ORDER_ACK_CAUSALITY_MISSING")
@@ -166,7 +169,11 @@ def _validate_artifacts(record: dict, folder: Path | None, errors: list[str]) ->
     if not base.is_dir():
         _issue(errors, "ARTIFACT_BASE_DIRECTORY_MISSING")
         return
-    for name in REQUIRED_ARTIFACTS:
+    # Toda referencia admitida debe acreditar fichero y huella, no solo las cinco obligatorias.
+    for name in sorted(evidence):
+        if not isinstance(name, str) or not name.strip():
+            _issue(errors, "ARTIFACT_KEY_INVALID")
+            continue
         artifact = evidence[name]
         if not isinstance(artifact, dict):
             _issue(errors, "ARTIFACT_MALFORMED:" + name)
@@ -264,7 +271,7 @@ def validate_capture(record: Any, *,
         for key, case in cases.items():
             if isinstance(case, dict) and case.get("status") == "PASS":
                 refs = case.get("evidence_ids", [])
-                if not isinstance(refs, list) or any(ref not in record["artifacts"] for ref in refs):
+                if not isinstance(refs, list) or any(not nonempty(ref) or ref not in record["artifacts"] for ref in refs):
                     _issue(errors, "PASS_EVIDENCE_REFERENCE_UNKNOWN:" + key)
     all_pass = isinstance(cases, dict) and set(cases) == expected and all(
         isinstance(case, dict) and case.get("status") == "PASS"
