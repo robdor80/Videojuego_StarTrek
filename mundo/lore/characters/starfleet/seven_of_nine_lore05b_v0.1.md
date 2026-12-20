@@ -1,5 +1,8 @@
 # LORE-05B-09 — Siete de Nueve (Annika Hansen)
 
+> **PRECEDENCIA VIGENTE (saneamiento LORE-01):** C12 establece a **Siete de Nueve como comandante**, de aproximadamente **35 años hacia 2393**; no se fija fecha exacta de nacimiento. Las menciones inferiores a «capitana» o dirección institucional son historia de la ficha previa y no prevalecen. Se conservan autonomía, encuentro condicionado y relación opcional.
+
+
 **Estado:** APROBADA EN DISEÑO (seis elecciones expresas del autor, 13-11-2026)  
 **Clasificación:** GAME_ADDITION / CONTINUIDAD PROPIA — CRONOLOGÍA ALTERADA  
 **Alcance:** NPC legendaria recurrente, con progresión personal opcional. No modifica automáticamente CoreRPG, Unreal, WorldState, ascensos, destino ni relaciones efectivas.
