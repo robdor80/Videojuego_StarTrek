@@ -1,5 +1,8 @@
 # VAL-TEC — Perfil tecnológico conceptual de la Clase Valhalla (v0.1)
 
+> **PRECEDENCIA LORE-02:** El nombre de trabajo NCC-1701-G y la identidad de clase nueva en esta ficha son **históricos y superados**. La nave vigente es **USS Enterprise NCC-1701-D, clase Galaxy modernizada**. No cambiar identificadores, assets ni atribuirle automáticamente capacidades de la antigua propuesta.
+
+
 > **DECISIÓN POSTERIOR VIGENTE (30-10-2026, DEC-0013–0016):** el año de primera entrada en servicio de Valhalla queda como **objetivo aprobado 2387** tras construcción/desarrollo desde **2380 (siete años)**. Odyssey ya opera en **2383** con **flujo cuántico experimental sólo en unidades de prueba**. Su posible instalación futura en Valhalla exige más ensayos; **no es equipo instalado por defecto en la primera Valhalla de 2387**. Ver [acta transversal](../../../proyecto/docs/decisions/odyssey_valhalla_program_2383_2387_quantum_slipstream.md). Las menciones inferiores de «año sin fijar» son reservas históricas superadas; las prestaciones warp normales VAL-TEC-03 siguen vigentes.
 
 
