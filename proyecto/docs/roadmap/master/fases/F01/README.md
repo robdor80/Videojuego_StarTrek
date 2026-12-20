@@ -1,5 +1,8 @@
 # F01 — Visión del producto y canon
 
+> **PLAN-03 · Precedencia vigente:** DEC-0020 sustituye la propuesta histórica de nueva clase: **USS Enterprise NCC-1701-D, Galaxy modernizada**, Proyecto Valhalla. Odyssey operativa en 2383 y objetivo de alta Enterprise-D en 2387. Plantilla A2: **1.282 militares +20 profesionales civiles de restauración, incluida Guinan**, total nominal 1.302. Preservar diseños y fuentes históricas, no trasplantar capacidades ni alterar guardados.
+
+
 > **R0 · 19-11-2026:** F01 conserva su cierre HISTÓRICO de diseño. **DEC-0020 vigente:** USS Enterprise NCC-1701-D clase Galaxy; Proyecto Valhalla es su programa de reconstrucción, no una nueva clase. **DEC-0022:** protagonista único. Los contratos antiguos de clase Valhalla se mantienen para migración/legado, no se interpretan como especificación actual de nave ni dotación.
 
 
