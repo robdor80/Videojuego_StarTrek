@@ -1,5 +1,8 @@
 # PLAN MAESTRO — Star Trek Legends · Planificación 1 (F00–F15)
 
+> **PLAN-01 · Concordancia 20-12-2026:** F06 #91/#96/#97 **cerradas sin merge directo**; #338 consolida referencia/QA, #339 PNG. F06 sigue **EN_REVISION**, manual P01 y H09-P02 física pendientes. F11 #110 **cerrada sin merge directo** con custodia #335 y 33 NOT_RUN; F11 sigue **EN_REVISION** sin emisor productivo. No volver a preparar la cadena ASTER retirada ni elevar madurez por esta corrección administrativa. **PLAN-03:** Enterprise-D Galaxy NCC-1701-D, Odyssey 2383, alta objetivo 2387, 1.282 militares +20 restauración; conservar perfil 5/6 y reservas #343. M1 integrado en su alcance, F10/CL-06 pendientes de integración y conciliación.
+
+
 **Fotografía de gobierno R0: 19-11-2026.** Fuente estructurada: [ESTADO_GLOBAL.json](ESTADO_GLOBAL.json). Diagnóstico: [auditoría independiente F00–F15](../../auditorias/AUDITORIA_PLANIFICACION_1_F00_F15_2026-11-19.md), PR #174 fusionada. Esta versión sustituye las frases administrativas del 03-11, **no** sus actas, pruebas ni contratos históricos, que siguen accesibles en el historial Git.
 
 **Dictamen:** Planificación 1 **NO está terminada**. Conserva **16 fases y 80 pasos**. F00–F04 están cerradas solo en sus **alcances originales diferentes**; F05 tiene pruebas técnicas MSI pero falta acta; F06 y F07 necesitan integrar borradores y UE5; F11 tiene un primer ascenso real; F13/P2 está terminada solo como **referencia**. No existe una guardia F08 E2E aceptada en Unreal. PR fusionada ≠ fase cerrada; PR Draft ≠ main; simulador ≠ juego.
