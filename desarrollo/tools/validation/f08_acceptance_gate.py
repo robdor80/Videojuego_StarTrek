@@ -223,7 +223,7 @@ def validate_capture(record: Any, *,
     else:
         for name in sorted(expected):
             case = cases[name]
-            if (not isinstance(case, dict) or case.get("status") not in OUTCOMES
+            if (not isinstance(case, dict) or not isinstance(case.get("status"), str) or case.get("status") not in OUTCOMES
                     or not isinstance(case.get("evidence_ids"), list)
                     or any(not nonempty(ref) for ref in case.get("evidence_ids", []))):
                 _issue(errors, "ACCEPTANCE_CASE_INVALID:" + name)
