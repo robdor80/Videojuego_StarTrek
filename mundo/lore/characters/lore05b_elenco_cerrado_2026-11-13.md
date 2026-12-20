@@ -1,5 +1,8 @@
 # LORE-05B — Alcance cerrado del elenco legendario
 
+> **PRECEDENCIA VIGENTE (LORE-01/02):** El elenco de doce personajes se conserva, pero las entradas antiguas de **Data (2390–2395, capitán)** y **Siete (capitana)** quedan superadas por C12/B03: Data recuperado en **2386**, comandante/XO desde **2387**; Siete **comandante**, ~35 años hacia 2393. La Enterprise-D es Galaxy NCC-1701-D, **1.282 plazas militares + 20 civiles de restauración (Guinan incluida)** según #343. Las frases antiguas de «Guinan única civil» y personal de Flota son históricas, no prevalecen.
+
+
 **Fecha de las decisiones autorales:** 13 de noviembre de 2026  
 **Estado:** APROBADO EN DISEÑO — ELENCO CERRADO  
 **Naturaleza:** contrato documental de alcance; no altera WorldState, CoreRPG ni Unreal.

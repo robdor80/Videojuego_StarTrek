@@ -1,5 +1,8 @@
 # C12 — Personajes legendarios: continuidad ratificada (23-11-2026)
 
+> **ESTADO LORE-02:** La integración #343 de Valhalla es **técnica parcial**, no aceptación física ni acreditación productiva de T05/T06/T07/T14-B. El texto anterior «03 pendiente» se refiere a puertas aún no acreditadas, no a ausencia de integración 03B. Censo vigente 1.282 militares +20 restauración.
+
+
 **Estado:** decisiones autorales aprobadas, continuidad propia GAME_ADDITION; no hechos técnicos ya materializados en CoreRPG. El elenco televisivo autorizado sigue siendo **exactamente el de los 12 personajes de LORE-05B**. Las fechas y rangos propios del juego prevalecen sobre una trayectoria televisiva incompatible. No elaborar diálogos ni escenas de la intro aquí.
 
 ## Elenco y responsabilidades

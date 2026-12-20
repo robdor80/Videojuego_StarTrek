@@ -1,5 +1,8 @@
 # LORE-05B-05 — Geordi La Forge
 
+> **PRECEDENCIA VIGENTE (saneamiento LORE-01):** Geordi asciende a **contraalmirante** y asume la dirección técnica ratificada, **sin fecha exacta inventada**; en 2383 conserva el grado histórico de capitán. La recuperación del Data original se fija en **2386**, con reincorporación regular en 2387 como comandante/XO, según C12/B03. Los textos anteriores que dejaban sin fecha el resultado son históricos.
+
+
 **Estado:** APROBADO EN DISEÑO (13-11-2026)  
 **Clasificación:** GAME_ADDITION / CONTINUIDAD PROPIA  
 **Alcance:** ficha narrativa de NPC; no integra ni modifica automáticamente CoreRPG, UE5, calendarios de ascenso, destinos o WorldState.

@@ -1,5 +1,8 @@
 # Decisiones de autor — índice de referencia
 
+> **ESTADO VIGENTE LORE-05:** Distinguir **anexo narrativo S04 M1 integrado en su alcance**, **CL-06 documental en PR #325 abierta, aprobaciones 02A/02B sin ratificación REV-02 ni conciliación S05/F11**, y **puertas físicas F10/HOST/UE pendientes donde corresponda**. No describir todo como «sin migrar» ni certificar runtime. Identidad C11: **Rise / Naveen Rise / T'Ralis**, 45 años en 2383.
+
+
 **DEC-0024 · 18-11-2026:** [Sistema 18 — Identidad, autenticación y control de accesos](s18_identidad_autenticacion_control_accesos_2026-11-18.md). Nuevo sistema transversal solicitado por el autor: identifica jugador/NPC, autoriza entradas privadas/restringidas, gestiona visitas, revocación y excepciones. **Número y ámbito aprobados; políticas de detalle propuestas, runtime pendiente.** Separa decisiones de S18 de sensores/animación/recorridos del Sistema 12.
 
 **DEC-0023 · 18-11-2026:** [Sistema 11 — Astrometría 360°](s11_astrometria_360_2026-11-18.md). Sala volumétrica e interactiva de cuatro escalas en la Enterprise-D Valhalla, ciencia y comparación, órdenes de voz/manuales, rutas propuestas sin movimiento automático, Universo Vivo con procedencia. **Diseño aprobado; UE5/HOST/Core pendientes.**

@@ -1,5 +1,8 @@
 # LORE-05B-07 — Data
 
+> **PRECEDENCIA VIGENTE (saneamiento LORE-01):** La decisión posterior C12/B03 y AG-02 fija al Data original recuperado en **2386** y reincorporado en **2387** como **comandante y primer oficial (XO)** de la Enterprise-D. La ventana 2390–2395, el grado de capitán, la dirección de IA y la ausencia de destino permanente que figuran más abajo son **historia editorial superada**, no instrucciones vigentes. Véase el expediente de saneamiento y las actas posteriores.
+
+
 **Estado:** APROBADO EN DISEÑO (decisiones del autor, 13-11-2026)  
 **Clasificación:** GAME_ADDITION / CONTINUIDAD PROPIA  
 **Alcance:** ficha narrativa de NPC legendario. No altera automáticamente CoreRPG, Unreal, WorldState, estado vital, rangos ni destinos.  

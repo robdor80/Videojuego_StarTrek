@@ -1,5 +1,8 @@
 # DEC-0020 — Enterprise NCC-1701-D, reconstrucción Proyecto Valhalla
 
+> **PRECEDENCIA LORE-02 / #343:** La decisión vigente es **USS Enterprise NCC-1701-D clase Galaxy modernizada**, **1.282 plazas militares + 20 profesionales civiles de restauración (incluida Guinan), 1.302 nominales**. Las formulaciones inferiores «Guinan única civil» y «personal del bar de Flota» quedan **expresamente superadas** por #343; no hay familias civiles ni menores. La integración #343 es técnica parcial y mantiene reservas productivas y físicas.
+
+
 **Aprobación del autor:** 13 de noviembre de 2026 · **Estado:** APROBADA EN DISEÑO / GAME_ADDITION · **Ámbito:** LORE-05A, LORE-03, F01, F04, F06, F07, F10, F11, HOST, temporada y dirección artística.  
 **No constituye integración CoreRPG/Unreal ni alteración automática de una campaña.**  
 **Referencia estructurada:** `mundo/lore/starships/individual_ships/project_valhalla_enterprise_d_v0.1.json`.
