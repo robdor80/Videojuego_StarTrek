@@ -17,7 +17,7 @@ Fuentes de autoridad: `proyecto/docs/roadmap/operacion_lore_20261122/C12_LEGENDA
 - **#343:** integración **técnica parcial**; conservar reservas T05/T06/T07, destinos y credenciales productivos y T14-B Unreal físico **NOT_RUN**. No equiparar perfiles de diseño, plazas y ocupación efectiva. Conservar perfil 6 y template 5 histórico de 1.800+400 y compatibilidad de guardados, sin reinterpretarlos.
 - **Cronología:** Odyssey operativa en 2383; el flujo cuántico no está instalado en Enterprise-D al alta de 2387.
 
-Autoridad: [S05 AG-02](../../sistemas/catalogo_sistemas/S05_NPC_Tripulacion/S05_AG-02_CONSOLIDACION_GENERAL_CIERRE_DOCUMENTAL.md), [#343](https://github.com/robdor80/Videojuego_StarTrek/pull/343), `mundo/lore/starships/individual_ships/project_valhalla_enterprise_d_v0.1.json` y DEC-0020.
+Autoridad: [S05 AG-02](../../../../sistemas/catalogo_sistemas/S05_NPC_Tripulacion/S05_AG-02_CONSOLIDACION_GENERAL_CIERRE_DOCUMENTAL.md), [#343](https://github.com/robdor80/Videojuego_StarTrek/pull/343), `mundo/lore/starships/individual_ships/project_valhalla_enterprise_d_v0.1.json` y DEC-0020.
 
 ## LORE-03 — CL-06, decisión autoral y capacidad
 
