@@ -1,5 +1,8 @@
 # F11 — Carrera profesional y flota jugable
 
+> **PLAN-01 · Estado reconciliado 20-12-2026:** #110 **cerrada sin fusión directa**, con custodia documental **#335** y 33 casos **NOT_RUN**. Las menciones inferiores «#110 Draft» son históricas. #106/#107/#109 permanecen integradas en su alcance de ascenso 1101→1102 y lector HOST solo lectura. **F11 EN_REVISION**, sin emisor institucional productivo, carrera completa ni UE jugable.
+
+
 > **R0 · 19-11-2026:** EN_REVISION por incremento nativo, NO carrera jugable. PR #106/#107 primer ascenso autoritativo 1101→1102 con persistencia y #109 lector HOST solo lectura están fusionadas. PR #110 sigue **Draft documental** (33 casos NOT_RUN): no hay emisor institucional de producto. Rangos posteriores, vacantes/sucesiones, ceremonias, Academia e integración UE5 pendientes. HOST sirve la emisión, F11 conserva reglas.
 
 
