@@ -40,6 +40,9 @@
 
 ## Progreso y puertas no resueltas
 
+> **NOTA DE PRECEDENCIA 20-12-2026:** los párrafos inferiores de F06 y F10–F11 y las filas R2/R5 conservan la **fotografía histórica R0 (19-11-2026)**, no el estado vigente de las PR. Para el estado actual prevalecen PLAN-01 al inicio de este documento y `ESTADO_GLOBAL.json` (gates.R2/R5): #91/#96/#97 cerradas sin merge directo y consolidadas en #338/#339; #110 cerrada sin merge directo y custodiada en #335. Las puertas MSI/UE y el emisor productivo continúan pendientes.
+
+
 **F00–F04.** F02 #60 prueba Core↔UE solo de laboratorio; F03 #62/Core #12 certifica persistencia de un corte sintético; F04 #76/Core #13 conserva cinco perfiles/guardias/campañas de referencia. **No rehacer** esas bases. F04-INTEGRACION-04, independencia de secciones y plantilla autoral de Enterprise-D siguen fuera del corte cerrado.
 
 **F05.** #81/#82/#84/#85 y **#89 están fusionadas**. La certificación #89 registra dos repeticiones oficiales en MSI, por repetición Core 482 PASS y 1 SKIP POSIX, symlink 3/3, F04/F05 395/395, UE5 12/12 NullRHI y 12/12 D3D12 sobre RTX 4070 Laptop. Se trata de **automatizaciones de laboratorio**, no de pantalla de juego. Se observaron **14 errores globales de arranque Unreal** reproducidos en controles sin módulos Star Trek, sin aserción concreta identificada. El archivo acceptance.json mantiene FINAL=PENDIENTE_ACTA y revisión RHI en espera. **R1 debe auditar logs y aprobar o rechazar la excepción explícitamente antes del cierre F05.**
