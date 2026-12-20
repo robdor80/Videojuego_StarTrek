@@ -234,6 +234,16 @@ class F08GateTests(unittest.TestCase):
         result = self.check_has("ARTIFACT_INTEGRITY_FAILURE:extra")
         self.assertEqual(result["verdict"], "INCONSISTENT")
 
+    def test_26_non_scalar_case_status_fails_closed(self):
+        for invalid in ([], {}, 1, None):
+            with self.subTest(status=repr(invalid)):
+                record = copy.deepcopy(self.example)
+                record["cases"]["event_chain"]["status"] = invalid
+                result = gate.validate_capture(record, artifact_dir=self.base, fixture=FIXTURE)
+                self.assertEqual(result["verdict"], "INCONSISTENT")
+                self.assertIn("ACCEPTANCE_CASE_INVALID:event_chain", result["problems"])
+                self.assertFalse(result["runtime_certified"])
+
     def test_25_non_string_extra_artifact_key_fails_closed(self):
         self.example["artifacts"][3] = {"path": "extra.test", "sha256": "0" * 64}
         result = self.check_has("ARTIFACT_KEY_INVALID")
