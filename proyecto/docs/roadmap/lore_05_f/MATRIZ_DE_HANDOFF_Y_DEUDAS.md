@@ -1,4 +1,7 @@
 # LORE-05F — Matriz de deuda, autoridad y aceptación posterior
+
+> **CORRECCIÓN DE PRECEDENCIA LORE-01:** Las previsiones de recuperación tardía de Data y rango capitán quedan superadas: recuperación **2386**, reincorporación **2387**, **comandante/XO**. Siete **comandante**, ~35 años hacia 2393. La matriz histórica se conserva como trazabilidad; no es fuente de autoridad frente a C12/B03/AG-02.
+
 **Fecha:** 13/11/2026 · **Uso:** traspaso de diseños a fases de producto. Los ítems de esta tabla NO están implementados por crear el documento.
 
 | ID | Dependencia pendiente | Propietario propuesto | Puerta verificable | Prohibición mientras tanto |
