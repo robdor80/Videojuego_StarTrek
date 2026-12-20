@@ -1,5 +1,8 @@
 # Playable Eras — Decisión vigente
 
+> **PRECEDENCIA LORE-02/03:** Las referencias históricas a primera nave de clase nueva o a NCC-1701-G no describen la Enterprise actual: **USS Enterprise NCC-1701-D, clase Galaxy modernizada** (DEC-0020, AG-02, #343). Las reglas antiguas de Academia opcional/destino por vacante están superadas para el itinerario CL-06: graduación, Alférez, rama y destino Enterprise garantizados, sin garantía de puesto ni habilitación. #325 sigue sin fusionar.
+
+
 **Estado:** APROBADO · **Decisión autoral:** 2026-10-23 · **Proyecto:** Star Trek RPG.
 
 > Este documento **sustituye** la elección histórica de tres épocas jugables descrita en su versión previa (2026-10-02) y en actas F01. No elimina la investigación, arte, canon ni perfiles de Pike y Kirk; cambia únicamente qué épocas pueden seleccionarse para una nueva campaña.
