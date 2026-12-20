@@ -1,4 +1,7 @@
 # CL-06 — Labores iniciales de Alférez y conciliación con S05/F11 (propuesta REV-02)
+
+**REGULARIZACIÓN DE ESTADO — 20/12/2026:** El propietario **aprobó P-CL06-02A y P-CL06-02B** ([acta #325](https://github.com/robdor80/Videojuego_StarTrek/pull/325#issuecomment-7786171576)). Las menciones a «pendiente de aprobación» en el histórico de REV-02 quedan **superadas**. Esta aprobación autoral **no acredita** conciliación de capacidad y puestos S05/F11, no ratifica REV-02, no integra runtime y **no autoriza fusionar #325**. No crear plazas ni labores nuevas.
+
 **16/12/2026 · SUBSANACIÓN · decisión autoral pendiente para solución censal; no asignación ni alta.** [Órdenes](https://github.com/robdor80/Videojuego_StarTrek/pull/325#issuecomment-7777684531) y [acceso transversal](https://github.com/robdor80/Videojuego_StarTrek/pull/325#issuecomment-7777733335). Se retira expresamente la adscripción formativa tutelada automática propuesta en REV-01. La graduación, comisión, rama y destino Enterprise se conservan; no garantía de puesto privilegiado. Un oficial con nota baja trabaja en obligaciones reales, no en un itinerario protegido de observación con mentor automático. [Matriz](CL-06_MATRIZ_CUALIFICACIONES.md).
 
 ## 1. Contraste de censo y requisitos
