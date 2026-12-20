@@ -20,7 +20,13 @@ DEC-0020 prevalece: **USS Enterprise NCC-1701-D Galaxy modernizada**, Odyssey op
 
 ## PLAN-04 — Enlaces y tabla
 
-Corregidas las dos rutas de F04 hacia `proyecto/docs/decisions`, la ruta del addendum F01 hacia `mundo/lore/technology` y ordenadas las filas DEC-0019/DEC-0020. La referencia F01 a IDEA-0010 ya resolvía a `proyecto/ideas` en el corte comprobado; **no se modifica un enlace correcto por alcanzar una cifra de cambios**. Sin reescribir decisiones históricas.
+Corregidas las dos rutas de F04 hacia `proyecto/docs/decisions`, la ruta del addendum F01 hacia `mundo/lore/technology` y ordenadas las filas DEC-0019/DEC-0020. **REV-02:** la referencia F01 a IDEA-0010 sí estaba rota: desde `fases/F01` requiere `../../../../../ideas/IDEA-0010_nave_auxiliar_tactica_furtiva_valhalla.md`, destino real verificado en `proyecto/ideas/`. Se corrige el enlace; la valoración inicial del expediente era errónea. Sin reescribir decisiones históricas.
+
+## Subsanación focal REV-02 (orden #332, comentario 7886818685)
+
+1. `ESTADO_GLOBAL.json` **gates.R2/R5** reconciliados con #338/#339/#335; en `PLAN_MAESTRO.md` los párrafos inferiores y filas históricas se identifican explícitamente como fotografía R0, no como estado vigente.
+2. Gate F08 comprueba `isinstance(status, str)` antes de pertenencia a `OUTCOMES`, evitando excepción `TypeError` para listas y diccionarios; nuevo test sintético `test_26` verifica `INCONSISTENT` y `runtime_certified=false` con estados JSON no escalares. No certifica runtime ni se ejecutan pruebas físicas.
+3. Enlace F01 IDEA-0010 corregido según ruta real; expediente rectificado. Auditoría DOT REV-02 limitada exclusivamente a este delta; no se reabre el alcance completo de REV-01.
 
 ## Exclusiones y continuación
 
