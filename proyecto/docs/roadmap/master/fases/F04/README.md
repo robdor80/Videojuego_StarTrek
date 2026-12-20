@@ -1,5 +1,8 @@
 # F04 — Naves, dotaciones, turnos y cadena de mando
 
+> **PLAN-03 · Precedencia y reservas:** DEC-0020/AG-02/#343 fijan Galaxy NCC-1701-D y **1.282 plazas militares (1.192+90 PED) +20 civiles de restauración incluida Guinan**. El perfil 5 de 1.800+400 es histórico y se conserva junto con el perfil 6, ABI y guardados. #343 integración **técnica parcial**: T05 lógico no físico, T06/T07 fixtures no acreditan producción, T14-B Unreal NOT_RUN y fallo procedural heredado no PASS. No declarar suficiencia 3D.
+
+
 > **R0 · 19-11-2026:** F04 cerrada exclusivamente como referencia probada. La plantilla heredada de «Clase Valhalla» y dotación de hasta 2.200 no define la USS Enterprise NCC-1701-D refit (DEC-0020). Identidad, capacidades, censo, secciones y guardados legacy requieren adaptación específica sin reabrir el cierre histórico F04-INTEGRACION-04.
 
 
