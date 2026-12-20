@@ -695,10 +695,10 @@
   "gates": {
     "R0": "CERRADO_ADMINISTRATIVO: PR #176 fusionada, 37/37 PASS",
     "R1": "REVISADO_DOCUMENTALMENTE: PR #177 fusionada, 19/19 PASS; F05 acta, hashes y excepción Unreal pendientes",
-    "R2": "F06 #91→#96→#97, #206/#212/#213/#215 Draft y aceptación visual MSI pendientes",
+    "R2": "F06 #91/#96/#97 cerradas sin merge directo, referencia/QA consolidada #338 y PNG #339; #206/#212/#213/#215 pendientes según su alcance. Manual P01, H09-P02 y aceptación visual MSI NO acreditados; F06 EN_REVISION.",
     "R3": "F07 #95 Draft; asiento Sutherland sin aceptación MSI",
     "R4": "F08 E2E MSI no ejecutado/certificado",
-    "R5": "F10 protagonista fijo sin migración; F11 emisor #110 Draft",
+    "R5": "F10 protagonista fijo: M1 integrado solo en su alcance, migración productiva F10/HOST/UE pendiente; F11 #110 cerrada sin merge directo y custodiada en #335 (33 NOT_RUN), sin emisor institucional productivo ni carrera UE jugable.",
     "R6": "F09/F12/F13/F14 sin certificación UE5; P2 B01–B10 solo referencia",
     "R7": "PR #179 fusionada; F15 privada sin ejecución MSI"
   }
