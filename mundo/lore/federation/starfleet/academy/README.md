@@ -1,5 +1,8 @@
 # Starfleet Academy
 
+> **PRECEDENCIA LORE-03:** La decisión autoral CL-06 posterior garantiza graduación, rango Alférez, rama elegida y destino Enterprise. Matriz P-CL06-02A y labores P-CL06-02B **aprobadas por el propietario** en #325; PR **no fusionada** y conciliación S05/F11 de puestos/capacidad **pendiente**. El estado antiguo «IN PROGRESS» no revoca la decisión ni acredita implementación.
+
+
 Status: **IN PROGRESS**
 
 Starfleet Academy is the next active research block.
