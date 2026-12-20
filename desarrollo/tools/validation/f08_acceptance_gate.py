@@ -170,7 +170,7 @@ def _validate_artifacts(record: dict, folder: Path | None, errors: list[str]) ->
         _issue(errors, "ARTIFACT_BASE_DIRECTORY_MISSING")
         return
     # Toda referencia admitida debe acreditar fichero y huella, no solo las cinco obligatorias.
-    for name in sorted(evidence):
+    for name in evidence:
         if not isinstance(name, str) or not name.strip():
             _issue(errors, "ARTIFACT_KEY_INVALID")
             continue
