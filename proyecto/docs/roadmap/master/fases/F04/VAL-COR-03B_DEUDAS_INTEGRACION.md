@@ -2,6 +2,8 @@
 
 Orden [7838706433](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7838706433), [directriz AIP](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7838904074), [ratificación](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7836928082). Entrega técnica c15001ef0e5136db7c79728f0e1f99b8c6a47a6a, CI automática 13/13 observada antes del delta documental. Integración parcial candidata, no ratificada por este registro.
 
+**Nota posterior a la entrega.** Control Maestro ratificó la integración técnica parcial REV-03 y verificó la fusión de #343 en `d1171225616d688317511b26cbc031c659e730df`. Siguen pendientes T05 físico, T06/T07 producción y T14-B (`NOT_RUN)). Se conserva el fallo procedural heredado. [PR #343](https://github.com/robdor80/Videojuego_StarTrek/pull/343) · [Acta de ratificación](https://github.com/robdor80/Videojuego_StarTrek/pull/343#issuecomment-7840193433) · [Registro de fusión](https://github.com/robdor80/Videojuego_StarTrek/pull/343#issuecomment-7840196850).
+
 | Deuda | Responsable / fase natural | Criterio de cierre futuro |
 |---|---|---|
 | T05 restricciones y automatismos físicos | HOST/F04, Seguridad, Medicina, S22; integración física | Dos establecimientos habilitados, automatismos y restricciones reales emitidas por autoridades competentes; comprobar cobertura y degradación sin equiparar autoservicio a personal. |

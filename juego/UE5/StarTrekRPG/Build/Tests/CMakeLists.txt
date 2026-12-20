@@ -16,3 +16,8 @@ target_include_directories(host_academy_menu_flow PRIVATE "${HOST_SDK_INCLUDE}" 
 foreach(scenario IN ITEMS new failure restore catalog)
     add_test(NAME academy_menu.${scenario} COMMAND host_academy_menu_flow "${scenario}")
 endforeach()
+
+add_executable(host_institutional_read HostInstitutionalReadTest.cpp)
+target_compile_features(host_institutional_read PRIVATE cxx_std_17)
+target_include_directories(host_institutional_read PRIVATE "${HOST_SDK_INCLUDE}" ../../Source/StarTrekRPG/Private)
+add_test(NAME unreal_sdk.institutional_read COMMAND host_institutional_read)
