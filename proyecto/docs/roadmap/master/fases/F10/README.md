@@ -1,5 +1,8 @@
 # F10 — Academia jugable e integración de academiaflota
 
+> **PLAN-03 · Precedencia de integración:** El anexo narrativo S04 **M1 está integrado solo en su alcance**, pero la migración completa F10/HOST/UE y la Academia jugable **siguen pendientes**. CL-06 garantiza graduación, Alférez, rama y destino Enterprise, **no plaza, credencial ni mando**; las decisiones P-CL06-02A/02B aprobadas en #325 no equivalen a su fusión ni resuelven conciliación S05/F11. F10 permanece PLANIFICADA.
+
+
 > **R0 · 19-11-2026:** PLANIFICADA como Academia UE5 aunque posee referencia y avances diagnósticos de admisión. DEC-0022 exige protagonista único; migración productiva F10/HOST no implementada. No duplicar validadores de identidad en HOST, no romper contratos históricos ni presuponer cuatro años jugables.
 
 
