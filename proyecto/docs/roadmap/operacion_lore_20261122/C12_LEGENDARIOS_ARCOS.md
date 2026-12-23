@@ -17,7 +17,7 @@
 | Worf | Comodoro, seguridad y cooperación Klingon, sin tutoría automática de combate. |
 | Data | Falleció en 2379. **Geordi recupera al Data original en 2386**, con recuerdos, personalidad e **imagen juvenil clásica de TNG**. En 2387 se reincorpora oficialmente, asciende a **comandante** y es **primer oficial de la Enterprise-D**, a las órdenes de Riker. |
 | Deanna Troi | Capitana, mediación y psicología; mantiene independencia profesional y matrimonio con Riker. |
-| Siete de Nueve | **Comandante**, **35 años** al conocer a Rise aproximadamente en **2393**, con apariencia joven de Voyager. Su nacimiento se adapta a esta continuidad. Janeway organiza la colaboración en la que se conocen. |
+| Siete de Nueve | **Comandante**, **35 años** al conocer a Rise aproximadamente en **2393**, con apariencia de 25 años y envejecimiento adulto ×2 (GEN-07). Su nacimiento se adapta a esta continuidad. Janeway organiza la colaboración en la que se conocen. |
 | Tuvok | Capitán, contrainteligencia, apariciones selectivas y acceso limitado. |
 | Benjamin Sisko | Ausente de servicio convencional en 2383 y vinculado a los Profetas. **Posible regreso 2388–2392**, eventual vicealmirante y director de Operaciones Estratégicas Gamma y Relaciones con Bajor, condicionado al regreso real. No figura en el Consejo de 2383. |
 | Guinan | Civil el-auriana, responsable de Ten Forward y miembro del equipo autorizado de 20 civiles profesionales fuera de las 1.282 plazas militares; habilitación y presencia efectivas. |
@@ -40,7 +40,7 @@ La intención a largo plazo es que Riker le dé el relevo en el puente **si Rise
 
 ## Siete y Rise
 
-**Hacia 2393:** Rise tiene aproximadamente **55 años**, apariencia humana de unos **35–40** por su herencia vulcana y mejorada, y rango de **teniente comandante o comandante** según carrera. Siete tiene **35 años**, apariencia de Voyager y rango **comandante**, **no capitana**. Janeway propicia una colaboración profesional legítima en la que ambos se conocen.
+**Hacia 2393:** Rise tiene aproximadamente **55 años**, apariencia humana de unos **35–40** por su herencia vulcana y mejorada, y rango de **teniente comandante o comandante** según carrera. Siete tiene **35 años cronológicos**, apariencia de **25 años** y envejecimiento adulto **×2** y rango **comandante**, **no capitana**. Janeway propicia una colaboración profesional legítima en la que ambos se conocen.
 
 La relación puede evolucionar hacia respeto, amistad, confianza o **romance opcional** según decisiones del jugador y voluntad de Siete; no está garantizado ni se impone mediante un guion. La relación debe ser consentida, progresiva y respetar agenda, privacidad y ubicación. Sus capacidades Borg no son poderes ilimitados. No predeterminar profesiones futuras más allá del rango aprobado.
 
@@ -56,3 +56,8 @@ Prevalece el [registro VAL-COR-01](https://github.com/robdor80/Videojuego_StarTr
 
 ## VAL-COR-03B — Precedencia vigente (18/12/2026)
 [Decisión ratificada](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7836928082). Exclusivamente Enterprise-D Galaxy refit A2: 1.282 plazas militares AG-02 intactas y 20 civiles profesionales fuera de plazas (Guinan, responsable del segundo bar y 18 rotatorios en seis equipos de tres), total nominal 1.302. No equipo militar de bar, familias civiles residentes ni menores. Dos bares con cobertura ordinaria 24 h; N-1 condicionado y N-2 sustitución válida o degradación automatizada. Perfil persistente 7 para altas nuevas; perfil 6 y template 5 históricos conservados sin reinterpretación. Las referencias anteriores a Guinan como única residente y equipo de Flota quedan superadas exclusivamente para el perfil vigente; se conservan como antecedentes. T05 acreditado lógico/headless, no físico; T06/T07 producción pendiente; T14-B NOT_RUN. Véase [registro de deudas](https://github.com/robdor80/Videojuego_StarTrek/blob/codex/val-cor-03b/proyecto/docs/roadmap/master/fases/F04/VAL-COR-03B_DEUDAS_INTEGRACION.md). No autoriza nuevas fases.
+
+
+## Complemento autoral GEN-07 — 23/12/2026
+
+[Decisión expresa del propietario](https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-7990248636): Siete de Nueve tiene como ancla orientativa hacia 2393 **35 años cronológicos y 25 aparentes**, con ralentización del envejecimiento adulto **×2** respecto al humano normal (0,5 años aparentes por año transcurrido), atribuida al mantenimiento celular mediante nanosondas e implantes Borg en la continuidad propia. La edad aparente es un ancla independiente, no una deducción desde la infancia. Nacimiento circa 2358 orientativo, fecha exacta y cronología infantil Borg pendientes. La edad evoluciona con el calendario real; no congelarla ni reajustar el nacimiento para forzar el encuentro. Se conservan rango comandante, autonomía y encuentro condicionado. Este complemento prevalece sobre descripciones anteriores incompatibles de Siete; no ratifica valores nuevos de Rise ni modifica runtime. Pendiente revisión de Control Maestro en PR #347.
