@@ -43,3 +43,7 @@
 - **PENDIENTE DE FUTURO TRABAJO TÉCNICO:** importación de anexos S04 conforme a versión/huellas, ingeniería real de Valhalla, voz/IA de Data, escenas intro, auditoría de cada registro de catálogo y comportamiento/relaciones runtime.
 
 **Pruebas:** comprobar integridad documental en el workflow Operación LORE. La PR que contenga esta ratificación aportará los estados reales de Actions; no proclamar certificación MSI ni Unreal a partir de tests editoriales.
+
+## Complemento autoral GEN-07 — 23/12/2026
+
+[Decisión expresa del propietario](https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-7990248636): Siete de Nueve tiene como ancla orientativa hacia 2393 **35 años cronológicos y 25 aparentes**, con ralentización del envejecimiento adulto **×2** respecto al humano normal (0,5 años aparentes por año transcurrido), atribuida al mantenimiento celular mediante nanosondas e implantes Borg en la continuidad propia. La edad aparente es un ancla independiente, no una deducción desde la infancia. Nacimiento circa 2358 orientativo, fecha exacta y cronología infantil Borg pendientes. La edad evoluciona con el calendario real; no congelarla ni reajustar el nacimiento para forzar el encuentro. Se conservan rango comandante, autonomía y encuentro condicionado. Este complemento prevalece sobre descripciones anteriores incompatibles de Siete; no ratifica valores nuevos de Rise ni modifica runtime. Pendiente revisión de Control Maestro en PR #347.
