@@ -12,7 +12,7 @@
 | Jean-Luc Picard | Almirante de flota y presidente del Consejo Estratégico; conoce expediente de Rise en 2383, no lo ha conocido personalmente todavía. |
 | Kathryn Janeway | Almirante; defiende evaluación justa de Rise ante Consejo y posteriormente facilita su primer encuentro profesional con Siete. |
 | William T. Riker | **Vicealmirante** y comandante de Primera Flota; Picard le encarga en 2383 asumir **la capitanía funcional de la Enterprise-D** cuando quede reconstruida. Será mentor directo de Rise. |
-| Beverly Crusher | Vicealmirante del Cuerpo Médico; apariciones excepcionales y reserva de expedientes. |
+| Beverly Crusher | Vicealmirante del Cuerpo Médico; apariciones excepcionales exclusivamente fuera de Valhalla, consulta remota y reserva de expedientes; veto absoluto de presencia física a bordo (GEN-10). |
 | Geordi La Forge | **Contraalmirante**, director del Proyecto Valhalla; **ya no es ingeniero jefe de la Enterprise-D**. La fecha administrativa precisa del ascenso queda sin fijar; en su función de director tiene supervisión técnica. Responsable principal de la recuperación de Data. |
 | Worf | Comodoro, seguridad y cooperación Klingon, sin tutoría automática de combate. |
 | Data | Falleció en 2379. **Geordi recupera al Data original en 2386**, con recuerdos, personalidad e **imagen juvenil clásica de TNG**. En 2387 se reincorpora oficialmente, asciende a **comandante** y es **primer oficial de la Enterprise-D**, a las órdenes de Riker. |
@@ -40,7 +40,7 @@ La intención a largo plazo es que Riker le dé el relevo en el puente **si Rise
 
 ## Siete y Rise
 
-**Hacia 2393:** Rise tiene aproximadamente **55 años**, apariencia humana de unos **35–40** por su herencia vulcana y mejorada, y rango de **teniente comandante o comandante** según carrera. Siete tiene **35 años cronológicos**, apariencia de **25 años** y envejecimiento adulto **×2** y rango **comandante**, **no capitana**. Janeway propicia una colaboración profesional legítima en la que ambos se conocen.
+**Hacia 2393:** Rise tiene aproximadamente **55 años**, apariencia humana de aproximadamente **32 años** (GEN-07) por su herencia vulcana y mejorada, y rango de **teniente comandante o comandante** según carrera. Siete tiene **35 años cronológicos**, apariencia de **25 años** y envejecimiento adulto **×2** y rango **comandante**, **no capitana**. Janeway propicia una colaboración profesional legítima en la que ambos se conocen.
 
 La relación puede evolucionar hacia respeto, amistad, confianza o **romance opcional** según decisiones del jugador y voluntad de Siete; no está garantizado ni se impone mediante un guion. La relación debe ser consentida, progresiva y respetar agenda, privacidad y ubicación. Sus capacidades Borg no son poderes ilimitados. No predeterminar profesiones futuras más allá del rango aprobado.
 
@@ -61,3 +61,11 @@ Prevalece el [registro VAL-COR-01](https://github.com/robdor80/Videojuego_StarTr
 ## Complemento autoral GEN-07 — 23/12/2026
 
 [Decisión expresa del propietario](https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-7990248636): Siete de Nueve tiene como ancla orientativa hacia 2393 **35 años cronológicos y 25 aparentes**, con ralentización del envejecimiento adulto **×2** respecto al humano normal (0,5 años aparentes por año transcurrido), atribuida al mantenimiento celular mediante nanosondas e implantes Borg en la continuidad propia. La edad aparente es un ancla independiente, no una deducción desde la infancia. Nacimiento circa 2358 orientativo, fecha exacta y cronología infantil Borg pendientes. La edad evoluciona con el calendario real; no congelarla ni reajustar el nacimiento para forzar el encuentro. Se conservan rango comandante, autonomía y encuentro condicionado. Este complemento prevalece sobre descripciones anteriores incompatibles de Siete; no ratifica valores nuevos de Rise ni modifica runtime. Pendiente revisión de Control Maestro en PR #347.
+
+
+## Precedencia GEN-07 — Rise (23/12/2026)
+La [decisión autoral GEN-07](https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-7990773322) sustituye exclusivamente la apariencia histórica de Rise de 35–40 años hacia 2393: desde el ancla 2383 (45 cronológicos/30 aparentes), el envejecimiento aparente adulto ×6 proyecta 55 cronológicos y aproximadamente 32 aparentes en 2393 (31,67). Encuentro orientativo, sin fijar vida máxima ni alterar los datos de Siete. Se conserva el registro histórico de noviembre; pendiente ratificación de S04.02, sin cambio runtime.
+
+
+## Precedencia GEN-10 — Beverly Crusher (23/12/2026)
+Por [orden autoral expresa](https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-7990838401), Beverly Crusher no tendrá presencia física a bordo de la Enterprise-D Valhalla en ninguna circunstancia, ni será su jefa médica. Se preservan su servicio histórico en la antigua Enterprise-D, rango de vicealmirante, dirección del Cuerpo Médico y funciones externas, incluidas consultas remotas y apariciones justificadas fuera de Valhalla. No modifica censo, plazas ni titularidad médica; no nombra sustituto. Prevalece sobre cualquier formulación anterior que permitiera una visita. Diseño pendiente de ratificación S04.02; no modifica runtime.
