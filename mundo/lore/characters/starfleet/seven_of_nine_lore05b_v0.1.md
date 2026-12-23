@@ -1,6 +1,6 @@
 # LORE-05B-09 — Siete de Nueve (Annika Hansen)
 
-> **PRECEDENCIA VIGENTE (saneamiento LORE-01):** C12 establece a **Siete de Nueve como comandante**, de aproximadamente **35 años hacia 2393**; no se fija fecha exacta de nacimiento. Las menciones inferiores a «capitana» o dirección institucional son historia de la ficha previa y no prevalecen. Se conservan autonomía, encuentro condicionado y relación opcional.
+> **PRECEDENCIA VIGENTE (saneamiento LORE-01):** C12 establece a **Siete de Nueve como comandante**, de aproximadamente **35 años hacia 2393**; apariencia de 25 años y envejecimiento adulto ×2 según complemento GEN-07; no se fija fecha exacta de nacimiento. Las menciones inferiores a «capitana» o dirección institucional son historia de la ficha previa y no prevalecen. Se conservan autonomía, encuentro condicionado y relación opcional.
 
 
 **Estado:** APROBADA EN DISEÑO (seis elecciones expresas del autor, 13-11-2026)  
@@ -51,3 +51,8 @@
 ## Addendum DEC-0022 (17-11-2026) — puente narrativo Janeway → jugador
 
 Janeway, desde **2383**, ha tenido acceso institucional al **expediente de admisión** del jugador y defendió su derecho a una evaluación justa ante las reservas de otros almirantes. Por tanto, en una etapa posterior de la campaña puede mencionarlo a Siete de Nueve si la conversación/misión lo justifica y la información es compartible. Siete y el protagonista comparten una posible experiencia subjetiva de ser juzgados por un legado extraordinario (ex-Borg frente a descendiente de Khan), pero **no son equivalentes, no se conocen automáticamente ni hay afecto o romance predeterminado**. Se conservan el primer encuentro operativo, agenda, permisos, consentimiento, carrera del jugador y autonomía de Siete. Fuente: `proyecto/docs/decisions/s04_protagonista_unico_khan_intro_academia_2026-11-17.md`.
+
+
+## Complemento autoral GEN-07 — 23/12/2026
+
+[Decisión expresa del propietario](https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-7990248636): Siete de Nueve tiene como ancla orientativa hacia 2393 **35 años cronológicos y 25 aparentes**, con ralentización del envejecimiento adulto **×2** respecto al humano normal (0,5 años aparentes por año transcurrido), atribuida al mantenimiento celular mediante nanosondas e implantes Borg en la continuidad propia. La edad aparente es un ancla independiente, no una deducción desde la infancia. Nacimiento circa 2358 orientativo, fecha exacta y cronología infantil Borg pendientes. La edad evoluciona con el calendario real; no congelarla ni reajustar el nacimiento para forzar el encuentro. Se conservan rango comandante, autonomía y encuentro condicionado. Este complemento prevalece sobre descripciones anteriores incompatibles de Siete; no ratifica valores nuevos de Rise ni modifica runtime. Pendiente revisión de Control Maestro en PR #347.
