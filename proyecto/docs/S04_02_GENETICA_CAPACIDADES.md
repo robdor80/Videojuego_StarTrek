@@ -1,5 +1,5 @@
 # S04.02 — Genética y capacidades de Rise
-23/12/2026. Diseño autoral consolidado, pendiente auditoría y ratificación. PR #347. No implementación.
+23/12/2026. Diseño autoral ratificado documentalmente en REV-02 (acta 7994536278); delta GEN-06 revisado en S04.03 REV-01 y ratificado por orden de 24/12/2026. Aceptación funcional pendiente. PR #347. No implementación.
 ## Decisiones
 Referencias: comentarios de https://github.com/robdor80/Videojuego_StarTrek/pull/347 con los IDs indicados. Factores respecto a humano normal de referencia, no multiplicadores de daño ni acumulativos; métricas físicas y curvas pendientes.
 - GEN-01 (7983740491): superioridad natural por fisiología híbrida y reexpresión atávica Khan, superior al vulcano ordinario, entrenamiento, salud, fatiga y contexto; no invulnerabilidad.
