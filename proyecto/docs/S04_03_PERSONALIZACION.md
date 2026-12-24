@@ -1,5 +1,5 @@
 # S04.03 — Personalización del protagonista
-Estado: entrega documental pendiente de auditoría y ratificación. PR #347. PGAD v1.0.
+Estado: ratificado documentalmente REV-01, PASS_CON_RESERVAS, por orden de Control Maestro de 24/12/2026. PR #347. PGAD v1.0.
 Autorización: https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-7994536278. Orden posterior: https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-7996094421.
 
 ## Decisiones autorales (8/8)
@@ -55,3 +55,10 @@ No diseñar aquí currículo, especialidades, funciones de ramas ni reglas de ap
 | P10 | Delta GEN-06 respeta orden posterior y no rebaja aceptación funcional |
 
 Verificación de esta entrega: contraste documental de registros PER, S04.01/02, S04 v2 y contrato F10; integración completa S05/F11/CoreRPG/HOST/UE no ejecutada ni certificada. Solicitar contraste independiente de dependencias a Data. Sin código, Codex, MSI, fusión ni avance de fase hasta acta de Control Maestro.
+
+## Reservas vinculantes de ratificación
+Acta: https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-8031065034
+- R01: igualdad de acceso desde las tres ramas iniciales, con iguales condiciones de acceso a competencias y oportunidades. Ninguna exime de habilitación, experiencia, méritos, evaluación ni nombramiento legítimo. Conciliación S05/F10/F11 pendiente, sin eliminar adscripciones vigentes ni imponer traslado por inferencia. P03 probará tres recorridos equivalentes y rechazo sin competencia en cualquiera.
+- R02: ampliar P08/P09: mismo payload completo = replay; distinto nombre/voz/aspecto = conflicto para misma intención; dos campañas independientes; fallo sin PERSON parcial; restauración histórica sin migración silenciosa; rechazo de mutaciones fuera de UI. P01/P07: cambios visuales no alteran GEN ni reabren altura/color natural de ojos. Todo NOT_RUN.
+- R03: cabecera S04.02 actualizada; ratificación documental distinta de aceptación funcional.
+Sin REV-02 exclusiva; incluir delta en siguiente auditoría. GEN-06 y F10/HOST pendientes.
