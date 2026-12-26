@@ -43,3 +43,15 @@
 - **PENDIENTE DE FUTURO TRABAJO TÉCNICO:** importación de anexos S04 conforme a versión/huellas, ingeniería real de Valhalla, voz/IA de Data, escenas intro, auditoría de cada registro de catálogo y comportamiento/relaciones runtime.
 
 **Pruebas:** comprobar integridad documental en el workflow Operación LORE. La PR que contenga esta ratificación aportará los estados reales de Actions; no proclamar certificación MSI ni Unreal a partir de tests editoriales.
+
+## Complemento autoral GEN-07 — 23/12/2026
+
+[Decisión expresa del propietario](https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-7990248636): Siete de Nueve tiene como ancla orientativa hacia 2393 **35 años cronológicos y 25 aparentes**, con ralentización del envejecimiento adulto **×2** respecto al humano normal (0,5 años aparentes por año transcurrido), atribuida al mantenimiento celular mediante nanosondas e implantes Borg en la continuidad propia. La edad aparente es un ancla independiente, no una deducción desde la infancia. Nacimiento circa 2358 orientativo, fecha exacta y cronología infantil Borg pendientes. La edad evoluciona con el calendario real; no congelarla ni reajustar el nacimiento para forzar el encuentro. Se conservan rango comandante, autonomía y encuentro condicionado. Este complemento prevalece sobre descripciones anteriores incompatibles de Siete; no ratifica valores nuevos de Rise ni modifica runtime. Pendiente revisión de Control Maestro en PR #347.
+
+
+## Precedencia GEN-07 — Rise (23/12/2026)
+La [decisión autoral GEN-07](https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-7990773322) sustituye exclusivamente la apariencia histórica de Rise de 35–40 años hacia 2393: desde el ancla 2383 (45 cronológicos/30 aparentes), el envejecimiento aparente adulto ×6 proyecta 55 cronológicos y aproximadamente 32 aparentes en 2393 (31,67). Encuentro orientativo, sin fijar vida máxima ni alterar los datos de Siete. Se conserva el registro histórico de noviembre; pendiente ratificación de S04.02, sin cambio runtime.
+
+
+## Precedencia GEN-10 — Beverly Crusher (23/12/2026)
+Por [orden autoral expresa](https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-7990838401), Beverly Crusher no tendrá presencia física a bordo de la Enterprise-D Valhalla en ninguna circunstancia, ni será su jefa médica. Se preservan su servicio histórico en la antigua Enterprise-D, rango de vicealmirante, dirección del Cuerpo Médico y funciones externas, incluidas consultas remotas y apariciones justificadas fuera de Valhalla. No modifica censo, plazas ni titularidad médica; no nombra sustituto. Prevalece sobre cualquier formulación anterior que permitiera una visita. Diseño pendiente de ratificación S04.02; no modifica runtime.

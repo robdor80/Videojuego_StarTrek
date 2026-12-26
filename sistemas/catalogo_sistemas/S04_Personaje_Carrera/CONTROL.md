@@ -42,3 +42,30 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 ## Avisos al Control Maestro absoluto del videojuego
 
 Registrar aquí las decisiones o bloqueos que afecten a CoreRPG, HOST, Unreal, Lore, otras fases Fxx u otros sistemas. Cada actualización relevante se resumirá en el `CONTROL_MAESTRO.md` de la carpeta madre. No atribuir automáticamente a CoreRPG acceso en ejecución a estos documentos: son referencias de desarrollo consultables desde GitHub.
+
+
+## Actualización vinculante 26/12/2026 — PR #347
+PR acumulativa abierta en borrador: https://github.com/robdor80/Videojuego_StarTrek/pull/347; rama design/s04-consolidacion-personaje, base main. Este estado prevalece sobre estados históricos incompatibles; no cierre global ni aceptación funcional.
+| Hito | Estado documental | Acta PR #347 |
+|---|---|---|
+| S04.00 | Recuperación ratificada | 7954310777 |
+| S04.01 | DEC-01–25 ratificado | 7971178956 |
+| S04.02 | GEN-01–12 ratificado REV-02 | 7994536278 |
+| S04.03 | PER-01–08 ratificado | 8031065034 |
+| S04.04 | PSI-01–08 ratificado con reservas | 8088725947 |
+| S04.05 | FOR-01–09 ratificado con reservas, CI 4/4 | 8089929089 |
+| S04.06 | Ratificado documentalmente ACA-01–09, REV-02, CI 4/4 | 8091930202 |
+| S04.07 | Autorizado diseño | 8091930202 |
+Deudas: GEN-06 y FOR-09/F02 obligatorios para aceptación funcional diferencial (consolas, ciencia y combate, misma intervención humana); F10/HOST conciliación versionada pin/ABI, alta PERSON y perfil, persistencia, permisos y revocación; S05/F11 habilitaciones y carrera; matriz diferencial F02/F03/F07/F09 y dependencias de dominios según acta. Pruebas funcionales NOT_RUN. CoreRPG y HOST general universales, adaptación STL específica. No ampliar UD-03.06. Acta 7996094421 permite avanzar otros sistemas solo tras diseño global auditado y ratificado, sin cerrar funcionalmente S04. Reservas S04.05 se auditan con siguiente fase, sin REV-02 aislada. Sin Codex, MSI ni fusión.
+
+## Entrega candidata S04.06 — 26/12/2026
+ACA-01–07 consolidados en `proyecto/docs/S04_06_ACADEMIA.md` (commit ee2f54a81257799a937184096d977193f8a98573). Incluye XO y Cuaderno Personal de Rise; REV-01 PASS_CON_RESERVAS parcial aceptado por Maestro, alcance documental únicamente. Mantener deudas anteriores y pruebas NOT_RUN. No iniciar siguiente fase ni fusionar.
+
+## Incremento REV-02 — 26/12/2026
+ACA-08/09 aprobados por propietario y consolidados junto con R2–R5 en commit bc7d3fb8bbf74059e60534abccdf0b50f759f4d9. Hoja de ruta ACA-01–09 completa documentalmente; pendiente REV-02 focal y ratificación expresa. R2 XO, R3 Cuaderno, R4 cronología/divulgación/CL-06, R5 acta corregida. GEN-06 y demás deudas funcionales permanecen NOT_RUN. No iniciar S04.07 ni fusionar.
+
+## Ratificación S04.06 y autorización S04.07
+Acta https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-8091930202; HEAD auditado 81d0bee4e17542d125005966fe1f10f5799e8023. Prevalece sobre estados candidatos anteriores. P3 administrativo corregido; sin aceptación funcional ni fusión.
+
+## Entrega candidata S04.07 — 26/12/2026
+EVO-01–08 aprobados por propietario y consolidados en `proyecto/docs/S04_07_EVOLUCION_PERSONAL_PROFESIONAL.md`, commit 49235535d78796714735d6d0247dfcc3f07f70d9. Pendiente auditoría REV-01, contraste de exhaustividad de hoja de ruta original y ratificación. Oráculos NOT_RUN; deudas funcionales intactas. Sin fusión ni siguiente fase.
