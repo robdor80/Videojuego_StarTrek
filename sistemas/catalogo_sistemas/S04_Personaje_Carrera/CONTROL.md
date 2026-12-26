@@ -56,3 +56,6 @@ PR acumulativa abierta en borrador: https://github.com/robdor80/Videojuego_StarT
 | S04.05 | FOR-01–09 ratificado con reservas, CI 4/4 | 8089929089 |
 | S04.06 | Autorizado diseño, pendiente decisiones y auditoría | 8089929089 |
 Deudas: GEN-06 y FOR-09/F02 obligatorios para aceptación funcional diferencial (consolas, ciencia y combate, misma intervención humana); F10/HOST conciliación versionada pin/ABI, alta PERSON y perfil, persistencia, permisos y revocación; S05/F11 habilitaciones y carrera; matriz diferencial F02/F03/F07/F09 y dependencias de dominios según acta. Pruebas funcionales NOT_RUN. CoreRPG y HOST general universales, adaptación STL específica. No ampliar UD-03.06. Acta 7996094421 permite avanzar otros sistemas solo tras diseño global auditado y ratificado, sin cerrar funcionalmente S04. Reservas S04.05 se auditan con siguiente fase, sin REV-02 aislada. Sin Codex, MSI ni fusión.
+
+## Entrega candidata S04.06 — 26/12/2026
+ACA-01–07 consolidados en `proyecto/docs/S04_06_ACADEMIA.md` (commit ee2f54a81257799a937184096d977193f8a98573). Incluye XO y Cuaderno Personal de Rise; pendiente auditoría REV-01 y ratificación, alcance documental únicamente. Mantener deudas anteriores y pruebas NOT_RUN. No iniciar siguiente fase ni fusionar.
