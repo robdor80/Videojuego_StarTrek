@@ -66,3 +66,6 @@ ACA-08/09 aprobados por propietario y consolidados junto con R2–R5 en commit b
 
 ## Ratificación S04.06 y autorización S04.07
 Acta https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-8091930202; HEAD auditado 81d0bee4e17542d125005966fe1f10f5799e8023. Prevalece sobre estados candidatos anteriores. P3 administrativo corregido; sin aceptación funcional ni fusión.
+
+## Entrega candidata S04.07 — 26/12/2026
+EVO-01–08 aprobados por propietario y consolidados en `proyecto/docs/S04_07_EVOLUCION_PERSONAL_PROFESIONAL.md`, commit 49235535d78796714735d6d0247dfcc3f07f70d9. Pendiente auditoría REV-01, contraste de exhaustividad de hoja de ruta original y ratificación. Oráculos NOT_RUN; deudas funcionales intactas. Sin fusión ni siguiente fase.
