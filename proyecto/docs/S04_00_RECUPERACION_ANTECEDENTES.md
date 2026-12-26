@@ -11,3 +11,7 @@ Entregar inventario granular con fuente exacta (ruta, enlace fijado a SHA, secci
 
 ## Puerta de salida
 Informe documental independiente por Gmail conforme a PGAD. Propietario decide individualmente qué conservar, modificar, eliminar o añadir. Control Maestro ratifica antes de avanzar. Sin Codex, Work, MSI, cambios por Data, fusión ni implementación. CI no acredita exhaustividad documental.
+
+
+## Estado vigente — ratificación de recuperación
+[Acta S04.00 REV-01 7954310777](https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-7954310777): 55 unidades recuperadas, PASS_CON_RESERVAS y ratificación exclusivamente documental. Las fases posteriores adoptaron decisiones expresas, sin resolver P1 de contrato/runtime ni P2 de capacidad e intro por inferencia. Véase S04.10 para correspondencia completa de las 55 unidades y las deudas. No duplicar el inventario como otra fuente autoral.

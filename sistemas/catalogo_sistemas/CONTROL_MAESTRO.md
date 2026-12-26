@@ -32,7 +32,7 @@
 | [S01](./S01_IA_Central/CONTROL.md) | IA central | Por verificar | Por acreditar | Por acreditar |
 | [S02](./S02_Interaccion_LCARS/CONTROL.md) | Interacción e interfaces LCARS | Por verificar | Por acreditar | Por acreditar |
 | [S03](./S03_Universo_Vivo/CONTROL.md) | Universo Vivo | Por verificar | Por acreditar | Por acreditar |
-| [S04](./S04_Personaje_Carrera/CONTROL.md) | Protagonista y carrera | Por verificar | Por acreditar | Por acreditar |
+| [S04](./S04_Personaje_Carrera/CONTROL.md) | Protagonista y carrera | Diseño candidato .00–.10 en #347, pendiente auditoría TOTAL y ratificación | Por acreditar | Por acreditar |
 | [S05](./S05_NPC_Tripulacion/CONTROL.md) | NPC y tripulación | **AG-02 ratificada; cierre documental, 1.282 plazas de diseño condicionado**. [Acta](https://github.com/robdor80/Videojuego_StarTrek/pull/288#issuecomment-7778431103) | Por acreditar | Por acreditar |
 | [S06](./S06_Relaciones/CONTROL.md) | Relaciones sociales | Por verificar | Por acreditar | Por acreditar |
 | [S07](./S07_Misiones_Narrativa/CONTROL.md) | Misiones y narrativa | Por verificar | Por acreditar | Por acreditar |
@@ -305,3 +305,7 @@ Gestión de Operaciones siguiente autorizada según orden de desarrollo.
 
 ## VAL-COR-03B — Precedencia vigente (18/12/2026)
 [Decisión ratificada](https://github.com/robdor80/Videojuego_StarTrek/pull/332#issuecomment-7836928082). Exclusivamente Enterprise-D Galaxy refit A2: 1.282 plazas militares AG-02 intactas y 20 civiles profesionales fuera de plazas (Guinan, responsable del segundo bar y 18 rotatorios en seis equipos de tres), total nominal 1.302. No equipo militar de bar, familias civiles residentes ni menores. Dos bares con cobertura ordinaria 24 h; N-1 condicionado y N-2 sustitución válida o degradación automatizada. Perfil persistente 7 para altas nuevas; perfil 6 y template 5 históricos conservados sin reinterpretación. Las referencias anteriores a Guinan como única residente y equipo de Flota quedan superadas exclusivamente para el perfil vigente; se conservan como antecedentes. T05 acreditado lógico/headless, no físico; T06/T07 producción pendiente; T14-B NOT_RUN. Véase [registro de deudas](https://github.com/robdor80/Videojuego_StarTrek/blob/codex/val-cor-03b/proyecto/docs/roadmap/master/fases/F04/VAL-COR-03B_DEUDAS_INTEGRACION.md). No autoriza nuevas fases.
+
+
+## S04 — aviso de entrega global candidata, 26/12/2026
+[PR #347](https://github.com/robdor80/Videojuego_StarTrek/pull/347), [acta S04.07 y autorización de .08–.10](https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-8092657874), [expediente S04.10](../../proyecto/docs/S04_10_CONSOLIDACION_CIERRE_DOCUMENTAL.md). 11 fases documentadas, .00–.07 ratificadas documentalmente, .08–.10 candidatos a auditoría global. GEN-06/FOR-09, F10/HOST, conciliación CL-06/S05/F11, Cuaderno/S06, UD-03.07/.08 y demás integraciones pendientes; no certificación funcional ni modificación de otros sistemas. No fusión ni inicio de otro sistema sin ratificación y autorización expresa.

@@ -1,6 +1,6 @@
 # S04.06 — Academia: consolidación documental
 
-ACA-01–07 aceptados por Control Maestro tras REV-01 parcial. Incremento ACA-08–09 y R2–R5 candidato a REV-02, no ratificado. PGAD v1.0; acta previa 8089929089.
+**Ratificado documentalmente 9/9, REV-02**, [acta 8091930202](https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-8091930202), HEAD auditado 81d0bee4e17542d125005966fe1f10f5799e8023, CI histórica 4/4 PASS; oráculos NOT_RUN. ACA-01–07 aceptados tras REV-01 parcial y ACA-08–09/R2–R5 conformes REV-02. Las menciones de estado candidato y prohibiciones de transición corresponden al histórico previo al acta; prevalece la ratificación, no se reabre S04.06. PGAD v1.0.
 
 ## Decisiones autorales trazables
 
