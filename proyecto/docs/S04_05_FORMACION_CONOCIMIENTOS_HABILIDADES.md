@@ -1,5 +1,5 @@
 # S04.05 — Formación, conocimientos y habilidades
-Entrega documental REV-01; pendiente Data y Control Maestro. Integración NOT_RUN.
+Ratificado documentalmente REV-01 PASS_CON_RESERVAS por acta 8089929089. Integración NOT_RUN.
 
 ## Decisiones autorales y trazabilidad
 ### Registro 8089530089
@@ -71,3 +71,15 @@ CoreRPG autoriza hechos, capacidades, aprendizaje, resultados, conocimiento y pe
 
 ## Delta y límites
 Acta S04.04 8088725947; reservas incorporadas en commit db767ec8cb752b994ceb8e7182190147f7f8860d. Auditar junto a esta entrega desde HEAD ratificado 7cc467027623c59ab4b9dbd52122e53a4008124a. Sin Codex, MSI, implementación, fusión ni nueva fase hasta ratificación. Los criterios son especificaciones futuras, no pruebas ejecutadas. Mecanismos concretos de asistencia, métricas y arquitectura de integración pendientes de aprobación técnica.
+
+## Reservas vinculantes de ratificación
+Acta https://github.com/robdor80/Videojuego_StarTrek/pull/347#issuecomment-8089929089; HEAD auditado 0ed9a4e141753fb494dfadb0859fc6f5119efe31; CI 4/4 success, F01–F10 NOT_RUN.
+R1 P2: dependencia explícita S02/F09, S10/F06 y contratos ciencia/sensores. Respetar DEC-0021: separar observación autorizada de interpretación; no inventar datos ni degradar artificialmente referencia. FOR-09/F02 obligatorio para aceptación funcional.
+R2 P2: matriz diferencial futura (NOT_RUN), mismas entradas humanas, condiciones, permisos, medios y dificultad; controlar azar cuando proceda. Conciliar CL-06/F11 y S13/S14/S15/S18/S22, S16/S19 según proceda; validar competencias de cada dominio antes de implementar.
+| Criterio | Resultado objetivo a contrastar | Control negativo |
+|---|---|---|
+| F02 | Facilidad efectiva de consola, detección e interpretación separadas, ventaja en combate atribuible a perfil | Sin dato disponible, permiso o capacidad pertinente no inventar resultado; referencia no degradada |
+| F03 | Técnicas disponibles y resultado autorizado | Derrota, lesión, restricciones y ausencia de medios |
+| F07 | Adquisición y retención causal persistente tras restauración | Sin experiencia no adquirir conocimiento; sin duplicación ni acumulación indebida de multiplicadores |
+| F09 | Reconocimiento y proyección basados en hechos autorizados | NPC sin acceso al hecho no lo conoce; UE/HOST no adjudican resultado |
+Registrar perfiles, entradas, contexto, permisos, medios, dificultad, control de azar, resultado objetivo positivo/negativo, estado Core y persistencia. Sin éxito automático, nuevas mecánicas ni umbrales fijados. R3: actualizar CONTROL S04. Auditar delta con siguiente fase, no REV-02 aislada. GEN-06, F10/HOST pin/ABI y S05/F11 pendientes; sin ampliar UD-03.06.
