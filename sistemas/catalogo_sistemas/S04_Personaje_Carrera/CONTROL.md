@@ -42,3 +42,17 @@ El trabajo de esta carpeta consistirá en desarrollar el sistema respetando su f
 ## Avisos al Control Maestro absoluto del videojuego
 
 Registrar aquí las decisiones o bloqueos que afecten a CoreRPG, HOST, Unreal, Lore, otras fases Fxx u otros sistemas. Cada actualización relevante se resumirá en el `CONTROL_MAESTRO.md` de la carpeta madre. No atribuir automáticamente a CoreRPG acceso en ejecución a estos documentos: son referencias de desarrollo consultables desde GitHub.
+
+
+## Actualización vinculante 26/12/2026 — PR #347
+PR acumulativa abierta en borrador: https://github.com/robdor80/Videojuego_StarTrek/pull/347; rama design/s04-consolidacion-personaje, base main. Este estado prevalece sobre estados históricos incompatibles; no cierre global ni aceptación funcional.
+| Hito | Estado documental | Acta PR #347 |
+|---|---|---|
+| S04.00 | Recuperación ratificada | 7971178956 (continuidad S04.01; consultar expediente previo) |
+| S04.01 | DEC-01–25 ratificado | 7971178956 |
+| S04.02 | GEN-01–12 ratificado REV-02 | 7994536278 |
+| S04.03 | PER-01–08 ratificado | 8031065034 |
+| S04.04 | PSI-01–08 ratificado con reservas | 8088725947 |
+| S04.05 | FOR-01–09 ratificado con reservas, CI 4/4 | 8089929089 |
+| S04.06 | Autorizado diseño, pendiente decisiones y auditoría | 8089929089 |
+Deudas: GEN-06 y FOR-09/F02 obligatorios para aceptación funcional diferencial (consolas, ciencia y combate, misma intervención humana); F10/HOST conciliación versionada pin/ABI, alta PERSON y perfil, persistencia, permisos y revocación; S05/F11 habilitaciones y carrera; matriz diferencial F02/F03/F07/F09 y dependencias de dominios según acta. Pruebas funcionales NOT_RUN. CoreRPG y HOST general universales, adaptación STL específica. No ampliar UD-03.06. Acta 7996094421 permite avanzar otros sistemas solo tras diseño global auditado y ratificado, sin cerrar funcionalmente S04. Reservas S04.05 se auditan con siguiente fase, sin REV-02 aislada. Sin Codex, MSI ni fusión.
