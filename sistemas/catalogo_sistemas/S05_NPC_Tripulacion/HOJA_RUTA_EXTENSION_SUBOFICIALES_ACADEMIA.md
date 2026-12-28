@@ -23,6 +23,6 @@ Referencias: [S04 ratificado](https://github.com/robdor80/Videojuego_StarTrek/pu
 
 ## Estado 28/12/2026 — ampliación acumulativa
 - EXT-00: ratificada mediante [acta vinculante](https://github.com/robdor80/Videojuego_StarTrek/pull/348#issuecomment-8099785526).
-- EXT-01: DEC-01–08 aprobadas por propietario y DEC-09 consolidada en [documento de diseño](./S05_EXT-01_ESCALAS_CARRERA_AUTORIDAD.md); entrega pendiente auditoría Data REV-01 y ratificación de Control Maestro.
+- EXT-01: DEC-01–08 aprobadas por propietario y DEC-09 consolidada en [documento de diseño](./S05_EXT-01_ESCALAS_CARRERA_AUTORIDAD.md); REV-02 ratificada documentalmente mediante [acta](https://github.com/robdor80/Videojuego_StarTrek/pull/348#issuecomment-8150570214); reserva P3 incorporada, AP-01–05 NOT_RUN.
 - [Matriz de reservas R01–09 e INT-01–14](./S05_EXT_MATRIZ_TRAZABILIDAD.md) con responsabilidades y criterios que conservan las fuentes originales.
-- EXT-02–07 no iniciadas. No se ha modificado la dotación, ni runtime, ni perfiles persistentes. Se conserva el requisito de demostración funcional de aprendizaje de Rise, pendiente NOT_RUN.
+- EXT-02 entrega documental REV-01: [dimensionamiento y QA](./S05_EXT-02_REDIMENSIONAMIENTO_TRIPULACION.md), propuesta 1379 militares (1282 intactos +97), pendiente Data y Control Maestro. EXT-03–07 no iniciadas; no se cambia runtime ni perfiles persistentes. Se conserva el requisito de demostración funcional de aprendizaje de Rise, pendiente NOT_RUN.
