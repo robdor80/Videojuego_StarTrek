@@ -51,3 +51,12 @@ Revisar cada reserva y obligación contra evidencia específica, con estado pend
 | R03/R06/R09, INT-01–14 | EXT-02 §§5/7: preservar Academia/CL-06, garantías nota 0, Cuaderno causal, privacidad, S22, GEN-06 y AP independientes; sin iniciar EXT-03/04/05/06/07, restantes obligaciones originales vigentes. |
 | R07/R08/P3 | Cabeceras y §9 histórico EXT-01, §10 autoral vigente, acta y CONTROL actualizados. |
 Enlaces: [diseño EXT-02](./S05_EXT-02_REDIMENSIONAMIENTO_TRIPULACION.md), [delta](./exportaciones/S05_EXT-02_MATRIZ_DELTA.csv), [altas](./exportaciones/S05_EXT-02_PROPUESTA_ALTAS.csv), [cuadrante](./exportaciones/S05_EXT-02_CUADRANTE_42D.csv).
+
+## F. EXT-02 REV-02 — subsanación focal (pendiente dictamen)
+| Hallazgo | Evidencia y límite |
+|---|---|
+| H01 P2 | §9: 16 familias, alternativas y carga residual, 3 garantía autoral/22 mínimo nominal/72 condicionadas; 1379 escenario completo no necesidad definitiva. |
+| H02 P2 | §10 y cuadrante ampliado: 126 guardias, contrapruebas N-1/N-2, formación, tránsito, ausencias, recursos, degradación. Aritmética, no runtime. |
+| H03 P2 | §§5/11: jerárquica, orgánica, técnica y operativa; instrucción mandato específico; labor segura de Rise y CIE sin credenciales ficticias. |
+| R1 P3 | CSV MED-AP separado de DG, MAT, equipo_ref ING, MED-EN flex civil; IDs históricos intactos. |
+| R2 P2 | §12 y R01–09/INT01–14 previos; F04 T05/T06/T07/T14-B, S04/GEN-06/AP, CL-06 #325, Core/HOST/F11, mentoría y habitabilidad pendientes, EXT-03–07 no iniciadas. |
